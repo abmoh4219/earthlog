@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-2026-victorian-state-election",
+  "title": "2026 Victorian state election",
+  "subtitle": "Election · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:00:57Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 124.05000000000001,
+    "south": -32.129999999999995,
+    "east": 144.05,
+    "north": -16.13
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-11-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": 172.04999999999995,
+      "lat": -15.752999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:14Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:26Z",
+      "lon": 134.05,
+      "lat": -28.255,
+      "range": 3400000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:32Z",
+      "lon": 134.05,
+      "lat": -28.255,
+      "range": 3078830.9469667217,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:37Z",
+      "lon": 134.05,
+      "lat": -28.255,
+      "range": 2788000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:40Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 5440000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:45Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 4926129.515146755,
+      "heading": -2.8999999999999986,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:49Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 4460800,
+      "heading": 9.200000000000003,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:52Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:53Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:57Z",
+      "lon": 109.04999999999995,
+      "lat": -26.255,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "The 2026 Victorian state election was held on Saturday, 28 November 2026, to elect members of the 61st Parliament of Victoria.",
+      "cites": [
+        "wiki:rev:1388660133:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:08Z",
+      "text": "Elections in Victoria have been held every four years since 2006, on the last Saturday of November, which in this case was 28 November 2026.",
+      "cites": [
+        "wiki:rev:1388660133:37"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "text": "As of 5:40 pm on Sunday 29 November, ABC News projected the Coalition had won 58 seats, the Greens seven, and Labor three, with 20 seats still in doubt.",
+      "cites": [
+        "wiki:rev:1388660133:7"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "text": "The Coalition, led by Jess Wilson, won the most seats, 58, with 35.7% of the vote.",
+      "cites": [
+        "elex:2026-victorian-state-election:party1"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:29Z",
+      "text": "The Victorian Labor Party won three seats with 18.1% of the vote, and the Victorian Greens won seven seats with 14.9%.",
+      "cites": [
+        "elex:2026-victorian-state-election:party4",
+        "elex:2026-victorian-state-election:party2"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "text": "One Nation Victoria won no seats despite receiving 20.1% of the vote.",
+      "cites": [
+        "elex:2026-victorian-state-election:party5"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:39Z",
+      "text": "On 28 November 2026, 106,115 people read the English Wikipedia article about the election.",
+      "cites": [
+        "views:en:2026_Victorian_state_election:2026-11-28"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:44Z",
+      "text": "That is about 51× the usual readership, which was a median of 2,090 readers a day in the 8 to 60 days before.",
+      "cites": [
+        "views:en:2026_Victorian_state_election:prior"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:51Z",
+      "text": "The sources for this story are Wikipedia articles, Wikimedia pageviews and Wikidata.",
+      "cites": [
+        "wiki:rev:1388660133:0",
+        "views:en:2026_Victorian_state_election:2026-11-28",
+        "wd:Q115826851:P31"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:52Z",
+      "text": "Each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388660133:0"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AU",
+    "lon": 134.05,
+    "lat": -24.13,
+    "label": "Australia"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-11-28T00:00:38Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-28T00:00:50Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "parliament",
+      "t": "2026-11-28T00:00:25Z",
+      "until": "2026-11-28T00:00:38Z",
+      "title": "The new parliament",
+      "note": "One dot per seat; parties ordered by size, not by political position. As recorded by Wikipedia (29 November 2026, 18:15).",
+      "kind": "seats",
+      "total": 88,
+      "items": [
+        {
+          "label": "Coalition",
+          "value": 58,
+          "color": "#538da7",
+          "cites": [
+            "elex:2026-victorian-state-election:party1"
+          ]
+        },
+        {
+          "label": "Victorian Greens",
+          "value": 7,
+          "color": "#10c25b",
+          "cites": [
+            "elex:2026-victorian-state-election:party2"
+          ]
+        },
+        {
+          "label": "Victorian Labor Party",
+          "value": 3,
+          "color": "#f6656f",
+          "cites": [
+            "elex:2026-victorian-state-election:party4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "votes",
+      "t": "2026-11-28T00:00:25Z",
+      "until": "2026-11-28T00:00:38Z",
+      "title": "Share of the vote",
+      "kind": "bars",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Coalition",
+          "text": "35.7%",
+          "value": 35.7,
+          "color": "#538da7",
+          "cites": [
+            "elex:2026-victorian-state-election:party1"
+          ]
+        },
+        {
+          "label": "Victorian Greens",
+          "text": "14.9%",
+          "value": 14.9,
+          "color": "#10c25b",
+          "cites": [
+            "elex:2026-victorian-state-election:party2"
+          ]
+        },
+        {
+          "label": "Victorian Labor Party",
+          "text": "18.1%",
+          "value": 18.1,
+          "color": "#f6656f",
+          "cites": [
+            "elex:2026-victorian-state-election:party4"
+          ]
+        },
+        {
+          "label": "One Nation Victoria",
+          "text": "20.1%",
+          "value": 20.1,
+          "color": "#ff6a2f",
+          "cites": [
+            "elex:2026-victorian-state-election:party5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-28T00:00:39Z",
+      "until": "2026-11-28T00:00:50Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "2026 Victorian state election",
+          "color": "#4a8cf7",
+          "points": [
+            {
+              "x": "10-30",
+              "y": 1776
+            },
+            {
+              "x": "10-31",
+              "y": 1922
+            },
+            {
+              "x": "11-01",
+              "y": 2184
+            },
+            {
+              "x": "11-02",
+              "y": 2224
+            },
+            {
+              "x": "11-03",
+              "y": 2517
+            },
+            {
+              "x": "11-04",
+              "y": 2813
+            },
+            {
+              "x": "11-05",
+              "y": 2571
+            },
+            {
+              "x": "11-06",
+              "y": 2648
+            },
+            {
+              "x": "11-07",
+              "y": 2545
+            },
+            {
+              "x": "11-08",
+              "y": 2983
+            },
+            {
+              "x": "11-09",
+              "y": 4605
+            },
+            {
+              "x": "11-10",
+              "y": 3520
+            },
+            {
+              "x": "11-11",
+              "y": 3163
+            },
+            {
+              "x": "11-12",
+              "y": 2915
+            },
+            {
+              "x": "11-13",
+              "y": 2954
+            },
+            {
+              "x": "11-14",
+              "y": 2623
+            },
+            {
+              "x": "11-15",
+              "y": 3345
+            },
+            {
+              "x": "11-16",
+              "y": 3467
+            },
+            {
+              "x": "11-17",
+              "y": 4485
+            },
+            {
+              "x": "11-18",
+              "y": 4777
+            },
+            {
+              "x": "11-19",
+              "y": 4365
+            },
+            {
+              "x": "11-20",
+              "y": 4007
+            },
+            {
+              "x": "11-21",
+              "y": 5145
+            },
+            {
+              "x": "11-22",
+              "y": 5451
+            },
+            {
+              "x": "11-23",
+              "y": 5283
+            },
+            {
+              "x": "11-24",
+              "y": 5406
+            },
+            {
+              "x": "11-25",
+              "y": 5675
+            },
+            {
+              "x": "11-26",
+              "y": 7929
+            },
+            {
+              "x": "11-27",
+              "y": 12040
+            },
+            {
+              "x": "11-28",
+              "y": 106115
+            }
+          ],
+          "cites": [
+            "views:en:2026_Victorian_state_election:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:00:51Z",
+      "until": "2026-11-28T00:00:57Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388660133:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Victorian_state_election:2026-11-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q115826851:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.001575
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-the-awami-league-clashes-with-police",
+  "title": "The Awami League clashes with police",
+  "subtitle": "Conflict · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:01:12Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 81.31333333,
+    "south": 15.228333330000002,
+    "east": 101.31333333,
+    "north": 31.22833333
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-28T00:00:40Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-28T00:00:40Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-28T00:00:48Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-11-28T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-11-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": 129.31333332999998,
+      "lat": 13.524499998000001,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:14Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:26Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1358307.7707206125,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:39Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1230000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:42Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:45Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 996092.3651951158,
+      "heading": 20.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:47Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 902000,
+      "heading": 29.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:50Z",
+      "lon": 90.87043430016831,
+      "lat": 23.68284622323139,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:53Z",
+      "lon": 90.87043430016831,
+      "lat": 23.68284622323139,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:56Z",
+      "lon": 90.87043430016831,
+      "lat": 23.68284622323139,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:59Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:02Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:04Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:07Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:08Z",
+      "lon": 91.31333333,
+      "lat": 22.54083333,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:12Z",
+      "lon": 66.31333332999998,
+      "lat": 22.54083333,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "The Awami League, police, the Bangladesh Nationalist Party and Bangladesh Jamaat-e-Islami clashed along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh.",
+      "cites": [
+        "wiki:2026-11-28:5"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:08Z",
+      "text": "In response to the escalating violence, the interim government launched a nationwide crackdown dubbed Operation Devil Hunt.",
+      "cites": [
+        "wiki:rev:1388404414:11"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "text": "Significant political, constitutional, and social changes in Bangladesh followed the July Uprising of 2024 and the resignation of Prime Minister Sheikh Hasina.",
+      "cites": [
+        "wiki:rev:1388404414:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "text": "On 24 November, former Prime Minister Sheikh Hasina announced she plans to return to the country on December 16, coinciding with Victory Day.",
+      "cites": [
+        "wiki:2026-11-24:10"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:32Z",
+      "text": "On 26 November, rival Bangladesh Nationalist Party factions clashed in Munshiganj Sadar Upazila, leaving one person dead and five injured by gunfire ahead of upcoming union parishad elections.",
+      "cites": [
+        "wiki:2026-11-26:3"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:41Z",
+      "text": "The reports place the clashes in Chauddagram Upazila, Comilla District, Bangladesh.",
+      "cites": [
+        "wiki:2026-11-28:5"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:49Z",
+      "text": "The reports also name Mollahat Upazila, Dakshin Surma Upazila and Purbadhala Upazila.",
+      "cites": [
+        "wiki:2026-11-28:5"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:58Z",
+      "text": "Dhaka Tribune, The Financial Express, New Age, Prothom Alo and The Daily Star reported on these events.",
+      "cites": [
+        "wiki:2026-11-28:5",
+        "wiki:2026-11-28:6",
+        "wiki:2026-11-28:7",
+        "wiki:2026-11-28:8"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:01Z",
+      "text": "According to the reports, several people were injured in Mollahat, a petrol bomb was hurled at an MP's residence in Dakshin Surma, and homes were burned in Dakshin Surma and Purbadhala.",
+      "cites": [
+        "wiki:2026-11-28:6",
+        "wiki:2026-11-28:7",
+        "wiki:2026-11-28:8"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:06Z",
+      "text": "The sources are Wikipedia current events for 2026 November 24, Wikipedia articles, Wikimedia pageviews and Wikidata, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-28:5",
+        "wiki:rev:1388404414:11",
+        "views:en:Aftermath_of_the_July_Uprising:30d",
+        "wd:Q132861153:P31",
+        "wiki:2026-11-24:10"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 91.31333333,
+    "lat": 23.22833333,
+    "label": "Chauddagram Upazila"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:24Z",
+      "title": "How it unfolded"
+    },
+    {
+      "t": "2026-11-28T00:00:40Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-28T00:00:48Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-28T00:00:57Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-28T00:01:05Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "thread",
+      "t": "2026-11-28T00:00:25Z",
+      "until": "2026-11-28T00:00:40Z",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "24 November",
+          "text": "Former Bangladesh Prime Minister Sheikh Hasina announces she plans to return to the…",
+          "cites": [
+            "wiki:2026-11-24:10"
+          ]
+        },
+        {
+          "label": "26 November",
+          "text": "A clash between rival Bangladesh Nationalist Party factions in Munshiganj Sadar Upazila…",
+          "cites": [
+            "wiki:2026-11-26:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "t": "2026-11-28T00:00:58Z",
+      "until": "2026-11-28T00:01:05Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Dhaka Tribune",
+          "text": "Open",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on",
+          "cites": [
+            "wiki:2026-11-28:5"
+          ]
+        },
+        {
+          "label": "The Financial Express",
+          "text": "Open",
+          "url": "https://thefinancialexpress.com.bd/politics/al-men-clash-with-bnp-activists-in-bagerhat",
+          "cites": [
+            "wiki:2026-11-28:6"
+          ]
+        },
+        {
+          "label": "New Age",
+          "text": "Open",
+          "url": "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet",
+          "cites": [
+            "wiki:2026-11-28:7"
+          ]
+        },
+        {
+          "label": "Prothom Alo",
+          "text": "Open",
+          "url": "https://en.prothomalo.com/bangladesh/politics/ym7bq4u26w",
+          "cites": [
+            "wiki:2026-11-28:8"
+          ]
+        },
+        {
+          "label": "The Daily Star",
+          "text": "Open",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/former-al-mp-ahmad-hossains-house-torched-after-attack-jubo-dal-leader-netrokona-4335446",
+          "cites": [
+            "wiki:2026-11-28:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:01:06Z",
+      "until": "2026-11-28T00:01:12Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-28:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388404414:11"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Aftermath_of_the_July_Uprising:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q132861153:P31"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_24&oldid=1387666401",
+          "cites": [
+            "wiki:2026-11-24:10"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_26&oldid=1388194221",
+          "cites": [
+            "wiki:2026-11-26:3"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.003945
+  }
+}

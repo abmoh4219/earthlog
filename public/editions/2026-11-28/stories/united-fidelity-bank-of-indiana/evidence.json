@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wiki:2026-11-28:9",
+    "kind": "report",
+    "source": "wikipedia",
+    "t": "2026-11-28T00:00:00Z",
+    "lon": -86,
+    "lat": 40,
+    "label": "Business: United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_28&oldid=1388657571",
+    "quote": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+    "precision": "day",
+    "links": [
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
+      }
+    ]
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, United States: 2019 1.8%; 2020 1.2%; 2021 4.7%; 2022 8.0%; 2023 4.1%; 2024 2.9%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, United States: 2020 -2.1%; 2021 6.2%; 2022 2.5%; 2023 2.9%; 2024 2.8%; 2025 2.2%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, United States: 2020 8.1%; 2021 5.3%; 2022 3.6%; 2023 3.6%; 2024 4.0%; 2025 4.2%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US"
+  }
+]

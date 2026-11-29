@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-brazilian-team-palmeiras-defeats-the-argentine-team-estudian",
+  "title": "Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata…",
+  "subtitle": "Sports · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:00:47Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -53.23027778,
+    "south": -30.91222222,
+    "east": -33.23027778,
+    "north": -14.91222222
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": -5.230277780000051,
+      "lat": -14.159833332,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:14Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:26Z",
+      "lon": -43.23027778,
+      "lat": -23.41222222,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:29Z",
+      "lon": -43.23027778,
+      "lat": -23.41222222,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:31Z",
+      "lon": -43.23027778,
+      "lat": -23.41222222,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:34Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:37Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:39Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:42Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:43Z",
+      "lon": -43.23027778,
+      "lat": -23.59972222,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:47Z",
+      "lon": -68.23027778,
+      "lat": -23.59972222,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "In association football, Brazilian club Palmeiras defeats Argentina's Estudiantes de La Plata 1–0 to win its fourth Copa Libertadores title.",
+      "cites": [
+        "wiki:2026-11-28:18"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:12Z",
+      "text": "Palmeiras is a Brazilian professional association football team based in São Paulo.",
+      "cites": [
+        "wiki:rev:1388582463:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "text": "According to the article's infobox, SE Palmeiras in international football took place at Flamengo.",
+      "cites": [
+        "wiki:box:1388582463:venue"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "text": "The report is credited to FIFA.",
+      "cites": [
+        "wiki:2026-11-28:18"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:41Z",
+      "text": "This explainer draws on Wikipedia current events, Wikipedia articles and Wikimedia pageviews, and each caption points to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-28:18",
+        "wiki:rev:1388582463:2",
+        "views:en:SE_Palmeiras_in_international_football:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BR",
+    "lon": -43.23027778,
+    "lat": -22.91222222,
+    "label": "Flamengo"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:24Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-11-28T00:00:32Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-28T00:00:40Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-11-28T00:00:33Z",
+      "until": "2026-11-28T00:00:40Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "FIFA",
+          "text": "Open",
+          "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review",
+          "cites": [
+            "wiki:2026-11-28:18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:00:41Z",
+      "until": "2026-11-28T00:00:47Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-28:18"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388582463:2"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:SE_Palmeiras_in_international_football:30d"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.001135
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-explosives-belonging-to-mining-companies-explode-at-a-depot",
+  "title": "Explosives belonging to mining companies explode at a depot in Asadabad",
+  "subtitle": "Accident · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:00:49Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 61.152777779999994,
+    "south": 26.87416667,
+    "east": 81.15277778,
+    "north": 42.87416667
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-28T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-28T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": 109.15277777999995,
+      "lat": 20.512000002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:07Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:09Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:12Z",
+      "lon": 71.15277778,
+      "lat": 34.87416667,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "lon": 71.15277778,
+      "lat": 34.87416667,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:17Z",
+      "lon": 71.15277778,
+      "lat": 34.87416667,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:20Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:28Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:35Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:41Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:44Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:45Z",
+      "lon": 71.15277778,
+      "lat": 34.18666667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:49Z",
+      "lon": 46.15277777999995,
+      "lat": 34.18666667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "Explosives belonging to mining companies exploded at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
+      "cites": [
+        "wiki:2026-11-28:10"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:11Z",
+      "text": "The reports place the depot in Asadabad, Afghanistan, in Kunar Province.",
+      "cites": [
+        "wiki:2026-11-28:10"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:19Z",
+      "text": "AP and BBC News reported the story.",
+      "cites": [
+        "wiki:2026-11-28:10"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:27Z",
+      "text": "NPR headlined the story: “An explosion at a school in eastern Afghanistan kills 10, wounds 110.”",
+      "cites": [
+        "news:npr:12ccd3f99b5c"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:34Z",
+      "text": "The Guardian headlined it: “School explosion in eastern Afghanistan kills 10 and wounds 110.”",
+      "cites": [
+        "news:guardian:05e9c2a7e3db"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:43Z",
+      "text": "The sources for this film are Wikipedia and Current events, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-28:10"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AF",
+    "lon": 71.15277778,
+    "lat": 34.87416667,
+    "label": "Asadabad, Afghanistan"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-28T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-28T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-28T00:00:42Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-11-28T00:00:19Z",
+      "until": "2026-11-28T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0",
+          "cites": [
+            "wiki:2026-11-28:10"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o",
+          "cites": [
+            "wiki:2026-11-28:10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-11-28T00:00:27Z",
+      "until": "2026-11-28T00:00:42Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+          "cites": [
+            "news:npr:12ccd3f99b5c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "cites": [
+            "news:guardian:05e9c2a7e3db"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:00:43Z",
+      "until": "2026-11-28T00:00:49Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-28:10"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.000568
+  }
+}

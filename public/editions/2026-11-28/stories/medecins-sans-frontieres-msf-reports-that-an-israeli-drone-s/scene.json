@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-medecins-sans-frontieres-msf-reports-that-an-israeli-drone-s",
+  "title": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two…",
+  "subtitle": "Conflict · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:00:54Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.459722220000003,
+    "south": 23.5075,
+    "east": 44.45972222,
+    "north": 39.5075
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-28T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": 72.45972222,
+      "lat": 18.492,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:07Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:09Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:12Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:17Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:20Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:28Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:37Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:46Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:49Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:50Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:54Z",
+      "lon": 9.459722220000003,
+      "lat": 30.82,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City.",
+      "cites": [
+        "wiki:2026-11-28:1"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:05Z",
+      "text": "Israel identified the men as Hamas members, while MSF described them as its employees.",
+      "cites": [
+        "wiki:2026-11-28:1"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:11Z",
+      "text": "The strike is placed in Gaza City, where the reports locate it.",
+      "cites": [
+        "wiki:2026-11-28:1"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:19Z",
+      "text": "The story is reported by The Guardian and The Independent.",
+      "cites": [
+        "wiki:2026-11-28:1"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:27Z",
+      "text": "Al Jazeera headlined it: “Israel kills two MSF staff in targeted strike on Gaza clinic”.",
+      "cites": [
+        "news:aljazeera:57d361ebfb2b"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "text": "BBC News headlined it: “Two staff killed in Israeli strike on Gaza medical clinic, MSF says”.",
+      "cites": [
+        "news:bbc:ec89f0560f50"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:39Z",
+      "text": "France 24 headlined it: “Israeli strike kills two Doctors Without Borders staff in Gaza”.",
+      "cites": [
+        "news:france24:ac660dfea846"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:48Z",
+      "text": "The sources for this film are Wikipedia and Current events, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-28:1"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45972222,
+    "lat": 31.5075,
+    "label": "Gaza City"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-28T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-28T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-28T00:00:47Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-11-28T00:00:19Z",
+      "until": "2026-11-28T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "cites": [
+            "wiki:2026-11-28:1"
+          ]
+        },
+        {
+          "label": "The Independent",
+          "text": "Open",
+          "url": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html",
+          "cites": [
+            "wiki:2026-11-28:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-11-28T00:00:27Z",
+      "until": "2026-11-28T00:00:47Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic",
+          "cites": [
+            "news:aljazeera:57d361ebfb2b"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+          "cites": [
+            "news:bbc:ec89f0560f50"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+          "cites": [
+            "news:france24:ac660dfea846"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "cites": [
+            "news:guardian:a34c4236bcf7"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394",
+          "cites": [
+            "news:sky:dd57147905ca"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:00:48Z",
+      "until": "2026-11-28T00:00:54Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-28:1"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.000661
+  }
+}

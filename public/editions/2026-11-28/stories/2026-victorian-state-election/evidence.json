@@ -1,0 +1,136 @@
+[
+  {
+    "id": "views:en:2026_Victorian_state_election:2026-11-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "English Wikipedia: 106,115 readers of \"2026 Victorian state election\" on 28 Nov 2026",
+    "value": 106115,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:2026_Victorian_state_election:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "\"2026 Victorian state election\": normally a median of 2,090 readers a day (8 to 60 days before)",
+    "value": 2090,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q115826851:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "Wikidata: \"2026 Victorian state election\" is an instance of state election, legislative election",
+    "url": "https://www.wikidata.org/wiki/Q115826851",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388660133:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC)",
+    "quote": "The 2026 Victorian state election was held on Saturday, 28 November 2026 to elect members of the 61st Parliament of Victoria.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "wiki:rev:1388660133:37",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC)",
+    "quote": "All elections since 2006 have occurred every four years on the last Saturday of November, in this instance falling on Saturday 28 November 2026.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "wiki:rev:1388660133:7",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC)",
+    "quote": "As of 5:40 pm Sunday 29 November, ABC News has projected the Coalition has won 58 seats, the Greens seven seats, Labor three seats, and 20 seats are listed as in doubt, leaving it to be determined which party assumes opposition status in the Legislative Assembly.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "views:en:2026_Victorian_state_election:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2026 Victorian state election\", 30 October 2026 to 28 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Victorian_state_election&range=latest-30"
+  },
+  {
+    "id": "wd:Q115826851:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Victorian state election\": date 28 November 2026",
+    "url": "https://www.wikidata.org/wiki/Q115826851#P585"
+  },
+  {
+    "id": "wd:Q115826851:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Victorian state election\": country Australia",
+    "url": "https://www.wikidata.org/wiki/Q115826851#P17"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party1",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC): Coalition (Jess Wilson): 58 seats, 35.7% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party2",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC): Victorian Greens: 7 seats, 14.9% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party4",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC): Victorian Labor Party (Ben Carroll): 3 seats, 18.1% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party5",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC): One Nation Victoria (Warren Pickering): 0 seats, 20.1% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:summary",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-29 07:35 UTC): All 88 seats in the Legislative Assembly45 seats needed for a majorityAll 40 seats in the Legislative Council; as of 29 November 2026, 18:15",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388660133"
+  }
+]

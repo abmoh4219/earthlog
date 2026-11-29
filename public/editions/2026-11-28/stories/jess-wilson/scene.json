@@ -1,0 +1,526 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-jess-wilson",
+  "title": "Jess Wilson",
+  "subtitle": "People · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:01:01Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 134.28111111,
+    "south": -44.85416667,
+    "east": 154.28111111,
+    "north": -28.854166669999998
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": -177.71888889000002,
+      "lat": -22.525000002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:14Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:28Z",
+      "lon": 93.18017233799135,
+      "lat": 16.091841318423384,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:31Z",
+      "lon": 93.18017233799135,
+      "lat": 16.091841318423384,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "lon": 93.18017233799135,
+      "lat": 16.091841318423384,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:38Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1760000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:42Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1593747.7843121854,
+      "heading": -2.8999999999999986,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:45Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1443200,
+      "heading": 9.200000000000003,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:48Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:51Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:53Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:56Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:57Z",
+      "lon": 144.28111111,
+      "lat": -37.54166667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:01Z",
+      "lon": 119.28111110999998,
+      "lat": -37.54166667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council.",
+      "cites": [
+        "wiki:2026-11-28:16"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:08Z",
+      "text": "Wilson, elected leader in the 2025 Victorian Liberal Party leadership spill, led her party to victory in the 2026 state election, forming its first government since 2010 and defeating the incumbent Labor government.",
+      "cites": [
+        "wiki:rev:1388660695:4"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "text": "Jessica Kate Wilson, born 25 April 1990, is an Australian politician who has been premier-designate of Victoria since 28 November 2026 and has led the Victorian Liberal Party since 2025.",
+      "cites": [
+        "wiki:rev:1388660695:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "text": "Wilson was educated at Monash University.",
+      "cites": [
+        "wd:Q115453704:P69:Q598841"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:29Z",
+      "text": "She has worked for KPMG.",
+      "cites": [
+        "wd:Q115453704:P108:Q493751"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:35Z",
+      "text": "On 28 November 2026, 140,649 people read about her, about 59 times the usual daily figure.",
+      "cites": [
+        "views:en:Jess_Wilson:2026-11-28",
+        "views:en:Jess_Wilson:prior"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:47Z",
+      "text": "The election was reported by ABC News Australia and The Guardian.",
+      "cites": [
+        "wiki:2026-11-28:16",
+        "wiki:2026-11-28:17"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:55Z",
+      "text": "This explainer draws on Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-28:16",
+        "wiki:rev:1388660695:4",
+        "views:en:Jess_Wilson:2026-11-28",
+        "wd:Q115453704:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AU",
+    "lon": 144.28111111,
+    "lat": -36.85416667,
+    "label": "Victoria"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:24Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-11-28T00:00:34Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-28T00:00:46Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-28T00:00:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-11-28T00:00:25Z",
+      "until": "2026-11-28T00:00:34Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "educated at",
+          "text": "Monash University",
+          "cites": [
+            "wd:Q115453704:P69:Q598841"
+          ]
+        },
+        {
+          "label": "worked for",
+          "text": "KPMG",
+          "cites": [
+            "wd:Q115453704:P108:Q493751"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-28T00:00:35Z",
+      "until": "2026-11-28T00:00:46Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Jess Wilson",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "10-30",
+              "y": 2661
+            },
+            {
+              "x": "10-31",
+              "y": 4361
+            },
+            {
+              "x": "11-01",
+              "y": 2863
+            },
+            {
+              "x": "11-02",
+              "y": 2377
+            },
+            {
+              "x": "11-03",
+              "y": 2823
+            },
+            {
+              "x": "11-04",
+              "y": 3002
+            },
+            {
+              "x": "11-05",
+              "y": 2682
+            },
+            {
+              "x": "11-06",
+              "y": 3436
+            },
+            {
+              "x": "11-07",
+              "y": 2455
+            },
+            {
+              "x": "11-08",
+              "y": 2613
+            },
+            {
+              "x": "11-09",
+              "y": 4523
+            },
+            {
+              "x": "11-10",
+              "y": 2939
+            },
+            {
+              "x": "11-11",
+              "y": 3568
+            },
+            {
+              "x": "11-12",
+              "y": 3601
+            },
+            {
+              "x": "11-13",
+              "y": 4166
+            },
+            {
+              "x": "11-14",
+              "y": 2826
+            },
+            {
+              "x": "11-15",
+              "y": 6077
+            },
+            {
+              "x": "11-16",
+              "y": 3493
+            },
+            {
+              "x": "11-17",
+              "y": 6505
+            },
+            {
+              "x": "11-18",
+              "y": 6909
+            },
+            {
+              "x": "11-19",
+              "y": 4829
+            },
+            {
+              "x": "11-20",
+              "y": 4375
+            },
+            {
+              "x": "11-21",
+              "y": 4532
+            },
+            {
+              "x": "11-22",
+              "y": 5720
+            },
+            {
+              "x": "11-23",
+              "y": 5112
+            },
+            {
+              "x": "11-24",
+              "y": 5566
+            },
+            {
+              "x": "11-25",
+              "y": 5497
+            },
+            {
+              "x": "11-26",
+              "y": 8803
+            },
+            {
+              "x": "11-27",
+              "y": 16794
+            },
+            {
+              "x": "11-28",
+              "y": 140649
+            }
+          ],
+          "cites": [
+            "views:en:Jess_Wilson:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "sources",
+      "t": "2026-11-28T00:00:47Z",
+      "until": "2026-11-28T00:00:54Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "ABC News Australia",
+          "text": "Open",
+          "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038",
+          "cites": [
+            "wiki:2026-11-28:16"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb",
+          "cites": [
+            "wiki:2026-11-28:16"
+          ]
+        },
+        {
+          "label": "ABC News Australia",
+          "text": "Open",
+          "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+          "cites": [
+            "wiki:2026-11-28:17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:00:55Z",
+      "until": "2026-11-28T00:01:01Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-28:16"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388660695:4"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Jess_Wilson:2026-11-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q115453704:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.00084
+  }
+}

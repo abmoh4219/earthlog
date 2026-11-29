@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "id": "story-2026-11-27-grand-theft-auto-vi",
+  "title": "Grand Theft Auto VI",
+  "subtitle": "Culture · 27 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-27T00:00:00Z",
+    "end": "2026-11-27T00:01:16Z"
+  },
+  "focus": "2026-11-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-11-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-27T00:00:45Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-27T00:00:45Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-27T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:26Z",
+      "lon": -97.48,
+      "lat": 37.339999999999996,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:31Z",
+      "lon": -97.48,
+      "lat": 37.339999999999996,
+      "range": 1629969.324864735,
+      "heading": 3.8999999999999986,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:35Z",
+      "lon": -97.48,
+      "lat": 37.339999999999996,
+      "range": 1476000,
+      "heading": -8.200000000000003,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:38Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:41Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:44Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:49Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:59Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:08Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:12Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:01:13Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:16Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-27T00:00:01Z",
+      "text": "A special \"Vice City\" edition of NBA 2K27, released on 27 November as part of the game's third season, featured Miami Heat player Bam Adebayo on its cover.",
+      "cites": [
+        "wiki:rev:1388655761:219"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:08Z",
+      "text": "After the game's release, ten songs from it appeared in the top 100 of the UK Singles Chart on 27 November 2026.",
+      "cites": [
+        "wiki:rev:1388655761:363"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:15Z",
+      "text": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games.",
+      "cites": [
+        "wiki:rev:1388655761:0"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:25Z",
+      "text": "The game was released on 19 November 2026.",
+      "cites": [
+        "wiki:box:1388655761:released"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:37Z",
+      "text": "Readers also turned to The Hunger Games: Sunrise on the Reaping, with 96,530 readers on 27 November.",
+      "cites": [
+        "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-27"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:46Z",
+      "text": "On 27 November 2026, 109,088 people read the English article, about 6× the usual.",
+      "cites": [
+        "views:en:Grand_Theft_Auto_VI:2026-11-27",
+        "views:en:Grand_Theft_Auto_VI:prior"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:53Z",
+      "text": "The article was read in 11 languages, and after English, Russian readership was highest at 12,444.",
+      "cites": [
+        "views:en:Grand_Theft_Auto_VI:2026-11-27",
+        "views:ru:Grand_Theft_Auto_VI:2026-11-27"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:00Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:ru:Grand_Theft_Auto_VI:2026-11-27",
+        "views:fr:Grand_Theft_Auto_VI:2026-11-27",
+        "views:de:Grand_Theft_Auto_VI:2026-11-27",
+        "views:ar:جراند_ثفت_أوتو_6:2026-11-27",
+        "views:ja:グランド・セフト・オートVI:2026-11-27",
+        "views:it:Grand_Theft_Auto_VI:2026-11-27"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:10Z",
+      "text": "The sources are Wikipedia articles, Wikimedia pageviews and Wikidata, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388655761:219",
+        "views:en:Grand_Theft_Auto_VI:2026-11-27",
+        "wd:Q23648408:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-27T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-11-27T00:00:36Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-27T00:00:45Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-27T00:01:09Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "t": "2026-11-27T00:00:25Z",
+      "until": "2026-11-27T00:00:36Z",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-11-29).",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Artist",
+          "text": "Aaron Garbut",
+          "cites": [
+            "wiki:box:1388655761:artist"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Justice",
+          "cites": [
+            "wiki:box:1388655761:music"
+          ]
+        },
+        {
+          "label": "Publisher",
+          "text": "Rockstar Games",
+          "cites": [
+            "wiki:box:1388655761:publisher"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "19 November 2026",
+          "cites": [
+            "wiki:box:1388655761:released"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-27T00:00:46Z",
+      "until": "2026-11-27T00:01:09Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Grand Theft Auto VI",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "10-29",
+              "y": 21871
+            },
+            {
+              "x": "10-30",
+              "y": 19387
+            },
+            {
+              "x": "10-31",
+              "y": 17007
+            },
+            {
+              "x": "11-01",
+              "y": 21786
+            },
+            {
+              "x": "11-02",
+              "y": 25348
+            },
+            {
+              "x": "11-03",
+              "y": 26490
+            },
+            {
+              "x": "11-04",
+              "y": 25664
+            },
+            {
+              "x": "11-05",
+              "y": 28655
+            },
+            {
+              "x": "11-06",
+              "y": 29530
+            },
+            {
+              "x": "11-07",
+              "y": 28079
+            },
+            {
+              "x": "11-08",
+              "y": 31048
+            },
+            {
+              "x": "11-09",
+              "y": 43270
+            },
+            {
+              "x": "11-10",
+              "y": 64375
+            },
+            {
+              "x": "11-11",
+              "y": 62961
+            },
+            {
+              "x": "11-12",
+              "y": 73739
+            },
+            {
+              "x": "11-13",
+              "y": 74974
+            },
+            {
+              "x": "11-14",
+              "y": 72813
+            },
+            {
+              "x": "11-15",
+              "y": 82149
+            },
+            {
+              "x": "11-16",
+              "y": 106689
+            },
+            {
+              "x": "11-17",
+              "y": 153037
+            },
+            {
+              "x": "11-18",
+              "y": 519632
+            },
+            {
+              "x": "11-19",
+              "y": 750227
+            },
+            {
+              "x": "11-20",
+              "y": 540793
+            },
+            {
+              "x": "11-21",
+              "y": 393338
+            },
+            {
+              "x": "11-22",
+              "y": 308867
+            },
+            {
+              "x": "11-23",
+              "y": 266240
+            },
+            {
+              "x": "11-24",
+              "y": 198339
+            },
+            {
+              "x": "11-25",
+              "y": 151092
+            },
+            {
+              "x": "11-26",
+              "y": 123574
+            },
+            {
+              "x": "11-27",
+              "y": 109088
+            }
+          ],
+          "cites": [
+            "views:en:Grand_Theft_Auto_VI:30d"
+          ]
+        },
+        {
+          "label": "The Hunger Games: Sunrise on the Reaping",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "10-29",
+              "y": 36122
+            },
+            {
+              "x": "10-30",
+              "y": 23843
+            },
+            {
+              "x": "10-31",
+              "y": 18629
+            },
+            {
+              "x": "11-01",
+              "y": 20184
+            },
+            {
+              "x": "11-02",
+              "y": 19947
+            },
+            {
+              "x": "11-03",
+              "y": 24182
+            },
+            {
+              "x": "11-04",
+              "y": 18372
+            },
+            {
+              "x": "11-05",
+              "y": 18448
+            },
+            {
+              "x": "11-06",
+              "y": 19780
+            },
+            {
+              "x": "11-07",
+              "y": 20615
+            },
+            {
+              "x": "11-08",
+              "y": 21982
+            },
+            {
+              "x": "11-09",
+              "y": 21370
+            },
+            {
+              "x": "11-10",
+              "y": 20483
+            },
+            {
+              "x": "11-11",
+              "y": 21672
+            },
+            {
+              "x": "11-12",
+              "y": 21090
+            },
+            {
+              "x": "11-13",
+              "y": 25498
+            },
+            {
+              "x": "11-14",
+              "y": 36239
+            },
+            {
+              "x": "11-15",
+              "y": 38557
+            },
+            {
+              "x": "11-16",
+              "y": 38091
+            },
+            {
+              "x": "11-17",
+              "y": 92631
+            },
+            {
+              "x": "11-18",
+              "y": 101703
+            },
+            {
+              "x": "11-19",
+              "y": 121672
+            },
+            {
+              "x": "11-20",
+              "y": 174063
+            },
+            {
+              "x": "11-21",
+              "y": 204097
+            },
+            {
+              "x": "11-22",
+              "y": 222399
+            },
+            {
+              "x": "11-23",
+              "y": 180185
+            },
+            {
+              "x": "11-24",
+              "y": 129863
+            },
+            {
+              "x": "11-25",
+              "y": 111396
+            },
+            {
+              "x": "11-26",
+              "y": 95691
+            },
+            {
+              "x": "11-27",
+              "y": 96530
+            }
+          ],
+          "cites": [
+            "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-11-27T00:00:46Z",
+      "until": "2026-11-27T00:01:09Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "109,088",
+          "value": 109088,
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "12,444",
+          "value": 12444,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "6,555",
+          "value": 6555,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "5,914",
+          "value": 5914,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "text": "4,738",
+          "value": 4738,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:جراند_ثفت_أوتو_6:2026-11-27"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "text": "4,629",
+          "value": 4629,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:グランド・セフト・オートVI:2026-11-27"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "4,455",
+          "value": 4455,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-27T00:01:10Z",
+      "until": "2026-11-27T00:01:16Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388655761:219"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Grand_Theft_Auto_VI:2026-11-27"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q23648408:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T07:57:30Z",
+    "costUsd": 0.001435
+  }
+}

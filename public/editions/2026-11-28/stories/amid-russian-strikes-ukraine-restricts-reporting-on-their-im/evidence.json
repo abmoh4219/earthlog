@@ -1,0 +1,61 @@
+[
+  {
+    "id": "news:france24:d9655cef7003",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "France 24: Ukraine Live: Zelensky limits reporting on Russian strike damage to critical infrastructure (07:12 UTC)",
+    "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
+    "quote": "Ukraine Live: Zelensky limits reporting on Russian strike damage to critical infrastructure",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:cafc3d64152d",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "Al Jazeera: Russia and Ukraine strike energy infrastructure, as attacks kill 10 (18:06 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+    "quote": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+    "precision": "day"
+  },
+  {
+    "id": "news:dw:b1ab2f9bb838",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "DW: Amid Russian strikes, Ukraine restricts reporting on their impact (22:44 UTC)",
+    "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461",
+    "quote": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1385897504:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Russians in Ukraine\" (revision of 2026-11-15 21:34 UTC)",
+    "quote": "Russians constitute the country's largest ethnic minority in Ukraine.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Russians_in_Ukraine&oldid=1385897504"
+  },
+  {
+    "id": "views:en:Russians_in_Ukraine:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Russians in Ukraine\", 30 October 2026 to 28 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Russians_in_Ukraine&range=latest-30"
+  },
+  {
+    "id": "wd:Q311762:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Russians in Ukraine\": country Ukraine",
+    "url": "https://www.wikidata.org/wiki/Q311762#P17"
+  }
+]

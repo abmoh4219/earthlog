@@ -1,0 +1,97 @@
+[
+  {
+    "id": "news:aljazeera:786ac00e8c1c",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "Al Jazeera: Video shows aftermath of deadly air strike at Myanmar wedding venue (15:59 UTC)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue",
+    "quote": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:805a5265d7d9",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "BBC News: Dozens killed in Myanmar military strikes on wedding venue and school (16:53 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+    "quote": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:dce7931f6428",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-11-28T00:00:00Z",
+    "label": "The Guardian: Myanmar military airstrikes on wedding and market kill at least 30 (21:40 UTC)",
+    "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+    "quote": "Myanmar military airstrikes on wedding and market kill at least 30",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388652647:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Myanmar\" (revision of 2026-11-29 06:12 UTC)",
+    "quote": "Myanmar, officially the Republic of the Union of Myanmar and also referred to as Burma (the official English name until 1989), is a country in northwest Southeast Asia.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Myanmar&oldid=1388652647"
+  },
+  {
+    "id": "views:en:Myanmar:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Myanmar\", 30 October 2026 to 28 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Myanmar&range=latest-30"
+  },
+  {
+    "id": "wd:Q836:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Myanmar\": founded 4 January 1948",
+    "url": "https://www.wikidata.org/wiki/Q836#P571"
+  },
+  {
+    "id": "wd:Q836:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Myanmar\": country Myanmar",
+    "url": "https://www.wikidata.org/wiki/Q836#P17"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:MM",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, Myanmar: 2014 5.0%; 2015 9.5%; 2016 6.9%; 2017 4.6%; 2018 6.9%; 2019 8.8%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MM"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:MM",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, Myanmar: 2020 -9.0%; 2021 -12.0%; 2022 4.0%; 2023 1.0%; 2024 -1.0%; 2025 -2.0%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MM"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:MM",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-28T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, Myanmar: 2020 1.5%; 2021 4.3%; 2022 3.1%; 2023 3.0%; 2024 2.9%; 2025 3.0%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MM"
+  }
+]

@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "id": "story-2026-11-27-indonesia-s-national-search-and-rescue-agency-terminates-the",
+  "title": "Indonesia's National Search and Rescue Agency terminates the search for 14…",
+  "subtitle": "Accident · 27 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-27T00:00:00Z",
+    "end": "2026-11-27T00:00:42Z"
+  },
+  "focus": "2026-11-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 96.8247,
+    "south": -14.4803,
+    "east": 116.8247,
+    "north": 1.5197000000000003
+  },
+  "imagery": {
+    "day": "2026-11-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-27T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-27T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-27T00:00:18Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "lon": 144.8247,
+      "lat": -4.30068,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-27T00:00:04Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:07Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:09Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:12Z",
+      "lon": 106.8247,
+      "lat": -6.4803,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:15Z",
+      "lon": 106.8247,
+      "lat": -6.4803,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:17Z",
+      "lon": 106.8247,
+      "lat": -6.4803,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:20Z",
+      "lon": 107.16225783761111,
+      "lat": -6.915263851235364,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:23Z",
+      "lon": 107.16225783761111,
+      "lat": -6.915263851235364,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:26Z",
+      "lon": 107.16225783761111,
+      "lat": -6.915263851235364,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:29Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:32Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:34Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:37Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:38Z",
+      "lon": 106.8247,
+      "lat": -7.1678,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:42Z",
+      "lon": 81.8247,
+      "lat": -7.1678,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-27T00:00:01Z",
+      "text": "Indonesia's National Search and Rescue Agency has ended the search for 14 missing miners, citing risks of landslides and mine shaft collapses.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:05Z",
+      "text": "The search followed flooding at an unauthorized gold mine in Bogor Regency, West Java, which killed 13 people.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:11Z",
+      "text": "The mine lies in Bogor Regency, Indonesia, the place the reports give for the event.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:19Z",
+      "text": "The reports also name West Java as the province involved.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:28Z",
+      "text": "The account was reported by AFP.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:36Z",
+      "text": "This explainer draws on Wikipedia's current events page, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-27:9"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "ID",
+    "lon": 106.8247,
+    "lat": -6.4803,
+    "label": "Bogor Regency"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-27T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-27T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-27T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-27T00:00:35Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-11-27T00:00:28Z",
+      "until": "2026-11-27T00:00:35Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/indonesia-calls-search-missing-miners",
+          "cites": [
+            "wiki:2026-11-27:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-27T00:00:36Z",
+      "until": "2026-11-27T00:00:42Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-27:9"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T07:57:30Z",
+    "costUsd": 0.000539
+  }
+}

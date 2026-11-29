@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "id": "story-2026-11-27-kivu-conflict",
+  "title": "Kivu conflict",
+  "subtitle": "Conflict · 27 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-27T00:00:00Z",
+    "end": "2026-11-27T00:01:27Z"
+  },
+  "focus": "2026-11-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 19.24,
+    "south": -8.155,
+    "east": 39.239999999999995,
+    "north": 7.845
+  },
+  "imagery": {
+    "day": "2026-11-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-27T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-27T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-27T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "lon": 67.24000000000001,
+      "lat": -0.5055,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-27T00:00:04Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-27T00:00:10Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:16Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:19Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:22Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:24Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:27Z",
+      "lon": 29.24,
+      "lat": -2.155,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:34Z",
+      "lon": 29.24,
+      "lat": -2.155,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:41Z",
+      "lon": 29.24,
+      "lat": -2.155,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:44Z",
+      "lon": 28.577669831574305,
+      "lat": -1.470317195603123,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:47Z",
+      "lon": 28.577669831574305,
+      "lat": -1.470317195603123,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:50Z",
+      "lon": 28.577669831574305,
+      "lat": -1.470317195603123,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:53Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:56Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:00:58Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:01Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:10Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:19Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:22Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:23Z",
+      "lon": 29.24,
+      "lat": -0.8425,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-27T00:01:27Z",
+      "lon": 4.240000000000009,
+      "lat": -0.8425,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-27T00:00:01Z",
+      "text": "Uganda's military has announced plans to withdraw troops from Lubero, in North Kivu, Democratic Republic of the Congo, after a diplomatic dispute over army chief Muhoozi Kainerugaba's threat to seize Walikale.",
+      "cites": [
+        "wiki:2026-11-27:5"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:09Z",
+      "text": "The Kivu conflict is an umbrella term for a series of protracted armed conflicts in the North Kivu and South Kivu provinces in the eastern Democratic Republic of the Congo, which began after the Second Congo War ended.",
+      "cites": [
+        "wiki:rev:1387639924:0"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:18Z",
+      "text": "The map shows Lubero, in the Democratic Republic of the Congo, the place the reports describe.",
+      "cites": [
+        "wiki:2026-11-27:5"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:26Z",
+      "text": "The article lists three sides, starting with the pro-government camp of Wazalendo (March 2024–) and NDC-R.",
+      "cites": [
+        "wiki:box:1387639924:side-1"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:31Z",
+      "text": "Rwandan-aligned militias, including CNDP and the Front for the Refoundation of the Nation, form the second side; anti-Ugandan forces, including IS-CAP and ADF-Baluku, form the third.",
+      "cites": [
+        "wiki:box:1387639924:side-2",
+        "wiki:box:1387639924:side-3"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:36Z",
+      "text": "As Wikipedia records its sources, FARDC reported 71 killed and 17 or more killed on one side, while CNDP reported 233 killed on the other.",
+      "cites": [
+        "wiki:box:1387639924:casualties-side-1-",
+        "wiki:box:1387639924:casualties-side-2-"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:43Z",
+      "text": "The reports also name North Kivu, Walikale and Kivu.",
+      "cites": [
+        "wiki:2026-11-27:5"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:00:52Z",
+      "text": "The story was reported by France 24.",
+      "cites": [
+        "wiki:2026-11-27:5"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:00Z",
+      "text": "AllAfrica ran the headline “Congo-Kinshasa: DR Congo - Ugandan Army to Withdraw From Lubero”.",
+      "cites": [
+        "news:allafrica:8ba5c9360146"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:06Z",
+      "text": "BBC News headlined it “Uganda to withdraw troops from DR Congo town amid diplomatic row”.",
+      "cites": [
+        "news:bbc:cadc89dbec6e"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:12Z",
+      "text": "France 24 headlined it “Uganda to withdraw troops from DR Congo town after army chief's threat sparks row”.",
+      "cites": [
+        "news:france24:7f3822a88887"
+      ]
+    },
+    {
+      "t": "2026-11-27T00:01:21Z",
+      "text": "The sources are Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-27:5",
+        "wiki:rev:1387639924:0",
+        "views:en:Kivu_conflict:30d",
+        "wd:Q327237:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CD",
+    "lon": 29.24,
+    "lat": -0.155,
+    "label": "Lubero"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-27T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-27T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-11-27T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-27T00:00:51Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-27T00:00:59Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-27T00:01:20Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "t": "2026-11-27T00:00:26Z",
+      "until": "2026-11-27T00:00:42Z",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Pro-government:, Wazalendo (March 2024–), NDC-R",
+          "cites": [
+            "wiki:box:1387639924:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Rwandan-aligned militias:, CNDP, Front for the Refoundation of the Nation",
+          "cites": [
+            "wiki:box:1387639924:side-2"
+          ]
+        },
+        {
+          "label": "Side 3",
+          "text": "Anti-Ugandan forces:, IS-CAP, ADF-Baluku",
+          "cites": [
+            "wiki:box:1387639924:side-3"
+          ]
+        },
+        {
+          "label": "Casualties (side 1)",
+          "text": "FARDC: 71 killed; BDF: Unknown; 17+ killed",
+          "cites": [
+            "wiki:box:1387639924:casualties-side-1-"
+          ]
+        },
+        {
+          "label": "Casualties (side 2)",
+          "text": "CNDP: 233 killed",
+          "cites": [
+            "wiki:box:1387639924:casualties-side-2-"
+          ]
+        },
+        {
+          "label": "Casualties",
+          "text": "Unknown",
+          "cites": [
+            "wiki:box:1387639924:casualties"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "t": "2026-11-27T00:00:52Z",
+      "until": "2026-11-27T00:00:59Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
+          "cites": [
+            "wiki:2026-11-27:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-11-27T00:01:00Z",
+      "until": "2026-11-27T00:01:20Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AllAfrica",
+          "text": "Open",
+          "url": "https://allafrica.com/stories/202611270215.html",
+          "cites": [
+            "news:allafrica:8ba5c9360146"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo",
+          "cites": [
+            "news:bbc:cadc89dbec6e"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
+          "cites": [
+            "news:france24:7f3822a88887"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-27T00:01:21Z",
+      "until": "2026-11-27T00:01:27Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-27:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1387639924:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Kivu_conflict:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q327237:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T07:57:30Z",
+    "costUsd": 0.002212
+  }
+}

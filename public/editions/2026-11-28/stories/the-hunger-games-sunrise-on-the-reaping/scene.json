@@ -1,0 +1,1120 @@
+{
+  "version": 1,
+  "id": "story-2026-11-28-the-hunger-games-sunrise-on-the-reaping",
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "subtitle": "Culture · 28 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-28T00:00:00Z",
+    "end": "2026-11-28T00:01:58Z"
+  },
+  "focus": "2026-11-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-11-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-28T00:01:27Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-28T00:01:27Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-11-28T00:00:24Z",
+      "until": "2026-11-28T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-filming.json",
+      "name": "filming",
+      "from": "2026-11-28T00:00:42Z",
+      "until": "2026-11-28T00:01:00Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-filming.json",
+      "name": "filming",
+      "from": "2026-11-28T00:00:42Z",
+      "until": "2026-11-28T00:01:00Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-11-28T00:01:00Z",
+      "until": "2026-11-28T00:01:18Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-11-28T00:01:00Z",
+      "until": "2026-11-28T00:01:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-28T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:27Z",
+      "lon": -118.37222222222,
+      "lat": 31.887777777778002,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:34Z",
+      "lon": -118.37222222222,
+      "lat": 31.887777777778002,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:41Z",
+      "lon": -118.37222222222,
+      "lat": 31.887777777778002,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:00:46Z",
+      "lon": -1.4158493630402686,
+      "lat": 43.63936612529839,
+      "range": 6565179.174681824,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:00:53Z",
+      "lon": -1.4158493630402686,
+      "lat": 43.63936612529839,
+      "range": 5945022.592762305,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:00Z",
+      "lon": -1.4158493630402686,
+      "lat": 43.63936612529839,
+      "range": 5383446.923239095,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:05Z",
+      "lon": -84.64395814967604,
+      "lat": 44.22440676336155,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:01:11Z",
+      "lon": -84.64395814967604,
+      "lat": 44.22440676336155,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:18Z",
+      "lon": -84.64395814967604,
+      "lat": 44.22440676336155,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:22Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:01:25Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:27Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:32Z",
+      "lon": 22.75124134007319,
+      "lat": 40.87927331797778,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:01:42Z",
+      "lon": 22.75124134007319,
+      "lat": 40.87927331797778,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:51Z",
+      "lon": 22.75124134007319,
+      "lat": 40.87927331797778,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:54Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-28T00:01:55Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:56Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-28T00:01:58Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-28T00:00:01Z",
+      "text": "The film premiered in London on October 28, 2026, and Lionsgate released it theatrically in the United States on November 20, 2026.",
+      "cites": [
+        "wiki:rev:1388630676:8"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:08Z",
+      "text": "Newton's score, The Hunger Games: Sunrise on the Reaping – The Score, was released on November 20, 2026, and its track Haymitch Meets Snow came out on October 23.",
+      "cites": [
+        "wiki:rev:1388630676:37"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:15Z",
+      "text": "Directed and produced by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie, it is a 2026 American dystopian film.",
+      "cites": [
+        "wiki:rev:1388630676:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:25Z",
+      "text": "Joseph Zada, Jesse Plemons, Ralph Fiennes and Glenn Close appear among the cast, and James Newton Howard composed the music.",
+      "cites": [
+        "wiki:box:1388630676:starring",
+        "wiki:box:1388630676:music"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:33Z",
+      "text": "The film was released on 28 October 2026 in Westfield London, 19 November 2026 in Australia and 20 November 2026 in the United States, and Wikipedia records its box office as $280 million.",
+      "cites": [
+        "wiki:box:1388630676:released",
+        "wiki:box:1388630676:box-office"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:43Z",
+      "text": "Principal photography began in late July in Spain, and official Hunger Games social media accounts teased it on August 6, 2025.",
+      "cites": [
+        "wiki:film:1388630676:0"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:00:51Z",
+      "text": "Shooting locations included Somiedo and Teverga in Spain, and principal photography officially wrapped in Berlin on November 28.",
+      "cites": [
+        "wiki:film:1388630676:1",
+        "wiki:film:1388630676:3"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:01Z",
+      "text": "Of the people credited, 16 have a birthplace on record, and 11 of them were born in the United States.",
+      "cites": [
+        "wd:Q106406402:P19",
+        "wd:Q1138674:P19",
+        "wd:Q118751970:P19",
+        "wd:Q134079852:P19",
+        "wd:Q189490:P19",
+        "wd:Q201279:P19",
+        "wd:Q20752077:P19",
+        "wd:Q213869:P19",
+        "wd:Q217004:P19",
+        "wd:Q228943:P19",
+        "wd:Q28493:P19",
+        "wd:Q29622423:P19",
+        "wd:Q313204:P19",
+        "wd:Q372311:P19",
+        "wd:Q46994907:P19",
+        "wd:Q561387:P19"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:09Z",
+      "text": "Others were born further afield: Whitney Peak in Kampala, Uganda, Ben Wang in Beijing, China, and Joseph Zada in Sydney, Australia.",
+      "cites": [
+        "wd:Q106406402:P19",
+        "wd:Q118751970:P19",
+        "wd:Q134079852:P19"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:19Z",
+      "text": "Readers also turned to Mckenna Grace (83,547) and Joseph Zada (54,334).",
+      "cites": [
+        "views:en:Mckenna_Grace:2026-11-28",
+        "views:en:Joseph_Zada:2026-11-28"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:28Z",
+      "text": "On 28 November 2026, 112,349 people read about the film, about 9× the usual.",
+      "cites": [
+        "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-28",
+        "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:prior"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:35Z",
+      "text": "The article was read in 11 languages, and after English, Russian was the most read, with 17,827 readers.",
+      "cites": [
+        "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-28",
+        "views:ru:Голодные_игры:_Рассвет_жатвы:2026-11-28"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:42Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, though a language is not a country.",
+      "cites": [
+        "views:ru:Голодные_игры:_Рассвет_жатвы:2026-11-28",
+        "views:it:Hunger_Games_-_L'alba_sulla_mietitura:2026-11-28",
+        "views:es:Los_juegos_del_hambre:_amanecer_en_la_cosecha:2026-11-28",
+        "views:de:Die_Tribute_von_Panem_–_Sunrise_on_the_Reaping:2026-11-28",
+        "views:fr:Hunger_Games_:_Lever_de_soleil_sur_la_moisson_(film):2026-11-28",
+        "views:zh:飢餓遊戲：黎明收割:2026-11-28"
+      ]
+    },
+    {
+      "t": "2026-11-28T00:01:52Z",
+      "text": "The sources are Wikipedia articles, Wikimedia pageviews and Wikidata, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388630676:8",
+        "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-28",
+        "wd:Q126390739:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-28T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-11-28T00:00:42Z",
+      "title": "Where it was filmed"
+    },
+    {
+      "t": "2026-11-28T00:01:00Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-11-28T00:01:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-28T00:01:27Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-28T00:01:51Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "t": "2026-11-28T00:00:25Z",
+      "until": "2026-11-28T00:00:42Z",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-11-29).",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Francis Lawrence",
+          "cites": [
+            "wiki:box:1388630676:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Joseph Zada, Jesse Plemons, Ralph Fiennes, Glenn Close and 10 more",
+          "cites": [
+            "wiki:box:1388630676:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "James Newton Howard",
+          "cites": [
+            "wiki:box:1388630676:music"
+          ]
+        },
+        {
+          "label": "Based on",
+          "text": "Sunrise on the Reaping by Suzanne Collins",
+          "cites": [
+            "wiki:box:1388630676:based-on"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Color Force",
+          "cites": [
+            "wiki:box:1388630676:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "28 October 2026 (Westfield London), 19 November 2026 (Australia), 20 November 2026 (United States)",
+          "cites": [
+            "wiki:box:1388630676:released"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "158 minutes",
+          "cites": [
+            "wiki:box:1388630676:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1388630676:language"
+          ]
+        },
+        {
+          "label": "Budget",
+          "text": "$150 million",
+          "cites": [
+            "wiki:box:1388630676:budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "born-in",
+      "t": "2026-11-28T00:01:02Z",
+      "until": "2026-11-28T00:01:18Z",
+      "title": "Born in",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "kind": "bars",
+      "unit": "people",
+      "items": [
+        {
+          "label": "United States",
+          "text": "11",
+          "value": 11,
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q1138674:P19",
+            "wd:Q189490:P19",
+            "wd:Q201279:P19",
+            "wd:Q20752077:P19",
+            "wd:Q213869:P19",
+            "wd:Q217004:P19",
+            "wd:Q228943:P19",
+            "wd:Q29622423:P19",
+            "wd:Q313204:P19",
+            "wd:Q372311:P19",
+            "wd:Q46994907:P19"
+          ]
+        },
+        {
+          "label": "Uganda",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q106406402:P19"
+          ]
+        },
+        {
+          "label": "China",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q118751970:P19"
+          ]
+        },
+        {
+          "label": "Australia",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q134079852:P19"
+          ]
+        },
+        {
+          "label": "United Kingdom",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q28493:P19"
+          ]
+        },
+        {
+          "label": "Austria",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q561387:P19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-28T00:01:29Z",
+      "until": "2026-11-28T00:01:51Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "The Hunger Games: Sunrise on the Reaping",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "10-30",
+              "y": 23843
+            },
+            {
+              "x": "10-31",
+              "y": 18629
+            },
+            {
+              "x": "11-01",
+              "y": 20184
+            },
+            {
+              "x": "11-02",
+              "y": 19947
+            },
+            {
+              "x": "11-03",
+              "y": 24182
+            },
+            {
+              "x": "11-04",
+              "y": 18372
+            },
+            {
+              "x": "11-05",
+              "y": 18448
+            },
+            {
+              "x": "11-06",
+              "y": 19780
+            },
+            {
+              "x": "11-07",
+              "y": 20615
+            },
+            {
+              "x": "11-08",
+              "y": 21982
+            },
+            {
+              "x": "11-09",
+              "y": 21370
+            },
+            {
+              "x": "11-10",
+              "y": 20483
+            },
+            {
+              "x": "11-11",
+              "y": 21672
+            },
+            {
+              "x": "11-12",
+              "y": 21090
+            },
+            {
+              "x": "11-13",
+              "y": 25498
+            },
+            {
+              "x": "11-14",
+              "y": 36239
+            },
+            {
+              "x": "11-15",
+              "y": 38557
+            },
+            {
+              "x": "11-16",
+              "y": 38091
+            },
+            {
+              "x": "11-17",
+              "y": 92631
+            },
+            {
+              "x": "11-18",
+              "y": 101703
+            },
+            {
+              "x": "11-19",
+              "y": 121672
+            },
+            {
+              "x": "11-20",
+              "y": 174063
+            },
+            {
+              "x": "11-21",
+              "y": 204097
+            },
+            {
+              "x": "11-22",
+              "y": 222399
+            },
+            {
+              "x": "11-23",
+              "y": 180185
+            },
+            {
+              "x": "11-24",
+              "y": 129863
+            },
+            {
+              "x": "11-25",
+              "y": 111396
+            },
+            {
+              "x": "11-26",
+              "y": 95691
+            },
+            {
+              "x": "11-27",
+              "y": 96530
+            },
+            {
+              "x": "11-28",
+              "y": 112349
+            }
+          ],
+          "cites": [
+            "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:30d"
+          ]
+        },
+        {
+          "label": "Mckenna Grace",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "10-30",
+              "y": 23266
+            },
+            {
+              "x": "10-31",
+              "y": 19218
+            },
+            {
+              "x": "11-01",
+              "y": 19457
+            },
+            {
+              "x": "11-02",
+              "y": 21623
+            },
+            {
+              "x": "11-03",
+              "y": 38738
+            },
+            {
+              "x": "11-04",
+              "y": 26463
+            },
+            {
+              "x": "11-05",
+              "y": 27936
+            },
+            {
+              "x": "11-06",
+              "y": 29754
+            },
+            {
+              "x": "11-07",
+              "y": 26903
+            },
+            {
+              "x": "11-08",
+              "y": 20525
+            },
+            {
+              "x": "11-09",
+              "y": 18063
+            },
+            {
+              "x": "11-10",
+              "y": 18371
+            },
+            {
+              "x": "11-11",
+              "y": 17256
+            },
+            {
+              "x": "11-12",
+              "y": 15622
+            },
+            {
+              "x": "11-13",
+              "y": 26188
+            },
+            {
+              "x": "11-14",
+              "y": 31407
+            },
+            {
+              "x": "11-15",
+              "y": 38792
+            },
+            {
+              "x": "11-16",
+              "y": 26244
+            },
+            {
+              "x": "11-17",
+              "y": 39637
+            },
+            {
+              "x": "11-18",
+              "y": 39052
+            },
+            {
+              "x": "11-19",
+              "y": 40678
+            },
+            {
+              "x": "11-20",
+              "y": 51548
+            },
+            {
+              "x": "11-21",
+              "y": 69610
+            },
+            {
+              "x": "11-22",
+              "y": 79779
+            },
+            {
+              "x": "11-23",
+              "y": 67113
+            },
+            {
+              "x": "11-24",
+              "y": 60494
+            },
+            {
+              "x": "11-25",
+              "y": 54806
+            },
+            {
+              "x": "11-26",
+              "y": 52505
+            },
+            {
+              "x": "11-27",
+              "y": 44029
+            },
+            {
+              "x": "11-28",
+              "y": 83547
+            }
+          ],
+          "cites": [
+            "views:en:Mckenna_Grace:30d"
+          ]
+        },
+        {
+          "label": "Joseph Zada",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "10-30",
+              "y": 8094
+            },
+            {
+              "x": "10-31",
+              "y": 6763
+            },
+            {
+              "x": "11-01",
+              "y": 6738
+            },
+            {
+              "x": "11-02",
+              "y": 6504
+            },
+            {
+              "x": "11-03",
+              "y": 8833
+            },
+            {
+              "x": "11-04",
+              "y": 7081
+            },
+            {
+              "x": "11-05",
+              "y": 6562
+            },
+            {
+              "x": "11-06",
+              "y": 6942
+            },
+            {
+              "x": "11-07",
+              "y": 7484
+            },
+            {
+              "x": "11-08",
+              "y": 7656
+            },
+            {
+              "x": "11-09",
+              "y": 7711
+            },
+            {
+              "x": "11-10",
+              "y": 6925
+            },
+            {
+              "x": "11-11",
+              "y": 7198
+            },
+            {
+              "x": "11-12",
+              "y": 11793
+            },
+            {
+              "x": "11-13",
+              "y": 9549
+            },
+            {
+              "x": "11-14",
+              "y": 11134
+            },
+            {
+              "x": "11-15",
+              "y": 12430
+            },
+            {
+              "x": "11-16",
+              "y": 10803
+            },
+            {
+              "x": "11-17",
+              "y": 30292
+            },
+            {
+              "x": "11-18",
+              "y": 33342
+            },
+            {
+              "x": "11-19",
+              "y": 36994
+            },
+            {
+              "x": "11-20",
+              "y": 57846
+            },
+            {
+              "x": "11-21",
+              "y": 82604
+            },
+            {
+              "x": "11-22",
+              "y": 98864
+            },
+            {
+              "x": "11-23",
+              "y": 79266
+            },
+            {
+              "x": "11-24",
+              "y": 59239
+            },
+            {
+              "x": "11-25",
+              "y": 55336
+            },
+            {
+              "x": "11-26",
+              "y": 50842
+            },
+            {
+              "x": "11-27",
+              "y": 49390
+            },
+            {
+              "x": "11-28",
+              "y": 54334
+            }
+          ],
+          "cites": [
+            "views:en:Joseph_Zada:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-11-28T00:01:29Z",
+      "until": "2026-11-28T00:01:51Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "112,349",
+          "value": 112349,
+          "color": "#e8838f",
+          "cites": [
+            "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-28"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "17,827",
+          "value": 17827,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Голодные_игры:_Рассвет_жатвы:2026-11-28"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "8,715",
+          "value": 8715,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Hunger_Games_-_L'alba_sulla_mietitura:2026-11-28"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "text": "8,225",
+          "value": 8225,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Los_juegos_del_hambre:_amanecer_en_la_cosecha:2026-11-28"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "7,763",
+          "value": 7763,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Die_Tribute_von_Panem_–_Sunrise_on_the_Reaping:2026-11-28"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "5,093",
+          "value": 5093,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Hunger_Games_:_Lever_de_soleil_sur_la_moisson_(film):2026-11-28"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "text": "4,742",
+          "value": 4742,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:飢餓遊戲：黎明收割:2026-11-28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-28T00:01:53Z",
+      "until": "2026-11-28T00:01:58Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388630676:8"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:The_Hunger_Games:_Sunrise_on_the_Reaping:2026-11-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q126390739:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-29T08:01:07Z",
+    "costUsd": 0.002975
+  }
+}
