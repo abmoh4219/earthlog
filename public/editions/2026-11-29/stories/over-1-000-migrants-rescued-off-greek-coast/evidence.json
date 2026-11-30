@@ -1,0 +1,70 @@
+[
+  {
+    "id": "news:france24:6a0e814497aa",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "France 24: Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island (15:51 UTC)",
+    "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+    "quote": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:39f6505ec459",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "Al Jazeera: Rescuers save over 1,000 refugees and migrants off Greece’s Crete (17:35 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
+    "quote": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:d62517c90426",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "BBC News: About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say (17:36 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+    "quote": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1386381203:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Crete\" (revision of 2026-11-18 05:50 UTC)",
+    "quote": "Crete is the largest and most populous island of Greece, the 89th largest island in the world, and the fifth largest island in the Mediterranean Sea, after Sicily, Sardinia, Cyprus, and Corsica.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Crete&oldid=1386381203"
+  },
+  {
+    "id": "views:en:Crete:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Crete\", 31 October 2026 to 29 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Crete&range=latest-30"
+  },
+  {
+    "id": "wd:Q34374:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Crete\": location Aegean Sea",
+    "url": "https://www.wikidata.org/wiki/Q34374#P276"
+  },
+  {
+    "id": "wd:Q34374:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Crete\": country Greece, Cretan State",
+    "url": "https://www.wikidata.org/wiki/Q34374#P17"
+  }
+]

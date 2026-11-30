@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-pedro-pascal",
+  "title": "Pedro Pascal",
+  "subtitle": "People · 29 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:01:32Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -82.32,
+    "south": -46.15,
+    "east": -62.31999999999999,
+    "north": -30.15
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-29T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-29T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": -34.31999999999999,
+      "lat": -24.165,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": -72.32,
+      "lat": -40.275,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:14Z",
+      "lon": -72.32,
+      "lat": -40.275,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:23Z",
+      "lon": -72.32,
+      "lat": -40.275,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:27Z",
+      "lon": -70.65,
+      "lat": -34.3375,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:29Z",
+      "lon": -70.65,
+      "lat": -34.3375,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:31Z",
+      "lon": -70.65,
+      "lat": -34.3375,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:36Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:39Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 19921847.303902317,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:41Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 18040000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:44Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:48Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:51Z",
+      "lon": -82.09849579259543,
+      "lat": 23.25828332173066,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:56Z",
+      "lon": -71.46022404440444,
+      "lat": -36.09663408728776,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:58Z",
+      "lon": -71.46022404440444,
+      "lat": -36.09663408728776,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:00Z",
+      "lon": -71.46022404440444,
+      "lat": -36.09663408728776,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:05Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:15Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:24Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:28Z",
+      "lon": -72.32,
+      "lat": -40.275,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:29Z",
+      "lon": -72.32,
+      "lat": -40.275,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:32Z",
+      "lon": -97.32,
+      "lat": -40.275,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "Pedro Pascal has also starred in Wonder Woman 1984 (2020), The Wild Robot (2024), Gladiator II (2024), Eddington (2025), Materialists (2025), The Mandalorian and Grogu (2026), and Behemoth!.",
+      "cites": [
+        "wiki:rev:1388694342:7"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:08Z",
+      "text": "In the drama film Behemoth!, written and directed by Tony Gilroy, he took on the lead role of Alex Serian.",
+      "cites": [
+        "wiki:rev:1388694342:99"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:15Z",
+      "text": "José Pedro Balmaceda Pascal, born April 2, 1975, is a Chilean and American actor.",
+      "cites": [
+        "wiki:rev:1388694342:0"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:25Z",
+      "text": "Pedro Pascal was born on 2 April 1975 in Santiago.",
+      "cites": [
+        "wd:Q14752155:P569",
+        "wd:Q14752155:P19"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:33Z",
+      "text": "He was educated at the Orange County School of the Arts, New York University, and New York University Tisch School of the Arts.",
+      "cites": [
+        "wd:Q14752155:P69:Q7099586",
+        "wd:Q14752155:P69:Q49210",
+        "wd:Q14752155:P69:Q797078"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:42Z",
+      "text": "5 awards on record, among them Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series (2024) and Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series (2025).",
+      "cites": [
+        "wd:Q14752155:P166:Q111915050",
+        "wd:Q14752155:P166:Q111915050"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:02Z",
+      "text": "On 29 November 2026, 71,770 people read about Pedro Pascal, about 11 times the usual daily readership.",
+      "cites": [
+        "views:en:Pedro_Pascal:2026-11-29",
+        "views:en:Pedro_Pascal:prior"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:09Z",
+      "text": "The article was read in 11 languages, and after English, Spanish had the most readers with 2,311.",
+      "cites": [
+        "views:en:Pedro_Pascal:2026-11-29",
+        "views:es:Pedro_Pascal:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:16Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:es:Pedro_Pascal:2026-11-29",
+        "views:fr:Pedro_Pascal:2026-11-29",
+        "views:de:Pedro_Pascal:2026-11-29",
+        "views:it:Pedro_Pascal:2026-11-29",
+        "views:ru:Паскаль,_Педро:2026-11-29",
+        "views:ja:ペドロ・パスカル:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:26Z",
+      "text": "The article draws on Wikipedia, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388694342:7",
+        "views:en:Pedro_Pascal:2026-11-29",
+        "wd:Q14752155:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CL",
+    "lon": -72.32,
+    "lat": -38.15,
+    "label": "Chile"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-11-29T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-11-29T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-11-29T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-29T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-29T00:01:25Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-11-29T00:00:33Z",
+      "until": "2026-11-29T00:00:42Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1975 born",
+          "text": "Santiago",
+          "cites": [
+            "wd:Q14752155:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Orange County School of the Arts",
+          "cites": [
+            "wd:Q14752155:P69:Q7099586"
+          ]
+        },
+        {
+          "label": "1997",
+          "text": "New York University",
+          "cites": [
+            "wd:Q14752155:P69:Q49210"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "New York University Tisch School of the Arts",
+          "cites": [
+            "wd:Q14752155:P69:Q797078"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "New York City",
+          "cites": [
+            "wd:Q14752155:P551:Q60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "t": "2026-11-29T00:00:43Z",
+      "until": "2026-11-29T00:00:52Z",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "2023",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q14752155:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2023",
+          "text": "MTV Movie Award for Best Hero",
+          "cites": [
+            "wd:Q14752155:P166:Q962236"
+          ]
+        },
+        {
+          "label": "2024",
+          "text": "Screen Actors Guild Award for Outstanding Performance by a Male Actor in a Drama Series",
+          "cites": [
+            "wd:Q14752155:P166:Q2414252"
+          ]
+        },
+        {
+          "label": "2024",
+          "text": "Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series",
+          "cites": [
+            "wd:Q14752155:P166:Q111915050"
+          ]
+        },
+        {
+          "label": "2025",
+          "text": "Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series",
+          "cites": [
+            "wd:Q14752155:P166:Q111915050"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-29T00:01:02Z",
+      "until": "2026-11-29T00:01:25Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Pedro Pascal",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 5424
+            },
+            {
+              "x": "11-01",
+              "y": 10436
+            },
+            {
+              "x": "11-02",
+              "y": 8275
+            },
+            {
+              "x": "11-03",
+              "y": 13064
+            },
+            {
+              "x": "11-04",
+              "y": 9527
+            },
+            {
+              "x": "11-05",
+              "y": 5615
+            },
+            {
+              "x": "11-06",
+              "y": 6869
+            },
+            {
+              "x": "11-07",
+              "y": 7367
+            },
+            {
+              "x": "11-08",
+              "y": 6757
+            },
+            {
+              "x": "11-09",
+              "y": 6260
+            },
+            {
+              "x": "11-10",
+              "y": 7077
+            },
+            {
+              "x": "11-11",
+              "y": 6763
+            },
+            {
+              "x": "11-12",
+              "y": 6962
+            },
+            {
+              "x": "11-13",
+              "y": 7357
+            },
+            {
+              "x": "11-14",
+              "y": 7884
+            },
+            {
+              "x": "11-15",
+              "y": 8572
+            },
+            {
+              "x": "11-16",
+              "y": 8462
+            },
+            {
+              "x": "11-17",
+              "y": 10241
+            },
+            {
+              "x": "11-18",
+              "y": 9207
+            },
+            {
+              "x": "11-19",
+              "y": 8790
+            },
+            {
+              "x": "11-20",
+              "y": 7770
+            },
+            {
+              "x": "11-21",
+              "y": 8465
+            },
+            {
+              "x": "11-22",
+              "y": 9832
+            },
+            {
+              "x": "11-23",
+              "y": 9109
+            },
+            {
+              "x": "11-24",
+              "y": 11132
+            },
+            {
+              "x": "11-25",
+              "y": 8971
+            },
+            {
+              "x": "11-26",
+              "y": 9889
+            },
+            {
+              "x": "11-27",
+              "y": 11139
+            },
+            {
+              "x": "11-28",
+              "y": 28957
+            },
+            {
+              "x": "11-29",
+              "y": 71770
+            }
+          ],
+          "cites": [
+            "views:en:Pedro_Pascal:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-11-29T00:01:02Z",
+      "until": "2026-11-29T00:01:25Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "71,770",
+          "value": 71770,
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "text": "2,311",
+          "value": 2311,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "1,976",
+          "value": 1976,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "1,179",
+          "value": 1179,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "1,089",
+          "value": 1089,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "829",
+          "value": 829,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Паскаль,_Педро:2026-11-29"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "text": "605",
+          "value": 605,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:ペドロ・パスカル:2026-11-29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:01:26Z",
+      "until": "2026-11-29T00:01:32Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388694342:7"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Pedro_Pascal:2026-11-29"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q14752155:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.004143
+  }
+}

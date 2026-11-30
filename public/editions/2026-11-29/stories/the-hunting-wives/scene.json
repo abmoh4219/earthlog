@@ -1,0 +1,852 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-the-hunting-wives",
+  "title": "The Hunting Wives",
+  "subtitle": "Culture · 29 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:01:34Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:01:03Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:01:03Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-11-29T00:00:36Z",
+      "until": "2026-11-29T00:00:54Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:27Z",
+      "lon": -80,
+      "lat": 33.8,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:31Z",
+      "lon": -80,
+      "lat": 33.8,
+      "range": 1629969.324864735,
+      "heading": 3.8999999999999986,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:35Z",
+      "lon": -80,
+      "lat": 33.8,
+      "range": 1476000,
+      "heading": -8.200000000000003,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:39Z",
+      "lon": -74.0095514720299,
+      "lat": 38.222946312113365,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:46Z",
+      "lon": -74.0095514720299,
+      "lat": 38.222946312113365,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:53Z",
+      "lon": -74.0095514720299,
+      "lat": 38.222946312113365,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:57Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:00Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6157661.893933443,
+      "heading": 2.3000000000000007,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:02Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5576000,
+      "heading": -7.399999999999999,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:07Z",
+      "lon": 5.043200208229609,
+      "lat": 40.18319029778246,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:17Z",
+      "lon": 5.043200208229609,
+      "lat": 40.18319029778246,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:26Z",
+      "lon": 5.043200208229609,
+      "lat": 40.18319029778246,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:30Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:31Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:34Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "In September 2025, the series was renewed for a second season, which premiered on November 26, 2026.",
+      "cites": [
+        "wiki:rev:1388803198:3"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:12Z",
+      "text": "The Hunting Wives is an American drama television series based on the novel of the same name by May Cobb.",
+      "cites": [
+        "wiki:rev:1388803198:0"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:25Z",
+      "text": "Brittany Snow, Malin Åkerman, Jaime Ray Newman and Evan Jonigkeit star, with 6 more cast members, and Rebecca Cutter created the series, with music by Jeff Danna.",
+      "cites": [
+        "wiki:box:1388803198:starring",
+        "wiki:box:1388803198:created-by",
+        "wiki:box:1388803198:music"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:37Z",
+      "text": "Birthplaces are on record for 8 of the people credited, and 6 of them were born in the United States.",
+      "cites": [
+        "wd:Q1377143:P19",
+        "wd:Q17146814:P19",
+        "wd:Q229669:P19",
+        "wd:Q229975:P19",
+        "wd:Q24265481:P19",
+        "wd:Q290091:P19",
+        "wd:Q363386:P19",
+        "wd:Q6377497:P19"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:45Z",
+      "text": "Jeff Danna was born in Burlington, Canada, and Malin Akerman was born in Stockholm, Sweden.",
+      "cites": [
+        "wd:Q1377143:P19",
+        "wd:Q229669:P19"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:55Z",
+      "text": "Readers also turned to The Body (TV series), which had 65,655 readers on the same day.",
+      "cites": [
+        "views:en:The_Body_(TV_series):2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:04Z",
+      "text": "The English article had 75,593 readers on 29 November 2026, about 23 times its usual median of 3,306 a day.",
+      "cites": [
+        "views:en:The_Hunting_Wives:2026-11-29",
+        "views:en:The_Hunting_Wives:prior"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:11Z",
+      "text": "The article was read in 7 languages, and after English the most readers were in French, with 1,981 that day.",
+      "cites": [
+        "views:en:The_Hunting_Wives:2026-11-29",
+        "views:fr:The_Hunting_Wives:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:18Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:fr:The_Hunting_Wives:2026-11-29",
+        "views:nl:The_Hunting_Wives:2026-11-29",
+        "views:it:Nido_di_vipere_(serie_televisiva):2026-11-29",
+        "views:sv:The_Hunting_Wives:2026-11-29",
+        "views:fa:همسران_شکارچی_(مجموعه_تلویزیونی):2026-11-29",
+        "views:pt:The_Hunting_Wives:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:28Z",
+      "text": "The figures come from Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388803198:3",
+        "views:en:The_Hunting_Wives:2026-11-29",
+        "wd:Q125020382:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-11-29T00:00:36Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-11-29T00:00:54Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-29T00:01:03Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-29T00:01:27Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "t": "2026-11-29T00:00:25Z",
+      "until": "2026-11-29T00:00:36Z",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-11-30).",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Created by",
+          "text": "Rebecca Cutter",
+          "cites": [
+            "wiki:box:1388803198:created-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Brittany Snow, Malin Åkerman, Jaime Ray Newman, Evan Jonigkeit and 6 more",
+          "cites": [
+            "wiki:box:1388803198:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Jeff Danna",
+          "cites": [
+            "wiki:box:1388803198:music"
+          ]
+        },
+        {
+          "label": "Based on",
+          "text": "The Hunting Wives by May Cobb",
+          "cites": [
+            "wiki:box:1388803198:based-on"
+          ]
+        },
+        {
+          "label": "Network",
+          "text": "Netflix",
+          "cites": [
+            "wiki:box:1388803198:network"
+          ]
+        },
+        {
+          "label": "First aired",
+          "text": "21 July 2025",
+          "cites": [
+            "wiki:box:1388803198:first-aired"
+          ]
+        },
+        {
+          "label": "Episodes",
+          "text": "16",
+          "cites": [
+            "wiki:box:1388803198:episodes"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "46–55 minutes",
+          "cites": [
+            "wiki:box:1388803198:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1388803198:language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "born-in",
+      "t": "2026-11-29T00:00:37Z",
+      "until": "2026-11-29T00:00:54Z",
+      "title": "Born in",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "kind": "bars",
+      "unit": "people",
+      "items": [
+        {
+          "label": "United States",
+          "text": "6",
+          "value": 6,
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q17146814:P19",
+            "wd:Q229975:P19",
+            "wd:Q24265481:P19",
+            "wd:Q290091:P19",
+            "wd:Q363386:P19",
+            "wd:Q6377497:P19"
+          ]
+        },
+        {
+          "label": "Canada",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q1377143:P19"
+          ]
+        },
+        {
+          "label": "Sweden",
+          "text": "1",
+          "value": 1,
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q229669:P19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-29T00:01:04Z",
+      "until": "2026-11-29T00:01:27Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "The Hunting Wives",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 2371
+            },
+            {
+              "x": "11-01",
+              "y": 3390
+            },
+            {
+              "x": "11-02",
+              "y": 3450
+            },
+            {
+              "x": "11-03",
+              "y": 3195
+            },
+            {
+              "x": "11-04",
+              "y": 2695
+            },
+            {
+              "x": "11-05",
+              "y": 2692
+            },
+            {
+              "x": "11-06",
+              "y": 3050
+            },
+            {
+              "x": "11-07",
+              "y": 3113
+            },
+            {
+              "x": "11-08",
+              "y": 4800
+            },
+            {
+              "x": "11-09",
+              "y": 3706
+            },
+            {
+              "x": "11-10",
+              "y": 3223
+            },
+            {
+              "x": "11-11",
+              "y": 3053
+            },
+            {
+              "x": "11-12",
+              "y": 4135
+            },
+            {
+              "x": "11-13",
+              "y": 5659
+            },
+            {
+              "x": "11-14",
+              "y": 5468
+            },
+            {
+              "x": "11-15",
+              "y": 5097
+            },
+            {
+              "x": "11-16",
+              "y": 4601
+            },
+            {
+              "x": "11-17",
+              "y": 5721
+            },
+            {
+              "x": "11-18",
+              "y": 8016
+            },
+            {
+              "x": "11-19",
+              "y": 7605
+            },
+            {
+              "x": "11-20",
+              "y": 6511
+            },
+            {
+              "x": "11-21",
+              "y": 6404
+            },
+            {
+              "x": "11-22",
+              "y": 6883
+            },
+            {
+              "x": "11-23",
+              "y": 7886
+            },
+            {
+              "x": "11-24",
+              "y": 7931
+            },
+            {
+              "x": "11-25",
+              "y": 10716
+            },
+            {
+              "x": "11-26",
+              "y": 32718
+            },
+            {
+              "x": "11-27",
+              "y": 62529
+            },
+            {
+              "x": "11-28",
+              "y": 71898
+            },
+            {
+              "x": "11-29",
+              "y": 75593
+            }
+          ],
+          "cites": [
+            "views:en:The_Hunting_Wives:30d"
+          ]
+        },
+        {
+          "label": "The Body (TV series)",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 1303
+            },
+            {
+              "x": "11-01",
+              "y": 1356
+            },
+            {
+              "x": "11-02",
+              "y": 1730
+            },
+            {
+              "x": "11-03",
+              "y": 2408
+            },
+            {
+              "x": "11-04",
+              "y": 1414
+            },
+            {
+              "x": "11-05",
+              "y": 2331
+            },
+            {
+              "x": "11-06",
+              "y": 3172
+            },
+            {
+              "x": "11-07",
+              "y": 3623
+            },
+            {
+              "x": "11-08",
+              "y": 3453
+            },
+            {
+              "x": "11-09",
+              "y": 3563
+            },
+            {
+              "x": "11-10",
+              "y": 4697
+            },
+            {
+              "x": "11-11",
+              "y": 46149
+            },
+            {
+              "x": "11-12",
+              "y": 82122
+            },
+            {
+              "x": "11-13",
+              "y": 79343
+            },
+            {
+              "x": "11-14",
+              "y": 90665
+            },
+            {
+              "x": "11-15",
+              "y": 120538
+            },
+            {
+              "x": "11-16",
+              "y": 136145
+            },
+            {
+              "x": "11-17",
+              "y": 127281
+            },
+            {
+              "x": "11-18",
+              "y": 124563
+            },
+            {
+              "x": "11-19",
+              "y": 111521
+            },
+            {
+              "x": "11-20",
+              "y": 106047
+            },
+            {
+              "x": "11-21",
+              "y": 109819
+            },
+            {
+              "x": "11-22",
+              "y": 112346
+            },
+            {
+              "x": "11-23",
+              "y": 93405
+            },
+            {
+              "x": "11-24",
+              "y": 83943
+            },
+            {
+              "x": "11-25",
+              "y": 72249
+            },
+            {
+              "x": "11-26",
+              "y": 60038
+            },
+            {
+              "x": "11-27",
+              "y": 58308
+            },
+            {
+              "x": "11-28",
+              "y": 62325
+            },
+            {
+              "x": "11-29",
+              "y": 65655
+            }
+          ],
+          "cites": [
+            "views:en:The_Body_(TV_series):30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-11-29T00:01:04Z",
+      "until": "2026-11-29T00:01:27Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "75,593",
+          "value": 75593,
+          "color": "#e8838f",
+          "cites": [
+            "views:en:The_Hunting_Wives:2026-11-29"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "1,981",
+          "value": 1981,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:The_Hunting_Wives:2026-11-29"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "text": "1,628",
+          "value": 1628,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:The_Hunting_Wives:2026-11-29"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "1,458",
+          "value": 1458,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Nido_di_vipere_(serie_televisiva):2026-11-29"
+          ]
+        },
+        {
+          "label": "Swedish",
+          "text": "587",
+          "value": 587,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:sv:The_Hunting_Wives:2026-11-29"
+          ]
+        },
+        {
+          "label": "Persian",
+          "text": "34",
+          "value": 34,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fa:همسران_شکارچی_(مجموعه_تلویزیونی):2026-11-29"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "text": "12",
+          "value": 12,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:The_Hunting_Wives:2026-11-29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:01:28Z",
+      "until": "2026-11-29T00:01:34Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388803198:3"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:The_Hunting_Wives:2026-11-29"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q125020382:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.001937
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-israel-s-netanyahu-and-eisenkot-end-unity-government-talks-w",
+  "title": "Elections in Israel",
+  "subtitle": "News · 29 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:00:53Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.450000000000003,
+    "south": 23.5,
+    "east": 44.45,
+    "north": 39.5
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-29T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": 72.45000000000005,
+      "lat": 18.4875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:10Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:16Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:19Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:22Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:24Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:27Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:36Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:45Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:48Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:49Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:53Z",
+      "lon": 9.450000000000045,
+      "lat": 30.8125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "The UN expert Albanese arrived in Mexico after Costa Rica denied her entry, DW reports.",
+      "cites": [
+        "news:dw:ef016927fdc3"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:09Z",
+      "text": "Israel's elections are based on nationwide proportional representation, Wikipedia records.",
+      "cites": [
+        "wiki:rev:1388342143:0"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:26Z",
+      "text": "DW headlined its report: “UN expert Albanese arrives in Mexico after Costa Rica denied entry”.",
+      "cites": [
+        "news:dw:ef016927fdc3"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:32Z",
+      "text": "BBC News headlined its report: “Israeli leadership rivals to hold critical talks to break election deadlock”.",
+      "cites": [
+        "news:bbc:74a837f09c34"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:38Z",
+      "text": "Meanwhile, NPR headlined its piece: “Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'”.",
+      "cites": [
+        "news:npr:d0a72d694aee"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:47Z",
+      "text": "Sources include DW, BBC News, NPR, France 24, Al Jazeera and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to its evidence.",
+      "cites": [
+        "wiki:rev:1388342143:0",
+        "views:en:Elections_in_Israel:30d",
+        "wd:Q2439355:P17"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza Strip"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-29T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-29T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "t": "2026-11-29T00:00:26Z",
+      "until": "2026-11-29T00:00:46Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482",
+          "cites": [
+            "news:dw:ef016927fdc3"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+          "cites": [
+            "news:bbc:74a837f09c34"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "cites": [
+            "news:npr:d0a72d694aee"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+          "cites": [
+            "news:france24:e1ac533b7b0f"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
+          "cites": [
+            "news:aljazeera:6a00153f48a2"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "cites": [
+            "news:guardian:5cabad6a8b84"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:00:47Z",
+      "until": "2026-11-29T00:00:53Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388342143:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Elections_in_Israel:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q2439355:P17"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.002296
+  }
+}

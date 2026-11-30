@@ -1,0 +1,920 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-mike-love",
+  "title": "Mike Love",
+  "subtitle": "People · 29 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:01:27Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -128.695,
+    "south": 26.034999999999997,
+    "east": -108.695,
+    "north": 42.035
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:00:56Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-11-29T00:00:56Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-29T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-29T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": -80.695,
+      "lat": 20.008499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": -118.695,
+      "lat": 33.3475,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:14Z",
+      "lon": -118.695,
+      "lat": 33.3475,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:23Z",
+      "lon": -118.695,
+      "lat": 33.3475,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:26Z",
+      "lon": -118.24368,
+      "lat": 33.15223,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:29Z",
+      "lon": -118.24368,
+      "lat": 33.15223,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:31Z",
+      "lon": -118.24368,
+      "lat": 33.15223,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:34Z",
+      "lon": -118.42823501715772,
+      "lat": 33.736827757892726,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:38Z",
+      "lon": -118.42823501715772,
+      "lat": 33.736827757892726,
+      "range": 1358307.7707206125,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:41Z",
+      "lon": -118.42823501715772,
+      "lat": 33.736827757892726,
+      "range": 1230000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:44Z",
+      "lon": -118.695,
+      "lat": 33.135,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:45Z",
+      "lon": -118.695,
+      "lat": 33.135,
+      "range": 814984.6624323674,
+      "heading": -24.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:46Z",
+      "lon": -118.695,
+      "lat": 33.135,
+      "range": 738000,
+      "heading": -31,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:49Z",
+      "lon": -118.46936292396936,
+      "lat": 33.743821139256276,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:52Z",
+      "lon": -118.46936292396936,
+      "lat": 33.743821139256276,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:55Z",
+      "lon": -118.46936292396936,
+      "lat": 33.743821139256276,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:00Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:10Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:19Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:23Z",
+      "lon": -118.695,
+      "lat": 33.3475,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:01:24Z",
+      "lon": -118.695,
+      "lat": 33.3475,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:27Z",
+      "lon": -143.695,
+      "lat": 33.3475,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "Mike Love died on November 28, 2026, at age 85, at his home in Malibu, California, from cardiac arrest.",
+      "cites": [
+        "wiki:rev:1388778262:130",
+        "wiki:rev:1388778262:14"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:08Z",
+      "text": "He was the Beach Boys' only constant member, and after Bruce Johnston's second departure in March of that year, the band continued with Love as its sole member until his death.",
+      "cites": [
+        "wiki:rev:1388778262:14"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:15Z",
+      "text": "Michael Edward Love, born March 15, 1941, was an American singer and songwriter who co-founded the Beach Boys with his cousins Brian, Dennis, and Carl Wilson and their friend Al Jardine.",
+      "cites": [
+        "wiki:rev:1388778262:0"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:25Z",
+      "text": "Mike Love was born on 15 March 1941 in Los Angeles.",
+      "cites": [
+        "wd:Q453330:P569",
+        "wd:Q453330:P19"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:33Z",
+      "text": "He was educated at Susan Miller Dorsey High School.",
+      "cites": [
+        "wd:Q453330:P69:Q7648208"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:48Z",
+      "text": "Readers also turned to The Beach Boys with 216,312 readers, Al Jardine with 141,007, and Brian Wilson with 130,253.",
+      "cites": [
+        "views:en:The_Beach_Boys:2026-11-29",
+        "views:en:Al_Jardine:2026-11-29",
+        "views:en:Brian_Wilson:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:57Z",
+      "text": "428,230 people read about it on 29 November 2026, about 296 times the usual.",
+      "cites": [
+        "views:en:Mike_Love:2026-11-29",
+        "views:en:Mike_Love:prior"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:04Z",
+      "text": "The article was read in 11 languages, and after English, the most readers were in German, with 36,609.",
+      "cites": [
+        "views:en:Mike_Love:2026-11-29",
+        "views:de:Mike_Love:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:11Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:de:Mike_Love:2026-11-29",
+        "views:fr:Mike_Love:2026-11-29",
+        "views:es:Mike_Love:2026-11-29",
+        "views:it:Mike_Love:2026-11-29",
+        "views:ja:マイク・ラヴ:2026-11-29",
+        "views:ru:Лав,_Майк:2026-11-29"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:21Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388778262:14",
+        "views:en:Mike_Love:2026-11-29",
+        "wd:Q453330:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -118.695,
+    "lat": 34.035,
+    "label": "Malibu"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-11-29T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-11-29T00:00:42Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-11-29T00:00:47Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-29T00:00:56Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-11-29T00:01:20Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-11-29T00:00:33Z",
+      "until": "2026-11-29T00:00:42Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1941 born",
+          "text": "Los Angeles",
+          "cites": [
+            "wd:Q453330:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Susan Miller Dorsey High School",
+          "cites": [
+            "wd:Q453330:P69:Q7648208"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "Malibu",
+          "cites": [
+            "wd:Q453330:P20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-11-29T00:00:57Z",
+      "until": "2026-11-29T00:01:20Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Mike Love",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 1644
+            },
+            {
+              "x": "11-01",
+              "y": 1267
+            },
+            {
+              "x": "11-02",
+              "y": 1185
+            },
+            {
+              "x": "11-03",
+              "y": 1282
+            },
+            {
+              "x": "11-04",
+              "y": 932
+            },
+            {
+              "x": "11-05",
+              "y": 1106
+            },
+            {
+              "x": "11-06",
+              "y": 1281
+            },
+            {
+              "x": "11-07",
+              "y": 1358
+            },
+            {
+              "x": "11-08",
+              "y": 1331
+            },
+            {
+              "x": "11-09",
+              "y": 1467
+            },
+            {
+              "x": "11-10",
+              "y": 1788
+            },
+            {
+              "x": "11-11",
+              "y": 1977
+            },
+            {
+              "x": "11-12",
+              "y": 1679
+            },
+            {
+              "x": "11-13",
+              "y": 2166
+            },
+            {
+              "x": "11-14",
+              "y": 1959
+            },
+            {
+              "x": "11-15",
+              "y": 1374
+            },
+            {
+              "x": "11-16",
+              "y": 1312
+            },
+            {
+              "x": "11-17",
+              "y": 1492
+            },
+            {
+              "x": "11-18",
+              "y": 1446
+            },
+            {
+              "x": "11-19",
+              "y": 1355
+            },
+            {
+              "x": "11-20",
+              "y": 1273
+            },
+            {
+              "x": "11-21",
+              "y": 1696
+            },
+            {
+              "x": "11-22",
+              "y": 1518
+            },
+            {
+              "x": "11-23",
+              "y": 1163
+            },
+            {
+              "x": "11-24",
+              "y": 1168
+            },
+            {
+              "x": "11-25",
+              "y": 1026
+            },
+            {
+              "x": "11-26",
+              "y": 1069
+            },
+            {
+              "x": "11-27",
+              "y": 1041
+            },
+            {
+              "x": "11-28",
+              "y": 1695
+            },
+            {
+              "x": "11-29",
+              "y": 428230
+            }
+          ],
+          "cites": [
+            "views:en:Mike_Love:30d"
+          ]
+        },
+        {
+          "label": "The Beach Boys",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 3596
+            },
+            {
+              "x": "11-01",
+              "y": 2724
+            },
+            {
+              "x": "11-02",
+              "y": 3111
+            },
+            {
+              "x": "11-03",
+              "y": 3071
+            },
+            {
+              "x": "11-04",
+              "y": 2643
+            },
+            {
+              "x": "11-05",
+              "y": 2835
+            },
+            {
+              "x": "11-06",
+              "y": 2970
+            },
+            {
+              "x": "11-07",
+              "y": 3166
+            },
+            {
+              "x": "11-08",
+              "y": 2889
+            },
+            {
+              "x": "11-09",
+              "y": 3122
+            },
+            {
+              "x": "11-10",
+              "y": 3737
+            },
+            {
+              "x": "11-11",
+              "y": 3438
+            },
+            {
+              "x": "11-12",
+              "y": 3283
+            },
+            {
+              "x": "11-13",
+              "y": 3933
+            },
+            {
+              "x": "11-14",
+              "y": 3778
+            },
+            {
+              "x": "11-15",
+              "y": 3251
+            },
+            {
+              "x": "11-16",
+              "y": 2703
+            },
+            {
+              "x": "11-17",
+              "y": 2905
+            },
+            {
+              "x": "11-18",
+              "y": 2821
+            },
+            {
+              "x": "11-19",
+              "y": 2877
+            },
+            {
+              "x": "11-20",
+              "y": 2671
+            },
+            {
+              "x": "11-21",
+              "y": 3207
+            },
+            {
+              "x": "11-22",
+              "y": 3149
+            },
+            {
+              "x": "11-23",
+              "y": 2739
+            },
+            {
+              "x": "11-24",
+              "y": 2558
+            },
+            {
+              "x": "11-25",
+              "y": 2516
+            },
+            {
+              "x": "11-26",
+              "y": 2783
+            },
+            {
+              "x": "11-27",
+              "y": 2808
+            },
+            {
+              "x": "11-28",
+              "y": 3919
+            },
+            {
+              "x": "11-29",
+              "y": 216312
+            }
+          ],
+          "cites": [
+            "views:en:The_Beach_Boys:30d"
+          ]
+        },
+        {
+          "label": "Al Jardine",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "10-31",
+              "y": 830
+            },
+            {
+              "x": "11-01",
+              "y": 618
+            },
+            {
+              "x": "11-02",
+              "y": 646
+            },
+            {
+              "x": "11-03",
+              "y": 713
+            },
+            {
+              "x": "11-04",
+              "y": 530
+            },
+            {
+              "x": "11-05",
+              "y": 646
+            },
+            {
+              "x": "11-06",
+              "y": 694
+            },
+            {
+              "x": "11-07",
+              "y": 728
+            },
+            {
+              "x": "11-08",
+              "y": 670
+            },
+            {
+              "x": "11-09",
+              "y": 748
+            },
+            {
+              "x": "11-10",
+              "y": 891
+            },
+            {
+              "x": "11-11",
+              "y": 988
+            },
+            {
+              "x": "11-12",
+              "y": 794
+            },
+            {
+              "x": "11-13",
+              "y": 1164
+            },
+            {
+              "x": "11-14",
+              "y": 1081
+            },
+            {
+              "x": "11-15",
+              "y": 730
+            },
+            {
+              "x": "11-16",
+              "y": 647
+            },
+            {
+              "x": "11-17",
+              "y": 806
+            },
+            {
+              "x": "11-18",
+              "y": 662
+            },
+            {
+              "x": "11-19",
+              "y": 710
+            },
+            {
+              "x": "11-20",
+              "y": 696
+            },
+            {
+              "x": "11-21",
+              "y": 1011
+            },
+            {
+              "x": "11-22",
+              "y": 811
+            },
+            {
+              "x": "11-23",
+              "y": 636
+            },
+            {
+              "x": "11-24",
+              "y": 580
+            },
+            {
+              "x": "11-25",
+              "y": 549
+            },
+            {
+              "x": "11-26",
+              "y": 536
+            },
+            {
+              "x": "11-27",
+              "y": 664
+            },
+            {
+              "x": "11-28",
+              "y": 957
+            },
+            {
+              "x": "11-29",
+              "y": 141007
+            }
+          ],
+          "cites": [
+            "views:en:Al_Jardine:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-11-29T00:00:57Z",
+      "until": "2026-11-29T00:01:20Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "428,230",
+          "value": 428230,
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "36,609",
+          "value": 36609,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "21,209",
+          "value": 21209,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "text": "8,429",
+          "value": 8429,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "7,473",
+          "value": 7473,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "text": "4,939",
+          "value": 4939,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:マイク・ラヴ:2026-11-29"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "3,501",
+          "value": 3501,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Лав,_Майк:2026-11-29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:01:21Z",
+      "until": "2026-11-29T00:01:27Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388778262:14"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Mike_Love:2026-11-29"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q453330:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.003034
+  }
+}

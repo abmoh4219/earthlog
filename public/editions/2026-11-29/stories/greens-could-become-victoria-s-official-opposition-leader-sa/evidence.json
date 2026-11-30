@@ -1,0 +1,115 @@
+[
+  {
+    "id": "news:aljazeera:0d55bfd7e970",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "Al Jazeera: Australia’s Labor suffers landslide defeat in Victoria state election (01:53 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+    "quote": "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:a5c3a3099e3f",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "The Guardian: Greens could become Victoria’s official opposition, leader says, as party doubles its numbers (02:22 UTC)",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+    "quote": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388829090:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC)",
+    "quote": "The 2026 Victorian state election was held on 28 November 2026 to elect members of the 61st Parliament of Victoria.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "wiki:rev:1388829090:93",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC)",
+    "quote": "Correct as of 4.25pm Sunday 29 November 2026.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "views:en:2026_Victorian_state_election:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2026 Victorian state election\", 31 October 2026 to 29 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Victorian_state_election&range=latest-30"
+  },
+  {
+    "id": "wd:Q115826851:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Victorian state election\": date 28 November 2026",
+    "url": "https://www.wikidata.org/wiki/Q115826851#P585"
+  },
+  {
+    "id": "wd:Q115826851:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Victorian state election\": country Australia",
+    "url": "https://www.wikidata.org/wiki/Q115826851#P17"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party1",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC): Coalition (Jess Wilson): 63 seats, 35.7% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party2",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC): Victorian Greens: 7 seats, 14.9% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party4",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC): Victorian Labor Party (Ben Carroll): 3 seats, 18.1% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:party5",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC): One Nation (Warren Pickering): 0 seats, 20.1% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  },
+  {
+    "id": "elex:2026-victorian-state-election:summary",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Victorian state election\" (revision of 2026-11-30 08:59 UTC): All 88 seats in the Legislative Assembly45 seats needed for a majorityAll 40 seats in the Legislative Council; as of 29 November 2026, 19:50",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Victorian_state_election&oldid=1388829090"
+  }
+]

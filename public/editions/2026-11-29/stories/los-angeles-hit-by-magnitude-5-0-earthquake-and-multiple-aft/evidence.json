@@ -1,0 +1,117 @@
+[
+  {
+    "id": "news:guardian:b5d54d8e22d8",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "The Guardian: Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks (00:12 UTC)",
+    "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+    "quote": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:dc87623e3c0f",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "BBC News: Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks (02:00 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+    "quote": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:e0c9e8cf3d8f",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "France 24: Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles (12:15 UTC)",
+    "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+    "quote": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388319877:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"United States\" (revision of 2026-11-27 15:51 UTC)",
+    "quote": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America.",
+    "url": "https://en.wikipedia.org/w/index.php?title=United_States&oldid=1388319877"
+  },
+  {
+    "id": "wiki:2026-11-25:9",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-11-25",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-11-25: Six people die in the crash of a Cessna 210 Centurion carrying a family from a fishing trip near Horn Island, Mississippi, United States.",
+    "quote": "Six people die in the crash of a Cessna 210 Centurion carrying a family from a fishing trip near Horn Island, Mississippi, United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_25&oldid=1388156074"
+  },
+  {
+    "id": "wiki:2026-11-28:9",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-11-28",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-11-28: United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+    "quote": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_28&oldid=1388657571"
+  },
+  {
+    "id": "views:en:United_States:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"United States\", 31 October 2026 to 29 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=United_States&range=latest-30"
+  },
+  {
+    "id": "wd:Q30:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United States\": founded 4 July 1776",
+    "url": "https://www.wikidata.org/wiki/Q30#P571"
+  },
+  {
+    "id": "wd:Q30:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United States\": country United States",
+    "url": "https://www.wikidata.org/wiki/Q30#P17"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, United States: 2019 1.8%; 2020 1.2%; 2021 4.7%; 2022 8.0%; 2023 4.1%; 2024 2.9%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, United States: 2020 -2.1%; 2021 6.2%; 2022 2.5%; 2023 2.9%; 2024 2.8%; 2025 2.2%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, United States: 2020 8.1%; 2021 5.3%; 2022 3.6%; 2023 3.6%; 2024 4.0%; 2025 4.2%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US"
+  }
+]

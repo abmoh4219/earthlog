@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-the-death-toll-from-the-collapse-of-a-six-storey-building-un",
+  "title": "The death toll from the collapse of a six-storey building under construction…",
+  "subtitle": "Accident · 29 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:00:33Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 57.05,
+    "south": 16.85,
+    "east": 77.05,
+    "north": 32.85
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-29T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-29T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": 105.04999999999995,
+      "lat": 14.4975,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:07Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:09Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:12Z",
+      "lon": 67.05,
+      "lat": 24.85,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:15Z",
+      "lon": 67.05,
+      "lat": 24.85,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:17Z",
+      "lon": 67.05,
+      "lat": 24.85,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:20Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:23Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:25Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:28Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:29Z",
+      "lon": 67.05,
+      "lat": 24.1625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:33Z",
+      "lon": 42.049999999999955,
+      "lat": 24.1625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
+      "cites": [
+        "wiki:2026-11-29:4"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:11Z",
+      "text": "The collapse took place in Baloch Colony, in Karachi, Pakistan.",
+      "cites": [
+        "wiki:2026-11-29:4"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:19Z",
+      "text": "AP reported the story.",
+      "cites": [
+        "wiki:2026-11-29:4"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:27Z",
+      "text": "The sources for this explainer are Wikipedia and its Current events page, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-11-29:4"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PK",
+    "lon": 67.05,
+    "lat": 24.85,
+    "label": "Baloch Colony"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-29T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-29T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-11-29T00:00:19Z",
+      "until": "2026-11-29T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab",
+          "cites": [
+            "wiki:2026-11-29:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:00:27Z",
+      "until": "2026-11-29T00:00:33Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-29:4"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.000424
+  }
+}

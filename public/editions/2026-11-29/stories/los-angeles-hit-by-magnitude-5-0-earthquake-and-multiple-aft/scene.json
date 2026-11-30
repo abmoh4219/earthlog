@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "id": "story-2026-11-29-los-angeles-hit-by-magnitude-5-0-earthquake-and-multiple-aft",
+  "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+  "subtitle": "Disasters · 29 November 2026 · headline from BBC News",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-29T00:00:00Z",
+    "end": "2026-11-29T00:01:30Z"
+  },
+  "focus": "2026-11-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -128.18,
+    "south": 25.990000000000002,
+    "east": -108.18,
+    "north": 41.99
+  },
+  "imagery": {
+    "day": "2026-11-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-11-29T00:00:35Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-11-29T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "lon": -80.18,
+      "lat": 19.9815,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-29T00:00:04Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:10Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:16Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:20Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:27Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:34Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:38Z",
+      "lon": -87.41345897668582,
+      "lat": 34.5908300742767,
+      "range": 2665555.8820278547,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:44Z",
+      "lon": -87.41345897668582,
+      "lat": 34.5908300742767,
+      "range": 2413763.5118989805,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:50Z",
+      "lon": -87.41345897668582,
+      "lat": 34.5908300742767,
+      "range": 2185755.8232628405,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:00:54Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 3300000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-29T00:00:58Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2988277.095585347,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:01Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2706000,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:04Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 3300000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:13Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 3165248.805386395,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:22Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 3036000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:25Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:26Z",
+      "lon": -118.18,
+      "lat": 33.3025,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-29T00:01:30Z",
+      "lon": -143.18,
+      "lat": 33.3025,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-29T00:00:01Z",
+      "text": "Los Angeles was hit by a magnitude 5.0 earthquake and multiple aftershocks, BBC News reports.",
+      "cites": [
+        "news:bbc:dc87623e3c0f"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:09Z",
+      "text": "The Guardian and France 24 also reported on the earthquake and its aftershocks.",
+      "cites": [
+        "news:guardian:b5d54d8e22d8",
+        "news:france24:e0c9e8cf3d8f"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:18Z",
+      "text": "Inflation in the United States fell to 2.9% in 2024, down from 8.0% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:US"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:26Z",
+      "text": "The economy grew 2.2% in 2025, and unemployment stood at 4.2%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:US",
+        "wb:SL.UEM.TOTL.ZS:US"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:36Z",
+      "text": "On 25 November, six people died when a Cessna 210 Centurion carrying a family from a fishing trip crashed near Horn Island, Mississippi, United States.",
+      "cites": [
+        "wiki:2026-11-25:9"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:43Z",
+      "text": "On 28 November, regulators shut down United Fidelity Bank of Indiana, United States, after finding it likely to default on its debts.",
+      "cites": [
+        "wiki:2026-11-28:9"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:00:52Z",
+      "text": "The United States of America, also known as the United States or America, is a country primarily located in North America.",
+      "cites": [
+        "wiki:rev:1388319877:0"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:03Z",
+      "text": "The Guardian headlined its report “Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks”.",
+      "cites": [
+        "news:guardian:b5d54d8e22d8"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:09Z",
+      "text": "BBC News headlined its report “Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks”.",
+      "cites": [
+        "news:bbc:dc87623e3c0f"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:15Z",
+      "text": "France 24 headlined its report “Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles”.",
+      "cites": [
+        "news:france24:e0c9e8cf3d8f"
+      ]
+    },
+    {
+      "t": "2026-11-29T00:01:24Z",
+      "text": "Sources include 3 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, and Wikipedia current events portals for 25 and 28 November 2026; each caption links to its evidence.",
+      "cites": [
+        "wiki:rev:1388319877:0",
+        "views:en:United_States:30d",
+        "wd:Q30:P571",
+        "wiki:2026-11-25:9",
+        "wiki:2026-11-28:9"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -118.18,
+    "lat": 33.99,
+    "label": "Los Angeles"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-29T00:00:17Z",
+      "title": "United States in numbers"
+    },
+    {
+      "t": "2026-11-29T00:00:35Z",
+      "title": "The week in United States"
+    },
+    {
+      "t": "2026-11-29T00:00:51Z",
+      "title": "About United States"
+    },
+    {
+      "t": "2026-11-29T00:01:02Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-29T00:01:23Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "t": "2026-11-29T00:00:18Z",
+      "until": "2026-11-29T00:00:35Z",
+      "title": "Inflation, consumer prices, United States",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 1.6400434423899
+            },
+            {
+              "x": "2011",
+              "y": 3.156841568622
+            },
+            {
+              "x": "2012",
+              "y": 2.06933726526066
+            },
+            {
+              "x": "2013",
+              "y": 1.46483265562716
+            },
+            {
+              "x": "2014",
+              "y": 1.62222297740817
+            },
+            {
+              "x": "2015",
+              "y": 0.11862713555245
+            },
+            {
+              "x": "2016",
+              "y": 1.26158320570535
+            },
+            {
+              "x": "2017",
+              "y": 2.13011000365961
+            },
+            {
+              "x": "2018",
+              "y": 2.44258329692816
+            },
+            {
+              "x": "2019",
+              "y": 1.8122100752602
+            },
+            {
+              "x": "2020",
+              "y": 1.23358439630629
+            },
+            {
+              "x": "2021",
+              "y": 4.69785886363742
+            },
+            {
+              "x": "2022",
+              "y": 8.00279982052121
+            },
+            {
+              "x": "2023",
+              "y": 4.11633838374487
+            },
+            {
+              "x": "2024",
+              "y": 2.94952520485207
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:US"
+          ]
+        }
+      ],
+      "mark": 14
+    },
+    {
+      "id": "growth",
+      "t": "2026-11-29T00:00:18Z",
+      "until": "2026-11-29T00:00:35Z",
+      "title": "GDP growth, United States",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 2.69519258673525
+            },
+            {
+              "x": "2011",
+              "y": 1.56440685205419
+            },
+            {
+              "x": "2012",
+              "y": 2.28911339009767
+            },
+            {
+              "x": "2013",
+              "y": 2.11783009443471
+            },
+            {
+              "x": "2014",
+              "y": 2.52381981757846
+            },
+            {
+              "x": "2015",
+              "y": 2.94555045227337
+            },
+            {
+              "x": "2016",
+              "y": 1.81945147909089
+            },
+            {
+              "x": "2017",
+              "y": 2.45762230126449
+            },
+            {
+              "x": "2018",
+              "y": 2.96650506701943
+            },
+            {
+              "x": "2019",
+              "y": 2.58382533052225
+            },
+            {
+              "x": "2020",
+              "y": -2.081375977796
+            },
+            {
+              "x": "2021",
+              "y": 6.15202247867526
+            },
+            {
+              "x": "2022",
+              "y": 2.52421385073222
+            },
+            {
+              "x": "2023",
+              "y": 2.93436322440155
+            },
+            {
+              "x": "2024",
+              "y": 2.79318715363841
+            },
+            {
+              "x": "2025",
+              "y": 2.16138195623856
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:US"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "unemployment",
+      "t": "2026-11-29T00:00:18Z",
+      "until": "2026-11-29T00:00:35Z",
+      "title": "Unemployment, United States",
+      "note": "World Bank, World Development Indicators, updated 2026-10-08. Annual figures.",
+      "kind": "line",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 9.633
+            },
+            {
+              "x": "2011",
+              "y": 8.949
+            },
+            {
+              "x": "2012",
+              "y": 8.069
+            },
+            {
+              "x": "2013",
+              "y": 7.375
+            },
+            {
+              "x": "2014",
+              "y": 6.168
+            },
+            {
+              "x": "2015",
+              "y": 5.28
+            },
+            {
+              "x": "2016",
+              "y": 4.869
+            },
+            {
+              "x": "2017",
+              "y": 4.355
+            },
+            {
+              "x": "2018",
+              "y": 3.896
+            },
+            {
+              "x": "2019",
+              "y": 3.669
+            },
+            {
+              "x": "2020",
+              "y": 8.055
+            },
+            {
+              "x": "2021",
+              "y": 5.349
+            },
+            {
+              "x": "2022",
+              "y": 3.65
+            },
+            {
+              "x": "2023",
+              "y": 3.638
+            },
+            {
+              "x": "2024",
+              "y": 4.022
+            },
+            {
+              "x": "2025",
+              "y": 4.198
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:US"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "thread",
+      "t": "2026-11-29T00:00:36Z",
+      "until": "2026-11-29T00:00:51Z",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "25 November",
+          "text": "Six people die in the crash of a Cessna 210 Centurion carrying a family from a fishing…",
+          "cites": [
+            "wiki:2026-11-25:9"
+          ]
+        },
+        {
+          "label": "28 November",
+          "text": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the…",
+          "cites": [
+            "wiki:2026-11-28:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-11-29T00:01:03Z",
+      "until": "2026-11-29T00:01:23Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "cites": [
+            "news:guardian:b5d54d8e22d8"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+          "cites": [
+            "news:bbc:dc87623e3c0f"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+          "cites": [
+            "news:france24:e0c9e8cf3d8f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-29T00:01:24Z",
+      "until": "2026-11-29T00:01:30Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388319877:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:United_States:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q30:P571"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_25&oldid=1388156074",
+          "cites": [
+            "wiki:2026-11-25:9"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_28&oldid=1388657571",
+          "cites": [
+            "wiki:2026-11-28:9"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:US"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-11-30T08:58:51Z",
+    "costUsd": 0.002565
+  }
+}

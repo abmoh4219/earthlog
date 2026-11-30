@@ -1,0 +1,61 @@
+[
+  {
+    "id": "news:france24:f6770c52512a",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "France 24: Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports (10:27 UTC)",
+    "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+    "quote": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+    "precision": "day"
+  },
+  {
+    "id": "news:npr:544fd5bdeae1",
+    "kind": "report",
+    "source": "outlet:npr",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "NPR: Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks (11:29 UTC)",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "quote": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "precision": "day"
+  },
+  {
+    "id": "news:dw:741dedea14c3",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-11-29T00:00:00Z",
+    "label": "DW: Pakistan confirms Saudi Arabia troop deployment under defense pact (17:06 UTC)",
+    "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629",
+    "quote": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1386060551:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Red Sea\" (revision of 2026-11-16 18:12 UTC)",
+    "quote": "The Red Sea is a mediterranean sea lying between the Arabian Peninsula and Africa.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Red_Sea&oldid=1386060551"
+  },
+  {
+    "id": "views:en:Red_Sea:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Red Sea\", 31 October 2026 to 29 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Red_Sea&range=latest-30"
+  },
+  {
+    "id": "wd:Q23406:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-29T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Red Sea\": country Egypt, Saudi Arabia",
+    "url": "https://www.wikidata.org/wiki/Q23406#P17"
+  }
+]
