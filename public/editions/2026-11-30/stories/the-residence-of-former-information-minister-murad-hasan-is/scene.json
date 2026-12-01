@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "story-2026-11-30-the-residence-of-former-information-minister-murad-hasan-is",
+  "title": "The residence of former information minister Murad Hasan is vandalised and set…",
+  "subtitle": "Conflict · 30 November 2026 · Update, day 3",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-11-30T00:01:03Z"
+  },
+  "focus": "2026-11-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 79.83333333,
+    "south": 16.74166667,
+    "east": 99.83333333,
+    "north": 32.74166667
+  },
+  "imagery": {
+    "day": "2026-11-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-30T00:00:40Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-11-30T00:00:40Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-11-30T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-11-30T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "lon": 127.83333332999996,
+      "lat": 14.432500002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-30T00:00:04Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:00:14Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:23Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:26Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:33Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1358307.7707206125,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:39Z",
+      "lon": 90.11209860036566,
+      "lat": 23.534748784501538,
+      "range": 1230000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:42Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:45Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 996092.3651951158,
+      "heading": 20.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:47Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 902000,
+      "heading": 29.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:50Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:53Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:55Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:58Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:59Z",
+      "lon": 89.83333333,
+      "lat": 24.05416667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:01:03Z",
+      "lon": 64.83333332999996,
+      "lat": 24.05416667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-30T00:00:01Z",
+      "text": "The residence of former information minister Murad Hasan was vandalised and set on fire in Sarishabari Upazila, Jamalpur District, Bangladesh.",
+      "cites": [
+        "wiki:2026-11-30:2"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:08Z",
+      "text": "In response to the escalating violence, the interim government launched a nationwide crackdown called Operation Devil Hunt.",
+      "cites": [
+        "wiki:rev:1388404414:11"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:15Z",
+      "text": "Significant political, constitutional, and social changes in Bangladesh followed the July Uprising of 2024 and the resignation of Prime Minister Sheikh Hasina.",
+      "cites": [
+        "wiki:rev:1388404414:0"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:25Z",
+      "text": "On 24 November, former Prime Minister Sheikh Hasina announced she plans to return to the country on December 16, coinciding with Victory Day.",
+      "cites": [
+        "wiki:2026-11-24:10"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:32Z",
+      "text": "On 26 November, rival Bangladesh Nationalist Party factions clashed in Munshiganj Sadar Upazila; the report records one person dead and five injured by gunfire before union parishad elections.",
+      "cites": [
+        "wiki:2026-11-26:3"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:41Z",
+      "text": "On the map, the reports place the incident in Sarishabari Upazila, Bangladesh.",
+      "cites": [
+        "wiki:2026-11-30:2"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:49Z",
+      "text": "The report on this story comes from The Daily Star.",
+      "cites": [
+        "wiki:2026-11-30:2"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:57Z",
+      "text": "Sources include Wikipedia current events for 24 November 2026, Wikipedia article revisions, Wikimedia pageview counts and Wikidata; each caption links to its evidence.",
+      "cites": [
+        "wiki:2026-11-30:2",
+        "wiki:rev:1388404414:11",
+        "views:en:Aftermath_of_the_July_Uprising:30d",
+        "wd:Q132861153:P31",
+        "wiki:2026-11-24:10"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 89.83333333,
+    "lat": 24.74166667,
+    "label": "Sarishabari Upazila"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-30T00:00:24Z",
+      "title": "How it unfolded"
+    },
+    {
+      "t": "2026-11-30T00:00:40Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-11-30T00:00:48Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-11-30T00:00:56Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "thread",
+      "t": "2026-11-30T00:00:25Z",
+      "until": "2026-11-30T00:00:40Z",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "24 November",
+          "text": "Former Bangladesh Prime Minister Sheikh Hasina announces she plans to return to the…",
+          "cites": [
+            "wiki:2026-11-24:10"
+          ]
+        },
+        {
+          "label": "26 November",
+          "text": "A clash between rival Bangladesh Nationalist Party factions in Munshiganj Sadar Upazila…",
+          "cites": [
+            "wiki:2026-11-26:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "t": "2026-11-30T00:00:49Z",
+      "until": "2026-11-30T00:00:56Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "The Daily Star",
+          "text": "Open",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926",
+          "cites": [
+            "wiki:2026-11-30:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-30T00:00:57Z",
+      "until": "2026-11-30T00:01:03Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-11-30:2"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388404414:11"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Aftermath_of_the_July_Uprising:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q132861153:P31"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_24&oldid=1387666401",
+          "cites": [
+            "wiki:2026-11-24:10"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_26&oldid=1388194221",
+          "cites": [
+            "wiki:2026-11-26:3"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-01T00:12:36Z",
+    "costUsd": 0.002148
+  }
+}

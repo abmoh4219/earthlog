@@ -1,0 +1,70 @@
+[
+  {
+    "id": "news:france24:dc0a73408dd4",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-30T00:00:00Z",
+    "label": "France 24: Pakistani astronaut returns to Earth after landmark mission to China’s space station (00:46 UTC)",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+    "quote": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+    "precision": "day"
+  },
+  {
+    "id": "news:dw:d9693ae09294",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-11-30T00:00:00Z",
+    "label": "DW: Pakistani astronaut returns from China's space station (04:19 UTC)",
+    "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840",
+    "quote": "Pakistani astronaut returns from China's space station",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:e09c525853f0",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-11-30T00:00:00Z",
+    "label": "Al Jazeera: Pakistan’s first astronaut returns to Earth after historic space mission (07:51 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission",
+    "quote": "Pakistan’s first astronaut returns to Earth after historic space mission",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1385809319:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Earth\" (revision of 2026-11-15 08:44 UTC)",
+    "quote": "Earth is the third planet from the Sun and the only astronomical object known to harbor life.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Earth&oldid=1385809319"
+  },
+  {
+    "id": "views:en:Earth:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Earth\", 1 November 2026 to 30 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Earth&range=latest-30"
+  },
+  {
+    "id": "wd:Q2:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Earth\": location inner Solar System, circumstellar habitable zone",
+    "url": "https://www.wikidata.org/wiki/Q2#P276"
+  },
+  {
+    "id": "wd:Q2:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Earth\": founded -454",
+    "url": "https://www.wikidata.org/wiki/Q2#P571"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "news:bbc:817a25eb0c37",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-11-30T00:00:00Z",
+    "label": "BBC News: Chile arrests 14 French athletes for allegedly desecrating archaeological site (06:29 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
+    "quote": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:eebebcfcc3d3",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-11-30T00:00:00Z",
+    "label": "France 24: Chile arrests 14 French athletes over geoglyph trespassing (19:49 UTC)",
+    "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
+    "quote": "Chile arrests 14 French athletes over geoglyph trespassing",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388657827:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Chile\" (revision of 2026-11-29 07:09 UTC)",
+    "quote": "Chile, officially the Republic of Chile, is a country in the Southern Cone of southwestern South America.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Chile&oldid=1388657827"
+  },
+  {
+    "id": "views:en:Chile:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Chile\", 1 November 2026 to 30 November 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Chile&range=latest-30"
+  },
+  {
+    "id": "wd:Q298:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Chile\": founded 18 September 1810",
+    "url": "https://www.wikidata.org/wiki/Q298#P571"
+  },
+  {
+    "id": "wd:Q298:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-11-30T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Chile\": country Chile",
+    "url": "https://www.wikidata.org/wiki/Q298#P17"
+  }
+]

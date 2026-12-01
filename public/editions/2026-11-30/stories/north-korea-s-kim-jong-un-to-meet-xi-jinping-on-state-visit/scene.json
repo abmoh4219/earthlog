@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "id": "story-2026-11-30-north-korea-s-kim-jong-un-to-meet-xi-jinping-on-state-visit",
+  "title": "Kim Jong Un",
+  "subtitle": "People · 30 November 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-11-30T00:01:22Z"
+  },
+  "focus": "2026-11-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 96.34,
+    "south": 24.5,
+    "east": 116.34,
+    "north": 40.5
+  },
+  "imagery": {
+    "day": "2026-11-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-11-30T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-11-30T00:00:25Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "lon": 144.34000000000003,
+      "lat": 18.224999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-30T00:00:04Z",
+      "lon": 106.34,
+      "lat": 30.375,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:00:10Z",
+      "lon": 106.34,
+      "lat": 30.375,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:16Z",
+      "lon": 106.34,
+      "lat": 30.375,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:20Z",
+      "lon": 128.31666666667,
+      "lat": 40.9,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:00:22Z",
+      "lon": 128.31666666667,
+      "lat": 40.9,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:24Z",
+      "lon": 128.31666666667,
+      "lat": 40.9,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:28Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:00:31Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 19921847.303902317,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:34Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 18040000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:37Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:41Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:44Z",
+      "lon": 114.0836771487457,
+      "lat": 45.094611529791536,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:48Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 5261670.392139489,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:00:51Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 4764645.18707576,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:53Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 4314569.721554381,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:00:56Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 5261670.392139489,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:01:05Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 5046816.946380752,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:01:14Z",
+      "lon": 116.6427735307576,
+      "lat": 36.607261851837436,
+      "range": 4840736.76076833,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:01:18Z",
+      "lon": 106.34,
+      "lat": 30.375,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-11-30T00:01:19Z",
+      "lon": 106.34,
+      "lat": 30.375,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-11-30T00:01:22Z",
+      "lon": 81.34000000000003,
+      "lat": 30.375,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-30T00:00:01Z",
+      "text": "Kim Jong Un, born 8 January, is a North Korean politician and dictator who has served as supreme leader since 2011, following the death of his father, Kim Jong Il.",
+      "cites": [
+        "wiki:rev:1388474075:0"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:09Z",
+      "text": "France 24 reports that Kim Jong Un is set to meet Xi Jinping during a state visit to China.",
+      "cites": [
+        "news:france24:0e1e86477e45"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:18Z",
+      "text": "Kim Jong-un was born on 8 January 1984 in Samjiyon.",
+      "cites": [
+        "wd:Q56226:P569",
+        "wd:Q56226:P19"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:26Z",
+      "text": "He was educated at Kim Il-sung University, Kim Il-sung Military University and Liebefeld-Steinhölzli State School.",
+      "cites": [
+        "wd:Q56226:P69:Q39920",
+        "wd:Q56226:P69:Q39980",
+        "wd:Q56226:P69:Q117001304"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:36Z",
+      "text": "7 awards are on record, among them Time 100 (2018) and the Jubilee Medal \"75 Years of Victory in the Great Patriotic War 1941–1945\" (2020).",
+      "cites": [
+        "wd:Q56226:P166:Q604370",
+        "wd:Q56226:P166:Q65123968"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:00:55Z",
+      "text": "France 24 headlined the story: “North Korea’s Kim Jong Un to meet Xi Jinping on state visit to China”.",
+      "cites": [
+        "news:france24:0e1e86477e45"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:01:01Z",
+      "text": "NPR took a similar angle, headlining it: “China's Xi Jinping to host North Korea's Kim Jong Un in state visit”.",
+      "cites": [
+        "news:npr:a70c0ae3cb79"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:01:07Z",
+      "text": "BBC News asked: “Will Kim Jong Un's visit to China set up Trump meeting?”",
+      "cites": [
+        "news:bbc:ad6a196402fd"
+      ]
+    },
+    {
+      "t": "2026-11-30T00:01:16Z",
+      "text": "This explainer draws on France 24, NPR, BBC News, DW and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388474075:0",
+        "views:en:Kim_Jong_Un:30d",
+        "wd:Q56226:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CN",
+    "lon": 106.34,
+    "lat": 32.5,
+    "label": "China"
+  },
+  "chapters": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-11-30T00:00:17Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-11-30T00:00:25Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-11-30T00:00:35Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-11-30T00:00:45Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-11-30T00:00:54Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-11-30T00:01:15Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-11-30T00:00:26Z",
+      "until": "2026-11-30T00:00:35Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1984 born",
+          "text": "Samjiyon",
+          "cites": [
+            "wd:Q56226:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Kim Il-sung University",
+          "cites": [
+            "wd:Q56226:P69:Q39920"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Kim Il-sung Military University",
+          "cites": [
+            "wd:Q56226:P69:Q39980"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Liebefeld-Steinhölzli State School",
+          "cites": [
+            "wd:Q56226:P69:Q117001304"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Ryongsong Residence",
+          "cites": [
+            "wd:Q56226:P551:Q7385314"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "t": "2026-11-30T00:00:36Z",
+      "until": "2026-11-30T00:00:45Z",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "2011",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q56226:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2013",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q56226:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q56226:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q56226:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2018",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q56226:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2020",
+          "text": "Jubilee Medal \"75 Years of Victory in the Great Patriotic War 1941–1945\"",
+          "cites": [
+            "wd:Q56226:P166:Q65123968"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-11-30T00:00:55Z",
+      "until": "2026-11-30T00:01:15Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+          "cites": [
+            "news:france24:0e1e86477e45"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "cites": [
+            "news:npr:a70c0ae3cb79"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
+          "cites": [
+            "news:bbc:ad6a196402fd"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243",
+          "cites": [
+            "news:dw:fb4c266381b6"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+          "cites": [
+            "news:guardian:ac24a07e07e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-11-30T00:01:16Z",
+      "until": "2026-11-30T00:01:22Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388474075:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Kim_Jong_Un:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q56226:P569"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-01T00:12:36Z",
+    "costUsd": 0.003186
+  }
+}

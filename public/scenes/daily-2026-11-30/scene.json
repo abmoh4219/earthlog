@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "daily-2026-11-30",
+  "title": "The world on 30 November 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z"
+  },
+  "focus": "2026-11-30T03:07:41Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-11-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "lon": 177.1494,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-11-30T03:07:41Z",
+      "lon": 177.1494,
+      "lat": 50.8893,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-11-30T11:56:57Z",
+      "lon": 177.1494,
+      "lat": 50.8893,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-11-30T19:10:00Z",
+      "lon": 177.1494,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 177.1494,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-11-30T00:00:00Z",
+      "speed": 1800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-11-30T03:07:41Z",
+      "text": "03:07 UTC. The day's strongest earthquake: magnitude 7.4, 10 km deep, 295 km ESE of Attu Station, Alaska.",
+      "cites": [
+        "usgs:us6000uee5"
+      ]
+    },
+    {
+      "t": "2026-11-30T19:10:00Z",
+      "text": "19:10 UTC. Internet outage signal in Central African Rep.: responsive address blocks down to 80% of normal.",
+      "cites": [
+        "ioda:CF:ping:2026-11-30T19:10Z",
+        "ioda:CF:ping:baseline"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-01T00:15:06Z"
+  }
+}
