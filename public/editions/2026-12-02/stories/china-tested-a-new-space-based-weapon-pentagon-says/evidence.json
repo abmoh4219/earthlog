@@ -1,0 +1,42 @@
+[
+  {
+    "id": "news:bbc:43069e464f2f",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-02T00:00:00Z",
+    "label": "BBC News: China tested a new space-based weapon, Pentagon says (04:17 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+    "quote": "China tested a new space-based weapon, Pentagon says",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:ed61e22c6e94",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-02T00:00:00Z",
+    "label": "France 24: Pentagon accuses China of testing a space-based weapon (10:48 UTC)",
+    "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+    "quote": "Pentagon accuses China of testing a space-based weapon",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1385099558:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-02T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Pentagon\" (revision of 2026-11-11 21:38 UTC)",
+    "quote": "In geometry, a pentagon is any five-sided polygon or 5-gon.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Pentagon&oldid=1385099558"
+  },
+  {
+    "id": "views:en:Pentagon:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-02T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Pentagon\", 3 November 2026 to 2 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pentagon&range=latest-30"
+  }
+]

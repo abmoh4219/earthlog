@@ -1,0 +1,60 @@
+[
+  {
+    "id": "news:dw:3b92cf615f6d",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-01T00:00:00Z",
+    "label": "DW: Oscar winner Michael Caine dies aged 93 (17:26 UTC)",
+    "url": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632",
+    "quote": "Oscar winner Michael Caine dies aged 93",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:237b852214bb",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-01T00:00:00Z",
+    "label": "France 24: 🔴 British Oscar-winning actor Michael Caine dies at 93 (17:49 UTC)",
+    "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+    "quote": "🔴 British Oscar-winning actor Michael Caine dies at 93",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388269819:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-01T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"United Kingdom\" (revision of 2026-11-27 10:21 UTC)",
+    "quote": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is a country in Northwestern Europe, off the coast of the continental mainland.",
+    "url": "https://en.wikipedia.org/w/index.php?title=United_Kingdom&oldid=1388269819"
+  },
+  {
+    "id": "views:en:United_Kingdom:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-01T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"United Kingdom\", 2 November 2026 to 1 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=United_Kingdom&range=latest-30"
+  },
+  {
+    "id": "wd:Q145:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-01T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United Kingdom\": founded 6 December 1921",
+    "url": "https://www.wikidata.org/wiki/Q145#P571"
+  },
+  {
+    "id": "wd:Q145:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-01T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United Kingdom\": country United Kingdom",
+    "url": "https://www.wikidata.org/wiki/Q145#P17"
+  }
+]

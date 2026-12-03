@@ -1,0 +1,733 @@
+{
+  "version": 1,
+  "id": "story-2026-12-02-russia-says-more-than-850-drones-shot-down-in-massive-ukrain",
+  "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+  "subtitle": "World · 2 December 2026 · headline from Al Jazeera",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-02T00:00:00Z",
+    "end": "2026-12-02T00:01:23Z"
+  },
+  "focus": "2026-12-02T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 27.61,
+    "south": 47.75,
+    "east": 47.61,
+    "north": 63.75
+  },
+  "imagery": {
+    "day": "2026-12-02",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-02T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-02T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "lon": 75.61000000000001,
+      "lat": 33.0375,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-02T00:00:04Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:10Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:16Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:20Z",
+      "lon": 44.69,
+      "lat": 50.25,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:27Z",
+      "lon": 44.69,
+      "lat": 50.25,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:34Z",
+      "lon": 44.69,
+      "lat": 50.25,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:38Z",
+      "lon": 39.282399999999996,
+      "lat": 55.7948,
+      "range": 3895357.0513856616,
+      "heading": -130.7882671494058,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:43Z",
+      "lon": 39.282399999999996,
+      "lat": 55.7948,
+      "range": 3527395.835085651,
+      "heading": -117.08826714940581,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:48Z",
+      "lon": 39.282399999999996,
+      "lat": 55.7948,
+      "range": 3194192.7821362424,
+      "heading": -103.3882671494058,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:51Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 3300000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:55Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2988277.095585347,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:59Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2706000,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:02Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 3300000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:09Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 3165248.805386395,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:15Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 3036000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:18Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:19Z",
+      "lon": 37.61,
+      "lat": 55.0625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:01:23Z",
+      "lon": 12.610000000000014,
+      "lat": 55.0625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-02T00:00:01Z",
+      "text": "Russia says more than 850 drones were shot down in a ‘massive’ Ukrainian attack, according to Al Jazeera.",
+      "cites": [
+        "news:aljazeera:0b7fa5790775"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:09Z",
+      "text": "France 24 also reported on the attack.",
+      "cites": [
+        "news:france24:8474a082ac74"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:18Z",
+      "text": "Inflation in Russia fell from 13.7% in 2022 to 8.7% in 2025.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:RU"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:26Z",
+      "text": "The economy grew 1.0% in 2025, and unemployment stood at 2.1%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:RU",
+        "wb:SL.UEM.TOTL.ZS:RU"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:36Z",
+      "text": "Across Europe and Central Asia, Russia's 8.7% compares with a median of 3.8%, while Turkey is highest at 34.9%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:50Z",
+      "text": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia.",
+      "cites": [
+        "wiki:rev:1389216845:0"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:01:01Z",
+      "text": "France 24 headlined its report “Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv”.",
+      "cites": [
+        "news:france24:8474a082ac74"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:01:08Z",
+      "text": "Al Jazeera headlined its report “Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack”.",
+      "cites": [
+        "news:aljazeera:0b7fa5790775"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:01:17Z",
+      "text": "Sources include France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389216845:0",
+        "views:en:Russia:30d",
+        "wd:Q159:P571",
+        "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "RU",
+    "lon": 37.61,
+    "lat": 55.75,
+    "label": "Moscow"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-02T00:00:17Z",
+      "title": "Russia in numbers"
+    },
+    {
+      "t": "2026-12-02T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-02T00:00:49Z",
+      "title": "About Russia"
+    },
+    {
+      "t": "2026-12-02T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-02T00:01:16Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "t": "2026-12-02T00:00:18Z",
+      "until": "2026-12-02T00:00:35Z",
+      "title": "Inflation, consumer prices, Russia",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Russia",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.84939230255024
+            },
+            {
+              "x": "2011",
+              "y": 8.4404648593257
+            },
+            {
+              "x": "2012",
+              "y": 5.07474300799149
+            },
+            {
+              "x": "2013",
+              "y": 6.75466833903486
+            },
+            {
+              "x": "2014",
+              "y": 7.82016970013844
+            },
+            {
+              "x": "2015",
+              "y": 15.5343959935701
+            },
+            {
+              "x": "2016",
+              "y": 7.04243725413707
+            },
+            {
+              "x": "2017",
+              "y": 3.68333072334495
+            },
+            {
+              "x": "2018",
+              "y": 2.8783138261498
+            },
+            {
+              "x": "2019",
+              "y": 4.47202631837903
+            },
+            {
+              "x": "2020",
+              "y": 3.38219796948067
+            },
+            {
+              "x": "2021",
+              "y": 6.69445891957612
+            },
+            {
+              "x": "2022",
+              "y": 13.7436797398231
+            },
+            {
+              "x": "2023",
+              "y": 5.86571931748967
+            },
+            {
+              "x": "2024",
+              "y": 8.43486410496723
+            },
+            {
+              "x": "2025",
+              "y": 8.71986939402666
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RU"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "growth",
+      "t": "2026-12-02T00:00:18Z",
+      "until": "2026-12-02T00:00:35Z",
+      "title": "GDP growth, Russia",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Russia",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 4.49999999920672
+            },
+            {
+              "x": "2011",
+              "y": 4.30002918604238
+            },
+            {
+              "x": "2012",
+              "y": 4.0240861571798
+            },
+            {
+              "x": "2013",
+              "y": 1.75542214916291
+            },
+            {
+              "x": "2014",
+              "y": 0.736267221403651
+            },
+            {
+              "x": "2015",
+              "y": -1.9727192264298
+            },
+            {
+              "x": "2016",
+              "y": 0.193671130698817
+            },
+            {
+              "x": "2017",
+              "y": 1.82670527549192
+            },
+            {
+              "x": "2018",
+              "y": 2.80634082046656
+            },
+            {
+              "x": "2019",
+              "y": 2.19807571381982
+            },
+            {
+              "x": "2020",
+              "y": -2.65365449695453
+            },
+            {
+              "x": "2021",
+              "y": 5.866491772979
+            },
+            {
+              "x": "2022",
+              "y": -1.43537063467896
+            },
+            {
+              "x": "2023",
+              "y": 4.06661395813023
+            },
+            {
+              "x": "2024",
+              "y": 4.92167966203073
+            },
+            {
+              "x": "2025",
+              "y": 1.00117656925738
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:RU"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "unemployment",
+      "t": "2026-12-02T00:00:18Z",
+      "until": "2026-12-02T00:00:35Z",
+      "title": "Unemployment, Russia",
+      "note": "World Bank, World Development Indicators, updated 2026-10-08. Annual figures.",
+      "kind": "line",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Russia",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.407
+            },
+            {
+              "x": "2011",
+              "y": 6.571
+            },
+            {
+              "x": "2012",
+              "y": 5.484
+            },
+            {
+              "x": "2013",
+              "y": 5.513
+            },
+            {
+              "x": "2014",
+              "y": 5.212
+            },
+            {
+              "x": "2015",
+              "y": 5.615
+            },
+            {
+              "x": "2016",
+              "y": 5.591
+            },
+            {
+              "x": "2017",
+              "y": 5.238
+            },
+            {
+              "x": "2018",
+              "y": 4.871
+            },
+            {
+              "x": "2019",
+              "y": 4.513
+            },
+            {
+              "x": "2020",
+              "y": 5.62
+            },
+            {
+              "x": "2021",
+              "y": 4.749
+            },
+            {
+              "x": "2022",
+              "y": 3.867
+            },
+            {
+              "x": "2023",
+              "y": 3.076
+            },
+            {
+              "x": "2024",
+              "y": 2.43
+            },
+            {
+              "x": "2025",
+              "y": 2.133
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:RU"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "region",
+      "t": "2026-12-02T00:00:36Z",
+      "until": "2026-12-02T00:00:49Z",
+      "title": "Inflation, Europe & Central Asia",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "kind": "bars",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Turkey",
+          "text": "34.9%",
+          "value": 34.8811700293777,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:TR"
+          ]
+        },
+        {
+          "label": "Ukraine",
+          "text": "12.7%",
+          "value": 12.7303341026902,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UA"
+          ]
+        },
+        {
+          "label": "Kazakhstan",
+          "text": "11.4%",
+          "value": 11.3789456104214,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KZ"
+          ]
+        },
+        {
+          "label": "Uzbekistan",
+          "text": "8.8%",
+          "value": 8.79630890491107,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UZ"
+          ]
+        },
+        {
+          "label": "Russia",
+          "text": "8.7%",
+          "value": 8.71986939402666,
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RU"
+          ]
+        },
+        {
+          "label": "Kyrgyzstan",
+          "text": "8.2%",
+          "value": 8.21496013406325,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KG"
+          ]
+        },
+        {
+          "label": "Moldova",
+          "text": "7.8%",
+          "value": 7.75904124001158,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MD"
+          ]
+        },
+        {
+          "label": "Romania",
+          "text": "7.2%",
+          "value": 7.18903362292063,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RO"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.768548461408595,
+        "label": "median 3.8%"
+      }
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-02T00:01:01Z",
+      "until": "2026-12-02T00:01:16Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+          "cites": [
+            "news:france24:8474a082ac74"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+          "cites": [
+            "news:aljazeera:0b7fa5790775"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-02T00:01:17Z",
+      "until": "2026-12-02T00:01:23Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389216845:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Russia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q159:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:46:48Z",
+    "costUsd": 0.001075
+  }
+}

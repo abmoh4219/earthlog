@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-estonia-closes-all-five-border-crossings-with-russia-followi",
+  "title": "Estonia closes all five border crossings with Russia following an attempted…",
+  "subtitle": "News · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:00:54Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 15.870000000000001,
+    "south": 50.72,
+    "east": 35.870000000000005,
+    "north": 66.72
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-01T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-01T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 63.870000000000005,
+      "lat": 33.957,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:07Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 6773428.083326788,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:09Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 6133600,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:12Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:15Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:17Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:20Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:23Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:25Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:28Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:37Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:46Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:49Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:50Z",
+      "lon": 25.87,
+      "lat": 56.595,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:54Z",
+      "lon": 0.8700000000000045,
+      "lat": 56.595,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "Estonia has closed all five of its border crossings with Russia, following an attempted sabotage targeting Estonian defence manufacturers.",
+      "cites": [
+        "wiki:2026-12-01:7"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:05Z",
+      "text": "The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
+      "cites": [
+        "wiki:2026-12-01:7"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:11Z",
+      "text": "The story concerns Estonia, the country whose border crossings are closed.",
+      "cites": [
+        "wiki:2026-12-01:7"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:19Z",
+      "text": "The report comes from AP.",
+      "cites": [
+        "wiki:2026-12-01:7"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:27Z",
+      "text": "France 24 headlined the story: “Families say farewell as Estonia closes border with Russia”.",
+      "cites": [
+        "news:france24:e0176d4e7cf5"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:33Z",
+      "text": "Al Jazeera asked: “Why is Estonia closing all border crossings with Russia?”",
+      "cites": [
+        "news:aljazeera:8e04d15e56d1"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:39Z",
+      "text": "The Guardian headlined it: “Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks”.",
+      "cites": [
+        "news:guardian:b31b5503e9ac"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:48Z",
+      "text": "Sources include Wikipedia and Current events, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-01:7"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "EE",
+    "lon": 25.87,
+    "lat": 58.72,
+    "label": "Estonia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-01T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-01T00:00:47Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-01T00:00:19Z",
+      "until": "2026-12-01T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+          "cites": [
+            "wiki:2026-12-01:7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-01T00:00:27Z",
+      "until": "2026-12-01T00:00:47Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261201-families-say-farewell-as-estonia-closes-border-with-russia",
+          "cites": [
+            "news:france24:e0176d4e7cf5"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+          "cites": [
+            "news:aljazeera:8e04d15e56d1"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
+          "cites": [
+            "news:guardian:b31b5503e9ac"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:00:48Z",
+      "until": "2026-12-01T00:00:54Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-01:7"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.000622
+  }
+}

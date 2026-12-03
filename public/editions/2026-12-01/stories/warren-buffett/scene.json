@@ -1,0 +1,796 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-warren-buffett",
+  "title": "Warren Buffett",
+  "subtitle": "People · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:01:48Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -105.9375,
+    "south": 33.25861111111111,
+    "east": -85.9375,
+    "north": 49.25861111111111
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-01T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-01T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-01T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-01T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": -57.9375,
+      "lat": 24.342666666666663,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:14Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:23Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:29Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:31Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:35Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 5553397.037098396,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:40Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 5028814.899591717,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:46Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 4553785.570420684,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:48Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 5553397.037098396,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:52Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 5028814.899591717,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:56Z",
+      "lon": -82.90465629555096,
+      "lat": 39.807384714922044,
+      "range": 4553785.570420684,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:58Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:01:00Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:01Z",
+      "lon": -95.9375,
+      "lat": 40.35861111111111,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:05Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:01:15Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:25Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:27Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:34Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:41Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:44Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:01:45Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 2589840.149507301,
+      "heading": -8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:46Z",
+      "lon": -95.9375,
+      "lat": 40.57111111111111,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:48Z",
+      "lon": -120.9375,
+      "lat": 40.57111111111111,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "Warren Edward Buffett, born August 30, 1930, was an American investor and philanthropist who served as chairman and CEO of the conglomerate holding company Berkshire Hathaway.",
+      "cites": [
+        "wiki:rev:1389402515:0"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:08Z",
+      "text": "Buffett died on December 1, 2026, at the age of 96.",
+      "cites": [
+        "wiki:rev:1389402515:233"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:15Z",
+      "text": "Because of his success, he was dubbed \"the greatest investor of all time\".",
+      "cites": [
+        "wiki:rev:1389402515:1"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:25Z",
+      "text": "Buffett was born on 30 August 1930 in Omaha.",
+      "cites": [
+        "wd:Q47213:P569",
+        "wd:Q47213:P19"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:33Z",
+      "text": "His education includes University of Nebraska–Lincoln, Columbia Business School, Jackson-Reed High School and 3 more.",
+      "cites": [
+        "wd:Q47213:P69:Q1353679",
+        "wd:Q47213:P69:Q907481",
+        "wd:Q47213:P69:Q8033204",
+        "wd:Q47213:P69:Q49117",
+        "wd:Q47213:P69:Q16254414",
+        "wd:Q47213:P69:Q1329269"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:47Z",
+      "text": "One award on record is the Presidential Medal of Freedom, received in 2011.",
+      "cites": [
+        "wd:Q47213:P166:Q17144"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:02Z",
+      "text": "On 1 December 2026, 339,423 people read the English article, about 71 times the usual daily count.",
+      "cites": [
+        "views:en:Warren_Buffett:2026-12-01",
+        "views:en:Warren_Buffett:prior"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:09Z",
+      "text": "The article was read in 11 languages, and after English, Chinese had the most readers, at 15,606.",
+      "cites": [
+        "views:en:Warren_Buffett:2026-12-01",
+        "views:zh:沃伦·巴菲特:2026-12-01"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:16Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:zh:沃伦·巴菲特:2026-12-01",
+        "views:es:Warren_Buffett:2026-12-01",
+        "views:ja:ウォーレン・バフェット:2026-12-01",
+        "views:fr:Warren_Buffett:2026-12-01",
+        "views:ru:Баффетт,_Уоррен:2026-12-01",
+        "views:de:Warren_Buffett:2026-12-01"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:26Z",
+      "text": "DW headlined its report \"Legendary investor Warren Buffett dead at 96\".",
+      "cites": [
+        "news:dw:b19161cb3397"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:33Z",
+      "text": "France 24 headlined its report \"Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96\".",
+      "cites": [
+        "news:france24:a921b02ddaa2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:42Z",
+      "text": "The sources are Wikipedia articles, Wikimedia pageviews and Wikidata, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389402515:0",
+        "views:en:Warren_Buffett:2026-12-01",
+        "wd:Q47213:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -95.9375,
+    "lat": 41.25861111111111,
+    "label": "Omaha"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-01T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-01T00:00:46Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-01T00:00:56Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-01T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-01T00:01:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-01T00:01:41Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-12-01T00:00:33Z",
+      "until": "2026-12-01T00:00:46Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1930 born",
+          "text": "Omaha",
+          "cites": [
+            "wd:Q47213:P19"
+          ]
+        },
+        {
+          "label": "1950",
+          "text": "University of Nebraska–Lincoln",
+          "cites": [
+            "wd:Q47213:P69:Q1353679"
+          ]
+        },
+        {
+          "label": "1951",
+          "text": "Columbia Business School",
+          "cites": [
+            "wd:Q47213:P69:Q907481"
+          ]
+        },
+        {
+          "label": "1947",
+          "text": "Jackson-Reed High School",
+          "cites": [
+            "wd:Q47213:P69:Q8033204"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "University of Pennsylvania",
+          "cites": [
+            "wd:Q47213:P69:Q49117"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "New York Institute of Finance",
+          "cites": [
+            "wd:Q47213:P69:Q16254414"
+          ]
+        },
+        {
+          "label": "1947–",
+          "text": "The Wharton School",
+          "cites": [
+            "wd:Q47213:P69:Q1329269"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "Omaha",
+          "cites": [
+            "wd:Q47213:P20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "t": "2026-12-01T00:00:47Z",
+      "until": "2026-12-01T00:00:56Z",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "2011",
+          "text": "Presidential Medal of Freedom",
+          "cites": [
+            "wd:Q47213:P166:Q17144"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-12-01T00:01:02Z",
+      "until": "2026-12-01T00:01:25Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Warren Buffett",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-02",
+              "y": 6088
+            },
+            {
+              "x": "11-03",
+              "y": 5418
+            },
+            {
+              "x": "11-04",
+              "y": 5167
+            },
+            {
+              "x": "11-05",
+              "y": 5618
+            },
+            {
+              "x": "11-06",
+              "y": 4892
+            },
+            {
+              "x": "11-07",
+              "y": 4777
+            },
+            {
+              "x": "11-08",
+              "y": 4807
+            },
+            {
+              "x": "11-09",
+              "y": 7060
+            },
+            {
+              "x": "11-10",
+              "y": 7051
+            },
+            {
+              "x": "11-11",
+              "y": 6256
+            },
+            {
+              "x": "11-12",
+              "y": 8571
+            },
+            {
+              "x": "11-13",
+              "y": 7574
+            },
+            {
+              "x": "11-14",
+              "y": 6634
+            },
+            {
+              "x": "11-15",
+              "y": 5238
+            },
+            {
+              "x": "11-16",
+              "y": 8625
+            },
+            {
+              "x": "11-17",
+              "y": 10178
+            },
+            {
+              "x": "11-18",
+              "y": 6252
+            },
+            {
+              "x": "11-19",
+              "y": 5648
+            },
+            {
+              "x": "11-20",
+              "y": 5309
+            },
+            {
+              "x": "11-21",
+              "y": 5316
+            },
+            {
+              "x": "11-22",
+              "y": 6920
+            },
+            {
+              "x": "11-23",
+              "y": 6971
+            },
+            {
+              "x": "11-24",
+              "y": 5670
+            },
+            {
+              "x": "11-25",
+              "y": 4662
+            },
+            {
+              "x": "11-26",
+              "y": 5500
+            },
+            {
+              "x": "11-27",
+              "y": 5424
+            },
+            {
+              "x": "11-28",
+              "y": 4769
+            },
+            {
+              "x": "11-29",
+              "y": 5986
+            },
+            {
+              "x": "11-30",
+              "y": 5046
+            },
+            {
+              "x": "12-01",
+              "y": 339423
+            }
+          ],
+          "cites": [
+            "views:en:Warren_Buffett:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-12-01T00:01:02Z",
+      "until": "2026-12-01T00:01:25Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "339,423",
+          "value": 339423,
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Warren_Buffett:2026-12-01"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "text": "15,606",
+          "value": 15606,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:沃伦·巴菲特:2026-12-01"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "text": "14,057",
+          "value": 14057,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Warren_Buffett:2026-12-01"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "text": "10,689",
+          "value": 10689,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:ウォーレン・バフェット:2026-12-01"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "10,536",
+          "value": 10536,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Warren_Buffett:2026-12-01"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "10,026",
+          "value": 10026,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Баффетт,_Уоррен:2026-12-01"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "9,134",
+          "value": 9134,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Warren_Buffett:2026-12-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-01T00:01:26Z",
+      "until": "2026-12-01T00:01:41Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756",
+          "cites": [
+            "news:dw:b19161cb3397"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
+          "cites": [
+            "news:france24:a921b02ddaa2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:01:42Z",
+      "until": "2026-12-01T00:01:48Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389402515:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Warren_Buffett:2026-12-01"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q47213:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.003418
+  }
+}

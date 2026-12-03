@@ -1,0 +1,764 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-former-syrian-general-wanted-for-crimes-against-humanity-arr",
+  "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+  "subtitle": "War and conflict · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:01:28Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 25.990000000000002,
+    "south": 26.130000000000003,
+    "east": 45.99,
+    "north": 42.13
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-01T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-01T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 73.99000000000001,
+      "lat": 19.203,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:10Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:16Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:20Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:27Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:34Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:38Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 3500000,
+      "heading": 131.2150228018554,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:43Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 3169384.7983480957,
+      "heading": 144.9150228018554,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:48Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 2870000,
+      "heading": 158.61502280185542,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:51Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:55Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:59Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:02Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:11Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:20Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:23Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:24Z",
+      "lon": 35.99,
+      "lat": 32.005,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:28Z",
+      "lon": 10.990000000000009,
+      "lat": 32.005,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "A former Syrian general has been arrested for ties to a 2013 chemical attack, according to Al Jazeera.",
+      "cites": [
+        "news:aljazeera:42dc4aaa7f96"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:09Z",
+      "text": "France 24, Sky News, NPR, The Guardian and BBC News also reported on the story.",
+      "cites": [
+        "news:france24:e872de87625b",
+        "news:sky:3a568ec30cfd",
+        "news:npr:c7e345722f64",
+        "news:guardian:02ca23f23cc7",
+        "news:bbc:0ba376a74262"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:18Z",
+      "text": "Inflation in Lebanon fell to 14.6% in 2025, down from 221.3% in 2023.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:LB"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "text": "The economy shrank by 7.1% in 2024, and unemployment stood at 11.0%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:LB",
+        "wb:SL.UEM.TOTL.ZS:LB"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:36Z",
+      "text": "Among Middle East, North Africa, Afghanistan and Pakistan, Lebanon's 14.6% compares with a median of 1.8%, while Iran is highest at 42.2%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:50Z",
+      "text": "Lebanon, officially the Lebanese Republic, is a country in the Levant region of West Asia.",
+      "cites": [
+        "wiki:rev:1389075773:0"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:01Z",
+      "text": "Al Jazeera headlined its report “Former Syrian general arrested for ties to 2013 chemical attack”.",
+      "cites": [
+        "news:aljazeera:42dc4aaa7f96"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:07Z",
+      "text": "France 24 headlined its report “🔴 Israel likely committed 'crimes against humanity' in Lebanon, UN report says”.",
+      "cites": [
+        "news:france24:e872de87625b"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:13Z",
+      "text": "Sky News headlined its report “Israel 'committed war crimes' in Lebanon, UN report suggests”.",
+      "cites": [
+        "news:sky:3a568ec30cfd"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:22Z",
+      "text": "Sources include 6 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators), and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389075773:0",
+        "views:en:Lebanon:30d",
+        "wd:Q822:P571",
+        "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LB",
+    "lon": 35.99,
+    "lat": 34.13,
+    "label": "Lebanon"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:17Z",
+      "title": "Lebanon in numbers"
+    },
+    {
+      "t": "2026-12-01T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-01T00:00:49Z",
+      "title": "About Lebanon"
+    },
+    {
+      "t": "2026-12-01T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-01T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "t": "2026-12-01T00:00:18Z",
+      "until": "2026-12-01T00:00:35Z",
+      "title": "Inflation, consumer prices, Lebanon",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 3.98347941855833
+            },
+            {
+              "x": "2011",
+              "y": 4.97148571692384
+            },
+            {
+              "x": "2012",
+              "y": 6.58147447683677
+            },
+            {
+              "x": "2013",
+              "y": 4.82101956297398
+            },
+            {
+              "x": "2014",
+              "y": 1.85460421340909
+            },
+            {
+              "x": "2015",
+              "y": -3.74914524799628
+            },
+            {
+              "x": "2016",
+              "y": -0.783359624361507
+            },
+            {
+              "x": "2017",
+              "y": 4.3213521830319
+            },
+            {
+              "x": "2018",
+              "y": 6.07698907889606
+            },
+            {
+              "x": "2019",
+              "y": 3.00538949390382
+            },
+            {
+              "x": "2020",
+              "y": 84.864333047204
+            },
+            {
+              "x": "2021",
+              "y": 154.756096023393
+            },
+            {
+              "x": "2022",
+              "y": 171.205491336641
+            },
+            {
+              "x": "2023",
+              "y": 221.341644023365
+            },
+            {
+              "x": "2024",
+              "y": 45.2430422716718
+            },
+            {
+              "x": "2025",
+              "y": 14.597595869611
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LB"
+          ]
+        }
+      ],
+      "mark": 15
+    },
+    {
+      "id": "growth",
+      "t": "2026-12-01T00:00:18Z",
+      "until": "2026-12-01T00:00:35Z",
+      "title": "GDP growth, Lebanon",
+      "kind": "line",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.97513555844932
+            },
+            {
+              "x": "2011",
+              "y": 0.86733987855277
+            },
+            {
+              "x": "2012",
+              "y": 2.56479133680038
+            },
+            {
+              "x": "2013",
+              "y": 3.8278734986016
+            },
+            {
+              "x": "2014",
+              "y": 2.48406010500743
+            },
+            {
+              "x": "2015",
+              "y": 0.462320792597581
+            },
+            {
+              "x": "2016",
+              "y": 1.55454940856943
+            },
+            {
+              "x": "2017",
+              "y": 0.903028464073813
+            },
+            {
+              "x": "2018",
+              "y": -1.88470575631651
+            },
+            {
+              "x": "2019",
+              "y": -6.91492472851026
+            },
+            {
+              "x": "2020",
+              "y": -21.3998996914321
+            },
+            {
+              "x": "2021",
+              "y": -7.00123862514116
+            },
+            {
+              "x": "2022",
+              "y": -0.621678970663112
+            },
+            {
+              "x": "2023",
+              "y": -0.760584470257314
+            },
+            {
+              "x": "2024",
+              "y": -7.07989192861814
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:LB"
+          ]
+        }
+      ],
+      "mark": 14
+    },
+    {
+      "id": "unemployment",
+      "t": "2026-12-01T00:00:18Z",
+      "until": "2026-12-01T00:00:35Z",
+      "title": "Unemployment, Lebanon",
+      "note": "World Bank, World Development Indicators, updated 2026-10-08. Annual figures.",
+      "kind": "line",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.768
+            },
+            {
+              "x": "2011",
+              "y": 7.352
+            },
+            {
+              "x": "2012",
+              "y": 7.952
+            },
+            {
+              "x": "2013",
+              "y": 8.477
+            },
+            {
+              "x": "2014",
+              "y": 8.84
+            },
+            {
+              "x": "2015",
+              "y": 9.312
+            },
+            {
+              "x": "2016",
+              "y": 9.794
+            },
+            {
+              "x": "2017",
+              "y": 10.258
+            },
+            {
+              "x": "2018",
+              "y": 10.755
+            },
+            {
+              "x": "2019",
+              "y": 11.301
+            },
+            {
+              "x": "2020",
+              "y": 13.252
+            },
+            {
+              "x": "2021",
+              "y": 12.715
+            },
+            {
+              "x": "2022",
+              "y": 11.105
+            },
+            {
+              "x": "2023",
+              "y": 10.985
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:LB"
+          ]
+        }
+      ],
+      "mark": 13
+    },
+    {
+      "id": "region",
+      "t": "2026-12-01T00:00:36Z",
+      "until": "2026-12-01T00:00:49Z",
+      "title": "Inflation, Middle East, North Africa, Afghanistan & Pakistan",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "kind": "bars",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Iran",
+          "text": "42.2%",
+          "value": 42.1712244965444,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IR"
+          ]
+        },
+        {
+          "label": "Lebanon",
+          "text": "14.6%",
+          "value": 14.597595869611,
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LB"
+          ]
+        },
+        {
+          "label": "Egypt",
+          "text": "14.1%",
+          "value": 14.0735136645933,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:EG"
+          ]
+        },
+        {
+          "label": "Palestine",
+          "text": "9.8%",
+          "value": 9.80840118100493,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PS"
+          ]
+        },
+        {
+          "label": "Tunisia",
+          "text": "5.2%",
+          "value": 5.15100197572676,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:TN"
+          ]
+        },
+        {
+          "label": "Pakistan",
+          "text": "3.5%",
+          "value": 3.54555214890892,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PK"
+          ]
+        },
+        {
+          "label": "Israel",
+          "text": "3.0%",
+          "value": 3.04141321556539,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IL"
+          ]
+        },
+        {
+          "label": "Kuwait",
+          "text": "2.4%",
+          "value": 2.36195936682045,
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KW"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 1.84166666666702,
+        "label": "median 1.8%"
+      }
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-01T00:01:01Z",
+      "until": "2026-12-01T00:01:21Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon",
+          "cites": [
+            "news:aljazeera:42dc4aaa7f96"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+          "cites": [
+            "news:france24:e872de87625b"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
+          "cites": [
+            "news:sky:3a568ec30cfd"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "cites": [
+            "news:npr:c7e345722f64"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+          "cites": [
+            "news:guardian:02ca23f23cc7"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+          "cites": [
+            "news:bbc:0ba376a74262"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:01:22Z",
+      "until": "2026-12-01T00:01:28Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389075773:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Lebanon:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q822:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.002256
+  }
+}

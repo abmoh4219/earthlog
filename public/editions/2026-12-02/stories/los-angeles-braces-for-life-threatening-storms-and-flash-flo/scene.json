@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "id": "story-2026-12-02-los-angeles-braces-for-life-threatening-storms-and-flash-flo",
+  "title": "California Storm",
+  "subtitle": "Sports · 2 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-02T00:00:00Z",
+    "end": "2026-12-02T00:00:53Z"
+  },
+  "focus": "2026-12-02T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -130,
+    "south": 29,
+    "east": -110,
+    "north": 45
+  },
+  "imagery": {
+    "day": "2026-12-02",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-02T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "lon": -82,
+      "lat": 21.787499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-02T00:00:04Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:10Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:16Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:19Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:22Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:24Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:27Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 550000,
+      "heading": 8,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:36Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 527541.4675643991,
+      "heading": 10,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:45Z",
+      "lon": -121.73805556,
+      "lat": 38.05388889,
+      "range": 506000,
+      "heading": 12,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:48Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:49Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2589840.149507301,
+      "heading": -8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:50Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:53Z",
+      "lon": -145,
+      "lat": 36.3125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-02T00:00:01Z",
+      "text": "A powerful storm pummeled southern California with extreme rainfall and flooding, according to The Guardian's live coverage.",
+      "cites": [
+        "news:guardian:e722fe71d492"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:09Z",
+      "text": "California Storm is also the name of an American women's soccer team, founded in 1995 as the Sacramento Storm before changing its name the following season.",
+      "cites": [
+        "wiki:rev:1388079569:0"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:18Z",
+      "text": "The team's venue is the Davis Legacy Sports Complex in Davis, California.",
+      "cites": [
+        "wiki:box:1388079569:venue"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:26Z",
+      "text": "The Guardian headlined its coverage: “Powerful storm pummels southern California with extreme rainfall and flooding– as it happened.”",
+      "cites": [
+        "news:guardian:e722fe71d492"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:32Z",
+      "text": "DW headlined its report: “California storm: At least one person missing, feared dead.”",
+      "cites": [
+        "news:dw:4d545ba9c603"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:38Z",
+      "text": "Al Jazeera headlined its report: “Deadly floods across southern California and northern Mexico.”",
+      "cites": [
+        "news:aljazeera:258f9eb43a7b"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:47Z",
+      "text": "This explainer draws on The Guardian, DW and Al Jazeera, along with Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388079569:0",
+        "views:en:California_Storm:30d",
+        "wd:Q5021114:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -120,
+    "lat": 37,
+    "label": "California"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-02T00:00:17Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-12-02T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-02T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "t": "2026-12-02T00:00:26Z",
+      "until": "2026-12-02T00:00:46Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
+          "cites": [
+            "news:guardian:e722fe71d492"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786",
+          "cites": [
+            "news:dw:4d545ba9c603"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico",
+          "cites": [
+            "news:aljazeera:258f9eb43a7b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-02T00:00:47Z",
+      "until": "2026-12-02T00:00:53Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388079569:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:California_Storm:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q5021114:P571"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:46:48Z",
+    "costUsd": 0.00068
+  }
+}

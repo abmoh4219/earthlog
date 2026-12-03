@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "id": "story-2026-12-02-a-chilean-court-releases-14-french-runners-accused-of-damagi",
+  "title": "A Chilean court releases 14 French runners accused of damaging the protected…",
+  "subtitle": "News · 2 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-02T00:00:00Z",
+    "end": "2026-12-02T00:00:42Z"
+  },
+  "focus": "2026-12-02T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -79.63305556,
+    "south": -27.94888889,
+    "east": -59.63305556,
+    "north": -11.94888889
+  },
+  "imagery": {
+    "day": "2026-12-02",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-02T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-02T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-02T00:00:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "lon": -31.633055560000003,
+      "lat": -12.381833334,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-02T00:00:04Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:07Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:09Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:12Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:15Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:17Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:20Z",
+      "lon": -69.44463745207861,
+      "lat": -22.52455650105061,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:23Z",
+      "lon": -69.44463745207861,
+      "lat": -22.52455650105061,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:26Z",
+      "lon": -69.44463745207861,
+      "lat": -22.52455650105061,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:29Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:32Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:34Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:37Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:38Z",
+      "lon": -69.63305556,
+      "lat": -20.63638889,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:42Z",
+      "lon": -94.63305556,
+      "lat": -20.63638889,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-02T00:00:01Z",
+      "text": "A Chilean court has released 14 French runners who were accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:05Z",
+      "text": "The court ordered them to pay 50 million pesos (US$48,560) and barred their return for three years.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:11Z",
+      "text": "The Atacama Giant is in Chile, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:19Z",
+      "text": "The reports also name the Atacama Desert.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:28Z",
+      "text": "The story was reported by AP and Reuters.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:36Z",
+      "text": "Sources are listed as Wikipedia and Current events, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-02:15"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CL",
+    "lon": -69.63305556,
+    "lat": -19.94888889,
+    "label": "Atacama Giant"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-02T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-02T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-02T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-02T00:00:35Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-02T00:00:28Z",
+      "until": "2026-12-02T00:00:35Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4",
+          "cites": [
+            "wiki:2026-12-02:15"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/",
+          "cites": [
+            "wiki:2026-12-02:15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-02T00:00:36Z",
+      "until": "2026-12-02T00:00:42Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-02:15"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:46:48Z",
+    "costUsd": 0.000528
+  }
+}

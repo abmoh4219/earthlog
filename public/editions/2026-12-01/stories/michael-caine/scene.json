@@ -1,0 +1,1021 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-michael-caine",
+  "title": "Michael Caine",
+  "subtitle": "People · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:01:37Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -10.1275,
+    "south": 43.507222222222,
+    "east": 9.8725,
+    "north": 59.507222222222
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-01T00:01:06Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-01T00:01:06Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-01T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 37.872499999999945,
+      "lat": 30.491833333333197,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:14Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:23Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "lon": -0.0426,
+      "lat": 50.5989,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:29Z",
+      "lon": -0.0426,
+      "lat": 50.5989,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:31Z",
+      "lon": -0.0426,
+      "lat": 50.5989,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:34Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:38Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1358307.7707206125,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:41Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1230000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:44Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:48Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1358307.7707206125,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:51Z",
+      "lon": -0.09008564047106875,
+      "lat": 51.17908683319858,
+      "range": 1230000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:54Z",
+      "lon": -0.1275,
+      "lat": 50.607222222222,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:55Z",
+      "lon": -0.1275,
+      "lat": 50.607222222222,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:56Z",
+      "lon": -0.1275,
+      "lat": 50.607222222222,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:59Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 2200000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:02Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 1992184.7303902316,
+      "heading": 2.3000000000000007,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:05Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 1804000,
+      "heading": -7.399999999999999,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:09Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:01:19Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:29Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:33Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:01:34Z",
+      "lon": -0.1275,
+      "lat": 50.819722222222,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:37Z",
+      "lon": -25.127500000000055,
+      "lat": 50.819722222222,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "Michael Caine died at his home in London on 1 December 2026, aged 93.",
+      "cites": [
+        "wiki:rev:1389390716:232"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:08Z",
+      "text": "Known for his distinctive Cockney accent, he appeared in more than 130 films over nine decades and was a major figure in British culture.",
+      "cites": [
+        "wiki:rev:1389390716:1"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:15Z",
+      "text": "Sir Michael Caine, born Maurice Joseph Micklewhite Jr. on 14 March 1933, was an English actor.",
+      "cites": [
+        "wiki:rev:1389390716:0"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:25Z",
+      "text": "He was born in Rotherhithe on 14 March 1933.",
+      "cites": [
+        "wd:Q123351:P569",
+        "wd:Q123351:P19"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:33Z",
+      "text": "He was educated at Hackney Downs School and Wilson's School.",
+      "cites": [
+        "wd:Q123351:P69:Q5637362",
+        "wd:Q123351:P69:Q8022921"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:43Z",
+      "text": "15 awards are on record, including a BAFTA Award for Best Actor in a Leading Role (1983) and an Academy Award for Best Supporting Actor (1987).",
+      "cites": [
+        "wd:Q123351:P166:Q400007",
+        "wd:Q123351:P166:Q106291"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:47Z",
+      "text": "The record also lists a European Film Award for Best Actor (2015) and a European Film Academy Honorary Award (2015).",
+      "cites": [
+        "wd:Q123351:P166:Q400007",
+        "wd:Q123351:P166:Q106291"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:58Z",
+      "text": "Readers also turned to the articles on Shakira Caine with 563,786 readers, Michael Caine filmography with 501,481, and Patricia Haines with 217,496.",
+      "cites": [
+        "views:en:Shakira_Caine:2026-12-01",
+        "views:en:Michael_Caine_filmography:2026-12-01",
+        "views:en:Patricia_Haines:2026-12-01"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:07Z",
+      "text": "On 1 December 2026, 2,148,566 people read the English article, about 387× the usual level.",
+      "cites": [
+        "views:en:Michael_Caine:2026-12-01",
+        "views:en:Michael_Caine:prior"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:14Z",
+      "text": "The article is available in 11 languages, and after English, German is the most read, with 253,968 readers.",
+      "cites": [
+        "views:en:Michael_Caine:2026-12-01",
+        "views:de:Michael_Caine:2026-12-01"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:21Z",
+      "text": "On the globe, each language is shown where it is mainly spoken, brighter for more readers, and a language is not a country.",
+      "cites": [
+        "views:de:Michael_Caine:2026-12-01",
+        "views:fr:Michael_Caine:2026-12-01",
+        "views:es:Michael_Caine:2026-12-01",
+        "views:it:Michael_Caine:2026-12-01",
+        "views:ru:Кейн,_Майкл:2026-12-01",
+        "views:pl:Michael_Caine:2026-12-01"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:31Z",
+      "text": "The story draws on Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to its evidence.",
+      "cites": [
+        "wiki:rev:1389390716:232",
+        "views:en:Michael_Caine:2026-12-01",
+        "wd:Q123351:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -0.1275,
+    "lat": 51.507222222222,
+    "label": "London"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-01T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-01T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-01T00:00:52Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-01T00:00:57Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-01T00:01:06Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-01T00:01:30Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "t": "2026-12-01T00:00:33Z",
+      "until": "2026-12-01T00:00:42Z",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1933 born",
+          "text": "Rotherhithe",
+          "cites": [
+            "wd:Q123351:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Hackney Downs School",
+          "cites": [
+            "wd:Q123351:P69:Q5637362"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Wilson's School",
+          "cites": [
+            "wd:Q123351:P69:Q8022921"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "London",
+          "cites": [
+            "wd:Q123351:P20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "t": "2026-12-01T00:00:43Z",
+      "until": "2026-12-01T00:00:52Z",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "1983",
+          "text": "BAFTA Award for Best Actor in a Leading Role",
+          "cites": [
+            "wd:Q123351:P166:Q400007"
+          ]
+        },
+        {
+          "label": "1983",
+          "text": "Golden Globe Award for Best Actor – Motion Picture Musical or Comedy",
+          "cites": [
+            "wd:Q123351:P166:Q181883"
+          ]
+        },
+        {
+          "label": "1987",
+          "text": "Academy Award for Best Supporting Actor",
+          "cites": [
+            "wd:Q123351:P166:Q106291"
+          ]
+        },
+        {
+          "label": "1989",
+          "text": "Golden Globe Award for Best Actor – Miniseries or Television Film",
+          "cites": [
+            "wd:Q123351:P166:Q251542"
+          ]
+        },
+        {
+          "label": "1990",
+          "text": "Britannia Awards",
+          "cites": [
+            "wd:Q123351:P166:Q849771"
+          ]
+        },
+        {
+          "label": "1992",
+          "text": "Commander of the Order of the British Empire",
+          "cites": [
+            "wd:Q123351:P166:Q12201477"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "t": "2026-12-01T00:01:07Z",
+      "until": "2026-12-01T00:01:30Z",
+      "title": "Readers on English Wikipedia",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "kind": "line",
+      "unit": "readers a day",
+      "series": [
+        {
+          "label": "Michael Caine",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-02",
+              "y": 4897
+            },
+            {
+              "x": "11-03",
+              "y": 4589
+            },
+            {
+              "x": "11-04",
+              "y": 4534
+            },
+            {
+              "x": "11-05",
+              "y": 4806
+            },
+            {
+              "x": "11-06",
+              "y": 5389
+            },
+            {
+              "x": "11-07",
+              "y": 7342
+            },
+            {
+              "x": "11-08",
+              "y": 8154
+            },
+            {
+              "x": "11-09",
+              "y": 6417
+            },
+            {
+              "x": "11-10",
+              "y": 5180
+            },
+            {
+              "x": "11-11",
+              "y": 5166
+            },
+            {
+              "x": "11-12",
+              "y": 5218
+            },
+            {
+              "x": "11-13",
+              "y": 5667
+            },
+            {
+              "x": "11-14",
+              "y": 7700
+            },
+            {
+              "x": "11-15",
+              "y": 8118
+            },
+            {
+              "x": "11-16",
+              "y": 6691
+            },
+            {
+              "x": "11-17",
+              "y": 7279
+            },
+            {
+              "x": "11-18",
+              "y": 6382
+            },
+            {
+              "x": "11-19",
+              "y": 6342
+            },
+            {
+              "x": "11-20",
+              "y": 5497
+            },
+            {
+              "x": "11-21",
+              "y": 8735
+            },
+            {
+              "x": "11-22",
+              "y": 8477
+            },
+            {
+              "x": "11-23",
+              "y": 5774
+            },
+            {
+              "x": "11-24",
+              "y": 6053
+            },
+            {
+              "x": "11-25",
+              "y": 5265
+            },
+            {
+              "x": "11-26",
+              "y": 6828
+            },
+            {
+              "x": "11-27",
+              "y": 7640
+            },
+            {
+              "x": "11-28",
+              "y": 9310
+            },
+            {
+              "x": "11-29",
+              "y": 9434
+            },
+            {
+              "x": "11-30",
+              "y": 6709
+            },
+            {
+              "x": "12-01",
+              "y": 2148566
+            }
+          ],
+          "cites": [
+            "views:en:Michael_Caine:30d"
+          ]
+        },
+        {
+          "label": "Shakira Caine",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-02",
+              "y": 346
+            },
+            {
+              "x": "11-03",
+              "y": 401
+            },
+            {
+              "x": "11-04",
+              "y": 409
+            },
+            {
+              "x": "11-05",
+              "y": 366
+            },
+            {
+              "x": "11-06",
+              "y": 368
+            },
+            {
+              "x": "11-07",
+              "y": 940
+            },
+            {
+              "x": "11-08",
+              "y": 1032
+            },
+            {
+              "x": "11-09",
+              "y": 768
+            },
+            {
+              "x": "11-10",
+              "y": 422
+            },
+            {
+              "x": "11-11",
+              "y": 417
+            },
+            {
+              "x": "11-12",
+              "y": 427
+            },
+            {
+              "x": "11-13",
+              "y": 338
+            },
+            {
+              "x": "11-14",
+              "y": 604
+            },
+            {
+              "x": "11-15",
+              "y": 578
+            },
+            {
+              "x": "11-16",
+              "y": 437
+            },
+            {
+              "x": "11-17",
+              "y": 506
+            },
+            {
+              "x": "11-18",
+              "y": 512
+            },
+            {
+              "x": "11-19",
+              "y": 1122
+            },
+            {
+              "x": "11-20",
+              "y": 515
+            },
+            {
+              "x": "11-21",
+              "y": 622
+            },
+            {
+              "x": "11-22",
+              "y": 628
+            },
+            {
+              "x": "11-23",
+              "y": 600
+            },
+            {
+              "x": "11-24",
+              "y": 812
+            },
+            {
+              "x": "11-25",
+              "y": 389
+            },
+            {
+              "x": "11-26",
+              "y": 476
+            },
+            {
+              "x": "11-27",
+              "y": 500
+            },
+            {
+              "x": "11-28",
+              "y": 560
+            },
+            {
+              "x": "11-29",
+              "y": 642
+            },
+            {
+              "x": "11-30",
+              "y": 447
+            },
+            {
+              "x": "12-01",
+              "y": 225760
+            }
+          ],
+          "cites": [
+            "views:en:Shakira_Caine:30d"
+          ]
+        },
+        {
+          "label": "Michael Caine filmography",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-02",
+              "y": 766
+            },
+            {
+              "x": "11-03",
+              "y": 815
+            },
+            {
+              "x": "11-04",
+              "y": 751
+            },
+            {
+              "x": "11-05",
+              "y": 709
+            },
+            {
+              "x": "11-06",
+              "y": 779
+            },
+            {
+              "x": "11-07",
+              "y": 1113
+            },
+            {
+              "x": "11-08",
+              "y": 1107
+            },
+            {
+              "x": "11-09",
+              "y": 868
+            },
+            {
+              "x": "11-10",
+              "y": 834
+            },
+            {
+              "x": "11-11",
+              "y": 831
+            },
+            {
+              "x": "11-12",
+              "y": 756
+            },
+            {
+              "x": "11-13",
+              "y": 941
+            },
+            {
+              "x": "11-14",
+              "y": 1200
+            },
+            {
+              "x": "11-15",
+              "y": 1230
+            },
+            {
+              "x": "11-16",
+              "y": 901
+            },
+            {
+              "x": "11-17",
+              "y": 912
+            },
+            {
+              "x": "11-18",
+              "y": 1162
+            },
+            {
+              "x": "11-19",
+              "y": 858
+            },
+            {
+              "x": "11-20",
+              "y": 802
+            },
+            {
+              "x": "11-21",
+              "y": 1142
+            },
+            {
+              "x": "11-22",
+              "y": 1285
+            },
+            {
+              "x": "11-23",
+              "y": 820
+            },
+            {
+              "x": "11-24",
+              "y": 786
+            },
+            {
+              "x": "11-25",
+              "y": 743
+            },
+            {
+              "x": "11-26",
+              "y": 888
+            },
+            {
+              "x": "11-27",
+              "y": 1794
+            },
+            {
+              "x": "11-28",
+              "y": 1397
+            },
+            {
+              "x": "11-29",
+              "y": 1286
+            },
+            {
+              "x": "11-30",
+              "y": 1034
+            },
+            {
+              "x": "12-01",
+              "y": 501481
+            }
+          ],
+          "cites": [
+            "views:en:Michael_Caine_filmography:30d"
+          ]
+        }
+      ],
+      "mark": 29
+    },
+    {
+      "id": "languages",
+      "t": "2026-12-01T00:01:07Z",
+      "until": "2026-12-01T00:01:30Z",
+      "title": "Readers by language",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "kind": "bars",
+      "unit": "readers",
+      "items": [
+        {
+          "label": "English",
+          "text": "2,148,566",
+          "value": 2148566,
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "German",
+          "text": "253,968",
+          "value": 253968,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "French",
+          "text": "179,093",
+          "value": 179093,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "text": "174,925",
+          "value": 174925,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "Italian",
+          "text": "159,853",
+          "value": 159853,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "Russian",
+          "text": "108,258",
+          "value": 108258,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Кейн,_Майкл:2026-12-01"
+          ]
+        },
+        {
+          "label": "Polish",
+          "text": "47,494",
+          "value": 47494,
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:Michael_Caine:2026-12-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:01:31Z",
+      "until": "2026-12-01T00:01:37Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389390716:232"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Michael_Caine:2026-12-01"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q123351:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.004658
+  }
+}

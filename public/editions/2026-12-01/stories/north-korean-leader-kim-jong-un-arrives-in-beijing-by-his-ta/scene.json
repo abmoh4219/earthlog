@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-north-korean-leader-kim-jong-un-arrives-in-beijing-by-his-ta",
+  "title": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured…",
+  "subtitle": "News · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:01:18Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 106.3975,
+    "south": 31.90666667,
+    "east": 126.3975,
+    "north": 47.90666667
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-01T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-01T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 154.39750000000004,
+      "lat": 23.531500001999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:14Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:23Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:29Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:31Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:34Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:38Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:41Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:44Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:47Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:49Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:52Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:01Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:10Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:13Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:14Z",
+      "lon": 116.3975,
+      "lat": 39.21916667,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:18Z",
+      "lon": 91.39750000000004,
+      "lat": 39.21916667,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "North Korean leader Kim Jong Un has arrived in Beijing aboard his Taeyangho armoured train, on his first state visit to China, reportedly focused on promoting economic and trade ties.",
+      "cites": [
+        "wiki:2026-12-01:6"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:08Z",
+      "text": "Ties have grown increasingly close since 2018, with Kim making multiple trips to China to meet Chinese Communist Party general secretary Xi Jinping, who visited Pyongyang in 2019 and 2026.",
+      "cites": [
+        "wiki:rev:1389284466:11"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:15Z",
+      "text": "The two countries established diplomatic relations on 6 October 1949, five days after the proclamation of the People's Republic of China.",
+      "cites": [
+        "wiki:rev:1389284466:0"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:25Z",
+      "text": "The reports place the visit in Beijing, China.",
+      "cites": [
+        "wiki:2026-12-01:6"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:33Z",
+      "text": "The relationship began on 6 October 1949, and the countries involved are North Korea and the People's Republic of China.",
+      "cites": [
+        "wd:Q705574:P580",
+        "wd:Q705574:P17"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:43Z",
+      "text": "The story was reported by AP.",
+      "cites": [
+        "wiki:2026-12-01:6"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:51Z",
+      "text": "Sky News headlined its report \"Kim Jong Un meets Xi Jinping in Beijing on first state visit to China.\"",
+      "cites": [
+        "news:sky:84fd45e343a9"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:57Z",
+      "text": "France 24 framed its headline around Kim's arrival in China for the first state visit with Xi Jinping.",
+      "cites": [
+        "news:france24:7992a1400c64"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:03Z",
+      "text": "Al Jazeera's headline described Kim Jong Un being in China for a first state visit.",
+      "cites": [
+        "news:aljazeera:dc9ccfc9071b"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:01:12Z",
+      "text": "This explainer draws on Wikipedia, current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-01:6",
+        "wiki:rev:1389284466:11",
+        "views:en:China–North_Korea_relations:30d",
+        "wd:Q705574:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CN",
+    "lon": 116.3975,
+    "lat": 39.90666667,
+    "label": "Beijing"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-01T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-01T00:00:42Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-01T00:00:50Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-01T00:01:11Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "t": "2026-12-01T00:00:33Z",
+      "until": "2026-12-01T00:00:42Z",
+      "title": "On record: China–North Korea relations",
+      "note": "As recorded in Wikidata (CC0).",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Began",
+          "text": "6 October 1949",
+          "cites": [
+            "wd:Q705574:P580"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "North Korea, People's Republic of China",
+          "cites": [
+            "wd:Q705574:P17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "t": "2026-12-01T00:00:43Z",
+      "until": "2026-12-01T00:00:50Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95",
+          "cites": [
+            "wiki:2026-12-01:6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-01T00:00:51Z",
+      "until": "2026-12-01T00:01:11Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596",
+          "cites": [
+            "news:sky:84fd45e343a9"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+          "cites": [
+            "news:france24:7992a1400c64"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+          "cites": [
+            "news:aljazeera:dc9ccfc9071b"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+          "cites": [
+            "news:bbc:0f8bdcbe5610"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010",
+          "cites": [
+            "news:dw:7dde2f1c235c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "cites": [
+            "news:guardian:7d64e5d1ea5b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:01:12Z",
+      "until": "2026-12-01T00:01:18Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-01:6"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389284466:11"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:China–North_Korea_relations:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q705574:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.00187
+  }
+}

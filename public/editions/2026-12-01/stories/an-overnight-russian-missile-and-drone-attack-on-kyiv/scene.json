@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "id": "story-2026-12-01-an-overnight-russian-missile-and-drone-attack-on-kyiv",
+  "title": "An overnight Russian missile and drone attack on Kyiv",
+  "subtitle": "Conflict · 1 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-01T00:01:03Z"
+  },
+  "focus": "2026-12-01T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 20.52333333,
+    "south": 42.45,
+    "east": 40.52333333,
+    "north": 58.45
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-01T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-01T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-01T00:00:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 68.52333333000001,
+      "lat": 29.8575,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T00:00:04Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-01T00:00:07Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:09Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:12Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:15Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:17Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:20Z",
+      "lon": 31.29954706531445,
+      "lat": 49.64975859701092,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:23Z",
+      "lon": 31.29954706531445,
+      "lat": 49.64975859701092,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:26Z",
+      "lon": 31.29954706531445,
+      "lat": 49.64975859701092,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:29Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:32Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:34Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:37Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:46Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:55Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:58Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:00:59Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-01T00:01:03Z",
+      "lon": 5.523333330000014,
+      "lat": 49.7625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T00:00:01Z",
+      "text": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least six people and wounds around 27, according to the report.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:05Z",
+      "text": "A Russian airstrike also destroys a bridge in Cherkasy.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:11Z",
+      "text": "The attack is centred on Kyiv, the capital of Ukraine, as the reports place it.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:19Z",
+      "text": "Cherkasy is also named in the reports.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:28Z",
+      "text": "The event is reported by AP.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:36Z",
+      "text": "France 24 headlined it: “Live: At least four killed in Kyiv by Russian daytime strikes”.",
+      "cites": [
+        "news:france24:93a4e5b8cf5b"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:42Z",
+      "text": "Al Jazeera headlined it: “Russian daytime attacks kill four people in Ukraine’s capital, Kyiv”.",
+      "cites": [
+        "news:aljazeera:37c4e8d85ffe"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:48Z",
+      "text": "The Guardian headlined it: “British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened”.",
+      "cites": [
+        "news:guardian:08fc895b6b70"
+      ]
+    },
+    {
+      "t": "2026-12-01T00:00:57Z",
+      "text": "Sources are Wikipedia, Current events, and every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-01:2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UA",
+    "lon": 30.52333333,
+    "lat": 50.45,
+    "label": "Kyiv"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-01T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-01T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-01T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-01T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-01T00:00:56Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-01T00:00:28Z",
+      "until": "2026-12-01T00:00:35Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5",
+          "cites": [
+            "wiki:2026-12-01:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-01T00:00:36Z",
+      "until": "2026-12-01T00:00:56Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
+          "cites": [
+            "news:france24:93a4e5b8cf5b"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+          "cites": [
+            "news:aljazeera:37c4e8d85ffe"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+          "cites": [
+            "news:guardian:08fc895b6b70"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-01T00:00:57Z",
+      "until": "2026-12-01T00:01:03Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-01:2"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:41:46Z",
+    "costUsd": 0.000701
+  }
+}

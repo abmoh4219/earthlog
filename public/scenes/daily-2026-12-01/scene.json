@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-01",
+  "title": "The world on 1 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2026-12-02T00:00:00Z"
+  },
+  "focus": "2026-12-01T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-01",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "lon": 34.85,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T01:12:00Z",
+      "lon": 34.85,
+      "lat": 29.63,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T02:31:12Z",
+      "lon": 34.85,
+      "lat": 29.63,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T03:36:00Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T04:55:12Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T06:00:00Z",
+      "lon": 21.96416667,
+      "lat": 32.14861111,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T07:19:12Z",
+      "lon": 21.96416667,
+      "lat": 32.14861111,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T08:24:00Z",
+      "lon": 21.96416667,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T10:02:24Z",
+      "lon": 179.0002,
+      "lat": -24.3839,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T10:56:31Z",
+      "lon": 179.0002,
+      "lat": -24.3839,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T11:40:48Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T12:34:55Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T13:19:12Z",
+      "lon": -77.02277778,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T14:57:36Z",
+      "lon": 116.3975,
+      "lat": 39.26666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T15:51:43Z",
+      "lon": 116.3975,
+      "lat": 39.26666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T16:36:00Z",
+      "lon": 23.7565,
+      "lat": -22.529500000000002,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T17:30:07Z",
+      "lon": 23.7565,
+      "lat": -22.529500000000002,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T18:14:24Z",
+      "lon": 23.7565,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T19:52:48Z",
+      "lon": 23.7565,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-01T21:31:12Z",
+      "lon": -60.15,
+      "lat": -22.950000000000003,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-01T22:25:19Z",
+      "lon": -60.15,
+      "lat": -22.950000000000003,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-01T23:09:36Z",
+      "lon": -60.15,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "lon": -60.15,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-01T00:00:00Z",
+      "speed": 738
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-01T01:12:00Z",
+      "text": "Politics: Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot…",
+      "cites": [
+        "wiki:2026-12-01:12"
+      ]
+    },
+    {
+      "t": "2026-12-01T03:36:00Z",
+      "text": "Conflict: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
+      "cites": [
+        "wiki:2026-12-01:1"
+      ]
+    },
+    {
+      "t": "2026-12-01T06:00:00Z",
+      "text": "Disaster: A Libyan Air Force Antonov An-26 crashes near Al-Abraq Air Base in Derna District, Libya, killing multiple crew members.",
+      "cites": [
+        "wiki:2026-12-01:4"
+      ]
+    },
+    {
+      "t": "2026-12-01T08:24:00Z",
+      "text": "Sports: Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining…",
+      "cites": [
+        "wiki:2026-12-01:16"
+      ]
+    },
+    {
+      "t": "2026-12-01T10:02:24Z",
+      "text": "09:26 UTC. The day's strongest earthquake: magnitude 5.0, 576 km deep, south of the Fiji Islands.",
+      "cites": [
+        "usgs:us6000uesn"
+      ]
+    },
+    {
+      "t": "2026-12-01T11:40:48Z",
+      "text": "Science & tech: United States Federal Aviation Administration administrator Bryan Bedford reports to the House Committee on Transportation and…",
+      "cites": [
+        "wiki:2026-12-01:15"
+      ]
+    },
+    {
+      "t": "2026-12-01T13:19:12Z",
+      "text": "11:10 UTC. Internet outage signal in Malaysia: responsive address blocks down to 33% of normal.",
+      "cites": [
+        "ioda:MY:ping:2026-12-01T11:10Z",
+        "ioda:MY:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-01T14:57:36Z",
+      "text": "World: North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The visit will…",
+      "cites": [
+        "wiki:2026-12-01:6"
+      ]
+    },
+    {
+      "t": "2026-12-01T16:36:00Z",
+      "text": "Health & environment: Botswana's government reports that at least 41 elephants have died in the Central Kalahari Game Reserve…",
+      "cites": [
+        "wiki:2026-12-01:5"
+      ]
+    },
+    {
+      "t": "2026-12-01T18:14:24Z",
+      "text": "16:10 UTC. Internet outage signal in Burundi: responsive address blocks down to 31% of normal.",
+      "cites": [
+        "ioda:BI:ping:2026-12-01T16:10Z",
+        "ioda:BI:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-01T19:52:48Z",
+      "text": "16:50 UTC. Internet outage signal in Central African Rep.: responsive address blocks down to 77% of normal.",
+      "cites": [
+        "ioda:CF:ping:2026-12-01T16:50Z",
+        "ioda:CF:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-01T21:31:12Z",
+      "text": "Law & crime: Paraguayan police arrest former first lady Leticia Ocampos, wife of ousted president Santiago Peña…",
+      "cites": [
+        "wiki:2026-12-01:9"
+      ]
+    },
+    {
+      "t": "2026-12-01T23:09:36Z",
+      "text": "21:20 UTC. Internet outage signal in Liberia: responsive address blocks down to 85% of normal.",
+      "cites": [
+        "ioda:LR:ping:2026-12-01T21:20Z",
+        "ioda:LR:ping:baseline"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-03T13:45:44Z"
+  }
+}

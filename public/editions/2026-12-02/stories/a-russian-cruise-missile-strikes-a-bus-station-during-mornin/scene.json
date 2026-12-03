@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "id": "story-2026-12-02-a-russian-cruise-missile-strikes-a-bus-station-during-mornin",
+  "title": "A Russian cruise missile strikes a bus station during morning rush hour in…",
+  "subtitle": "Conflict · 2 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-02T00:00:00Z",
+    "end": "2026-12-02T00:00:33Z"
+  },
+  "focus": "2026-12-02T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 26.23111111,
+    "south": 41.9925,
+    "east": 46.23111111,
+    "north": 57.9925
+  },
+  "imagery": {
+    "day": "2026-12-02",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-02T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-02T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "lon": 74.23111111000003,
+      "lat": 29.583,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-02T00:00:04Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-02T00:00:07Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:09Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:12Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:15Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:17Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:20Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:23Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:25Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:28Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:29Z",
+      "lon": 36.23111111,
+      "lat": 49.305,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-02T00:00:33Z",
+      "lon": 11.231111110000029,
+      "lat": 49.305,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-02T00:00:01Z",
+      "text": "A Russian cruise missile struck a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.",
+      "cites": [
+        "wiki:2026-12-02:1"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:11Z",
+      "text": "The events took place in Kharkiv, Ukraine, the location the reports give.",
+      "cites": [
+        "wiki:2026-12-02:1"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:19Z",
+      "text": "The Kyiv Independent and Reuters reported the story.",
+      "cites": [
+        "wiki:2026-12-02:1"
+      ]
+    },
+    {
+      "t": "2026-12-02T00:00:27Z",
+      "text": "This explainer draws on Wikipedia's current events page, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-02:1"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UA",
+    "lon": 36.23111111,
+    "lat": 49.9925,
+    "label": "Kharkiv"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-02T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-02T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-02T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-02T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-02T00:00:19Z",
+      "until": "2026-12-02T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "The Kyiv Independent",
+          "text": "Open",
+          "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+          "cites": [
+            "wiki:2026-12-02:1"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/",
+          "cites": [
+            "wiki:2026-12-02:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-02T00:00:27Z",
+      "until": "2026-12-02T00:00:33Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-02:1"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-03T13:46:48Z",
+    "costUsd": 0.000438
+  }
+}
