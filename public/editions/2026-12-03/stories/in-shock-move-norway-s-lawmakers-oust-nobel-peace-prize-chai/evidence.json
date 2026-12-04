@@ -1,0 +1,79 @@
+[
+  {
+    "id": "news:bbc:c660f064d3cf",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-03T00:00:00Z",
+    "label": "BBC News: Norway ousts Nobel Peace Prize chair in rare move (10:37 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+    "quote": "Norway ousts Nobel Peace Prize chair in rare move",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:699adbc77fb9",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-03T00:00:00Z",
+    "label": "France 24: In shock move, Norway's lawmakers oust Nobel Peace Prize chair (11:09 UTC)",
+    "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair",
+    "quote": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1386200504:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Nobel Peace Prize\" (revision of 2026-11-17 06:23 UTC)",
+    "quote": "The Nobel Peace Prize is one of the five original Nobel Prizes established by the will of Swedish industrialist, inventor, and armaments manufacturer Alfred Nobel, along with the prizes in Chemistry, Physics, Physiology or Medicine, and Literature.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nobel_Peace_Prize&oldid=1386200504"
+  },
+  {
+    "id": "views:en:Nobel_Peace_Prize:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Nobel Peace Prize\", 4 November 2026 to 3 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Nobel_Peace_Prize&range=latest-30"
+  },
+  {
+    "id": "wd:Q35637:P580",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Nobel Peace Prize\": began 10 December 1901",
+    "url": "https://www.wikidata.org/wiki/Q35637#P580"
+  },
+  {
+    "id": "wd:Q35637:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Nobel Peace Prize\": country Norway",
+    "url": "https://www.wikidata.org/wiki/Q35637#P17"
+  },
+  {
+    "id": "wiki:box:1386200504:hosts",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Nobel Peace Prize\" (revision of 2026-11-17 06:23 UTC): Hosts: Norwegian Nobel Committee on behalf of the estate of Alfred Nobel",
+    "quote": "Hosts: Norwegian Nobel Committee on behalf of the estate of Alfred Nobel",
+    "url": "https://en.wikipedia.org/w/index.php?title=Nobel_Peace_Prize&oldid=1386200504"
+  },
+  {
+    "id": "wd:Q23810:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-03T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Alfred Nobel\": place of birth Stockholm",
+    "url": "https://www.wikidata.org/wiki/Q23810#P19"
+  }
+]

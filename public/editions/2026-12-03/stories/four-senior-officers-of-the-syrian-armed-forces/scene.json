@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "story-2026-12-03-four-senior-officers-of-the-syrian-armed-forces",
+  "title": "Four senior officers of the Syrian Armed Forces",
+  "subtitle": "Conflict · 3 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-03T00:00:49Z"
+  },
+  "focus": "2026-12-03T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 26.278494440000003,
+    "south": 25.514049999999997,
+    "east": 46.27849444,
+    "north": 41.51405
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-03T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-03T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-03T00:00:25Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": 74.27849444000003,
+      "lat": 19.695929999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T00:00:04Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:10Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:16Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:19Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:22Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:24Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:28Z",
+      "lon": 41.72252490521953,
+      "lat": 28.504156096938722,
+      "range": 3385028.0561286258,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:31Z",
+      "lon": 41.72252490521953,
+      "lat": 28.504156096938722,
+      "range": 3065273.2751645343,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:33Z",
+      "lon": 41.72252490521953,
+      "lat": 28.504156096938722,
+      "range": 2775723.006025473,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:37Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:39Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:41Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:44Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:45Z",
+      "lon": 36.27849444,
+      "lat": 32.82655,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:49Z",
+      "lon": 11.278494440000031,
+      "lat": 32.82655,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T00:00:01Z",
+      "text": "According to the report, four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, were killed and seven others were injured in a Houthi attack at a naval base in Saudi Arabia.",
+      "cites": [
+        "wiki:2026-12-03:1"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:09Z",
+      "text": "Saudi Arabia–Syria relations refer to bilateral and economic relations between the two countries.",
+      "cites": [
+        "wiki:rev:1387489753:0"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:18Z",
+      "text": "On the map, the reports place the Ministry of Defense, Syria.",
+      "cites": [
+        "wiki:2026-12-03:1"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:26Z",
+      "text": "Downtown Riyadh is also named in the reports.",
+      "cites": [
+        "wiki:2026-12-03:1"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:35Z",
+      "text": "The reports came from AP, Reuters and AFP, carried by France 24, and describe a Houthi missile aimed at Downtown Riyadh.",
+      "cites": [
+        "wiki:2026-12-03:1",
+        "wiki:2026-12-03:2"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:43Z",
+      "text": "Sources include Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-03:1",
+        "wiki:rev:1387489753:0",
+        "views:en:Saudi_Arabia–Syria_relations:30d",
+        "wd:Q15948990:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SY",
+    "lon": 36.27849444,
+    "lat": 33.51405,
+    "label": "Ministry of Defense"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-03T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-03T00:00:25Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-03T00:00:34Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-03T00:00:42Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-03T00:00:35Z",
+      "until": "2026-12-03T00:00:42Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937",
+          "cites": [
+            "wiki:2026-12-03:1"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/",
+          "cites": [
+            "wiki:2026-12-03:1"
+          ]
+        },
+        {
+          "label": "AFP via France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war",
+          "cites": [
+            "wiki:2026-12-03:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-03T00:00:43Z",
+      "until": "2026-12-03T00:00:49Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-03:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1387489753:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Saudi_Arabia–Syria_relations:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q15948990:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-04T01:28:02Z",
+    "costUsd": 0.001058
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "story-2026-12-03-a-russian-ballistic-missile-strikes-a-shopping-center-in-kyi",
+  "title": "A Russian ballistic missile strikes a shopping center in Kyiv",
+  "subtitle": "Conflict · 3 December 2026 · Update, day 3",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-03T00:00:54Z"
+  },
+  "focus": "2026-12-03T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 20.52333333,
+    "south": 42.45,
+    "east": 40.52333333,
+    "north": 58.45
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-03T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-03T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": 68.52333333000001,
+      "lat": 29.8575,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T00:00:04Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:07Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:09Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:12Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:15Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:17Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:20Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:23Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:25Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:28Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:37Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:46Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:49Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:50Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:54Z",
+      "lon": 5.523333330000014,
+      "lat": 49.7625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T00:00:01Z",
+      "text": "A Russian ballistic missile struck a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others, according to the reported account.",
+      "cites": [
+        "wiki:2026-12-03:3"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:11Z",
+      "text": "The strike took place in Kyiv, Ukraine, the location the reports place it.",
+      "cites": [
+        "wiki:2026-12-03:3"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:19Z",
+      "text": "The event is reported by AP.",
+      "cites": [
+        "wiki:2026-12-03:3"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:27Z",
+      "text": "BBC News headlined its coverage, \"Watch: Moment drone strike hits near Kyiv Opera House.\"",
+      "cites": [
+        "news:bbc:fe7fb901f8fb"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:33Z",
+      "text": "DW headlined its coverage, \"Ukraine: Germany summons Russian ambassador over Kyiv embassy damage.\"",
+      "cites": [
+        "news:dw:4a4332fc9914"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:39Z",
+      "text": "France 24 headlined its coverage, \"Ukraine: Projectile damages National Opera and German embassy in Kyiv.\"",
+      "cites": [
+        "news:france24:12ef87ecc13b"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:48Z",
+      "text": "The sources for this explainer are Wikipedia, Current events, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-03:3"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UA",
+    "lon": 30.52333333,
+    "lat": 50.45,
+    "label": "Kyiv"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-03T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-03T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-03T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-03T00:00:47Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-03T00:00:19Z",
+      "until": "2026-12-03T00:00:26Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6",
+          "cites": [
+            "wiki:2026-12-03:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-03T00:00:27Z",
+      "until": "2026-12-03T00:00:47Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
+          "cites": [
+            "news:bbc:fe7fb901f8fb"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-kyiv-embassy-damage/live-80126045",
+          "cites": [
+            "news:dw:4a4332fc9914"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv",
+          "cites": [
+            "news:france24:12ef87ecc13b"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+          "cites": [
+            "news:guardian:c1f83cc14a11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-03T00:00:48Z",
+      "until": "2026-12-03T00:00:54Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-03:3"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-04T01:28:02Z",
+    "costUsd": 0.000612
+  }
+}

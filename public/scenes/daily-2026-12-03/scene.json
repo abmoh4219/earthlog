@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-03",
+  "title": "The world on 3 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-04T00:00:00Z"
+  },
+  "focus": "2026-12-03T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": 77.20833333,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T01:12:00Z",
+      "lon": 77.20833333,
+      "lat": 27.97666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T02:31:12Z",
+      "lon": 77.20833333,
+      "lat": 27.97666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T03:36:00Z",
+      "lon": 36.27849444,
+      "lat": 32.87405,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T04:55:12Z",
+      "lon": 36.27849444,
+      "lat": 32.87405,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T06:00:00Z",
+      "lon": 83.64,
+      "lat": 27.02,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T07:19:12Z",
+      "lon": 83.64,
+      "lat": 27.02,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T08:24:00Z",
+      "lon": 2.31861111,
+      "lat": 48.22194444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T09:43:12Z",
+      "lon": 2.31861111,
+      "lat": 48.22194444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T10:48:00Z",
+      "lon": -99.63333333,
+      "lat": 18.71,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T11:52:01Z",
+      "lon": -99.63333333,
+      "lat": 18.71,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T12:44:24Z",
+      "lon": 179.7645,
+      "lat": 50.2825,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T13:48:25Z",
+      "lon": 179.7645,
+      "lat": 50.2825,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T14:40:48Z",
+      "lon": 179.7645,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T16:37:12Z",
+      "lon": 179.7645,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T18:33:36Z",
+      "lon": 46.71524,
+      "lat": 24.00627,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-03T19:54:07Z",
+      "lon": 46.71524,
+      "lat": 24.00627,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-03T21:00:00Z",
+      "lon": 46.71524,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T22:56:24Z",
+      "lon": 46.71524,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": 46.71524,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 873
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T01:12:00Z",
+      "text": "Politics: The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state…",
+      "cites": [
+        "wiki:2026-12-03:10"
+      ]
+    },
+    {
+      "t": "2026-12-03T03:36:00Z",
+      "text": "Conflict: Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy…",
+      "cites": [
+        "wiki:2026-12-03:1"
+      ]
+    },
+    {
+      "t": "2026-12-03T06:00:00Z",
+      "text": "Disaster: The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of 3,292 Nepalis and 623…",
+      "cites": [
+        "wiki:2026-12-03:4"
+      ]
+    },
+    {
+      "t": "2026-12-03T08:24:00Z",
+      "text": "World: France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the…",
+      "cites": [
+        "wiki:2026-12-03:5"
+      ]
+    },
+    {
+      "t": "2026-12-03T10:48:00Z",
+      "text": "Law & crime: Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa Guerrero…",
+      "cites": [
+        "wiki:2026-12-03:7"
+      ]
+    },
+    {
+      "t": "2026-12-03T12:44:24Z",
+      "text": "10:59 UTC. The day's strongest earthquake: magnitude 5.7, 18 km deep, 262 km WSW of Adak, Alaska.",
+      "cites": [
+        "usgs:us6000ufaf"
+      ]
+    },
+    {
+      "t": "2026-12-03T14:40:48Z",
+      "text": "13:00 UTC. Internet outage signal in Guam: responsive address blocks down to 72% of normal.",
+      "cites": [
+        "ioda:GU:ping:2026-12-03T13:00Z",
+        "ioda:GU:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-03T16:37:12Z",
+      "text": "Politics: Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in…",
+      "cites": [
+        "wiki:2026-12-03:11"
+      ]
+    },
+    {
+      "t": "2026-12-03T18:33:36Z",
+      "text": "Conflict: Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least…",
+      "cites": [
+        "wiki:2026-12-03:2"
+      ]
+    },
+    {
+      "t": "2026-12-03T21:00:00Z",
+      "text": "21:00 UTC. Internet outage signal in French Polynesia: responsive address blocks down to 70% of normal.",
+      "cites": [
+        "ioda:PF:ping:2026-12-03T21:00Z",
+        "ioda:PF:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-03T22:56:24Z",
+      "text": "22:30 UTC. Internet outage signal in Central African Rep.: responsive address blocks down to 53% of normal.",
+      "cites": [
+        "ioda:CF:ping:2026-12-03T22:30Z",
+        "ioda:CF:ping:baseline"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-04T01:30:30Z"
+  }
+}

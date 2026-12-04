@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "id": "story-2026-12-03-2026-nepal-tibet-floods",
+  "title": "2026 Nepal–Tibet floods",
+  "subtitle": "Disaster · 3 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-03T00:01:27Z"
+  },
+  "focus": "2026-12-03T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 73.64,
+    "south": 20.3,
+    "east": 93.64,
+    "north": 36.3
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-03T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-03T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-03T00:00:42Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": 121.63999999999999,
+      "lat": 15.705,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T00:00:04Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:14Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:23Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:26Z",
+      "lon": 83.64,
+      "lat": 28.3,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:29Z",
+      "lon": 83.64,
+      "lat": 28.3,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:31Z",
+      "lon": 83.64,
+      "lat": 28.3,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:34Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 3400000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:38Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 3078830.9469667217,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:41Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 2788000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:44Z",
+      "lon": 84.49123033068993,
+      "lat": 27.934857189491108,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:47Z",
+      "lon": 84.49123033068993,
+      "lat": 27.934857189491108,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:50Z",
+      "lon": 84.49123033068993,
+      "lat": 27.934857189491108,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:53Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:56Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:58Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:01Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:10Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:19Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:22Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:23Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:01:27Z",
+      "lon": 58.639999999999986,
+      "lat": 26.175,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T00:00:01Z",
+      "text": "The Nepali government has declared 3,915 missing people dead, including 3,292 Nepalis and 623 foreigners, which allows their families to seek compensation.",
+      "cites": [
+        "wiki:2026-12-03:4"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:08Z",
+      "text": "According to the article as of 3 December 2026, at least 5,366 people died, 1,370 are missing, and 9,287 were injured, with 623 foreign nationals from 19 countries among the dead.",
+      "cites": [
+        "wiki:rev:1389480472:53"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:15Z",
+      "text": "On the morning of 26 August 2026, flash floods and debris flows destroyed the Gyirong Port on the China–Nepal border and struck dozens of settlements along a 45 mi stretch of the Trishuli River in Nepal.",
+      "cites": [
+        "wiki:rev:1389480472:0"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:25Z",
+      "text": "The reports place the story in Nepal.",
+      "cites": [
+        "wiki:2026-12-03:4"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:33Z",
+      "text": "The record gives the date as 26 August 2026, with the location listed as Bhotekoshi, Dungling Zangbo.",
+      "cites": [
+        "wd:Q141182413:P585",
+        "wd:Q141182413:P276"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:43Z",
+      "text": "Bhotekoshi is also named in the reports.",
+      "cites": [
+        "wiki:2026-12-03:4"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:52Z",
+      "text": "The item was reported by ITV.",
+      "cites": [
+        "wiki:2026-12-03:4"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:01:00Z",
+      "text": "BBC News headlined its report “Nepal confirms thousands more deaths from August floods.”",
+      "cites": [
+        "news:bbc:75be0463de7e"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:01:06Z",
+      "text": "Al Jazeera’s headline read “Nepal declares dead thousands of people missing after August floods.”",
+      "cites": [
+        "news:aljazeera:b4a057454dc9"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:01:12Z",
+      "text": "DW’s headline read “Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region.”",
+      "cites": [
+        "news:dw:09bbcf973335"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:01:21Z",
+      "text": "The sources are Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-03:4",
+        "wiki:rev:1389480472:53",
+        "views:en:2026_Nepal–Tibet_floods:30d",
+        "wd:Q141182413:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NP",
+    "lon": 83.64,
+    "lat": 28.3,
+    "label": "Nepal"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-03T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-03T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-03T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-03T00:00:51Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-03T00:00:59Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-03T00:01:20Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "t": "2026-12-03T00:00:33Z",
+      "until": "2026-12-03T00:00:42Z",
+      "title": "On record: 2026 Nepal–Tibet floods",
+      "note": "As recorded in Wikidata (CC0).",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Date",
+          "text": "26 August 2026",
+          "cites": [
+            "wd:Q141182413:P585"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Bhotekoshi, Dungling Zangbo",
+          "cites": [
+            "wd:Q141182413:P276"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Nepal, People's Republic of China",
+          "cites": [
+            "wd:Q141182413:P17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "t": "2026-12-03T00:00:52Z",
+      "until": "2026-12-03T00:00:59Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "ITV",
+          "text": "Open",
+          "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities",
+          "cites": [
+            "wiki:2026-12-03:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-03T00:01:00Z",
+      "until": "2026-12-03T00:01:20Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+          "cites": [
+            "news:bbc:75be0463de7e"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods",
+          "cites": [
+            "news:aljazeera:b4a057454dc9"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183",
+          "cites": [
+            "news:dw:09bbcf973335"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "cites": [
+            "news:guardian:da4ddf0fe0aa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-03T00:01:21Z",
+      "until": "2026-12-03T00:01:27Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-03:4"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389480472:53"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Nepal–Tibet_floods:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q141182413:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-04T01:28:02Z",
+    "costUsd": 0.002341
+  }
+}

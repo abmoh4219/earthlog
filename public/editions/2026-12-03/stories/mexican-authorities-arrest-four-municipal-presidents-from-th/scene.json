@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "id": "story-2026-12-03-mexican-authorities-arrest-four-municipal-presidents-from-th",
+  "title": "Mexican authorities arrest four municipal presidents from the State of Mexico",
+  "subtitle": "News · 3 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-03T00:00:52Z"
+  },
+  "focus": "2026-12-03T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -109.63333333,
+    "south": 11.350000000000001,
+    "east": -89.63333333,
+    "north": 27.35
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-03T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-03T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-03T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": -61.63333333000003,
+      "lat": 11.1975,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T00:00:04Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:14Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:23Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:26Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:29Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:31Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:34Z",
+      "lon": -99.65943964264287,
+      "lat": 18.92589948611589,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:35Z",
+      "lon": -99.65943964264287,
+      "lat": 18.92589948611589,
+      "range": 1358307.7707206125,
+      "heading": 6.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:36Z",
+      "lon": -99.65943964264287,
+      "lat": 18.92589948611589,
+      "range": 1230000,
+      "heading": 13,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:39Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:42Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:44Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:47Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:48Z",
+      "lon": -99.63333333,
+      "lat": 18.6625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:52Z",
+      "lon": -124.63333333000003,
+      "lat": 18.6625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T00:00:01Z",
+      "text": "Four municipal presidents from the State of Mexico, including Valle de Bravo, Villa Guerrero, Jilotzingo, and Texcaltitlán, have been arrested in a nationwide anti-corruption campaign.",
+      "cites": [
+        "wiki:2026-12-03:7"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:08Z",
+      "text": "Background material on Wikipedia notes that Mexico's geographic location has played a large part in its role in organized crime and drug trafficking.",
+      "cites": [
+        "wiki:rev:1388778199:26"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:15Z",
+      "text": "Corruption has permeated several segments of Mexican society, political, economic, and social, and has greatly affected the country's legitimacy, transparency, accountability, and effectiveness.",
+      "cites": [
+        "wiki:rev:1388778199:0"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:25Z",
+      "text": "The arrests took place in the State of Mexico, in Mexico.",
+      "cites": [
+        "wiki:2026-12-03:7"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:38Z",
+      "text": "The story was reported by Bloomberg News and SonoraPresente.",
+      "cites": [
+        "wiki:2026-12-03:7"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:46Z",
+      "text": "This explainer draws on Wikipedia, current events, Wikipedia article data, Wikimedia pageviews, and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-03:7",
+        "wiki:rev:1388778199:26",
+        "views:en:Corruption_in_Mexico:30d",
+        "wd:Q17004096:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MX",
+    "lon": -99.63333333,
+    "lat": 19.35,
+    "label": "State of Mexico"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-03T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-03T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-03T00:00:37Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-03T00:00:45Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-03T00:00:38Z",
+      "until": "2026-12-03T00:00:45Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Bloomberg News",
+          "text": "Open",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption",
+          "cites": [
+            "wiki:2026-12-03:7"
+          ]
+        },
+        {
+          "label": "SonoraPresente",
+          "text": "Open",
+          "url": "https://sonorapresente.com/en/2026/12/operation-swarm-shakes-up-state-of-mexico-four-mayors-and-nine-officials-and-former-officials-arrested/",
+          "cites": [
+            "wiki:2026-12-03:7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-03T00:00:46Z",
+      "until": "2026-12-03T00:00:52Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-03:7"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388778199:26"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Corruption_in_Mexico:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q17004096:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-04T01:28:02Z",
+    "costUsd": 0.002248
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "id": "story-2026-12-03-denmark-signs-an-agreement-to-join-france-s-nuclear-deterren",
+  "title": "Denmark signs an agreement to join France's nuclear deterrence force while…",
+  "subtitle": "News · 3 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-03T00:00:51Z"
+  },
+  "focus": "2026-12-03T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -0.9800000000000004,
+    "south": 47.97,
+    "east": 19.02,
+    "north": 63.97
+  },
+  "imagery": {
+    "day": "2026-12-03",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-03T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-03T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "lon": 47.01999999999998,
+      "lat": 32.306999999999995,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-03T00:00:04Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-03T00:00:10Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:16Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:19Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:22Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:24Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:27Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:30Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:32Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:35Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:39Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:43Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:46Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:47Z",
+      "lon": 9.02,
+      "lat": 53.845,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-03T00:00:51Z",
+      "lon": -15.980000000000018,
+      "lat": 53.845,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-03T00:00:01Z",
+      "text": "Denmark signs an agreement to join France's nuclear deterrence force, while the independence of France's nuclear forces is maintained and Denmark's existing nuclear weapons policy is respected.",
+      "cites": [
+        "wiki:2026-12-03:6"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:09Z",
+      "text": "Denmark and France have shared current and historical relations.",
+      "cites": [
+        "wiki:rev:1387875556:0"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:18Z",
+      "text": "On the map, Denmark is where the reports place it.",
+      "cites": [
+        "wiki:2026-12-03:6"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:26Z",
+      "text": "Reuters reported the story.",
+      "cites": [
+        "wiki:2026-12-03:6"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:34Z",
+      "text": "France 24 headlined it: “Denmark to sign nuclear deterrence scheme with France”.",
+      "cites": [
+        "news:france24:41c0d38d7dfa"
+      ]
+    },
+    {
+      "t": "2026-12-03T00:00:45Z",
+      "text": "The sources are Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata, and each caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-03:6",
+        "wiki:rev:1387875556:0",
+        "views:en:Denmark–France_relations:30d",
+        "wd:Q3424234:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "DK",
+    "lon": 9.02,
+    "lat": 55.97,
+    "label": "Denmark"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-03T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-03T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-03T00:00:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-03T00:00:33Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-03T00:00:44Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "t": "2026-12-03T00:00:26Z",
+      "until": "2026-12-03T00:00:33Z",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/",
+          "cites": [
+            "wiki:2026-12-03:6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "t": "2026-12-03T00:00:34Z",
+      "until": "2026-12-03T00:00:44Z",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
+          "cites": [
+            "news:france24:41c0d38d7dfa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "film-sources",
+      "t": "2026-12-03T00:00:45Z",
+      "until": "2026-12-03T00:00:51Z",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "kind": "facts",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-03:6"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1387875556:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Denmark–France_relations:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q3424234:P31"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedBy": {
+    "method": "claude",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-04T01:28:02Z",
+    "costUsd": 0.000608
+  }
+}
