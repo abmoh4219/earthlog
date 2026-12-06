@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "id": "story-2026-12-04-more-than-100-feared-dead-on-migrant-boat-off-mauritania",
+  "title": "More than 100 feared dead on migrant boat off Mauritania",
+  "subtitle": "Disasters · 4 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-04T00:00:00Z",
+    "end": "2026-12-04T00:01:28Z"
+  },
+  "focus": "2026-12-04T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -19.740000000000002,
+    "south": 11.59,
+    "east": 0.2599999999999998,
+    "north": 27.59
+  },
+  "imagery": {
+    "day": "2026-12-04",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-04T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-04T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": 28.25999999999999,
+      "lat": 10.479,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:04Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:10Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:16Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:20Z",
+      "lon": -9.74,
+      "lat": 11.59,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "lon": -9.74,
+      "lat": 11.59,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:34Z",
+      "lon": -9.74,
+      "lat": 11.59,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:38Z",
+      "lon": -4.0992,
+      "lat": 16.6992,
+      "range": 4157415.9782619784,
+      "heading": 118.54475484451764,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:43Z",
+      "lon": -4.0992,
+      "lat": 16.6992,
+      "range": 3764700.2862608545,
+      "heading": 132.24475484451764,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:48Z",
+      "lon": -4.0992,
+      "lat": 16.6992,
+      "range": 3409081.1021748222,
+      "heading": 145.94475484451763,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:52Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:59Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:02Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:11Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:20Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:23Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:24Z",
+      "lon": -9.74,
+      "lat": 17.465,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:28Z",
+      "lon": -34.74000000000001,
+      "lat": 17.465,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "text": "At least 23 people dead after migrant boat capsizes, DW reports.",
+      "cites": [
+        "news:dw:50aae255851e"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:09Z",
+      "text": "Also reported by Al Jazeera and AllAfrica.",
+      "cites": [
+        "news:aljazeera:a1df462fddfb",
+        "news:allafrica:aaee9bf88c5b"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:17Z",
+      "text": "Inflation in Mauritania was 1.5% in 2025, down from 9.5% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:MR"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:26Z",
+      "text": "The economy grew 4.0% in 2025; unemployment stood at 10.3%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:MR",
+        "wb:SL.UEM.TOTL.ZS:MR"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:35Z",
+      "text": "Across Sub-Saharan Africa, Mauritania's 1.5% compares with a median of 3.5%; the highest is South Sudan at 91.4%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:49Z",
+      "text": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa.",
+      "cites": [
+        "wiki:rev:1389579337:0"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:00Z",
+      "text": "DW headlined it: “Tunisia: At least 23 people dead after migrant boat capsizes”",
+      "cites": [
+        "news:dw:50aae255851e"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:07Z",
+      "text": "Al Jazeera headlined it: “Four children among 23 migrants found dead after boat sinks off Tunisia”",
+      "cites": [
+        "news:aljazeera:a1df462fddfb"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:14Z",
+      "text": "AllAfrica headlined it: “Mauritania: Over 100 Dead in Migrant Boat Capsize Off Mauritania”",
+      "cites": [
+        "news:allafrica:aaee9bf88c5b"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:21Z",
+      "text": "Sources: DW, Al Jazeera and AllAfrica, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389579337:0",
+        "views:en:Mauritania:30d",
+        "wd:Q1025:P571",
+        "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MR",
+    "lon": -9.74,
+    "lat": 19.59,
+    "label": "Mauritania"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-04T00:00:17Z",
+      "title": "Mauritania in numbers"
+    },
+    {
+      "t": "2026-12-04T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-04T00:00:49Z",
+      "title": "About Mauritania"
+    },
+    {
+      "t": "2026-12-04T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-04T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Mauritania",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Mauritania",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.28354087427703
+            },
+            {
+              "x": "2011",
+              "y": 5.68631959575954
+            },
+            {
+              "x": "2012",
+              "y": 4.90242727217997
+            },
+            {
+              "x": "2013",
+              "y": 4.12910173783392
+            },
+            {
+              "x": "2014",
+              "y": 3.53436856147323
+            },
+            {
+              "x": "2015",
+              "y": 3.25472688117631
+            },
+            {
+              "x": "2016",
+              "y": 1.47171045650003
+            },
+            {
+              "x": "2017",
+              "y": 2.25427651934812
+            },
+            {
+              "x": "2018",
+              "y": 3.06735996058355
+            },
+            {
+              "x": "2019",
+              "y": 2.30009262117937
+            },
+            {
+              "x": "2020",
+              "y": 2.38569488456319
+            },
+            {
+              "x": "2021",
+              "y": 3.56516484650184
+            },
+            {
+              "x": "2022",
+              "y": 9.52526628622842
+            },
+            {
+              "x": "2023",
+              "y": 4.95305034506872
+            },
+            {
+              "x": "2024",
+              "y": 2.49164347481971
+            },
+            {
+              "x": "2025",
+              "y": 1.54796926167072
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MR"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-04T00:00:18Z",
+      "until": "2026-12-04T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Mauritania",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Mauritania",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 2.62022952055378
+            },
+            {
+              "x": "2011",
+              "y": 4.17278328304418
+            },
+            {
+              "x": "2012",
+              "y": 4.47001318233693
+            },
+            {
+              "x": "2013",
+              "y": 4.15081318627171
+            },
+            {
+              "x": "2014",
+              "y": 4.27482327130284
+            },
+            {
+              "x": "2015",
+              "y": 5.37633923694936
+            },
+            {
+              "x": "2016",
+              "y": 1.26090922448303
+            },
+            {
+              "x": "2017",
+              "y": 6.27054569386574
+            },
+            {
+              "x": "2018",
+              "y": 4.77217363890155
+            },
+            {
+              "x": "2019",
+              "y": 3.14100489264639
+            },
+            {
+              "x": "2020",
+              "y": -0.36065738652286
+            },
+            {
+              "x": "2021",
+              "y": 0.7427154981402
+            },
+            {
+              "x": "2022",
+              "y": 6.7960049994761
+            },
+            {
+              "x": "2023",
+              "y": 6.80949002457973
+            },
+            {
+              "x": "2024",
+              "y": 6.3076021190402
+            },
+            {
+              "x": "2025",
+              "y": 4.02891976567948
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:MR"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-04T00:00:18Z",
+      "until": "2026-12-04T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Mauritania",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Mauritania",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 10.093
+            },
+            {
+              "x": "2011",
+              "y": 9.976
+            },
+            {
+              "x": "2012",
+              "y": 9.864
+            },
+            {
+              "x": "2013",
+              "y": 9.926
+            },
+            {
+              "x": "2014",
+              "y": 10.026
+            },
+            {
+              "x": "2015",
+              "y": 10.104
+            },
+            {
+              "x": "2016",
+              "y": 10.287
+            },
+            {
+              "x": "2017",
+              "y": 10.336
+            },
+            {
+              "x": "2018",
+              "y": 10.411
+            },
+            {
+              "x": "2019",
+              "y": 10.416
+            },
+            {
+              "x": "2020",
+              "y": 11.051
+            },
+            {
+              "x": "2021",
+              "y": 11.131
+            },
+            {
+              "x": "2022",
+              "y": 10.52
+            },
+            {
+              "x": "2023",
+              "y": 10.37
+            },
+            {
+              "x": "2024",
+              "y": 10.257
+            },
+            {
+              "x": "2025",
+              "y": 10.319
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:MR"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-10-08. Annual figures.",
+      "t": "2026-12-04T00:00:18Z",
+      "until": "2026-12-04T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Sub-Saharan Africa",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "South Sudan",
+          "value": 91.4408220769045,
+          "text": "91.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SS"
+          ]
+        },
+        {
+          "label": "Burundi",
+          "value": 34.1339985744831,
+          "text": "34.1%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BI"
+          ]
+        },
+        {
+          "label": "Malawi",
+          "value": 28.3702565330281,
+          "text": "28.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MW"
+          ]
+        },
+        {
+          "label": "Nigeria",
+          "value": 23.0101235833333,
+          "text": "23.0%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NG"
+          ]
+        },
+        {
+          "label": "Angola",
+          "value": 20.1620197572331,
+          "text": "20.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AO"
+          ]
+        },
+        {
+          "label": "Ghana",
+          "value": 14.2046755548989,
+          "text": "14.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:GH"
+          ]
+        },
+        {
+          "label": "Zambia",
+          "value": 13.9099095827735,
+          "text": "13.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:ZM"
+          ]
+        },
+        {
+          "label": "Ethiopia",
+          "value": 13.2296432836808,
+          "text": "13.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:ET"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.51074539609587,
+        "label": "median 3.5%"
+      },
+      "t": "2026-12-04T00:00:36Z",
+      "until": "2026-12-04T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052",
+          "cites": [
+            "news:dw:50aae255851e"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia",
+          "cites": [
+            "news:aljazeera:a1df462fddfb"
+          ]
+        },
+        {
+          "label": "AllAfrica",
+          "text": "Open",
+          "url": "https://allafrica.com/stories/202612040609.html",
+          "cites": [
+            "news:allafrica:aaee9bf88c5b"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:01Z",
+      "until": "2026-12-04T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389579337:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Mauritania:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q1025:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:22Z",
+      "until": "2026-12-04T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:09:07Z"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game",
+  "title": "Ligue 1",
+  "subtitle": "Sports · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:01:09Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -8.55,
+    "south": 35.62,
+    "east": 11.45,
+    "north": 51.62
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": 39.450000000000045,
+      "lat": 25.7595,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": 1.45,
+      "lat": 42.9325,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:10Z",
+      "lon": 1.45,
+      "lat": 42.9325,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:16Z",
+      "lon": 1.45,
+      "lat": 42.9325,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:19Z",
+      "lon": 1.45,
+      "lat": 43.12,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:22Z",
+      "lon": 1.45,
+      "lat": 43.12,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "lon": 1.45,
+      "lat": 43.12,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:27Z",
+      "lon": 1.45,
+      "lat": 42.419999999999995,
+      "range": 1300000,
+      "heading": -14,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:31Z",
+      "lon": 1.45,
+      "lat": 42.419999999999995,
+      "range": 1177200.0679578641,
+      "heading": -2.6999999999999993,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:35Z",
+      "lon": 1.45,
+      "lat": 42.419999999999995,
+      "range": 1066000,
+      "heading": 8.600000000000001,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:39Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 9000000,
+      "heading": 0,
+      "pitch": -50,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 8149846.6243236745,
+      "heading": -10.5,
+      "pitch": -47.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:45Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 7380000,
+      "heading": -21,
+      "pitch": -45,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:48Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 9000000,
+      "heading": -12,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:55Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 8632496.741962895,
+      "heading": -10,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:01Z",
+      "lon": 1.45,
+      "lat": 35.62,
+      "range": 8280000,
+      "heading": -8,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:05Z",
+      "lon": 1.45,
+      "lat": 42.9325,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:06Z",
+      "lon": 1.45,
+      "lat": 42.9325,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:09Z",
+      "lon": -23.549999999999955,
+      "lat": 42.9325,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:33691d8f3658"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:09Z",
+      "text": "Ligue 1, officially known as Ligue 1 McDonald's for sponsorship reasons, is a professional association football league in France and the highest level of the French football league system.",
+      "cites": [
+        "wiki:rev:1389856803:0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:17Z",
+      "text": "Ligue 1 took place at Toulouse.",
+      "cites": [
+        "wiki:box:1389856803:venue"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:25Z",
+      "text": "Teams: 18 (since 2023–24). Host country: (17 teams).",
+      "cites": [
+        "wiki:box:1389856803:teams",
+        "wiki:box:1389856803:host-country"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:36Z",
+      "text": "Read in 11 languages that day: most in English (1,575), then French (792) and Spanish (358).",
+      "cites": [
+        "views:en:Ligue_1:2026-12-05",
+        "views:fr:Championnat_de_France_de_football:2026-12-05",
+        "views:es:Ligue_1:2026-12-05"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:46Z",
+      "text": "Al Jazeera headlined it: “Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game”",
+      "cites": [
+        "news:aljazeera:33691d8f3658"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:54Z",
+      "text": "France 24 headlined it: “Ligue 1: Paris Saint-Germain make it 10 wins in a row with victory at Toulouse”",
+      "cites": [
+        "news:france24:ef836470365c"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "text": "Sources: Al Jazeera and France 24, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389856803:0",
+        "views:en:Ligue_1:30d",
+        "wd:Q13394:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FR",
+    "lon": 1.45,
+    "lat": 43.62,
+    "label": "Toulouse"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:17Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-12-05T00:00:25Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-05T00:00:36Z",
+      "title": "Followed around the world"
+    },
+    {
+      "t": "2026-12-05T00:00:46Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "result",
+      "kind": "facts",
+      "title": "The result",
+      "note": "From the event's Wikipedia infobox (revision of 2026-12-06).",
+      "items": [
+        {
+          "label": "Teams",
+          "text": "18 (since 2023–24)",
+          "cites": [
+            "wiki:box:1389856803:teams"
+          ]
+        },
+        {
+          "label": "Host country",
+          "text": "(17 teams)",
+          "cites": [
+            "wiki:box:1389856803:host-country"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:26Z",
+      "until": "2026-12-05T00:00:36Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions on the day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 1575,
+          "text": "1,575",
+          "color": "#4cc38a",
+          "cites": [
+            "views:en:Ligue_1:2026-12-05"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 792,
+          "text": "792",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Championnat_de_France_de_football:2026-12-05"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 358,
+          "text": "358",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Ligue_1:2026-12-05"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 278,
+          "text": "278",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:リーグ・アン:2026-12-05"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 182,
+          "text": "182",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Чемпионат_Франции_по_футболу:2026-12-05"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 157,
+          "text": "157",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Ligue_1:2026-12-05"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 154,
+          "text": "154",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Ligue_1:2026-12-05"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 62,
+          "text": "62",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:الدوري_الفرنسي:2026-12-05"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:37Z",
+      "until": "2026-12-05T00:00:46Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game",
+          "cites": [
+            "news:aljazeera:33691d8f3658"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261205-ligue-1-paris-saint-germain-make-it-10-wins-in-a-row-with-victory-at-toulouse",
+          "cites": [
+            "news:france24:ef836470365c"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:47Z",
+      "until": "2026-12-05T00:01:02Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389856803:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Ligue_1:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q13394:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:03Z",
+      "until": "2026-12-05T00:01:09Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

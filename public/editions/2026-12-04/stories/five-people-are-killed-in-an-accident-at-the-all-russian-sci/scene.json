@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "story-2026-12-04-five-people-are-killed-in-an-accident-at-the-all-russian-sci",
+  "title": "Five people are killed in an accident at the All-Russian Scientific Research…",
+  "subtitle": "Accident · 4 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-04T00:00:00Z",
+    "end": "2026-12-04T00:01:03Z"
+  },
+  "focus": "2026-12-04T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 33.32,
+    "south": 46.92,
+    "east": 53.32,
+    "north": 62.92
+  },
+  "imagery": {
+    "day": "2026-12-04",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-04T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-04T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-04T00:00:18Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": 81.31999999999994,
+      "lat": 32.5395,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:04Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:07Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:09Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:12Z",
+      "lon": 43.32,
+      "lat": 54.92,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:15Z",
+      "lon": 43.32,
+      "lat": 54.92,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:17Z",
+      "lon": 43.32,
+      "lat": 54.92,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:20Z",
+      "lon": 43.914531739147414,
+      "lat": 55.40316122493122,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:23Z",
+      "lon": 43.914531739147414,
+      "lat": 55.40316122493122,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:26Z",
+      "lon": 43.914531739147414,
+      "lat": 55.40316122493122,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:29Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:32Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:34Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:37Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:46Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:55Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:58Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:59Z",
+      "lon": 43.32,
+      "lat": 54.2325,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:03Z",
+      "lon": 18.319999999999936,
+      "lat": 54.2325,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "text": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
+      "cites": [
+        "wiki:2026-12-04:7"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:10Z",
+      "text": "On the map: All-Russian Scientific Research Institute of Experimental Physics, Russia, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-04:7"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:18Z",
+      "text": "Also named in the reports: Nizhny Novgorod Oblast.",
+      "cites": [
+        "wiki:2026-12-04:7"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "text": "Reported by NBC News.",
+      "cites": [
+        "wiki:2026-12-04:7"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:35Z",
+      "text": "The Guardian headlined it: “Five killed in fire at Russian nuclear research centre”",
+      "cites": [
+        "news:guardian:f4b8767f2567"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:42Z",
+      "text": "BBC News headlined it: “Five killed in explosion at Russian nuclear centre, officials say”",
+      "cites": [
+        "news:bbc:7d574095e596"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:49Z",
+      "text": "Sky News headlined it: “Five die at Russian nuclear arms centre”",
+      "cites": [
+        "news:sky:baa1359567f0"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-04:7"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "RU",
+    "lon": 43.32,
+    "lat": 54.92,
+    "label": "All-Russian Scientific Research Institute of Experimental Physics"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-04T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-04T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-04T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "NBC News",
+          "text": "Open",
+          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+          "cites": [
+            "wiki:2026-12-04:7"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:28Z",
+      "until": "2026-12-04T00:00:35Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "cites": [
+            "news:guardian:f4b8767f2567"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "cites": [
+            "news:bbc:7d574095e596"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+          "cites": [
+            "news:sky:baa1359567f0"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476",
+          "cites": [
+            "news:dw:e82b1542f68f"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:36Z",
+      "until": "2026-12-04T00:00:56Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-04:7"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:57Z",
+      "until": "2026-12-04T00:01:03Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:09:07Z"
+  }
+}

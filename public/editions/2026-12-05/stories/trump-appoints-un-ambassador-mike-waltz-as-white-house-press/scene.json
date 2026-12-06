@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-trump-appoints-un-ambassador-mike-waltz-as-white-house-press",
+  "title": "White House",
+  "subtitle": "News · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:01:19Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-05T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-05T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:26Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:29Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:31Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:34Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 3400000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:38Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 3078830.9469667217,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:41Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 2788000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:45Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 4208966.979529421,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:48Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 3811381.703334185,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:50Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 3451352.923214125,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:53Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 4208966.979529421,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 4037099.3042019038,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:11Z",
+      "lon": -87.2216393735423,
+      "lat": 38.84550557913257,
+      "range": 3872249.6211670674,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:15Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:16Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:19Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "Trump appoints UN Ambassador Mike Waltz as White House press secretary, France 24 reports.",
+      "cites": [
+        "news:france24:8e464243206d"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:08Z",
+      "text": "In 2026, the North and South Porticoes' facades with the South Entrance were fully repaired, restored and painted.",
+      "cites": [
+        "wiki:rev:1389285033:181"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:16Z",
+      "text": "The White House is the official residence and workplace of the president of the United States.",
+      "cites": [
+        "wiki:rev:1389285033:0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "text": "Location: Northwest. Founded: 1800.",
+      "cites": [
+        "wd:Q35525:P276",
+        "wd:Q35525:P571"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "text": "The Guardian headlined it: “Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened”",
+      "cites": [
+        "news:guardian:39f9db832613"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:58Z",
+      "text": "BBC News headlined it: “US Ambassador to UN Mike Waltz named as new White House press secretary”",
+      "cites": [
+        "news:bbc:5ced9c45697e"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:05Z",
+      "text": "France 24 headlined it: “Trump appoints UN Ambassador Mike Waltz as White House press secretary”",
+      "cites": [
+        "news:france24:8e464243206d"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:12Z",
+      "text": "Sources: The Guardian, BBC News, France 24, DW, Al Jazeera and Sky News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389285033:181",
+        "views:en:White_House:30d",
+        "wd:Q35525:P276"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-05T00:01:12Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: White House",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Location",
+          "text": "Northwest",
+          "cites": [
+            "wd:Q35525:P276"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "1800",
+          "cites": [
+            "wd:Q35525:P571"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "United States",
+          "cites": [
+            "wd:Q35525:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:33Z",
+      "until": "2026-12-05T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+          "cites": [
+            "news:guardian:39f9db832613"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+          "cites": [
+            "news:bbc:5ced9c45697e"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+          "cites": [
+            "news:france24:8e464243206d"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589",
+          "cites": [
+            "news:dw:02a1e7e846d9"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+          "cites": [
+            "news:aljazeera:c8393c7a1276"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
+          "cites": [
+            "news:sky:3c045949a43c"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:52Z",
+      "until": "2026-12-05T00:01:12Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389285033:181"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:White_House:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q35525:P276"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:13Z",
+      "until": "2026-12-05T00:01:19Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

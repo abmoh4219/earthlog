@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "id": "story-2026-12-04-a-small-plane-of-unclear-origin-drops-a-large-amount-of-anti",
+  "title": "A small plane of unclear origin drops a large amount of anti-governmental…",
+  "subtitle": "Conflict · 4 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-04T00:00:00Z",
+    "end": "2026-12-04T00:01:21Z"
+  },
+  "focus": "2026-12-04T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -92.35888889,
+    "south": 15.13666667,
+    "east": -72.35888889,
+    "north": 31.13666667
+  },
+  "imagery": {
+    "day": "2026-12-04",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-04T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-04T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-04T00:00:36Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": -44.35888889,
+      "lat": 13.469500002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:04Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:10Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:16Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:19Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:22Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:24Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "lon": -82.35888889,
+      "lat": 21.13666667,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:31Z",
+      "lon": -82.35888889,
+      "lat": 21.13666667,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:35Z",
+      "lon": -82.35888889,
+      "lat": 21.13666667,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:38Z",
+      "lon": -80.67251860645017,
+      "lat": 22.277058782986522,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:41Z",
+      "lon": -80.67251860645017,
+      "lat": 22.277058782986522,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:44Z",
+      "lon": -80.67251860645017,
+      "lat": 22.277058782986522,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:47Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:50Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:52Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:55Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:04Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:13Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:16Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:17Z",
+      "lon": -82.35888889,
+      "lat": 22.44916667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:21Z",
+      "lon": -107.35888889,
+      "lat": 22.44916667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "text": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
+      "cites": [
+        "wiki:2026-12-04:4"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:09Z",
+      "text": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter.",
+      "cites": [
+        "wiki:rev:1389872651:0"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:17Z",
+      "text": "On the map: Havana, Cuba, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-04:4"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:25Z",
+      "text": "Casualties, as Wikipedia records them from its sources: None5 killed, 5 injured.",
+      "cites": [
+        "wiki:box:1389872651:casualties-side-1-"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:36Z",
+      "text": "Also named in the reports: Cuba.",
+      "cites": [
+        "wiki:2026-12-04:4"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:45Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-04:4"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:53Z",
+      "text": "Al Jazeera headlined it: “Jet drops leaflets over Havana that call for free elections in Cuba”",
+      "cites": [
+        "news:aljazeera:08f3fcb98a67"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:00Z",
+      "text": "DW headlined it: “Cuba: Plane drops 'independence' leaflets over Havana”",
+      "cites": [
+        "news:dw:8a859c695cd7"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:07Z",
+      "text": "NPR headlined it: “Planes drop leaflets over Havana calling for free Cuban elections”",
+      "cites": [
+        "news:npr:b5403c22ce1a"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:14Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-04:4",
+        "wiki:rev:1389872651:0",
+        "views:en:2026_United_States_fuel_blockade_on_Cuba:30d",
+        "wd:Q138127874:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CU",
+    "lon": -82.35888889,
+    "lat": 23.13666667,
+    "label": "Havana"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-04T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-04T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-04T00:00:36Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-04T00:00:45Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-04T00:00:53Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-04T00:01:14Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties (side 1)",
+          "text": "None5 killed, 5 injured",
+          "cites": [
+            "wiki:box:1389872651:casualties-side-1-"
+          ]
+        },
+        {
+          "label": "Casualties (side 2)",
+          "text": "Unspecified amount of deaths reported by doctors",
+          "cites": [
+            "wiki:box:1389872651:casualties-side-2-"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:26Z",
+      "until": "2026-12-04T00:00:36Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de",
+          "cites": [
+            "wiki:2026-12-04:4"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:46Z",
+      "until": "2026-12-04T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+          "cites": [
+            "news:aljazeera:08f3fcb98a67"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361",
+          "cites": [
+            "news:dw:8a859c695cd7"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "cites": [
+            "news:npr:b5403c22ce1a"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+          "cites": [
+            "news:france24:d838074e3565"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:54Z",
+      "until": "2026-12-04T00:01:14Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-04:4"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389872651:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_United_States_fuel_blockade_on_Cuba:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q138127874:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:15Z",
+      "until": "2026-12-04T00:01:21Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:09:07Z"
+  }
+}

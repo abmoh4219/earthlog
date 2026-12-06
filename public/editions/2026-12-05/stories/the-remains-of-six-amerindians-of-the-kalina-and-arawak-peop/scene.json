@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-the-remains-of-six-amerindians-of-the-kalina-and-arawak-peop",
+  "title": "The remains of six Amerindians of the Kalina and Arawak peoples",
+  "subtitle": "Culture · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:00:42Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -7.6478,
+    "south": 40.8567,
+    "east": 12.3522,
+    "north": 56.8567
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-05T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-05T00:00:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": 40.35220000000004,
+      "lat": 28.901519999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:07Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:09Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:12Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:15Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:17Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:22Z",
+      "lon": -40.20130548375434,
+      "lat": 16.322510987083163,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "lon": -40.20130548375434,
+      "lat": 16.322510987083163,
+      "range": 19921847.303902317,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:26Z",
+      "lon": -40.20130548375434,
+      "lat": 16.322510987083163,
+      "range": 18040000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:30Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:34Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:37Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:38Z",
+      "lon": 2.3522,
+      "lat": 48.1692,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "lon": -22.64779999999996,
+      "lat": 48.1692,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
+      "cites": [
+        "wiki:2026-12-05:3"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:10Z",
+      "text": "On the map: Paris, France, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-05:3"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:18Z",
+      "text": "Also named in the reports: Iracoubo, French Guiana.",
+      "cites": [
+        "wiki:2026-12-05:3"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:27Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-05:3"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:35Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-05:3"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FR",
+    "lon": 2.3522,
+    "lat": 48.8567,
+    "label": "Paris"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-05T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-05T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-05T00:00:35Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14",
+          "cites": [
+            "wiki:2026-12-05:3"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:28Z",
+      "until": "2026-12-05T00:00:35Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-05:3"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:36Z",
+      "until": "2026-12-05T00:00:42Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

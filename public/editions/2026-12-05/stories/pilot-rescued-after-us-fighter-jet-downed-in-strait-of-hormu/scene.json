@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormu",
+  "title": "2026 Iran war",
+  "subtitle": "Conflict · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:01:09Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 46.5,
+    "south": 18.6,
+    "east": 66.5,
+    "north": 34.6
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-05T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": 94.5,
+      "lat": 15.5475,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:14Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:23Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:26Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:29Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:31Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:35Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2685884.119799404,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:38Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2432171.5141190817,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:40Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2202424.978235511,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:43Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2685884.119799404,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:52Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2576209.5459398036,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:01Z",
+      "lon": 54.0676679533636,
+      "lat": 30.632443153194753,
+      "range": 2471013.390215452,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:05Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:06Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:09Z",
+      "lon": 31.5,
+      "lat": 25.9125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz, BBC News reports.",
+      "cites": [
+        "news:bbc:76be0da5ea17"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:08Z",
+      "text": "On 4 December, a US Air Force F-16 fighter jet went down near the Strait of Hormuz.",
+      "cites": [
+        "wiki:rev:1389877414:447"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:16Z",
+      "text": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies, following the Twelve-Day War in June 2025…",
+      "cites": [
+        "wiki:rev:1389877414:0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:41Z",
+      "text": "Al Jazeera headlined it: “Iran war live: Tehran claims another US F-16 downed US jet near Hormuz”",
+      "cites": [
+        "news:aljazeera:54e9fde0ccd1"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:48Z",
+      "text": "DW headlined it: “US F-16 fighter jet goes down near Strait of Hormuz”",
+      "cites": [
+        "news:dw:50376eceab4c"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:55Z",
+      "text": "The Guardian headlined it: “US F-16 fighter jet pilot rescued after crashing near strait of Hormuz”",
+      "cites": [
+        "news:guardian:28d462df1467"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "text": "Sources: Al Jazeera, DW, The Guardian, France 24 and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389877414:447",
+        "views:en:2026_Iran_war:30d",
+        "wd:Q138503695:P585"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 56.5,
+    "lat": 26.6,
+    "label": "Strait of Hormuz"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-05T00:00:41Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+          "cites": [
+            "news:aljazeera:54e9fde0ccd1"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208",
+          "cites": [
+            "news:dw:50376eceab4c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "cites": [
+            "news:guardian:28d462df1467"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+          "cites": [
+            "news:france24:4ea88ae1414a"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "cites": [
+            "news:bbc:76be0da5ea17"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:42Z",
+      "until": "2026-12-05T00:01:02Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389877414:447"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Iran_war:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q138503695:P585"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:03Z",
+      "until": "2026-12-05T00:01:09Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

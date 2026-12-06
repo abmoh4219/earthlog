@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "id": "story-2026-12-04-john-bolton",
+  "title": "John Bolton",
+  "subtitle": "People · 4 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-04T00:00:00Z",
+    "end": "2026-12-04T00:02:05Z"
+  },
+  "focus": "2026-12-04T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-04",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-04T00:01:05Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-04T00:01:05Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-04T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-04T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 23.3115,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:04Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:14Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:23Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:29Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:31Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:34Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 4459626.627061436,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:40Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 4038363.668033402,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:46Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 3656893.834190377,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:48Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 4459626.627061436,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:52Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 4038363.668033402,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "lon": -76.92186688338059,
+      "lat": 38.863357179862994,
+      "range": 3656893.834190377,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:59Z",
+      "lon": -87.02831308329297,
+      "lat": 39.02536324197619,
+      "range": 4285264.457255308,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:01:02Z",
+      "lon": -87.02831308329297,
+      "lat": 39.02536324197619,
+      "range": 3880472.0079218214,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:05Z",
+      "lon": -87.02831308329297,
+      "lat": 39.02536324197619,
+      "range": 3513916.854949352,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:09Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:01:19Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:29Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:33Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:01:35Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:37Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:39Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:49Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:58Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:02:00Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:02:01Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 2589840.149507301,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:02:02Z",
+      "lon": -97.48,
+      "lat": 38.8525,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:02:05Z",
+      "lon": -122.48000000000002,
+      "lat": 38.8525,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "text": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+      "cites": [
+        "wiki:2026-12-04:13"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:08Z",
+      "text": "He was sentenced to six months in prison for unlawfully retaining classified documents on December 4, 2026.",
+      "cites": [
+        "wiki:rev:1389836510:16"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:16Z",
+      "text": "John Robert Bolton (born November 20, 1948) is an attorney, diplomat, Republican consultant, and political commentator.",
+      "cites": [
+        "wiki:rev:1389836510:0"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:24Z",
+      "text": "John Bolton was born on 20 November 1948 in Baltimore.",
+      "cites": [
+        "wd:Q311269:P569",
+        "wd:Q311269:P19"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:32Z",
+      "text": "Educated at Yale Law School, McDonogh School and Grace Hopper College.",
+      "cites": [
+        "wd:Q311269:P69:Q1143289",
+        "wd:Q311269:P69:Q6800971",
+        "wd:Q311269:P69:Q5019758"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:39Z",
+      "text": "Worked for Covington & Burling, American Enterprise Institute, Fox News and 5 more.",
+      "cites": [
+        "wd:Q311269:P108:Q564223",
+        "wd:Q311269:P108:Q564223",
+        "wd:Q311269:P108:Q464135",
+        "wd:Q311269:P108:Q186068",
+        "wd:Q311269:P108:Q1743511",
+        "wd:Q311269:P108:Q789915",
+        "wd:Q311269:P108:Q1553390",
+        "wd:Q311269:P108:Q217072",
+        "wd:Q311269:P108:Q1790889"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:47Z",
+      "text": "One award on record: Registered firearms.",
+      "cites": [
+        "wd:Q311269:P166:Q4200240"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:57Z",
+      "text": "Also named in the reports: Baltimore.",
+      "cites": [
+        "wiki:2026-12-04:13"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:06Z",
+      "text": "56,193 people read about it on 4 December 2026: about 103× the usual.",
+      "cites": [
+        "views:en:John_Bolton:2026-12-04",
+        "views:en:John_Bolton:prior"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:14Z",
+      "text": "Read in 11 languages; after English, most in German (2,678).",
+      "cites": [
+        "views:en:John_Bolton:2026-12-04",
+        "views:de:John_R._Bolton:2026-12-04"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:22Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:John_R._Bolton:2026-12-04",
+        "views:ru:Болтон,_Джон:2026-12-04",
+        "views:fr:John_Bolton_(homme_politique_américain):2026-12-04",
+        "views:es:John_Bolton:2026-12-04",
+        "views:ar:جون_بولتون:2026-12-04",
+        "views:ja:ジョン・ボルトン:2026-12-04"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:30Z",
+      "text": "Reported by AFP and Politico.",
+      "cites": [
+        "wiki:2026-12-04:13"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:38Z",
+      "text": "DW headlined it: “Ex-Trump adviser John Bolton receives 6-month prison sentence”",
+      "cites": [
+        "news:dw:da1ae7c957d1"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:45Z",
+      "text": "France 24 headlined it: “Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries”",
+      "cites": [
+        "news:france24:b3044d791024"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:52Z",
+      "text": "Al Jazeera headlined it: “Ex-Trump adviser John Bolton sentenced to six months in prison”",
+      "cites": [
+        "news:aljazeera:f751cc656ac2"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:59Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-04:13",
+        "wiki:rev:1389836510:16",
+        "views:en:John_Bolton:2026-12-04",
+        "wd:Q311269:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-04T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-04T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-04T00:00:46Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-04T00:01:05Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-04T00:01:29Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-04T00:01:37Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-04T00:01:58Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1948 born",
+          "text": "Baltimore",
+          "cites": [
+            "wd:Q311269:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Yale Law School",
+          "cites": [
+            "wd:Q311269:P69:Q1143289"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "McDonogh School",
+          "cites": [
+            "wd:Q311269:P69:Q6800971"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Grace Hopper College",
+          "cites": [
+            "wd:Q311269:P69:Q5019758"
+          ]
+        },
+        {
+          "label": "1974–81",
+          "text": "Covington & Burling",
+          "cites": [
+            "wd:Q311269:P108:Q564223"
+          ]
+        },
+        {
+          "label": "1983–85",
+          "text": "Covington & Burling",
+          "cites": [
+            "wd:Q311269:P108:Q564223"
+          ]
+        },
+        {
+          "label": "2006–",
+          "text": "American Enterprise Institute",
+          "cites": [
+            "wd:Q311269:P108:Q464135"
+          ]
+        },
+        {
+          "label": "2006–",
+          "text": "Fox News",
+          "cites": [
+            "wd:Q311269:P108:Q186068"
+          ]
+        },
+        {
+          "label": "2008–18",
+          "text": "Kirkland & Ellis",
+          "cites": [
+            "wd:Q311269:P108:Q1743511"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:33Z",
+      "until": "2026-12-04T00:00:46Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "Award",
+          "text": "Registered firearms",
+          "cites": [
+            "wd:Q311269:P166:Q4200240"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:47Z",
+      "until": "2026-12-04T00:00:56Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "John Bolton",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-05",
+              "y": 1057
+            },
+            {
+              "x": "11-06",
+              "y": 1107
+            },
+            {
+              "x": "11-07",
+              "y": 872
+            },
+            {
+              "x": "11-08",
+              "y": 921
+            },
+            {
+              "x": "11-09",
+              "y": 863
+            },
+            {
+              "x": "11-10",
+              "y": 711
+            },
+            {
+              "x": "11-11",
+              "y": 759
+            },
+            {
+              "x": "11-12",
+              "y": 612
+            },
+            {
+              "x": "11-13",
+              "y": 430
+            },
+            {
+              "x": "11-14",
+              "y": 557
+            },
+            {
+              "x": "11-15",
+              "y": 458
+            },
+            {
+              "x": "11-16",
+              "y": 435
+            },
+            {
+              "x": "11-17",
+              "y": 533
+            },
+            {
+              "x": "11-18",
+              "y": 548
+            },
+            {
+              "x": "11-19",
+              "y": 683
+            },
+            {
+              "x": "11-20",
+              "y": 726
+            },
+            {
+              "x": "11-21",
+              "y": 438
+            },
+            {
+              "x": "11-22",
+              "y": 463
+            },
+            {
+              "x": "11-23",
+              "y": 404
+            },
+            {
+              "x": "11-24",
+              "y": 341
+            },
+            {
+              "x": "11-25",
+              "y": 375
+            },
+            {
+              "x": "11-26",
+              "y": 338
+            },
+            {
+              "x": "11-27",
+              "y": 338
+            },
+            {
+              "x": "11-28",
+              "y": 322
+            },
+            {
+              "x": "11-29",
+              "y": 318
+            },
+            {
+              "x": "11-30",
+              "y": 331
+            },
+            {
+              "x": "12-01",
+              "y": 377
+            },
+            {
+              "x": "12-02",
+              "y": 648
+            },
+            {
+              "x": "12-03",
+              "y": 1012
+            },
+            {
+              "x": "12-04",
+              "y": 56193
+            }
+          ],
+          "cites": [
+            "views:en:John_Bolton:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-04T00:01:06Z",
+      "until": "2026-12-04T00:01:29Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 56193,
+          "text": "56,193",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:John_Bolton:2026-12-04"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 2678,
+          "text": "2,678",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:John_R._Bolton:2026-12-04"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 875,
+          "text": "875",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Болтон,_Джон:2026-12-04"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 706,
+          "text": "706",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:John_Bolton_(homme_politique_américain):2026-12-04"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 359,
+          "text": "359",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:John_Bolton:2026-12-04"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 314,
+          "text": "314",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:جون_بولتون:2026-12-04"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 228,
+          "text": "228",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:ジョン・ボルトン:2026-12-04"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:06Z",
+      "until": "2026-12-04T00:01:29Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison",
+          "cites": [
+            "wiki:2026-12-04:13"
+          ]
+        },
+        {
+          "label": "Politico",
+          "text": "Open",
+          "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information",
+          "cites": [
+            "wiki:2026-12-04:13"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:30Z",
+      "until": "2026-12-04T00:01:37Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641",
+          "cites": [
+            "news:dw:da1ae7c957d1"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+          "cites": [
+            "news:france24:b3044d791024"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison",
+          "cites": [
+            "news:aljazeera:f751cc656ac2"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:38Z",
+      "until": "2026-12-04T00:01:58Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-04:13"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389836510:16"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:John_Bolton:2026-12-04"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q311269:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:59Z",
+      "until": "2026-12-04T00:02:05Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:09:07Z"
+  }
+}

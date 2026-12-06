@@ -1,0 +1,118 @@
+[
+  {
+    "id": "news:aljazeera:155cc50fb28f",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "Al Jazeera: Rapturous scenes as Venezuela opposition leader returns from exile (03:07 UTC)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile",
+    "quote": "Rapturous scenes as Venezuela opposition leader returns from exile",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:a7f1ffd30e10",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "France 24: Venezuela opposition figure Gonzalez Urrutia returns home from exile (03:49 UTC)",
+    "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+    "quote": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:05832a936e82",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "BBC News: Exiled opposition leader Edmundo González returns to Venezuela (04:22 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+    "quote": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "precision": "day"
+  },
+  {
+    "id": "news:dw:8e253da9b7fe",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "DW: Venezuela opposition leader Urrutia returns after 27 months in exile (05:22 UTC)",
+    "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558",
+    "quote": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+    "precision": "day"
+  },
+  {
+    "id": "news:npr:9c98ca85f860",
+    "kind": "report",
+    "source": "outlet:npr",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "NPR: Edmundo González, Venezuela's election winner, returns from exile in Spain (06:32 UTC)",
+    "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+    "quote": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:02b035ffe16f",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "The Guardian: Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown (14:14 UTC)",
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "quote": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1389427446:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Venezuela\" (revision of 2026-12-03 17:17 UTC)",
+    "quote": "Venezuela, officially the Bolivarian Republic of Venezuela, is a country on the northern coast of South America, consisting of a continental landmass and various islands and islets in the Caribbean Sea.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Venezuela&oldid=1389427446"
+  },
+  {
+    "id": "views:en:Venezuela:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Venezuela\", 5 November 2026 to 4 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Venezuela&range=latest-30"
+  },
+  {
+    "id": "wd:Q717:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Venezuela\": founded 5 July 1811",
+    "url": "https://www.wikidata.org/wiki/Q717#P571"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:VE",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, Venezuela: 2011 26.1%; 2012 21.1%; 2013 40.6%; 2014 62.2%; 2015 121.7%; 2016 254.9%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VE"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:VE",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, Venezuela: 2020 -29.8%; 2021 0.6%; 2022 8.1%; 2023 4.0%; 2024 5.5%; 2025 1.6%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VE"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:VE",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, Venezuela: 2020 7.5%; 2021 7.0%; 2022 5.6%; 2023 5.4%; 2024 5.3%; 2025 5.3%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VE"
+  }
+]

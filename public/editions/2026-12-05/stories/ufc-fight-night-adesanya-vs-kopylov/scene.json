@@ -1,0 +1,709 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-ufc-fight-night-adesanya-vs-kopylov",
+  "title": "UFC Fight Night: Adesanya vs. Kopylov",
+  "subtitle": "News · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:01:38Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 36.715,
+    "south": 16.638333333333332,
+    "east": 56.715,
+    "north": 32.638333333333335
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-05T00:00:24Z",
+      "until": "2026-12-05T00:00:51Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-05T00:00:51Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-05T00:00:51Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": 84.71500000000003,
+      "lat": 14.370499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:14Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:23Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:26Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:29Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:31Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:34Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:38Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:41Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:44Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 2200000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:47Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 1992184.7303902316,
+      "heading": 2.3000000000000007,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:50Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 1804000,
+      "heading": -7.399999999999999,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:54Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:04Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:14Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:17Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:24Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:30Z",
+      "lon": 25.66043404723168,
+      "lat": 46.34978457430464,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:34Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:35Z",
+      "lon": 46.715,
+      "lat": 23.950833333333332,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:38Z",
+      "lon": 21.715000000000032,
+      "lat": 23.950833333333332,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "UFC Fight Night: Adesanya vs. Kopylov (also known as UFC Fight Night 295) was a mixed martial arts event produced by the Ultimate Fighting Championship that took place on December 5, 2026, at the anb Arena in Riyadh…",
+      "cites": [
+        "wiki:rev:1389837178:0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:08Z",
+      "text": "The event marked the promotion's third visit to Riyadh and first since UFC Fight Night: Adesanya vs. Imavov in February 2025.",
+      "cites": [
+        "wiki:rev:1389837178:1"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:16Z",
+      "text": "Despite concerns regarding the realization of this event due to the Houthi attacks on Saudi airports, less than eight weeks before the event was scheduled to take place…",
+      "cites": [
+        "wiki:rev:1389837178:3"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "text": "Date: 5 December 2026. Location: Riyadh.",
+      "cites": [
+        "wd:Q141603932:P585",
+        "wd:Q141603932:P276"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "text": "Readers also turned to Israel Adesanya (60,015).",
+      "cites": [
+        "views:en:Israel_Adesanya:2026-12-05"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "text": "107,621 people read the article on 5 December 2026. It hadn't existed weeks before.",
+      "cites": [
+        "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05",
+        "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:prior"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:59Z",
+      "text": "Read in 6 languages; after English, most in Russian (5,699).",
+      "cites": [
+        "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05",
+        "views:ru:UFC_Fight_Night:_Адесанья_vs._Копылов:2026-12-05"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:07Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:ru:UFC_Fight_Night:_Адесанья_vs._Копылов:2026-12-05",
+        "views:pt:UFC_Fight_Night:_Adesanya_vs._Magomedov:2026-12-05",
+        "views:fr:Soirée_de_combat_UFC_:_Adesanya_contre_Kopylov:2026-12-05",
+        "views:ja:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05",
+        "views:ar:يو_إف_سي_ليلة_القتال:_أديسانيا_ضد_كوبيلوف:2026-12-05"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:15Z",
+      "text": "Al Jazeera headlined it: “Saudi-led coalition launches response as Houthis threaten Riyadh”",
+      "cites": [
+        "news:aljazeera:d78ccc07ae55"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:23Z",
+      "text": "DW headlined it: “Yemen: Saudi coalition launches operation against Houthis”",
+      "cites": [
+        "news:dw:23e61562f078"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:31Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389837178:0",
+        "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05",
+        "wd:Q141603932:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SA",
+    "lon": 46.715,
+    "lat": 24.638333333333332,
+    "label": "Riyadh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-05T00:01:15Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-05T00:01:31Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: UFC Fight Night: Adesanya vs. Kopylov",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Date",
+          "text": "5 December 2026",
+          "cites": [
+            "wd:Q141603932:P585"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Riyadh",
+          "cites": [
+            "wd:Q141603932:P276"
+          ]
+        },
+        {
+          "label": "Sport",
+          "text": "mixed martial arts",
+          "cites": [
+            "wd:Q141603932:P641"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Saudi Arabia",
+          "cites": [
+            "wd:Q141603932:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:33Z",
+      "until": "2026-12-05T00:00:42Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "UFC Fight Night: Adesanya vs. Kopylov",
+          "color": "#9ab8cc",
+          "points": [
+            {
+              "x": "12-03",
+              "y": 2776
+            },
+            {
+              "x": "12-04",
+              "y": 8059
+            },
+            {
+              "x": "12-05",
+              "y": 107621
+            }
+          ],
+          "cites": [
+            "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:30d"
+          ]
+        },
+        {
+          "label": "Israel Adesanya",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-06",
+              "y": 2007
+            },
+            {
+              "x": "11-07",
+              "y": 1861
+            },
+            {
+              "x": "11-08",
+              "y": 5106
+            },
+            {
+              "x": "11-09",
+              "y": 2833
+            },
+            {
+              "x": "11-10",
+              "y": 1999
+            },
+            {
+              "x": "11-11",
+              "y": 2217
+            },
+            {
+              "x": "11-12",
+              "y": 2279
+            },
+            {
+              "x": "11-13",
+              "y": 2254
+            },
+            {
+              "x": "11-14",
+              "y": 2435
+            },
+            {
+              "x": "11-15",
+              "y": 4540
+            },
+            {
+              "x": "11-16",
+              "y": 2292
+            },
+            {
+              "x": "11-17",
+              "y": 2072
+            },
+            {
+              "x": "11-18",
+              "y": 1804
+            },
+            {
+              "x": "11-19",
+              "y": 1627
+            },
+            {
+              "x": "11-20",
+              "y": 1663
+            },
+            {
+              "x": "11-21",
+              "y": 3092
+            },
+            {
+              "x": "11-22",
+              "y": 3448
+            },
+            {
+              "x": "11-23",
+              "y": 2986
+            },
+            {
+              "x": "11-24",
+              "y": 3760
+            },
+            {
+              "x": "11-25",
+              "y": 4625
+            },
+            {
+              "x": "11-26",
+              "y": 3525
+            },
+            {
+              "x": "11-27",
+              "y": 3543
+            },
+            {
+              "x": "11-28",
+              "y": 4015
+            },
+            {
+              "x": "11-29",
+              "y": 5019
+            },
+            {
+              "x": "11-30",
+              "y": 4915
+            },
+            {
+              "x": "12-01",
+              "y": 6738
+            },
+            {
+              "x": "12-02",
+              "y": 12693
+            },
+            {
+              "x": "12-03",
+              "y": 10973
+            },
+            {
+              "x": "12-04",
+              "y": 10482
+            },
+            {
+              "x": "12-05",
+              "y": 60015
+            }
+          ],
+          "cites": [
+            "views:en:Israel_Adesanya:30d"
+          ]
+        }
+      ],
+      "mark": 2,
+      "t": "2026-12-05T00:00:52Z",
+      "until": "2026-12-05T00:01:15Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 107621,
+          "text": "107,621",
+          "color": "#9ab8cc",
+          "cites": [
+            "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 5699,
+          "text": "5,699",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:UFC_Fight_Night:_Адесанья_vs._Копылов:2026-12-05"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 356,
+          "text": "356",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:UFC_Fight_Night:_Adesanya_vs._Magomedov:2026-12-05"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 321,
+          "text": "321",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Soirée_de_combat_UFC_:_Adesanya_contre_Kopylov:2026-12-05"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 39,
+          "text": "39",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 15,
+          "text": "15",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:يو_إف_سي_ليلة_القتال:_أديسانيا_ضد_كوبيلوف:2026-12-05"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:52Z",
+      "until": "2026-12-05T00:01:15Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+          "cites": [
+            "news:aljazeera:d78ccc07ae55"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972",
+          "cites": [
+            "news:dw:23e61562f078"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:16Z",
+      "until": "2026-12-05T00:01:31Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389837178:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:UFC_Fight_Night:_Adesanya_vs._Kopylov:2026-12-05"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q141603932:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:32Z",
+      "until": "2026-12-05T00:01:38Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

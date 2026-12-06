@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "id": "story-2026-12-04-trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
+  "title": "Jensen Huang",
+  "subtitle": "People · 4 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-04T00:00:00Z",
+    "end": "2026-12-04T00:01:33Z"
+  },
+  "focus": "2026-12-04T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-04",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-04T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-04T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-04T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:27Z",
+      "lon": 121.5625,
+      "lat": 24.137500000000003,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:29Z",
+      "lon": 121.5625,
+      "lat": 24.137500000000003,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:31Z",
+      "lon": 121.5625,
+      "lat": 24.137500000000003,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:36Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:00:41Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:46Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:48Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:52Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "lon": -134.31164580391925,
+      "lat": 49.653676996547766,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:00Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:01:02Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 19921847.303902317,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:05Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 18040000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:07Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:17Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:26Z",
+      "lon": 179.2638262465819,
+      "lat": 57.131643125892445,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:29Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-04T00:01:30Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:31Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-04T00:01:33Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "text": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened, The Guardian reports.",
+      "cites": [
+        "news:guardian:cf8dccd17ea9"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:08Z",
+      "text": "Forbes estimates his net worth at US$132.4 billion, making him the 13th-wealthiest person in the world.",
+      "cites": [
+        "wiki:rev:1389862320:1"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:16Z",
+      "text": "Jen-Hsun \"Jensen\" Huang (born 17 February 1963) is a Taiwanese and American electrical engineer and business executive who is the cofounder, president, and chief executive officer (CEO) of Nvidia…",
+      "cites": [
+        "wiki:rev:1389862320:0"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:24Z",
+      "text": "Jensen Huang was born on 17 February 1963 in Taipei.",
+      "cites": [
+        "wd:Q305177:P569",
+        "wd:Q305177:P19"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:32Z",
+      "text": "Educated at Stanford University, Aloha High School, Oneida Baptist Institute and 2 more.",
+      "cites": [
+        "wd:Q305177:P69:Q41506",
+        "wd:Q305177:P69:Q4734192",
+        "wd:Q305177:P69:Q7093656",
+        "wd:Q305177:P69:Q7375693",
+        "wd:Q305177:P69:Q861888"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:39Z",
+      "text": "Worked in Los Altos.",
+      "cites": [
+        "wd:Q305177:P937:Q864124"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:00:47Z",
+      "text": "6 awards on record, among them Queen Elizabeth Prize for Engineering (2025) and National Medal of Science (2026).",
+      "cites": [
+        "wd:Q305177:P166:Q4273323",
+        "wd:Q305177:P166:Q737051"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:06Z",
+      "text": "The Guardian headlined it: “Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened”",
+      "cites": [
+        "news:guardian:cf8dccd17ea9"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:13Z",
+      "text": "BBC News headlined it: “Jensen Huang says AI chips were smuggled into China in bruising Senate hearing”",
+      "cites": [
+        "news:bbc:693e6475fb2f"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:20Z",
+      "text": "Al Jazeera headlined it: “Trump defends Jensen Huang after Senate grilling”",
+      "cites": [
+        "news:aljazeera:5e13dfe54556"
+      ]
+    },
+    {
+      "t": "2026-12-04T00:01:27Z",
+      "text": "Sources: The Guardian, BBC News and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389862320:1",
+        "views:en:Jensen_Huang:30d",
+        "wd:Q305177:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-04T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-04T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-04T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-04T00:00:46Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-04T00:00:56Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-04T00:01:05Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-04T00:01:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1963 born",
+          "text": "Taipei",
+          "cites": [
+            "wd:Q305177:P19"
+          ]
+        },
+        {
+          "label": "1992",
+          "text": "Stanford University",
+          "cites": [
+            "wd:Q305177:P69:Q41506"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Aloha High School",
+          "cites": [
+            "wd:Q305177:P69:Q4734192"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Oneida Baptist Institute",
+          "cites": [
+            "wd:Q305177:P69:Q7093656"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Ruamrudee International School",
+          "cites": [
+            "wd:Q305177:P69:Q7375693"
+          ]
+        },
+        {
+          "label": "1980–84",
+          "text": "Oregon State University",
+          "cites": [
+            "wd:Q305177:P69:Q861888"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "United States",
+          "cites": [
+            "wd:Q305177:P551:Q30"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Los Altos",
+          "cites": [
+            "wd:Q305177:P937:Q864124"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:33Z",
+      "until": "2026-12-04T00:00:46Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2020",
+          "text": "IEEE Founders Medal",
+          "cites": [
+            "wd:Q305177:P166:Q5970365"
+          ]
+        },
+        {
+          "label": "2021",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q305177:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2024",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q305177:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2025",
+          "text": "Queen Elizabeth Prize for Engineering",
+          "cites": [
+            "wd:Q305177:P166:Q4273323"
+          ]
+        },
+        {
+          "label": "2026",
+          "text": "National Medal of Science",
+          "cites": [
+            "wd:Q305177:P166:Q737051"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Dostyk Order of grade I",
+          "cites": [
+            "wd:Q305177:P166:Q18080682"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:00:47Z",
+      "until": "2026-12-04T00:00:56Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "cites": [
+            "news:guardian:cf8dccd17ea9"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "cites": [
+            "news:bbc:693e6475fb2f"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling",
+          "cites": [
+            "news:aljazeera:5e13dfe54556"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:06Z",
+      "until": "2026-12-04T00:01:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389862320:1"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Jensen_Huang:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q305177:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-04T00:01:27Z",
+      "until": "2026-12-04T00:01:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:09:07Z"
+  }
+}

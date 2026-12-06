@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "id": "story-2026-12-05-luigi-mangione-says-he-s-not-a-hero-as-he-requests-25-year-j",
+  "title": "Luigi Mangione",
+  "subtitle": "People · 5 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-05T00:00:00Z",
+    "end": "2026-12-05T00:01:19Z"
+  },
+  "focus": "2026-12-05T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-05",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-05T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-05T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-05T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:27Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:29Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:31Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:35Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 14686401.312309368,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:38Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 13299102.01762081,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:41Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 12042849.076093681,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:44Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 4282751.401814511,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:00:47Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 3878196.339432831,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:50Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 3511856.1494878987,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:00:53Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 4282751.401814511,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:02Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 4107870.8358667544,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:11Z",
+      "lon": -87.03358102578079,
+      "lat": 39.07961657689159,
+      "range": 3940131.2896693503,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:15Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-05T00:01:16Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-05T00:01:19Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "text": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:c36c90a9eebb"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:08Z",
+      "text": "In a December 5 filing, his lawyers requested a federal judge to consider a 25-year sentence over life in prison.",
+      "cites": [
+        "wiki:rev:1389883796:89"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:16Z",
+      "text": "Luigi Nicholas Mangione (born May 6, 1998) is an American man who pleaded guilty to the 2024 killing of Brian Thompson, the CEO of UnitedHealthcare.",
+      "cites": [
+        "wiki:rev:1389883796:0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "text": "Luigi Mangione was born on 6 May 1998 in Towson.",
+      "cites": [
+        "wd:Q131411648:P569",
+        "wd:Q131411648:P19"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "text": "Educated at Gilman School and University of Pennsylvania.",
+      "cites": [
+        "wd:Q131411648:P69:Q5562478",
+        "wd:Q131411648:P69:Q49117",
+        "wd:Q131411648:P69:Q49117"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:37Z",
+      "text": "Worked for TrueCar.",
+      "cites": [
+        "wd:Q131411648:P108:Q7847309"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "text": "The Guardian headlined it: “Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing”",
+      "cites": [
+        "news:guardian:6dbc642360f0"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:00:58Z",
+      "text": "Al Jazeera headlined it: “Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence”",
+      "cites": [
+        "news:aljazeera:c36c90a9eebb"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:05Z",
+      "text": "BBC News headlined it: “Luigi Mangione's lawyers ask for 25-year maximum prison sentence”",
+      "cites": [
+        "news:bbc:3d3dd9c8825d"
+      ]
+    },
+    {
+      "t": "2026-12-05T00:01:12Z",
+      "text": "Sources: The Guardian, Al Jazeera and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389883796:89",
+        "views:en:Luigi_Mangione:30d",
+        "wd:Q131411648:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-05T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-05T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-05T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-05T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-05T00:00:51Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-05T00:01:12Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1998 born",
+          "text": "Towson",
+          "cites": [
+            "wd:Q131411648:P19"
+          ]
+        },
+        {
+          "label": "2012–16",
+          "text": "Gilman School",
+          "cites": [
+            "wd:Q131411648:P69:Q5562478"
+          ]
+        },
+        {
+          "label": "2016–20",
+          "text": "University of Pennsylvania",
+          "cites": [
+            "wd:Q131411648:P69:Q49117"
+          ]
+        },
+        {
+          "label": "2019–20",
+          "text": "University of Pennsylvania",
+          "cites": [
+            "wd:Q131411648:P69:Q49117"
+          ]
+        },
+        {
+          "label": "2020–23",
+          "text": "TrueCar",
+          "cites": [
+            "wd:Q131411648:P108:Q7847309"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:33Z",
+      "until": "2026-12-05T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+          "cites": [
+            "news:guardian:6dbc642360f0"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence",
+          "cites": [
+            "news:aljazeera:c36c90a9eebb"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+          "cites": [
+            "news:bbc:3d3dd9c8825d"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:00:52Z",
+      "until": "2026-12-05T00:01:12Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389883796:89"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Luigi_Mangione:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q131411648:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-05T00:01:13Z",
+      "until": "2026-12-05T00:01:19Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-06T08:11:05Z"
+  }
+}

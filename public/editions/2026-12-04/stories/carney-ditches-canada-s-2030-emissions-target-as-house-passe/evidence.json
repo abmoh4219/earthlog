@@ -1,0 +1,97 @@
+[
+  {
+    "id": "news:bbc:3f886abe5a9f",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "BBC News: Carney abandons 2030 climate target as his major projects bill advances (01:41 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+    "quote": "Carney abandons 2030 climate target as his major projects bill advances",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:a2c35d93aa2a",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "Al Jazeera: Canada’s controversial bill to fast-track projects clears House of Commons (02:03 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons",
+    "quote": "Canada’s controversial bill to fast-track projects clears House of Commons",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:401c398d0e96",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-04T00:00:00Z",
+    "label": "The Guardian: Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects (05:24 UTC)",
+    "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+    "quote": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1389645936:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Canada\" (revision of 2026-12-04 22:24 UTC)",
+    "quote": "Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Canada&oldid=1389645936"
+  },
+  {
+    "id": "views:en:Canada:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Canada\", 5 November 2026 to 4 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Canada&range=latest-30"
+  },
+  {
+    "id": "wd:Q16:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Canada\": founded 1 July 1867",
+    "url": "https://www.wikidata.org/wiki/Q16#P571"
+  },
+  {
+    "id": "wd:Q16:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Canada\": country Canada",
+    "url": "https://www.wikidata.org/wiki/Q16#P17"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:CA",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, Canada: 2020 0.7%; 2021 3.4%; 2022 6.8%; 2023 3.9%; 2024 2.4%; 2025 2.1%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:CA",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, Canada: 2020 -5.0%; 2021 6.0%; 2022 4.7%; 2023 2.0%; 2024 2.0%; 2025 1.7%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:CA",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-04T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, Canada: 2020 9.7%; 2021 7.5%; 2022 5.3%; 2023 5.4%; 2024 6.4%; 2025 6.9%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA"
+  }
+]
