@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-car-bomb-used-in-militant-attack-on-pakistani-mine-officials",
+  "title": "Foreign hostages in Pakistan",
+  "subtitle": "Conflict · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:00:53Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 55.7,
+    "south": 19.7,
+    "east": 75.7,
+    "north": 35.7
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-06T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 103.70000000000005,
+      "lat": 16.2075,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:10Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:19Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:22Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:36Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:45Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:49Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:53Z",
+      "lon": 40.700000000000045,
+      "lat": 27.0125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Three foreigners among eight killed in militant attack on Pakistan mine, BBC News reports.",
+      "cites": [
+        "news:bbc:49d57092980b"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "text": "BBC News headlined it: “Three foreigners among eight killed in militant attack on Pakistan mine”",
+      "cites": [
+        "news:bbc:49d57092980b"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "France 24 headlined it: “Pakistan says all attackers are dead following a mining camp attack”",
+      "cites": [
+        "news:france24:2f92a0ac3e19"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:39Z",
+      "text": "DW headlined it: “Huge car bomb exploded near Pakistani copper mine, officials say”",
+      "cites": [
+        "news:dw:be77659a344a"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "text": "Sources: BBC News, France 24, DW and Al Jazeera, Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1367554586:0",
+        "views:en:Foreign_hostages_in_Pakistan:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PK",
+    "lon": 65.7,
+    "lat": 27.7,
+    "label": "Balochistan"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "cites": [
+            "news:bbc:49d57092980b"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+          "cites": [
+            "news:france24:2f92a0ac3e19"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476",
+          "cites": [
+            "news:dw:be77659a344a"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say",
+          "cites": [
+            "news:aljazeera:284351265404"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:26Z",
+      "until": "2026-12-06T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1367554586:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Foreign_hostages_in_Pakistan:30d"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:47Z",
+      "until": "2026-12-06T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-the-u-s-military-launches-an-airstrike-on-a-boat-allegedly-l",
+  "title": "The U.S. military launches an airstrike on a boat allegedly linked to drug…",
+  "subtitle": "Conflict · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:17Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -85.81833333,
+    "south": 6.525555560000001,
+    "east": -65.81833333,
+    "north": 22.52555556
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-06T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": -37.81833332999997,
+      "lat": 8.302833336,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:26Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:29Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:35Z",
+      "lon": -71.40401594149351,
+      "lat": 13.847190069910544,
+      "range": 2280946.882768267,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "lon": -71.40401594149351,
+      "lat": 13.847190069910544,
+      "range": 2065485.2503100631,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:40Z",
+      "lon": -71.40401594149351,
+      "lat": 13.847190069910544,
+      "range": 1870376.4438699787,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:44Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:51Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:00Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:12Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:13Z",
+      "lon": -75.81833333,
+      "lat": 13.83805556,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:17Z",
+      "lon": -100.81833332999997,
+      "lat": 13.83805556,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+      "cites": [
+        "wiki:2026-12-06:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "As of 5 December 2026, at least 251 people had been killed (including 17 who are missing and presumed dead) in at least 81 strikes on over 82 vessels…",
+      "cites": [
+        "wiki:rev:1390035916:6"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "The United States military began executing airstrikes on vessels in the Caribbean Sea in September 2025, described by the administration of President Donald Trump as part of an effort to fight the flow of illicit…",
+      "cites": [
+        "wiki:rev:1390035916:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "On the map: Caribbean, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-06:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "Also named in the reports: Southern Caribbean.",
+      "cites": [
+        "wiki:2026-12-06:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:41Z",
+      "text": "Reported by DW.",
+      "cites": [
+        "wiki:2026-12-06:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:49Z",
+      "text": "The Guardian headlined it: “US military kills 2 in strike on alleged drug boat in Caribbean”",
+      "cites": [
+        "news:guardian:40b33ab17791"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:56Z",
+      "text": "Al Jazeera headlined it: “Why are Israeli quadcopters dropping cigarettes on Gaza?”",
+      "cites": [
+        "news:aljazeera:a83d9b77c6ce"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:03Z",
+      "text": "France 24 headlined it: “Israel's Eisenkot faces deadline in bid to end Netanyahu era”",
+      "cites": [
+        "news:france24:f4ab11db3327"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:10Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-06:2",
+        "wiki:rev:1390035916:6",
+        "views:en:United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear:30d",
+        "wd:Q136086616:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": -75.81833333,
+    "lat": 14.52555556,
+    "label": "Caribbean"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-06T00:00:41Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-06T00:00:49Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:10Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239",
+          "cites": [
+            "wiki:2026-12-06:2"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:42Z",
+      "until": "2026-12-06T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+          "cites": [
+            "news:guardian:40b33ab17791"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza",
+          "cites": [
+            "news:aljazeera:a83d9b77c6ce"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+          "cites": [
+            "news:france24:f4ab11db3327"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+          "cites": [
+            "news:sky:400f68c131fe"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "cites": [
+            "news:bbc:b2b1bf2088ca"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "cites": [
+            "news:npr:99fab8fbbe5f"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:50Z",
+      "until": "2026-12-06T00:01:10Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-06:2"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390035916:6"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q136086616:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:11Z",
+      "until": "2026-12-06T00:01:17Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

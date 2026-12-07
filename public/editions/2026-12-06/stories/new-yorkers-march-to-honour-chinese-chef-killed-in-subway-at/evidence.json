@@ -1,0 +1,70 @@
+[
+  {
+    "id": "news:guardian:76c1dea0b413",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-06T00:00:00Z",
+    "label": "The Guardian: New York City activists rally against plan to raze and rebuild public housing (00:43 UTC)",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+    "quote": "New York City activists rally against plan to raze and rebuild public housing",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:ef88c3d73575",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-06T00:00:00Z",
+    "label": "Al Jazeera: New Yorkers march to honour Chinese chef killed in subway attack (01:04 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+    "quote": "New Yorkers march to honour Chinese chef killed in subway attack",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:103c635a82ed",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-06T00:00:00Z",
+    "label": "BBC News: New Yorkers march to honour immigrant chef killed in subway attack (16:45 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+    "quote": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1389464758:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-06T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"New York City\" (revision of 2026-12-03 21:40 UTC)",
+    "quote": "New York, often called New York City (NYC), is the most populous city in the United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=New_York_City&oldid=1389464758"
+  },
+  {
+    "id": "views:en:New_York_City:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-06T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"New York City\", 7 November 2026 to 6 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=New_York_City&range=latest-30"
+  },
+  {
+    "id": "wd:Q60:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-06T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"New York City\": founded 1624",
+    "url": "https://www.wikidata.org/wiki/Q60#P571"
+  },
+  {
+    "id": "wd:Q60:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-06T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"New York City\": country United States",
+    "url": "https://www.wikidata.org/wiki/Q60#P17"
+  }
+]

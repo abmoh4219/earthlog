@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-masked-gunmen-kill-at-least-72-people-and-destroy-over-1",
+  "title": "Masked gunmen kill at least 72 people and destroy over 1",
+  "subtitle": "Conflict · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:28Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -0.25,
+    "south": 1.1666666699999997,
+    "east": 19.75,
+    "north": 17.166666669999998
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-06T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-06T00:00:48Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 47.75,
+      "lat": 5.087500002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:10Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:19Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:22Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": 9.75,
+      "lat": 7.16666667,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:37Z",
+      "lon": 9.75,
+      "lat": 7.16666667,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:47Z",
+      "lon": 9.75,
+      "lat": 7.16666667,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:50Z",
+      "lon": 8.046015482647663,
+      "lat": 9.07741132272236,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:53Z",
+      "lon": 8.046015482647663,
+      "lat": 9.07741132272236,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:56Z",
+      "lon": 8.046015482647663,
+      "lat": 9.07741132272236,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:59Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:02Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:04Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:07Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:14Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:20Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:23Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:24Z",
+      "lon": 9.75,
+      "lat": 8.47916667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:28Z",
+      "lon": -15.25,
+      "lat": 8.47916667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
+      "cites": [
+        "wiki:2026-12-06:3"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:09Z",
+      "text": "Herder–farmer conflicts in Nigeria between Fulani herders and non-Fulani farmers.",
+      "cites": [
+        "wiki:rev:1387596099:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "text": "On the map: Plateau State, Nigeria, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-06:3"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "text": "The article lists two sides: Christian Farmers, Adara, Berom, Jukun, Tiv and Tarok farmers; Muslim Herders, Fulani herders and Hausa herders.",
+      "cites": [
+        "wiki:box:1387596099:side-1",
+        "wiki:box:1387596099:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:33Z",
+      "text": "Wikipedia lists it as ongoing.",
+      "cites": [
+        "wiki:box:1387596099:status"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:40Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 4,877–28,551 civilians killed; on the other, 10,519 civilians killed.",
+      "cites": [
+        "wiki:box:1387596099:casualties-side-1-",
+        "wiki:box:1387596099:casualties-side-2-"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "text": "Also named in the reports: Middle Belt.",
+      "cites": [
+        "wiki:2026-12-06:3"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:57Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-06:3"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:05Z",
+      "text": "DW headlined it: “Nigeria: At least 80 killed in attacks in Plateau State”",
+      "cites": [
+        "news:dw:0b27cfe00e5a"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:13Z",
+      "text": "BBC News headlined it: “Dozens killed in attacks in Nigerian plateau, local group says”",
+      "cites": [
+        "news:bbc:be8bcb6d3458"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:21Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-06:3",
+        "wiki:rev:1387596099:0",
+        "views:en:Herder-farmer_conflict_in_Nigeria:30d",
+        "wd:Q42377873:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NG",
+    "lon": 9.75,
+    "lat": 9.16666667,
+    "label": "Plateau State"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-06T00:00:57Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-06T00:01:05Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Christian Farmers, Adara, Berom, Jukun, Tiv and Tarok farmers",
+          "cites": [
+            "wiki:box:1387596099:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Muslim Herders, Fulani herders and Hausa herders",
+          "cites": [
+            "wiki:box:1387596099:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "Ongoing",
+          "cites": [
+            "wiki:box:1387596099:status"
+          ]
+        },
+        {
+          "label": "Casualties (side 1)",
+          "text": "4,877–28,551 civilians killed",
+          "cites": [
+            "wiki:box:1387596099:casualties-side-1-"
+          ]
+        },
+        {
+          "label": "Casualties (side 2)",
+          "text": "10,519 civilians killed",
+          "cites": [
+            "wiki:box:1387596099:casualties-side-2-"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:26Z",
+      "until": "2026-12-06T00:00:48Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0",
+          "cites": [
+            "wiki:2026-12-06:3"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:58Z",
+      "until": "2026-12-06T00:01:05Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
+          "cites": [
+            "news:dw:0b27cfe00e5a"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+          "cites": [
+            "news:bbc:be8bcb6d3458"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:06Z",
+      "until": "2026-12-06T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-06:3"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1387596099:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Herder-farmer_conflict_in_Nigeria:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q42377873:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:22Z",
+      "until": "2026-12-06T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-one-year-on-from-bondi-beach-shooting-australia-remembers",
+  "title": "Bondi Beach",
+  "subtitle": "News · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:00:53Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 141.18,
+    "south": -41.92,
+    "east": 161.18,
+    "north": -25.92
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-06T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": -170.82,
+      "lat": -20.7645,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:10Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:19Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:22Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:36Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:45Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:49Z",
+      "lon": 151.18,
+      "lat": -34.6075,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:53Z",
+      "lon": 126.18000000000006,
+      "lat": -34.6075,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Thousands gather at Bondi Beach for one-year anniversary of terror attack, Sky News reports.",
+      "cites": [
+        "news:sky:6a88e677b74d"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:09Z",
+      "text": "Bondi Beach is a beach and the surrounding suburb in Sydney, New South Wales, Australia.",
+      "cites": [
+        "wiki:rev:1388000283:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "text": "Sky News headlined it: “Thousands gather at Bondi Beach for one-year anniversary of terror attack”",
+      "cites": [
+        "news:sky:6a88e677b74d"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "France 24 headlined it: “Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack”",
+      "cites": [
+        "news:france24:61f643bfa219"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:39Z",
+      "text": "BBC News headlined it: “Crowds gather on Bondi Beach to mark anniversary of mass shooting”",
+      "cites": [
+        "news:bbc:3682812f0dcd"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "text": "Sources: Sky News, France 24, BBC News, Al Jazeera and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388000283:0",
+        "views:en:Bondi_Beach:30d",
+        "wd:Q673418:P17"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AU",
+    "lon": 151.18,
+    "lat": -33.92,
+    "label": "Sydney"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+          "cites": [
+            "news:sky:6a88e677b74d"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+          "cites": [
+            "news:france24:61f643bfa219"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+          "cites": [
+            "news:bbc:3682812f0dcd"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on",
+          "cites": [
+            "news:aljazeera:b3c5d568fdda"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+          "cites": [
+            "news:guardian:c2314ae85674"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:26Z",
+      "until": "2026-12-06T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388000283:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Bondi_Beach:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q673418:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:47Z",
+      "until": "2026-12-06T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

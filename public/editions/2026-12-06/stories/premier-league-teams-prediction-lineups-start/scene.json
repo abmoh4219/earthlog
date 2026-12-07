@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-premier-league-teams-prediction-lineups-start",
+  "title": "Premier League",
+  "subtitle": "Sports · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:09Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -12.92,
+    "south": 45.42,
+    "east": 7.08,
+    "north": 61.42
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 35.07999999999993,
+      "lat": 31.639499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:10Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:19Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:22Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1300000,
+      "heading": -14,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1177200.0679578641,
+      "heading": -2.6999999999999993,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:35Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1066000,
+      "heading": 8.600000000000001,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:39Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 9000000,
+      "heading": 0,
+      "pitch": -50,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 8149846.6243236745,
+      "heading": -10.5,
+      "pitch": -47.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:45Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 7380000,
+      "heading": -21,
+      "pitch": -45,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 9000000,
+      "heading": -12,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:55Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 8632496.741962895,
+      "heading": -10,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "lon": -2.92,
+      "lat": 45.42,
+      "range": 8280000,
+      "heading": -8,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:05Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:06Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "lon": -27.920000000000073,
+      "lat": 52.7325,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Chelsea impress in victory over 10-man Liverpool, France 24 reports.",
+      "cites": [
+        "news:france24:9a56ef494b7d"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:09Z",
+      "text": "The Premier League is a professional association football league in England and the highest level of the English football league system.",
+      "cites": [
+        "wiki:rev:1388996640:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "text": "Premier League took place at Liverpool.",
+      "cites": [
+        "wiki:box:1388996640:venue"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "text": "Arsenal (4th title) won.",
+      "cites": [
+        "wiki:box:1388996640:winner"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:36Z",
+      "text": "Read in 11 languages that day: most in English (9,343), then Spanish (1,080) and Japanese (740).",
+      "cites": [
+        "views:en:Premier_League:2026-12-06",
+        "views:es:Premier_League:2026-12-06",
+        "views:ja:プレミアリーグ:2026-12-06"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "text": "France 24 headlined it: “Premier League: Chelsea impress in victory over 10-man Liverpool”",
+      "cites": [
+        "news:france24:9a56ef494b7d"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:54Z",
+      "text": "Al Jazeera headlined it: “Tottenham Hotspur vs Arsenal LIVE – Premier League”",
+      "cites": [
+        "news:aljazeera:0227f2119ef7"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:02Z",
+      "text": "Sources: France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388996640:0",
+        "views:en:Premier_League:30d",
+        "wd:Q9448:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -2.92,
+    "lat": 53.42,
+    "label": "Liverpool"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:17Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-12-06T00:00:25Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-06T00:00:36Z",
+      "title": "Followed around the world"
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:02Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "result",
+      "kind": "facts",
+      "title": "The result",
+      "note": "From the event's Wikipedia infobox (revision of 2026-12-01).",
+      "items": [
+        {
+          "label": "Winner",
+          "text": "Arsenal (4th title)",
+          "cites": [
+            "wiki:box:1388996640:winner"
+          ]
+        },
+        {
+          "label": "Teams",
+          "text": "20 (since 1995–96)",
+          "cites": [
+            "wiki:box:1388996640:teams"
+          ]
+        },
+        {
+          "label": "Host country",
+          "text": "England",
+          "cites": [
+            "wiki:box:1388996640:host-country"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:26Z",
+      "until": "2026-12-06T00:00:36Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions on the day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 9343,
+          "text": "9,343",
+          "color": "#4cc38a",
+          "cites": [
+            "views:en:Premier_League:2026-12-06"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 1080,
+          "text": "1,080",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Premier_League:2026-12-06"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 740,
+          "text": "740",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:プレミアリーグ:2026-12-06"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 691,
+          "text": "691",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Premier_League:2026-12-06"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 656,
+          "text": "656",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Championnat_d'Angleterre_de_football:2026-12-06"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 531,
+          "text": "531",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Английская_Премьер-лига:2026-12-06"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 304,
+          "text": "304",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Premier_League:2026-12-06"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 294,
+          "text": "294",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Premier_League:2026-12-06"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:37Z",
+      "until": "2026-12-06T00:00:46Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+          "cites": [
+            "news:france24:9a56ef494b7d"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league",
+          "cites": [
+            "news:aljazeera:0227f2119ef7"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:47Z",
+      "until": "2026-12-06T00:01:02Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388996640:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Premier_League:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q9448:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:03Z",
+      "until": "2026-12-06T00:01:09Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

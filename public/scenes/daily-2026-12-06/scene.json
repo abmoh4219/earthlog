@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-06",
+  "title": "The world on 6 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-07T00:00:00Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 84.8,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:58:40Z",
+      "lon": 84.8,
+      "lat": -6.4,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T01:46:40Z",
+      "lon": -16.575,
+      "lat": 12.809999999999999,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T02:46:48Z",
+      "lon": -16.575,
+      "lat": 12.809999999999999,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T03:36:00Z",
+      "lon": 34.45972222,
+      "lat": 30.8675,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T04:55:12Z",
+      "lon": 34.45972222,
+      "lat": 30.8675,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T06:00:00Z",
+      "lon": -79.25,
+      "lat": -0.97333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T06:58:40Z",
+      "lon": -79.25,
+      "lat": -0.97333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T07:46:40Z",
+      "lon": 113.084,
+      "lat": -7.0064,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T08:45:20Z",
+      "lon": 113.084,
+      "lat": -7.0064,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T09:33:20Z",
+      "lon": -0.6925,
+      "lat": 51.36805556,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T10:32:00Z",
+      "lon": -0.6925,
+      "lat": 51.36805556,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T11:20:00Z",
+      "lon": 79.84277778,
+      "lat": 6.29444444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T12:21:36Z",
+      "lon": 79.84277778,
+      "lat": 6.29444444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T13:12:00Z",
+      "lon": 35.20527778,
+      "lat": 31.13666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T14:31:12Z",
+      "lon": 35.20527778,
+      "lat": 31.13666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T15:36:00Z",
+      "lon": -75.81833333,
+      "lat": 13.88555556,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T16:55:12Z",
+      "lon": -75.81833333,
+      "lat": 13.88555556,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T18:00:00Z",
+      "lon": 112.66583333,
+      "lat": -8.5325,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T19:19:12Z",
+      "lon": 112.66583333,
+      "lat": -8.5325,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-06T20:24:00Z",
+      "lon": 112.66583333,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T22:48:00Z",
+      "lon": 33.33194444,
+      "lat": 34.550833329999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-06T23:27:36Z",
+      "lon": 33.33194444,
+      "lat": 34.550833329999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": 33.33194444,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 5.2°S, 84.8°E, sustained winds of 90 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-06T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-06T01:46:40Z",
+      "text": "Politics: The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third…",
+      "cites": [
+        "wiki:2026-12-06:11"
+      ]
+    },
+    {
+      "t": "2026-12-06T03:36:00Z",
+      "text": "Conflict: Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in…",
+      "cites": [
+        "wiki:2026-12-06:1"
+      ]
+    },
+    {
+      "t": "2026-12-06T06:00:00Z",
+      "text": "Disaster: At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador…",
+      "cites": [
+        "wiki:2026-12-06:7"
+      ]
+    },
+    {
+      "t": "2026-12-06T07:46:40Z",
+      "text": "06:03 UTC. The day's strongest earthquake: magnitude 5.6, 589 km deep, 108 km NNE of Bangkalan, Indonesia.",
+      "cites": [
+        "usgs:us6000ug1q"
+      ]
+    },
+    {
+      "t": "2026-12-06T09:33:20Z",
+      "text": "Sports: In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time…",
+      "cites": [
+        "wiki:2026-12-06:14"
+      ]
+    },
+    {
+      "t": "2026-12-06T11:20:00Z",
+      "text": "Law & crime: Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians…",
+      "cites": [
+        "wiki:2026-12-06:10"
+      ]
+    },
+    {
+      "t": "2026-12-06T13:12:00Z",
+      "text": "Politics: Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and…",
+      "cites": [
+        "wiki:2026-12-06:12"
+      ]
+    },
+    {
+      "t": "2026-12-06T15:36:00Z",
+      "text": "Conflict: The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+      "cites": [
+        "wiki:2026-12-06:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T18:00:00Z",
+      "text": "Disaster: Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
+      "cites": [
+        "wiki:2026-12-06:8"
+      ]
+    },
+    {
+      "t": "2026-12-06T20:24:00Z",
+      "text": "Sports: The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his…",
+      "cites": [
+        "wiki:2026-12-06:15"
+      ]
+    },
+    {
+      "t": "2026-12-06T22:48:00Z",
+      "text": "Politics: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly…",
+      "cites": [
+        "wiki:2026-12-06:13"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:56:38Z"
+  }
+}

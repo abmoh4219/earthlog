@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-2026-formula-one-world-championship",
+  "title": "2026 Formula One World Championship",
+  "subtitle": "Culture · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:13Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-06T00:00:34Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-06T00:00:34Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 38,
+      "lat": 12,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 31874955.686243705,
+      "heading": 14,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 28864000,
+      "heading": 28,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:26Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 16000000,
+      "heading": 20,
+      "pitch": -85,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:30Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 14488616.221019866,
+      "heading": 9.5,
+      "pitch": -82.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:33Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 13120000,
+      "heading": -1,
+      "pitch": -80,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:57Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 20800000,
+      "heading": -10,
+      "pitch": -85,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:03Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 18835201.087325826,
+      "heading": -18.9,
+      "pitch": -82.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:05Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 17056000,
+      "heading": -27.8,
+      "pitch": -80,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:08Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 41600000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 34112000,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:13Z",
+      "lon": -25,
+      "lat": 20,
+      "range": 102336000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953.",
+      "cites": [
+        "wiki:2026-12-06:15"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "It was recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars.",
+      "cites": [
+        "wiki:rev:1389984386:1"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "The 2026 FIA Formula One World Championship was a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship.",
+      "cites": [
+        "wiki:rev:1389984386:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "Date: 2026. Began: 8 March 2026.",
+      "cites": [
+        "wd:Q115942640:P585",
+        "wd:Q115942640:P580"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:34Z",
+      "text": "78,707 people read about it on 6 December 2026: about 6× the usual.",
+      "cites": [
+        "views:en:2026_Formula_One_World_Championship:2026-12-06",
+        "views:en:2026_Formula_One_World_Championship:prior"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "text": "Read in 11 languages; after English, most in Italian (7,872).",
+      "cites": [
+        "views:en:2026_Formula_One_World_Championship:2026-12-06",
+        "views:it:Campionato_mondiale_di_Formula_1_2026:2026-12-06"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:50Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:it:Campionato_mondiale_di_Formula_1_2026:2026-12-06",
+        "views:es:Temporada_2026_de_Fórmula_1:2026-12-06",
+        "views:de:Formel-1-Weltmeisterschaft_2026:2026-12-06",
+        "views:ru:Формула-1_в_сезоне_2026:2026-12-06",
+        "views:fr:Championnat_du_monde_de_Formule_1_2026:2026-12-06",
+        "views:pl:Formuła_1_Sezon_2026:2026-12-06"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:58Z",
+      "text": "Reported by Sky Sports.",
+      "cites": [
+        "wiki:2026-12-06:15"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:06Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-06:15",
+        "wiki:rev:1389984386:1",
+        "views:en:2026_Formula_One_World_Championship:2026-12-06",
+        "wd:Q115942640:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-06T00:00:34Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-06T00:00:58Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-06T00:01:06Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: 2026 Formula One World Championship",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Date",
+          "text": "2026",
+          "cites": [
+            "wd:Q115942640:P585"
+          ]
+        },
+        {
+          "label": "Began",
+          "text": "8 March 2026",
+          "cites": [
+            "wd:Q115942640:P580"
+          ]
+        },
+        {
+          "label": "Ended",
+          "text": "6 December 2026",
+          "cites": [
+            "wd:Q115942640:P582"
+          ]
+        },
+        {
+          "label": "Sport",
+          "text": "automobile sport",
+          "cites": [
+            "wd:Q115942640:P641"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:25Z",
+      "until": "2026-12-06T00:00:34Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2026 Formula One World Championship",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-07",
+              "y": 23074
+            },
+            {
+              "x": "11-08",
+              "y": 54197
+            },
+            {
+              "x": "11-09",
+              "y": 39964
+            },
+            {
+              "x": "11-10",
+              "y": 19682
+            },
+            {
+              "x": "11-11",
+              "y": 14839
+            },
+            {
+              "x": "11-12",
+              "y": 13462
+            },
+            {
+              "x": "11-13",
+              "y": 10907
+            },
+            {
+              "x": "11-14",
+              "y": 9673
+            },
+            {
+              "x": "11-15",
+              "y": 9701
+            },
+            {
+              "x": "11-16",
+              "y": 9530
+            },
+            {
+              "x": "11-17",
+              "y": 8292
+            },
+            {
+              "x": "11-18",
+              "y": 8269
+            },
+            {
+              "x": "11-19",
+              "y": 8194
+            },
+            {
+              "x": "11-20",
+              "y": 9040
+            },
+            {
+              "x": "11-21",
+              "y": 14848
+            },
+            {
+              "x": "11-22",
+              "y": 67399
+            },
+            {
+              "x": "11-23",
+              "y": 24226
+            },
+            {
+              "x": "11-24",
+              "y": 14285
+            },
+            {
+              "x": "11-25",
+              "y": 11714
+            },
+            {
+              "x": "11-26",
+              "y": 10860
+            },
+            {
+              "x": "11-27",
+              "y": 11146
+            },
+            {
+              "x": "11-28",
+              "y": 13243
+            },
+            {
+              "x": "11-29",
+              "y": 40093
+            },
+            {
+              "x": "11-30",
+              "y": 25161
+            },
+            {
+              "x": "12-01",
+              "y": 12427
+            },
+            {
+              "x": "12-02",
+              "y": 10291
+            },
+            {
+              "x": "12-03",
+              "y": 10085
+            },
+            {
+              "x": "12-04",
+              "y": 11845
+            },
+            {
+              "x": "12-05",
+              "y": 17917
+            },
+            {
+              "x": "12-06",
+              "y": 78707
+            }
+          ],
+          "cites": [
+            "views:en:2026_Formula_One_World_Championship:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-06T00:00:35Z",
+      "until": "2026-12-06T00:00:58Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 78707,
+          "text": "78,707",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:2026_Formula_One_World_Championship:2026-12-06"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 7872,
+          "text": "7,872",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Campionato_mondiale_di_Formula_1_2026:2026-12-06"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 7306,
+          "text": "7,306",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Temporada_2026_de_Fórmula_1:2026-12-06"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 6225,
+          "text": "6,225",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Formel-1-Weltmeisterschaft_2026:2026-12-06"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 4714,
+          "text": "4,714",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Формула-1_в_сезоне_2026:2026-12-06"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 4708,
+          "text": "4,708",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Championnat_du_monde_de_Formule_1_2026:2026-12-06"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 3305,
+          "text": "3,305",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:Formuła_1_Sezon_2026:2026-12-06"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:35Z",
+      "until": "2026-12-06T00:00:58Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Sky Sports",
+          "text": "Open",
+          "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+          "cites": [
+            "wiki:2026-12-06:15"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:59Z",
+      "until": "2026-12-06T00:01:06Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-06:15"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389984386:1"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Formula_One_World_Championship:2026-12-06"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q115942640:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:07Z",
+      "until": "2026-12-06T00:01:13Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

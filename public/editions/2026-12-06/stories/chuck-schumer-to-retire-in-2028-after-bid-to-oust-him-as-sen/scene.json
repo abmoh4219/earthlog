@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-chuck-schumer-to-retire-in-2028-after-bid-to-oust-him-as-sen",
+  "title": "Chuck Schumer",
+  "subtitle": "People · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:29Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-06T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:29Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:34Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1837199.77271284,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1663655.151761329,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:41Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1506503.8136245287,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:44Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1837199.77271284,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1663655.151761329,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:51Z",
+      "lon": -73.48822929012465,
+      "lat": 40.64770192157301,
+      "range": 1506503.8136245287,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:55Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 4777487.249131033,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:58Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 4326198.703342216,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:00Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 3917539.544287447,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:03Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 4777487.249131033,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:12Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 4582404.790321436,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:21Z",
+      "lon": -85.84574507967308,
+      "lat": 39.76845747616757,
+      "range": 4395288.26920055,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:25Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:26Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:29Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader, The Guardian reports.",
+      "cites": [
+        "news:guardian:dbec65b0ee56"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "Schumer was reelected Senate Democratic leader (thus will become Majority Leader in January) by the party caucus on December 1, 2026, defeating Maryland Senator Chris Van Hollen.",
+      "cites": [
+        "wiki:rev:1389978777:18"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "Charles Ellis Schumer (born November 23, 1950) is an American politician serving since 1999 as a United States senator from New York.",
+      "cites": [
+        "wiki:rev:1389978777:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "Chuck Schumer was born on 23 November 1950 in New York City.",
+      "cites": [
+        "wd:Q380900:P569",
+        "wd:Q380900:P19"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "Educated at Harvard College, Harvard Law School and James Madison High School.",
+      "cites": [
+        "wd:Q380900:P69:Q49123",
+        "wd:Q380900:P69:Q49122",
+        "wd:Q380900:P69:Q6138769"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:37Z",
+      "text": "Worked in Washington, D.C.",
+      "cites": [
+        "wd:Q380900:P937:Q61"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "text": "2 awards on record, among them Time 100 (2022) and Order of Merit, 1st class (2024).",
+      "cites": [
+        "wd:Q380900:P166:Q604370",
+        "wd:Q380900:P166:Q29017353"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "text": "The Guardian headlined it: “Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader”",
+      "cites": [
+        "news:guardian:dbec65b0ee56"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:08Z",
+      "text": "DW headlined it: “Chuck Schumer to retire from US Senate in 2029”",
+      "cites": [
+        "news:dw:99ef0b037f03"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:15Z",
+      "text": "Al Jazeera headlined it: “US Senator Chuck Schumer announces his retirement after 2028 election”",
+      "cites": [
+        "news:aljazeera:3442876d80da"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:22Z",
+      "text": "Sources: The Guardian, DW, Al Jazeera and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389978777:18",
+        "views:en:Chuck_Schumer:30d",
+        "wd:Q380900:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-06T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:22Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1950 born",
+          "text": "New York City",
+          "cites": [
+            "wd:Q380900:P19"
+          ]
+        },
+        {
+          "label": "1971",
+          "text": "Harvard College",
+          "cites": [
+            "wd:Q380900:P69:Q49123"
+          ]
+        },
+        {
+          "label": "1974",
+          "text": "Harvard Law School",
+          "cites": [
+            "wd:Q380900:P69:Q49122"
+          ]
+        },
+        {
+          "label": "1967",
+          "text": "James Madison High School",
+          "cites": [
+            "wd:Q380900:P69:Q6138769"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Washington, D.C.",
+          "cites": [
+            "wd:Q380900:P937:Q61"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:33Z",
+      "until": "2026-12-06T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2022",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q380900:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2024",
+          "text": "Order of Merit, 1st class",
+          "cites": [
+            "wd:Q380900:P166:Q29017353"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:43Z",
+      "until": "2026-12-06T00:00:52Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "cites": [
+            "news:guardian:dbec65b0ee56"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184",
+          "cites": [
+            "news:dw:99ef0b037f03"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029",
+          "cites": [
+            "news:aljazeera:3442876d80da"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+          "cites": [
+            "news:bbc:31e1e2b0c600"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:02Z",
+      "until": "2026-12-06T00:01:22Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389978777:18"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Chuck_Schumer:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q380900:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:23Z",
+      "until": "2026-12-06T00:01:29Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

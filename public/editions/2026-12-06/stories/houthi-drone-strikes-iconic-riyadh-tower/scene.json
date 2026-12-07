@@ -1,0 +1,511 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-houthi-drone-strikes-iconic-riyadh-tower",
+  "title": "Houthis",
+  "subtitle": "Tech & business · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:30Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 36.77,
+    "south": 16.64,
+    "east": 56.77,
+    "north": 32.64
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-06T00:00:42Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-12-06T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-06T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 84.76999999999998,
+      "lat": 14.3715,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": 46.77,
+      "lat": 23.9525,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": 46.77,
+      "lat": 23.9525,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": 46.77,
+      "lat": 23.9525,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": 43.759166666666665,
+      "lat": 16.14,
+      "range": 800000,
+      "heading": 18,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:29Z",
+      "lon": 43.759166666666665,
+      "lat": 16.14,
+      "range": 724430.8110509933,
+      "heading": 9.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "lon": 43.759166666666665,
+      "lat": 16.14,
+      "range": 656000,
+      "heading": 0.1999999999999993,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:34Z",
+      "lon": 43.759166666666665,
+      "lat": 14.940000000000001,
+      "range": 2600000,
+      "heading": -10,
+      "pitch": -46,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "lon": 43.759166666666665,
+      "lat": 14.940000000000001,
+      "range": 2354400.1359157283,
+      "heading": 0.5,
+      "pitch": -43.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:41Z",
+      "lon": 43.759166666666665,
+      "lat": 14.940000000000001,
+      "range": 2132000,
+      "heading": 11,
+      "pitch": -41,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:45Z",
+      "lon": 57.40245369295321,
+      "lat": 26.34888417333394,
+      "range": 5322544.467008434,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:51Z",
+      "lon": 57.40245369295321,
+      "lat": 26.34888417333394,
+      "range": 4819769.006362371,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:57Z",
+      "lon": 57.40245369295321,
+      "lat": 26.34888417333394,
+      "range": 4364486.462946916,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 2183760.6688699936,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:04Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 1977479.3906134365,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:06Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 1790683.7484733947,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 2183760.6688699936,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:16Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 2094589.651027437,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:22Z",
+      "lon": 45.226110939332315,
+      "lat": 20.35980784043828,
+      "range": 2009059.8153603943,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:26Z",
+      "lon": 46.77,
+      "lat": 23.9525,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:27Z",
+      "lon": 46.77,
+      "lat": 23.9525,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:30Z",
+      "lon": 21.769999999999982,
+      "lat": 23.9525,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "Houthi drone strikes iconic Riyadh tower, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:398cc0f322eb"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "Saleh declared the split in a televised statement on 2 December, calling on his supporters to take back the country, and expressed openness to a dialogue with the Saudi-led coalition.",
+      "cites": [
+        "wiki:rev:1389002186:61"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "The Houthis, officially known as Ansar Allah or Ansarullah, are a Zaydi revivalist and Shia Islamist political and paramilitary organization that emerged from Yemen in the 1990s.",
+      "cites": [
+        "wiki:rev:1389002186:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "Houthis is headquartered in Saada, Yemen.",
+      "cites": [
+        "wd:Q3042087:P159"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "Founded in 2000 by Hussein al-Houthi.",
+      "cites": [
+        "wd:Q3042087:P571",
+        "wd:Q3042087:P112"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "text": "29 November: Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country by the Houthis.",
+      "cites": [
+        "wiki:2026-11-29:3"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:50Z",
+      "text": "3 December: Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
+      "cites": [
+        "wiki:2026-12-03:2"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:07Z",
+      "text": "France 24 headlined it: “🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone”",
+      "cites": [
+        "news:france24:70cbf4517ac5"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:15Z",
+      "text": "Al Jazeera headlined it: “Houthi drone strikes iconic Riyadh tower”",
+      "cites": [
+        "news:aljazeera:398cc0f322eb"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:23Z",
+      "text": "Sources: 2 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, Wikipedia, Portal:Current events/2026 November 29 and Wikipedia, Portal:Current events/2026 December 3. Every caption links to the evidence it rests ",
+      "cites": [
+        "wiki:rev:1389002186:61",
+        "views:en:Houthis:30d",
+        "wd:Q3042087:P571",
+        "wiki:2026-11-29:3",
+        "wiki:2026-12-03:2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SA",
+    "lon": 46.77,
+    "lat": 24.64,
+    "label": "Riyadh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "Headquarters"
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "title": "How it unfolded"
+    },
+    {
+      "t": "2026-12-06T00:00:58Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-06T00:01:07Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:23Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Houthis",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "2000",
+          "cites": [
+            "wd:Q3042087:P571"
+          ]
+        },
+        {
+          "label": "Founded by",
+          "text": "Hussein al-Houthi",
+          "cites": [
+            "wd:Q3042087:P112"
+          ]
+        },
+        {
+          "label": "Chair",
+          "text": "Abd al-Malik al-Houthi",
+          "cites": [
+            "wd:Q3042087:P488"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "ansarollah.com.ye",
+          "url": "https://ansarollah.com.ye/",
+          "cites": [
+            "wd:Q3042087:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:33Z",
+      "until": "2026-12-06T00:00:42Z"
+    },
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "29 November",
+          "text": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore…",
+          "cites": [
+            "wiki:2026-11-29:3"
+          ]
+        },
+        {
+          "label": "3 December",
+          "text": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh…",
+          "cites": [
+            "wiki:2026-12-03:2"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:43Z",
+      "until": "2026-12-06T00:00:58Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "cites": [
+            "news:france24:70cbf4517ac5"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+          "cites": [
+            "news:aljazeera:398cc0f322eb"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:08Z",
+      "until": "2026-12-06T00:01:23Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389002186:61"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Houthis:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q3042087:P571"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 November…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_November_29&oldid=1388812451",
+          "cites": [
+            "wiki:2026-11-29:3"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December 3",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_3&oldid=1389489709",
+          "cites": [
+            "wiki:2026-12-03:2"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:24Z",
+      "until": "2026-12-06T00:01:30Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

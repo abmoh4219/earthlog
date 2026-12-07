@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-max-verstappen",
+  "title": "Max Verstappen",
+  "subtitle": "People · 6 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:40Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -10.6925,
+    "south": 44.00805556,
+    "east": 9.3075,
+    "north": 60.00805556
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-06T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-06T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-06T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-06T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 37.307500000000005,
+      "lat": 30.792333336,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:27Z",
+      "lon": 5.3384972222222,
+      "lat": 50.030480555556004,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:29Z",
+      "lon": 5.3384972222222,
+      "lat": 50.030480555556004,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "lon": 5.3384972222222,
+      "lat": 50.030480555556004,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:35Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2654444.2155659935,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2403701.469965113,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:41Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2176644.2567641144,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:44Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2654444.2155659935,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2403701.469965113,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:51Z",
+      "lon": 8.322054593313494,
+      "lat": 45.82301378872143,
+      "range": 2176644.2567641144,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:55Z",
+      "lon": 24.134568737705084,
+      "lat": 42.12241896994803,
+      "range": 17226777.318005614,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:58Z",
+      "lon": 24.134568737705084,
+      "lat": 42.12241896994803,
+      "range": 15599510.330347078,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:00Z",
+      "lon": 24.134568737705084,
+      "lat": 42.12241896994803,
+      "range": 14125957.400764603,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:04Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:14Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:24Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:28Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:01:30Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:32Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:35Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:36Z",
+      "lon": -0.6925,
+      "lat": 51.32055556,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:40Z",
+      "lon": -25.692499999999995,
+      "lat": 51.32055556,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi…",
+      "cites": [
+        "wiki:2026-12-06:14"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "On 2 December 2026, Max Verstappen announced that he would be racing at the 2027 24 Hours of Daytona in 2027 alongside Daniel Juncadella and Jules Gounon in a Mercedes GT3.",
+      "cites": [
+        "wiki:rev:1389953681:447"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "Max Emilian Verstappen (born 30 September 1997) is a Dutch and Belgian racing driver who competes under the Dutch flag in Formula One for Red Bull Racing.",
+      "cites": [
+        "wiki:rev:1389953681:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "Max Verstappen was born on 30 September 1997 in Hasselt.",
+      "cites": [
+        "wd:Q2239218:P569",
+        "wd:Q2239218:P19"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "text": "2 places on record across a life.",
+      "cites": [
+        "wd:Q2239218:P54:Q141818",
+        "wd:Q2239218:P551:Q235"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "text": "4 awards on record, among them Lorenzo Bandini Trophy (2016) and Officer of the Order of Orange-Nassau (2021).",
+      "cites": [
+        "wd:Q2239218:P166:Q1997220",
+        "wd:Q2239218:P166:Q15646830"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:52Z",
+      "text": "Also named in the reports: Yas Marina Circuit, Hasselt.",
+      "cites": [
+        "wiki:2026-12-06:14"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "text": "46,414 people read about it on 6 December 2026: about 6× the usual.",
+      "cites": [
+        "views:en:Max_Verstappen:2026-12-06",
+        "views:en:Max_Verstappen:prior"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "text": "Read in 11 languages; after English, most in Italian (9,203).",
+      "cites": [
+        "views:en:Max_Verstappen:2026-12-06",
+        "views:it:Max_Verstappen:2026-12-06"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:17Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:it:Max_Verstappen:2026-12-06",
+        "views:es:Max_Verstappen:2026-12-06",
+        "views:de:Max_Verstappen:2026-12-06",
+        "views:fr:Max_Verstappen:2026-12-06",
+        "views:pt:Max_Verstappen:2026-12-06",
+        "views:ru:Ферстаппен,_Макс:2026-12-06"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:25Z",
+      "text": "Reported by ESPN.",
+      "cites": [
+        "wiki:2026-12-06:14"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:33Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-06:14",
+        "wiki:rev:1389953681:447",
+        "views:en:Max_Verstappen:2026-12-06",
+        "wd:Q2239218:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -0.6925,
+    "lat": 52.00805556,
+    "label": "Red Bull Racing"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-06T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-06T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-06T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-06T00:01:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-06T00:01:33Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1997 born",
+          "text": "Hasselt",
+          "cites": [
+            "wd:Q2239218:P19"
+          ]
+        },
+        {
+          "label": "2015–16",
+          "text": "Scuderia Toro Rosso",
+          "cites": [
+            "wd:Q2239218:P54:Q141818"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Monaco",
+          "cites": [
+            "wd:Q2239218:P551:Q235"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:33Z",
+      "until": "2026-12-06T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2014",
+          "text": "Talent of the year",
+          "cites": [
+            "wd:Q2239218:P166:Q22987695"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "Dutch Sportsman of the year",
+          "cites": [
+            "wd:Q2239218:P166:Q1430849"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "Lorenzo Bandini Trophy",
+          "cites": [
+            "wd:Q2239218:P166:Q1997220"
+          ]
+        },
+        {
+          "label": "2021",
+          "text": "Officer of the Order of Orange-Nassau",
+          "cites": [
+            "wd:Q2239218:P166:Q15646830"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:43Z",
+      "until": "2026-12-06T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Max Verstappen",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-07",
+              "y": 8956
+            },
+            {
+              "x": "11-08",
+              "y": 14571
+            },
+            {
+              "x": "11-09",
+              "y": 10868
+            },
+            {
+              "x": "11-10",
+              "y": 7212
+            },
+            {
+              "x": "11-11",
+              "y": 6120
+            },
+            {
+              "x": "11-12",
+              "y": 5582
+            },
+            {
+              "x": "11-13",
+              "y": 4721
+            },
+            {
+              "x": "11-14",
+              "y": 4677
+            },
+            {
+              "x": "11-15",
+              "y": 4551
+            },
+            {
+              "x": "11-16",
+              "y": 4266
+            },
+            {
+              "x": "11-17",
+              "y": 4128
+            },
+            {
+              "x": "11-18",
+              "y": 3812
+            },
+            {
+              "x": "11-19",
+              "y": 3717
+            },
+            {
+              "x": "11-20",
+              "y": 3833
+            },
+            {
+              "x": "11-21",
+              "y": 7446
+            },
+            {
+              "x": "11-22",
+              "y": 45921
+            },
+            {
+              "x": "11-23",
+              "y": 15518
+            },
+            {
+              "x": "11-24",
+              "y": 9129
+            },
+            {
+              "x": "11-25",
+              "y": 7654
+            },
+            {
+              "x": "11-26",
+              "y": 6873
+            },
+            {
+              "x": "11-27",
+              "y": 6777
+            },
+            {
+              "x": "11-28",
+              "y": 6587
+            },
+            {
+              "x": "11-29",
+              "y": 9019
+            },
+            {
+              "x": "11-30",
+              "y": 6932
+            },
+            {
+              "x": "12-01",
+              "y": 5310
+            },
+            {
+              "x": "12-02",
+              "y": 5711
+            },
+            {
+              "x": "12-03",
+              "y": 12456
+            },
+            {
+              "x": "12-04",
+              "y": 9639
+            },
+            {
+              "x": "12-05",
+              "y": 7603
+            },
+            {
+              "x": "12-06",
+              "y": 46414
+            }
+          ],
+          "cites": [
+            "views:en:Max_Verstappen:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-06T00:01:02Z",
+      "until": "2026-12-06T00:01:25Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 46414,
+          "text": "46,414",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 9203,
+          "text": "9,203",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 7679,
+          "text": "7,679",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 7476,
+          "text": "7,476",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 6071,
+          "text": "6,071",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 4675,
+          "text": "4,675",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 2833,
+          "text": "2,833",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Ферстаппен,_Макс:2026-12-06"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:02Z",
+      "until": "2026-12-06T00:01:25Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "ESPN",
+          "text": "Open",
+          "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win",
+          "cites": [
+            "wiki:2026-12-06:14"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:26Z",
+      "until": "2026-12-06T00:01:33Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-06:14"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389953681:447"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Max_Verstappen:2026-12-06"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q2239218:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:34Z",
+      "until": "2026-12-06T00:01:40Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}

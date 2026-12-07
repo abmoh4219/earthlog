@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "id": "story-2026-12-06-2026-gambian-presidential-election",
+  "title": "2026 Gambian presidential election",
+  "subtitle": "Election · 6 December 2026 · Update, day 2",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-06T00:00:00Z",
+    "end": "2026-12-06T00:01:14Z"
+  },
+  "focus": "2026-12-06T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -26.575,
+    "south": 5.449999999999999,
+    "east": -6.574999999999999,
+    "north": 21.45
+  },
+  "imagery": {
+    "day": "2026-12-06",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-12-06T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "lon": 21.424999999999955,
+      "lat": 7.657499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-06T00:00:04Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-06T00:00:14Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:23Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:26Z",
+      "lon": -16.575,
+      "lat": 10.7625,
+      "range": 2600000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:32Z",
+      "lon": -16.575,
+      "lat": 10.7625,
+      "range": 2354400.1359157283,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:37Z",
+      "lon": -16.575,
+      "lat": 10.7625,
+      "range": 2132000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:40Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:43Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:45Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:48Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:00:57Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:06Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:09Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:10Z",
+      "lon": -16.575,
+      "lat": 12.7625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-06T00:01:14Z",
+      "lon": -41.57499999999999,
+      "lat": 12.7625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "text": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+      "cites": [
+        "wiki:2026-12-06:11"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:08Z",
+      "text": "The lead of Barrow over Darboe was maintained after results from 21 constituencies were declared by the midday of 6 December.",
+      "cites": [
+        "wiki:rev:1390071206:60"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:16Z",
+      "text": "Presidential elections were held in the Gambia on 5 December 2026.",
+      "cites": [
+        "wiki:rev:1390071206:0"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "text": "National People's Party (The Gambia) led with 39.25% of the vote.",
+      "cites": [
+        "elex:2026-gambian-presidential-election:party1"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:31Z",
+      "text": "Turnout: 68.84%.",
+      "cites": [
+        "elex:2026-gambian-presidential-election:summary"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "text": "Reported by AP and APA.",
+      "cites": [
+        "wiki:2026-12-06:11"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "text": "DW headlined it: “Barrow seeking third term in Gambia's presidential election”",
+      "cites": [
+        "news:dw:b297bbaad4bd"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:00:53Z",
+      "text": "France 24 headlined it: “Incumbent Gambian President Barrow secures third term after marble count”",
+      "cites": [
+        "news:france24:ce961759b6ea"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:00Z",
+      "text": "BBC News headlined it: “Gambian president wins third term in tight election”",
+      "cites": [
+        "news:bbc:308bc9329b67"
+      ]
+    },
+    {
+      "t": "2026-12-06T00:01:07Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-06:11",
+        "wiki:rev:1390071206:60",
+        "views:en:2026_Gambian_presidential_election:30d",
+        "wd:Q111594398:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GM",
+    "lon": -16.575,
+    "lat": 13.45,
+    "label": "the Gambia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-06T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-06T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-06T00:00:38Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-06T00:00:46Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-06T00:01:07Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "votes",
+      "kind": "bars",
+      "title": "Share of the vote",
+      "unit": "%",
+      "items": [
+        {
+          "label": "National People's Party (The Gambia)",
+          "value": 39.25,
+          "text": "39.25%",
+          "color": "#4a8cf7",
+          "cites": [
+            "elex:2026-gambian-presidential-election:party1"
+          ]
+        },
+        {
+          "label": "United Democratic Party (The Gambia)",
+          "value": 34.5,
+          "text": "34.5%",
+          "color": "#fbfa60",
+          "cites": [
+            "elex:2026-gambian-presidential-election:party2"
+          ]
+        },
+        {
+          "label": "Unite for Nation, Integrity, Transformation and Equality",
+          "value": 13.24,
+          "text": "13.24%",
+          "color": "#e3b341",
+          "cites": [
+            "elex:2026-gambian-presidential-election:party4"
+          ]
+        },
+        {
+          "label": "Independent",
+          "value": 11.35,
+          "text": "11.35%",
+          "color": "#4cc38a",
+          "cites": [
+            "elex:2026-gambian-presidential-election:party5"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:25Z",
+      "until": "2026-12-06T00:00:38Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+          "cites": [
+            "wiki:2026-12-06:11"
+          ]
+        },
+        {
+          "label": "APA",
+          "text": "Open",
+          "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/",
+          "cites": [
+            "wiki:2026-12-06:11"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:39Z",
+      "until": "2026-12-06T00:00:46Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951",
+          "cites": [
+            "news:dw:b297bbaad4bd"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+          "cites": [
+            "news:france24:ce961759b6ea"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+          "cites": [
+            "news:bbc:308bc9329b67"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+          "cites": [
+            "news:aljazeera:dfb074cbb3de"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:00:47Z",
+      "until": "2026-12-06T00:01:07Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-06:11"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390071206:60"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Gambian_presidential_election:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q111594398:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-06T00:01:08Z",
+      "until": "2026-12-06T00:01:14Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-07T08:55:44Z"
+  }
+}
