@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "id": "story-2026-12-07-brazilian-drug-war",
+  "title": "Brazilian drug war",
+  "subtitle": "Conflict · 7 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-07T00:00:00Z",
+    "end": "2026-12-07T00:01:12Z"
+  },
+  "focus": "2026-12-07T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -73.18333333000001,
+    "south": -25.8,
+    "east": -53.18333333,
+    "north": -9.8
+  },
+  "imagery": {
+    "day": "2026-12-07",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-07T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-07T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-07T00:00:48Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": -25.183333329999982,
+      "lat": -11.0925,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-07T00:00:04Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:10Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:16Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:19Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:22Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:24Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:27Z",
+      "lon": -63.18333333,
+      "lat": -19.8,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:37Z",
+      "lon": -63.18333333,
+      "lat": -19.8,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:47Z",
+      "lon": -63.18333333,
+      "lat": -19.8,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:51Z",
+      "lon": -53.36234297752019,
+      "lat": -21.671462241861732,
+      "range": 5165939.349855273,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:54Z",
+      "lon": -53.36234297752019,
+      "lat": -21.671462241861732,
+      "range": 4677957.04131987,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:56Z",
+      "lon": -53.36234297752019,
+      "lat": -21.671462241861732,
+      "range": 4236070.266881323,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:00Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:01:02Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:04Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:07Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:08Z",
+      "lon": -63.18333333,
+      "lat": -18.4875,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:12Z",
+      "lon": -88.18333332999998,
+      "lat": -18.4875,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "text": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+      "cites": [
+        "wiki:2026-12-07:1"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:09Z",
+      "text": "The Brazilian drug war is an ongoing conflict fought mainly between police militias, drug cartels and federal (or state) security forces in Brazil.",
+      "cites": [
+        "wiki:rev:1390187428:0"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "text": "On the map: Santa Cruz de la Sierra, Bolivia, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-07:1"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:25Z",
+      "text": "The article lists two sides: Federal Government, Armed Forces, * Army; Drug cartels, Primeiro Comando da Capital, Comando Vermelho.",
+      "cites": [
+        "wiki:box:1390187428:side-1",
+        "wiki:box:1390187428:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:33Z",
+      "text": "Wikipedia lists it as ongoing.",
+      "cites": [
+        "wiki:box:1390187428:status"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:40Z",
+      "text": "Casualties, as Wikipedia records them from its sources: 50,000+ killed.",
+      "cites": [
+        "wiki:box:1390187428:casualties"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:48Z",
+      "text": "Also named in the reports: Greater Rio de Janeiro.",
+      "cites": [
+        "wiki:2026-12-07:1"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:57Z",
+      "text": "Reported by AFP.",
+      "cites": [
+        "wiki:2026-12-07:1"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:05Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-07:1",
+        "wiki:rev:1390187428:0",
+        "views:en:Brazilian_drug_war:30d",
+        "wd:Q112610292:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BO",
+    "lon": -63.18333333,
+    "lat": -17.8,
+    "label": "Santa Cruz de la Sierra"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-07T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-07T00:00:48Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-07T00:00:57Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-07T00:01:05Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Federal Government, Armed Forces, * Army",
+          "cites": [
+            "wiki:box:1390187428:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Drug cartels, Primeiro Comando da Capital, Comando Vermelho",
+          "cites": [
+            "wiki:box:1390187428:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "Ongoing",
+          "cites": [
+            "wiki:box:1390187428:status"
+          ]
+        },
+        {
+          "label": "Casualties",
+          "text": "50,000+ killed",
+          "cites": [
+            "wiki:box:1390187428:casualties"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:26Z",
+      "until": "2026-12-07T00:00:48Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss",
+          "cites": [
+            "wiki:2026-12-07:1"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:58Z",
+      "until": "2026-12-07T00:01:05Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-07:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390187428:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Brazilian_drug_war:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q112610292:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:01:06Z",
+      "until": "2026-12-07T00:01:12Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-08T00:39:55Z"
+  }
+}

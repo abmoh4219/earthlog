@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "id": "story-2026-12-07-israel-s-eisenkot-announces-he-can-form-government-and-oust",
+  "title": "Gadi Eisenkot",
+  "subtitle": "People · 7 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-07T00:00:00Z",
+    "end": "2026-12-07T00:01:29Z"
+  },
+  "focus": "2026-12-07T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.450000000000003,
+    "south": 23.5,
+    "east": 44.45,
+    "north": 39.5
+  },
+  "imagery": {
+    "day": "2026-12-07",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-07T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-07T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": 72.45000000000005,
+      "lat": 18.4875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-07T00:00:04Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:14Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:23Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:26Z",
+      "lon": 35.524722222222,
+      "lat": 31.889722222221998,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:29Z",
+      "lon": 35.524722222222,
+      "lat": 31.889722222221998,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:31Z",
+      "lon": 35.524722222222,
+      "lat": 31.889722222221998,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:35Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:38Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 19921847.303902317,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:41Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 18040000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:44Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:48Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:51Z",
+      "lon": 22.145443422399637,
+      "lat": 37.006496803526296,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:55Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:58Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:00Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:03Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:12Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:21Z",
+      "lon": 34.98356035131959,
+      "lat": 31.84599628668857,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:24Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:25Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:29Z",
+      "lon": 9.450000000000045,
+      "lat": 30.8125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "text": "Eisenkot says he has reached deal to become Israel's next prime minister, Sky News reports.",
+      "cites": [
+        "news:sky:4262bbeaec0f"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:08Z",
+      "text": "Eisenkot indicated that he supports military service exemptions for full-time yeshiva students, but opposes the longstanding system that granted significant exemptions to ultra-Orthodox men following the October 7…",
+      "cites": [
+        "wiki:rev:1390144364:16"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:16Z",
+      "text": "Gadi Eisenkot (; born 19 May 1960) is an Israeli military officer and politician serving as a member of the Knesset for Yashar.",
+      "cites": [
+        "wiki:rev:1390144364:0"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:24Z",
+      "text": "Gadi Eisenkot was born on 19 May 1960 in Tiberias.",
+      "cites": [
+        "wd:Q796885:P569",
+        "wd:Q796885:P19"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:32Z",
+      "text": "Educated at Tel Aviv University, University of Haifa and United States Army War College.",
+      "cites": [
+        "wd:Q796885:P69:Q319239",
+        "wd:Q796885:P69:Q591115",
+        "wd:Q796885:P69:Q635078"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:42Z",
+      "text": "4 awards on record, among them Commander of the Legion of Merit and First Lebanon War campaign ribbon.",
+      "cites": [
+        "wd:Q796885:P166:Q17231611",
+        "wd:Q796885:P166:Q7048724"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:01Z",
+      "text": "Sky News headlined it: “Eisenkot says he has reached deal to become Israel's next prime minister”",
+      "cites": [
+        "news:sky:4262bbeaec0f"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:08Z",
+      "text": "Al Jazeera headlined it: “US military launches another boat strike in Caribbean Sea, killing two”",
+      "cites": [
+        "news:aljazeera:ccc942f6f4b4"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:15Z",
+      "text": "DW headlined it: “US military kills 2 in Caribbean boat strike”",
+      "cites": [
+        "news:dw:43b9ad90f597"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:22Z",
+      "text": "Sources: Sky News, Al Jazeera, DW, BBC News, NPR, France 24 and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390144364:16",
+        "views:en:Gadi_Eisenkot:30d",
+        "wd:Q796885:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza Strip"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-07T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-07T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-07T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-07T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-07T00:01:01Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-07T00:01:22Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1960 born",
+          "text": "Tiberias",
+          "cites": [
+            "wd:Q796885:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Tel Aviv University",
+          "cites": [
+            "wd:Q796885:P69:Q319239"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "University of Haifa",
+          "cites": [
+            "wd:Q796885:P69:Q591115"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "United States Army War College",
+          "cites": [
+            "wd:Q796885:P69:Q635078"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Herzliya",
+          "cites": [
+            "wd:Q796885:P551:Q152491"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:33Z",
+      "until": "2026-12-07T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "Award",
+          "text": "Commander of the Legion of Merit",
+          "cites": [
+            "wd:Q796885:P166:Q17231611"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "First Lebanon War campaign ribbon",
+          "cites": [
+            "wd:Q796885:P166:Q7048724"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Second Lebanon War campaign ribbon",
+          "cites": [
+            "wd:Q796885:P166:Q12403639"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Operation Protective Edge campaign ribbon",
+          "cites": [
+            "wd:Q796885:P166:Q20502754"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:43Z",
+      "until": "2026-12-07T00:00:52Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
+          "cites": [
+            "news:sky:4262bbeaec0f"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
+          "cites": [
+            "news:aljazeera:ccc942f6f4b4"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239",
+          "cites": [
+            "news:dw:43b9ad90f597"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+          "cites": [
+            "news:bbc:afb24c40f978"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "cites": [
+            "news:npr:85b9bb8428a0"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261207-israel-who-is-gadi-eisenkot",
+          "cites": [
+            "news:france24:dba0ed5022a6"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:01:02Z",
+      "until": "2026-12-07T00:01:22Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390144364:16"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Gadi_Eisenkot:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q796885:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:01:23Z",
+      "until": "2026-12-07T00:01:29Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-08T00:39:55Z"
+  }
+}

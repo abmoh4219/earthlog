@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "id": "story-2026-12-07-car-bomb-used-in-militant-attack-on-pakistani-mine-officials",
+  "title": "Foreign hostages in Pakistan",
+  "subtitle": "Conflict · 7 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-07T00:00:00Z",
+    "end": "2026-12-07T00:00:48Z"
+  },
+  "focus": "2026-12-07T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 55.7,
+    "south": 19.7,
+    "east": 75.7,
+    "north": 35.7
+  },
+  "imagery": {
+    "day": "2026-12-07",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-07T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-07T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": 103.70000000000005,
+      "lat": 16.2075,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-07T00:00:04Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:10Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:16Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:19Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:22Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:24Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:27Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:34Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:40Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:43Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:44Z",
+      "lon": 65.7,
+      "lat": 27.0125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:48Z",
+      "lon": 40.700000000000045,
+      "lat": 27.0125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "text": "Pakistan says huge car bomb used in mine attack, blames India, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:70f56ebfbd9e"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:25Z",
+      "text": "Al Jazeera headlined it: “Pakistan says huge car bomb used in mine attack, blames India”",
+      "cites": [
+        "news:aljazeera:70f56ebfbd9e"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:33Z",
+      "text": "DW headlined it: “Will Balochistan militancy harm Pakistan's foreign investment push?”",
+      "cites": [
+        "news:dw:f707376ba56e"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:41Z",
+      "text": "Sources: Al Jazeera and DW, Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1367554586:0",
+        "views:en:Foreign_hostages_in_Pakistan:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PK",
+    "lon": 65.7,
+    "lat": 27.7,
+    "label": "Balochistan"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-07T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-07T00:00:41Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+          "cites": [
+            "news:aljazeera:70f56ebfbd9e"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468",
+          "cites": [
+            "news:dw:f707376ba56e"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:26Z",
+      "until": "2026-12-07T00:00:41Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1367554586:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Foreign_hostages_in_Pakistan:30d"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:42Z",
+      "until": "2026-12-07T00:00:48Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-08T00:39:55Z"
+  }
+}

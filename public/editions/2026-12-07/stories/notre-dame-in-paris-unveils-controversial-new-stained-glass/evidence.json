@@ -1,0 +1,79 @@
+[
+  {
+    "id": "news:bbc:c6a122a22c4a",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-07T00:00:00Z",
+    "label": "BBC News: New stained-glass windows unveiled in Notre-Dame Cathedral (13:43 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+    "quote": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:dcfbfa77d4ae",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-07T00:00:00Z",
+    "label": "France 24: Controversial new Notre-Dame windows unveiled in Paris (15:59 UTC)",
+    "url": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+    "quote": "Controversial new Notre-Dame windows unveiled in Paris",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:2440ce81155a",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-07T00:00:00Z",
+    "label": "The Guardian: Notre Dame in Paris unveils controversial new stained-glass windows (17:33 UTC)",
+    "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+    "quote": "Notre Dame in Paris unveils controversial new stained-glass windows",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388147215:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Notre-Dame de Paris\" (revision of 2026-11-26 20:20 UTC)",
+    "quote": "Notre-Dame de Paris (: \"Cathedral of Our Lady of Paris\"), often referred to simply as Notre-Dame, is a medieval Catholic cathedral and basilica on the Île de la Cité (an island in the River Seine), in the 4th arrondissement of Paris, France.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Notre-Dame_de_Paris&oldid=1388147215"
+  },
+  {
+    "id": "views:en:Notre-Dame_de_Paris:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Notre-Dame de Paris\", 8 November 2026 to 7 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Notre-Dame_de_Paris&range=latest-30"
+  },
+  {
+    "id": "wd:Q2981:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Notre-Dame de Paris\": location Île de la Cité",
+    "url": "https://www.wikidata.org/wiki/Q2981#P276"
+  },
+  {
+    "id": "wd:Q2981:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Notre-Dame de Paris\": founded 1163",
+    "url": "https://www.wikidata.org/wiki/Q2981#P571"
+  },
+  {
+    "id": "wd:Q2981:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Notre-Dame de Paris\": country France",
+    "url": "https://www.wikidata.org/wiki/Q2981#P17"
+  }
+]

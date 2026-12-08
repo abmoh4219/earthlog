@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "id": "story-2026-12-07-an-illegal-gold-mine-collapses-in-lilongwe",
+  "title": "An illegal gold mine collapses in Lilongwe",
+  "subtitle": "Accident · 7 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-07T00:00:00Z",
+    "end": "2026-12-07T00:00:33Z"
+  },
+  "focus": "2026-12-07T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 23.76805556,
+    "south": -21.98638889,
+    "east": 43.76805556,
+    "north": -5.986388890000001
+  },
+  "imagery": {
+    "day": "2026-12-07",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-07T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-07T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": 71.76805556,
+      "lat": -8.804333334,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-07T00:00:04Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:07Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:09Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:12Z",
+      "lon": 33.76805556,
+      "lat": -13.98638889,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:15Z",
+      "lon": 33.76805556,
+      "lat": -13.98638889,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "lon": 33.76805556,
+      "lat": -13.98638889,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:20Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:23Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:25Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:28Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:29Z",
+      "lon": 33.76805556,
+      "lat": -14.67388889,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:33Z",
+      "lon": 8.768055559999993,
+      "lat": -14.67388889,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "text": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.",
+      "cites": [
+        "wiki:2026-12-07:2"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:10Z",
+      "text": "On the map: Lilongwe, Malawi, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-07:2"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:18Z",
+      "text": "Reported by Xinhua.",
+      "cites": [
+        "wiki:2026-12-07:2"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:26Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-07:2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MW",
+    "lon": 33.76805556,
+    "lat": -13.98638889,
+    "label": "Lilongwe"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-07T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-07T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-07T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Xinhua",
+          "text": "Open",
+          "url": "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html",
+          "cites": [
+            "wiki:2026-12-07:2"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:19Z",
+      "until": "2026-12-07T00:00:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-07:2"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:00:27Z",
+      "until": "2026-12-07T00:00:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-08T00:39:55Z"
+  }
+}

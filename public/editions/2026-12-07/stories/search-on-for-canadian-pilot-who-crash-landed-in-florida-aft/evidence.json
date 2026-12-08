@@ -1,0 +1,107 @@
+[
+  {
+    "id": "news:guardian:05843487da5e",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-07T00:00:00Z",
+    "label": "The Guardian: Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida (17:22 UTC)",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+    "quote": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:72871327ba56",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-07T00:00:00Z",
+    "label": "Al Jazeera: Search on for Canadian pilot who crash-landed in Florida after Cuba stunt (20:47 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt",
+    "quote": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1389730331:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"United States\" (revision of 2026-12-05 08:37 UTC)",
+    "quote": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America.",
+    "url": "https://en.wikipedia.org/w/index.php?title=United_States&oldid=1389730331"
+  },
+  {
+    "id": "wiki:2026-12-02:14",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-12-02",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-12-02: Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States. The suspected gunman is later shot and killed by police in Lacey.",
+    "quote": "Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_2&oldid=1389395595"
+  },
+  {
+    "id": "wiki:2026-12-04:13",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-12-04",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-12-04: John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+    "quote": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_4&oldid=1389856738"
+  },
+  {
+    "id": "views:en:United_States:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"United States\", 8 November 2026 to 7 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=United_States&range=latest-30"
+  },
+  {
+    "id": "wd:Q30:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United States\": founded 4 July 1776",
+    "url": "https://www.wikidata.org/wiki/Q30#P571"
+  },
+  {
+    "id": "wd:Q30:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"United States\": country United States",
+    "url": "https://www.wikidata.org/wiki/Q30#P17"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, United States: 2019 1.8%; 2020 1.2%; 2021 4.7%; 2022 8.0%; 2023 4.1%; 2024 2.9%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, United States: 2020 -2.1%; 2021 6.2%; 2022 2.5%; 2023 2.9%; 2024 2.8%; 2025 2.2%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-07T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, United States: 2020 8.1%; 2021 5.3%; 2022 3.6%; 2023 3.6%; 2024 4.0%; 2025 4.2%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US"
+  }
+]

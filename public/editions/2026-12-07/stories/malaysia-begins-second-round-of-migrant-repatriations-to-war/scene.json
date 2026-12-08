@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "id": "story-2026-12-07-malaysia-begins-second-round-of-migrant-repatriations-to-war",
+  "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+  "subtitle": "War and conflict · 7 December 2026 · headline from France 24",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-07T00:00:00Z",
+    "end": "2026-12-07T00:01:28Z"
+  },
+  "focus": "2026-12-07T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 103.84,
+    "south": -5.470000000000001,
+    "east": 123.84,
+    "north": 10.53
+  },
+  "imagery": {
+    "day": "2026-12-07",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-07T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-07T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "lon": 151.84000000000003,
+      "lat": 0.24299999999999988,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-07T00:00:04Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:10Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:16Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:20Z",
+      "lon": 113.84,
+      "lat": -5.470000000000001,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:27Z",
+      "lon": 113.84,
+      "lat": -5.470000000000001,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:34Z",
+      "lon": 113.84,
+      "lat": -5.470000000000001,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:38Z",
+      "lon": 115.7386,
+      "lat": 2.9524,
+      "range": 3500000,
+      "heading": 77.44528336977044,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:43Z",
+      "lon": 115.7386,
+      "lat": 2.9524,
+      "range": 3169384.7983480957,
+      "heading": 91.14528336977044,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:48Z",
+      "lon": 115.7386,
+      "lat": 2.9524,
+      "range": 2870000,
+      "heading": 104.84528336977044,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:51Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-07T00:00:55Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:00:59Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:02Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:11Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:20Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:23Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:24Z",
+      "lon": 113.84,
+      "lat": 0.4049999999999998,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-07T00:01:28Z",
+      "lon": 88.84000000000003,
+      "lat": 0.4049999999999998,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "text": "Malaysia begins second round of migrant repatriations to war-torn Myanmar, France 24 reports.",
+      "cites": [
+        "news:france24:39a648169302"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:09Z",
+      "text": "Also reported by Al Jazeera, DW and NPR.",
+      "cites": [
+        "news:aljazeera:e8defd39b310",
+        "news:dw:046260255210",
+        "news:npr:72f955561193"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "text": "Inflation in Malaysia was 1.4% in 2025, down from 3.4% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:MY"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:26Z",
+      "text": "The economy grew 5.2% in 2025; unemployment stood at 3.8%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:MY",
+        "wb:SL.UEM.TOTL.ZS:MY"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:35Z",
+      "text": "Across East Asia & Pacific, Malaysia's 1.4% compares with a median of 2.1%; the highest is Mongolia at 8.6%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:00:49Z",
+      "text": "Malaysia is a country in Southeast Asia.",
+      "cites": [
+        "wiki:rev:1388978183:0"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:00Z",
+      "text": "France 24 headlined it: “Malaysia begins second round of migrant repatriations to war-torn Myanmar”",
+      "cites": [
+        "news:france24:39a648169302"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:07Z",
+      "text": "Al Jazeera headlined it: “Malaysia sends more Myanmar nationals home in second repatriation round”",
+      "cites": [
+        "news:aljazeera:e8defd39b310"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:14Z",
+      "text": "DW headlined it: “Malaysia begins deporting 1,450 Myanmar nationals”",
+      "cites": [
+        "news:dw:046260255210"
+      ]
+    },
+    {
+      "t": "2026-12-07T00:01:21Z",
+      "text": "Sources: France 24, Al Jazeera, DW and NPR, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1388978183:0",
+        "views:en:Malaysia:30d",
+        "wd:Q833:P571",
+        "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MY",
+    "lon": 113.84,
+    "lat": 2.53,
+    "label": "Malaysia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-07T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-07T00:00:17Z",
+      "title": "Malaysia in numbers"
+    },
+    {
+      "t": "2026-12-07T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-07T00:00:49Z",
+      "title": "About Malaysia"
+    },
+    {
+      "t": "2026-12-07T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-07T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Malaysia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Malaysia",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 1.62285235577035
+            },
+            {
+              "x": "2011",
+              "y": 3.1744709215131
+            },
+            {
+              "x": "2012",
+              "y": 1.66357102479205
+            },
+            {
+              "x": "2013",
+              "y": 2.10501231233612
+            },
+            {
+              "x": "2014",
+              "y": 3.14299050879095
+            },
+            {
+              "x": "2015",
+              "y": 2.10438980238358
+            },
+            {
+              "x": "2016",
+              "y": 2.09056659525742
+            },
+            {
+              "x": "2017",
+              "y": 3.87120115774237
+            },
+            {
+              "x": "2018",
+              "y": 0.884709160571235
+            },
+            {
+              "x": "2019",
+              "y": 0.662891865764326
+            },
+            {
+              "x": "2020",
+              "y": -1.13870215393049
+            },
+            {
+              "x": "2021",
+              "y": 2.47710241465446
+            },
+            {
+              "x": "2022",
+              "y": 3.37869862549928
+            },
+            {
+              "x": "2023",
+              "y": 2.48886560125753
+            },
+            {
+              "x": "2024",
+              "y": 1.834100204499
+            },
+            {
+              "x": "2025",
+              "y": 1.38060872293691
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MY"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-07T00:00:18Z",
+      "until": "2026-12-07T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Malaysia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Malaysia",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.42484738326097
+            },
+            {
+              "x": "2011",
+              "y": 5.29391283414003
+            },
+            {
+              "x": "2012",
+              "y": 5.47345419253853
+            },
+            {
+              "x": "2013",
+              "y": 4.69372252557893
+            },
+            {
+              "x": "2014",
+              "y": 6.00672194558203
+            },
+            {
+              "x": "2015",
+              "y": 5.09153242155011
+            },
+            {
+              "x": "2016",
+              "y": 4.44978139761541
+            },
+            {
+              "x": "2017",
+              "y": 5.81272240983328
+            },
+            {
+              "x": "2018",
+              "y": 4.84308697634881
+            },
+            {
+              "x": "2019",
+              "y": 4.41318742129586
+            },
+            {
+              "x": "2020",
+              "y": -5.45684658426701
+            },
+            {
+              "x": "2021",
+              "y": 3.31534954399166
+            },
+            {
+              "x": "2022",
+              "y": 9.03173723044451
+            },
+            {
+              "x": "2023",
+              "y": 3.5370638041057
+            },
+            {
+              "x": "2024",
+              "y": 5.10545921024041
+            },
+            {
+              "x": "2025",
+              "y": 5.17127082911057
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:MY"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-07T00:00:18Z",
+      "until": "2026-12-07T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Malaysia",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Malaysia",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 3.32
+            },
+            {
+              "x": "2011",
+              "y": 3.05
+            },
+            {
+              "x": "2012",
+              "y": 3.04
+            },
+            {
+              "x": "2013",
+              "y": 3.14
+            },
+            {
+              "x": "2014",
+              "y": 2.88
+            },
+            {
+              "x": "2015",
+              "y": 3.1
+            },
+            {
+              "x": "2016",
+              "y": 3.44
+            },
+            {
+              "x": "2017",
+              "y": 3.41
+            },
+            {
+              "x": "2018",
+              "y": 3.3
+            },
+            {
+              "x": "2019",
+              "y": 3.33
+            },
+            {
+              "x": "2020",
+              "y": 4.54
+            },
+            {
+              "x": "2021",
+              "y": 4.64
+            },
+            {
+              "x": "2022",
+              "y": 3.93
+            },
+            {
+              "x": "2023",
+              "y": 3.858
+            },
+            {
+              "x": "2024",
+              "y": 3.846
+            },
+            {
+              "x": "2025",
+              "y": 3.764
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:MY"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-07T00:00:18Z",
+      "until": "2026-12-07T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, East Asia & Pacific",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Mongolia",
+          "value": 8.60536487369694,
+          "text": "8.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MN"
+          ]
+        },
+        {
+          "label": "Laos",
+          "value": 7.74226936553694,
+          "text": "7.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LA"
+          ]
+        },
+        {
+          "label": "Papua New Guinea",
+          "value": 4.42141364166485,
+          "text": "4.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PG"
+          ]
+        },
+        {
+          "label": "Solomon Islands",
+          "value": 3.36462189317824,
+          "text": "3.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SB"
+          ]
+        },
+        {
+          "label": "Vietnam",
+          "value": 3.30999314219739,
+          "text": "3.3%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:VN"
+          ]
+        },
+        {
+          "label": "Japan",
+          "value": 3.17253034260247,
+          "text": "3.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:JP"
+          ]
+        },
+        {
+          "label": "Australia",
+          "value": 2.87403791660173,
+          "text": "2.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AU"
+          ]
+        },
+        {
+          "label": "New Zealand",
+          "value": 2.8397963180572,
+          "text": "2.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NZ"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 2.12309421458659,
+        "label": "median 2.1%"
+      },
+      "t": "2026-12-07T00:00:36Z",
+      "until": "2026-12-07T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+          "cites": [
+            "news:france24:39a648169302"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round",
+          "cites": [
+            "news:aljazeera:e8defd39b310"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639",
+          "cites": [
+            "news:dw:046260255210"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "cites": [
+            "news:npr:72f955561193"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:01:01Z",
+      "until": "2026-12-07T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388978183:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Malaysia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q833:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+          ]
+        }
+      ],
+      "t": "2026-12-07T00:01:22Z",
+      "until": "2026-12-07T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-08T00:39:55Z"
+  }
+}
