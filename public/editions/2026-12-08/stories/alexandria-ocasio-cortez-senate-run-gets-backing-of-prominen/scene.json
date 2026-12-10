@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "id": "story-2026-12-08-alexandria-ocasio-cortez-senate-run-gets-backing-of-prominen",
+  "title": "Senate",
+  "subtitle": "News · 8 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-08T00:00:00Z",
+    "end": "2026-12-08T00:00:53Z"
+  },
+  "focus": "2026-12-08T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 19.95,
+    "south": 23.2,
+    "east": 39.95,
+    "north": 39.2
+  },
+  "imagery": {
+    "day": "2026-12-08",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-08T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-08T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "lon": 67.95000000000005,
+      "lat": 18.307499999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-08T00:00:04Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:10Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:16Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:19Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:22Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:27Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:36Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:45Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:48Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:49Z",
+      "lon": 29.95,
+      "lat": 30.5125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:53Z",
+      "lon": 4.9500000000000455,
+      "lat": 30.5125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "text": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run, France 24 reports.",
+      "cites": [
+        "news:france24:59f67bece710"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:09Z",
+      "text": "A senate is a deliberative assembly, often the upper house or chamber of a bicameral legislature.",
+      "cites": [
+        "wiki:rev:1386830974:0"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:25Z",
+      "text": "France 24 headlined it: “US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run”",
+      "cites": [
+        "news:france24:59f67bece710"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "text": "Al Jazeera headlined it: “AOC announces Senate bid, forgoing campaign for president”",
+      "cites": [
+        "news:aljazeera:b99b9a554c41"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:39Z",
+      "text": "The Guardian headlined it: “AOC will run for Senate in 2028. Which Democrats might run for president?”",
+      "cites": [
+        "news:guardian:40f0fc8a29c3"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:46Z",
+      "text": "Sources: France 24, Al Jazeera, The Guardian and BBC News, Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1386830974:0",
+        "views:en:Senate:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "EG",
+    "lon": 29.95,
+    "lat": 31.2,
+    "label": "Alexandria"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-08T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-08T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-08T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
+          "cites": [
+            "news:france24:59f67bece710"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president",
+          "cites": [
+            "news:aljazeera:b99b9a554c41"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
+          "cites": [
+            "news:guardian:40f0fc8a29c3"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo",
+          "cites": [
+            "news:bbc:5202cba7ed4c"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:26Z",
+      "until": "2026-12-08T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1386830974:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Senate:30d"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:47Z",
+      "until": "2026-12-08T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:38:26Z"
+  }
+}

@@ -1,0 +1,841 @@
+{
+  "version": 1,
+  "id": "story-2026-12-08-killing-of-jacky-jie-cai-liang",
+  "title": "Killing of Jacky Jie Cai Liang",
+  "subtitle": "News · 8 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-08T00:00:00Z",
+    "end": "2026-12-08T00:01:43Z"
+  },
+  "focus": "2026-12-08T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -83.9944,
+    "south": 32.6407,
+    "east": -63.9944,
+    "north": 48.6407
+  },
+  "imagery": {
+    "day": "2026-12-08",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-08T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-08T00:00:24Z",
+      "until": "2026-12-08T00:00:51Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-08T00:00:51Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-08T00:00:51Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "lon": -35.994399999999985,
+      "lat": 23.97192,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-08T00:00:04Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:14Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:23Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:26Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:29Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:31Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:34Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:38Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:41Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:44Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 2200000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:47Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 1992184.7303902316,
+      "heading": 2.3000000000000007,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:50Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 1804000,
+      "heading": -7.399999999999999,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:55Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 20069368.66189521,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:01:05Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 18173586.27127267,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:14Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 16456882.302754072,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:17Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 20069368.66189521,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:26Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 19249862.176340293,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:35Z",
+      "lon": 61.930268270641264,
+      "lat": 49.02969209715217,
+      "range": 18463819.168943595,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:39Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:01:40Z",
+      "lon": -73.9944,
+      "lat": 39.9532,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:43Z",
+      "lon": -98.99439999999998,
+      "lat": 39.9532,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "text": "On December 8, 2026, Chinese Ministry of Foreign affairs spokesperson Mao Ning has condemned the attack on X.",
+      "cites": [
+        "wiki:rev:1390572429:80"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:08Z",
+      "text": "On December 5, thousands of protesters marched across the Brooklyn Bridge to New York City Hall to demand justice for Liang, and a GoFundMe for his family raised more than $8 million by December 8.",
+      "cites": [
+        "wiki:rev:1390572429:5"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:16Z",
+      "text": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen and chef who had moved to New York City in 2022, was killed by three adolescents while riding the New York City Subway.",
+      "cites": [
+        "wiki:rev:1390572429:0"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "text": "Date: 25 November 2026. Location: Fort Hamilton Parkway.",
+      "cites": [
+        "wd:Q142394890:P585",
+        "wd:Q142394890:P276"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:42Z",
+      "text": "Readers also turned to Alexandria Ocasio-Cortez (182,299), Chuck Schumer (45,974).",
+      "cites": [
+        "views:en:Alexandria_Ocasio-Cortez:2026-12-08",
+        "views:en:Chuck_Schumer:2026-12-08"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:51Z",
+      "text": "185,803 people read the article on 8 December 2026. It hadn't existed weeks before.",
+      "cites": [
+        "views:en:Killing_of_Jacky_Jie_Cai_Liang:2026-12-08",
+        "views:en:Killing_of_Jacky_Jie_Cai_Liang:prior"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:59Z",
+      "text": "Read in 3 languages; after English, most in Chinese (19,741).",
+      "cites": [
+        "views:en:Killing_of_Jacky_Jie_Cai_Liang:2026-12-08",
+        "views:zh:梁傑財遇害案:2026-12-08"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:07Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:zh:梁傑財遇害案:2026-12-08",
+        "views:fr:Meurtre_de_Jacky_Jie_Cai_Liang:2026-12-08"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:15Z",
+      "text": "BBC News headlined it: “What we know about New York subway killing of chef Liang Jie Cai”",
+      "cites": [
+        "news:bbc:d383d5d8077f"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:22Z",
+      "text": "Al Jazeera headlined it: “New York subway teens face murder over Chinese immigrant death”",
+      "cites": [
+        "news:aljazeera:8abd7f1c6503"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:29Z",
+      "text": "Sky News headlined it: “Three charged with conspiring to divert Nvidia technology to China”",
+      "cites": [
+        "news:sky:f6a63b13a4d2"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:36Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390572429:80",
+        "views:en:Killing_of_Jacky_Jie_Cai_Liang:2026-12-08",
+        "wd:Q142394890:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -73.9944,
+    "lat": 40.6407,
+    "label": "Fort Hamilton Parkway"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-08T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-08T00:00:51Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-08T00:01:15Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-08T00:01:36Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: killing of Jacky Jie Cai Liang",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Date",
+          "text": "25 November 2026",
+          "cites": [
+            "wd:Q142394890:P585"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Fort Hamilton Parkway",
+          "cites": [
+            "wd:Q142394890:P276"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "United States",
+          "cites": [
+            "wd:Q142394890:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:33Z",
+      "until": "2026-12-08T00:00:42Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Killing of Jacky Jie Cai Liang",
+          "color": "#9ab8cc",
+          "points": [
+            {
+              "x": "12-06",
+              "y": 68987
+            },
+            {
+              "x": "12-07",
+              "y": 164728
+            },
+            {
+              "x": "12-08",
+              "y": 185803
+            }
+          ],
+          "cites": [
+            "views:en:Killing_of_Jacky_Jie_Cai_Liang:30d"
+          ]
+        },
+        {
+          "label": "Alexandria Ocasio-Cortez",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-09",
+              "y": 19534
+            },
+            {
+              "x": "11-10",
+              "y": 22808
+            },
+            {
+              "x": "11-11",
+              "y": 20924
+            },
+            {
+              "x": "11-12",
+              "y": 14203
+            },
+            {
+              "x": "11-13",
+              "y": 11640
+            },
+            {
+              "x": "11-14",
+              "y": 9949
+            },
+            {
+              "x": "11-15",
+              "y": 16734
+            },
+            {
+              "x": "11-16",
+              "y": 11204
+            },
+            {
+              "x": "11-17",
+              "y": 11730
+            },
+            {
+              "x": "11-18",
+              "y": 16298
+            },
+            {
+              "x": "11-19",
+              "y": 11065
+            },
+            {
+              "x": "11-20",
+              "y": 8116
+            },
+            {
+              "x": "11-21",
+              "y": 8314
+            },
+            {
+              "x": "11-22",
+              "y": 6781
+            },
+            {
+              "x": "11-23",
+              "y": 6653
+            },
+            {
+              "x": "11-24",
+              "y": 6181
+            },
+            {
+              "x": "11-25",
+              "y": 5176
+            },
+            {
+              "x": "11-26",
+              "y": 5294
+            },
+            {
+              "x": "11-27",
+              "y": 6607
+            },
+            {
+              "x": "11-28",
+              "y": 5355
+            },
+            {
+              "x": "11-29",
+              "y": 7047
+            },
+            {
+              "x": "11-30",
+              "y": 5673
+            },
+            {
+              "x": "12-01",
+              "y": 6188
+            },
+            {
+              "x": "12-02",
+              "y": 7917
+            },
+            {
+              "x": "12-03",
+              "y": 6157
+            },
+            {
+              "x": "12-04",
+              "y": 5839
+            },
+            {
+              "x": "12-05",
+              "y": 5681
+            },
+            {
+              "x": "12-06",
+              "y": 18507
+            },
+            {
+              "x": "12-07",
+              "y": 33082
+            },
+            {
+              "x": "12-08",
+              "y": 182299
+            }
+          ],
+          "cites": [
+            "views:en:Alexandria_Ocasio-Cortez:30d"
+          ]
+        },
+        {
+          "label": "Chuck Schumer",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-09",
+              "y": 25959
+            },
+            {
+              "x": "11-10",
+              "y": 33034
+            },
+            {
+              "x": "11-11",
+              "y": 34461
+            },
+            {
+              "x": "11-12",
+              "y": 18547
+            },
+            {
+              "x": "11-13",
+              "y": 48638
+            },
+            {
+              "x": "11-14",
+              "y": 21039
+            },
+            {
+              "x": "11-15",
+              "y": 18740
+            },
+            {
+              "x": "11-16",
+              "y": 17519
+            },
+            {
+              "x": "11-17",
+              "y": 14506
+            },
+            {
+              "x": "11-18",
+              "y": 22311
+            },
+            {
+              "x": "11-19",
+              "y": 14539
+            },
+            {
+              "x": "11-20",
+              "y": 10713
+            },
+            {
+              "x": "11-21",
+              "y": 7417
+            },
+            {
+              "x": "11-22",
+              "y": 12385
+            },
+            {
+              "x": "11-23",
+              "y": 11285
+            },
+            {
+              "x": "11-24",
+              "y": 7933
+            },
+            {
+              "x": "11-25",
+              "y": 7981
+            },
+            {
+              "x": "11-26",
+              "y": 5873
+            },
+            {
+              "x": "11-27",
+              "y": 4697
+            },
+            {
+              "x": "11-28",
+              "y": 4288
+            },
+            {
+              "x": "11-29",
+              "y": 5107
+            },
+            {
+              "x": "11-30",
+              "y": 7346
+            },
+            {
+              "x": "12-01",
+              "y": 69635
+            },
+            {
+              "x": "12-02",
+              "y": 43294
+            },
+            {
+              "x": "12-03",
+              "y": 15412
+            },
+            {
+              "x": "12-04",
+              "y": 9611
+            },
+            {
+              "x": "12-05",
+              "y": 6132
+            },
+            {
+              "x": "12-06",
+              "y": 106392
+            },
+            {
+              "x": "12-07",
+              "y": 62000
+            },
+            {
+              "x": "12-08",
+              "y": 45974
+            }
+          ],
+          "cites": [
+            "views:en:Chuck_Schumer:30d"
+          ]
+        }
+      ],
+      "mark": 2,
+      "t": "2026-12-08T00:00:52Z",
+      "until": "2026-12-08T00:01:15Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 185803,
+          "text": "185,803",
+          "color": "#9ab8cc",
+          "cites": [
+            "views:en:Killing_of_Jacky_Jie_Cai_Liang:2026-12-08"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 19741,
+          "text": "19,741",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:梁傑財遇害案:2026-12-08"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 547,
+          "text": "547",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Meurtre_de_Jacky_Jie_Cai_Liang:2026-12-08"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:52Z",
+      "until": "2026-12-08T00:01:15Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+          "cites": [
+            "news:bbc:d383d5d8077f"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death",
+          "cites": [
+            "news:aljazeera:8abd7f1c6503"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+          "cites": [
+            "news:sky:f6a63b13a4d2"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+          "cites": [
+            "news:npr:51f2a1864fdc"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "cites": [
+            "news:guardian:f5bd89f375d0"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+          "cites": [
+            "news:france24:0f8b745fc918"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:01:16Z",
+      "until": "2026-12-08T00:01:36Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390572429:80"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Killing_of_Jacky_Jie_Cai_Liang:2026-12-08"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142394890:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:01:37Z",
+      "until": "2026-12-08T00:01:43Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:38:26Z"
+  }
+}

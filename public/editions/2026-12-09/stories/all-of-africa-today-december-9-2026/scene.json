@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "id": "story-2026-12-09-all-of-africa-today-december-9-2026",
+  "title": "All of Africa Today - December 9, 2026",
+  "subtitle": "Law and crime · 9 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-09T00:01:23Z"
+  },
+  "focus": "2026-12-09T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -17.55,
+    "south": -0.5999999999999996,
+    "east": 2.45,
+    "north": 15.4
+  },
+  "imagery": {
+    "day": "2026-12-09",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-09T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-09T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "lon": 30.450000000000045,
+      "lat": 4.0275,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T00:00:04Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:10Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:16Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:20Z",
+      "lon": -5.57,
+      "lat": -0.5099999999999998,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:27Z",
+      "lon": -5.57,
+      "lat": -0.5099999999999998,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:34Z",
+      "lon": -5.57,
+      "lat": -0.5099999999999998,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:38Z",
+      "lon": -0.8466000000000005,
+      "lat": 7.2612000000000005,
+      "range": 3500000,
+      "heading": 92.79704979135873,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:43Z",
+      "lon": -0.8466000000000005,
+      "lat": 7.2612000000000005,
+      "range": 3169384.7983480957,
+      "heading": 106.49704979135873,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:48Z",
+      "lon": -0.8466000000000005,
+      "lat": 7.2612000000000005,
+      "range": 2870000,
+      "heading": 120.19704979135874,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:52Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 3300000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:56Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2988277.095585347,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:59Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2706000,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:02Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 3300000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:09Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 3165248.805386395,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:15Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 3036000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:18Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:19Z",
+      "lon": -7.55,
+      "lat": 6.7125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:23Z",
+      "lon": -32.55000000000001,
+      "lat": 6.7125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "text": "Gauteng Metro Coalitions Face Uncertainty - South African News Briefs - December 9, 2026, AllAfrica reports.",
+      "cites": [
+        "news:allafrica:27117429c022"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:09Z",
+      "text": "Also reported by The Guardian.",
+      "cites": [
+        "news:guardian:d140af570f31"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:17Z",
+      "text": "Inflation in Ivory Coast was 0.1% in 2025, down from 5.2% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:CI"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:26Z",
+      "text": "The economy grew 6.5% in 2025; unemployment stood at 2.3%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:CI",
+        "wb:SL.UEM.TOTL.ZS:CI"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:35Z",
+      "text": "Across Sub-Saharan Africa, Ivory Coast's 0.1% compares with a median of 3.5%; the highest is South Sudan at 91.4%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:49Z",
+      "text": "Ivory Coast, also known as Côte d'Ivoire and officially as the Republic of Côte d'Ivoire, is a country on the southern coast of West Africa.",
+      "cites": [
+        "wiki:rev:1390326867:0"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:00Z",
+      "text": "AllAfrica headlined it: “South Africa: Gauteng Metro Coalitions Face Uncertainty - South African News Briefs - December 9, 2026”",
+      "cites": [
+        "news:allafrica:27117429c022"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:08Z",
+      "text": "The Guardian headlined it: “Man who killed himself after questioning was let down by police, say friends”",
+      "cites": [
+        "news:guardian:d140af570f31"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:16Z",
+      "text": "Sources: AllAfrica and The Guardian, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390326867:0",
+        "views:en:Ivory_Coast:30d",
+        "wd:Q1008:P571",
+        "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CI",
+    "lon": -7.55,
+    "lat": 7.4,
+    "label": "Man"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-09T00:00:17Z",
+      "title": "Ivory Coast in numbers"
+    },
+    {
+      "t": "2026-12-09T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-09T00:00:49Z",
+      "title": "About Ivory Coast"
+    },
+    {
+      "t": "2026-12-09T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-09T00:01:16Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Ivory Coast",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Ivory Coast",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 1.22645612135479
+            },
+            {
+              "x": "2011",
+              "y": 4.9124339505245
+            },
+            {
+              "x": "2012",
+              "y": 1.30451119915606
+            },
+            {
+              "x": "2013",
+              "y": 2.58117037252935
+            },
+            {
+              "x": "2014",
+              "y": 0.448682076766141
+            },
+            {
+              "x": "2015",
+              "y": 1.25149954781467
+            },
+            {
+              "x": "2016",
+              "y": 0.723178457513308
+            },
+            {
+              "x": "2017",
+              "y": 0.685881065304603
+            },
+            {
+              "x": "2018",
+              "y": 0.401297817263547
+            },
+            {
+              "x": "2019",
+              "y": 0.79085551205366
+            },
+            {
+              "x": "2020",
+              "y": 2.41252617189052
+            },
+            {
+              "x": "2021",
+              "y": 4.15919657911797
+            },
+            {
+              "x": "2022",
+              "y": 5.23352856100842
+            },
+            {
+              "x": "2023",
+              "y": 4.36972254867474
+            },
+            {
+              "x": "2024",
+              "y": 3.45053028131018
+            },
+            {
+              "x": "2025",
+              "y": 0.125038772593103
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:CI"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-09T00:00:18Z",
+      "until": "2026-12-09T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Ivory Coast",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Ivory Coast",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.84804939907013
+            },
+            {
+              "x": "2011",
+              "y": -5.37044724000579
+            },
+            {
+              "x": "2012",
+              "y": 7.62041176451649
+            },
+            {
+              "x": "2013",
+              "y": 10.7602131311256
+            },
+            {
+              "x": "2014",
+              "y": 9.37199994240375
+            },
+            {
+              "x": "2015",
+              "y": 7.19494942728191
+            },
+            {
+              "x": "2016",
+              "y": 7.17275963956332
+            },
+            {
+              "x": "2017",
+              "y": 7.41076242592504
+            },
+            {
+              "x": "2018",
+              "y": 4.84314605889178
+            },
+            {
+              "x": "2019",
+              "y": 6.72137167584978
+            },
+            {
+              "x": "2020",
+              "y": 0.699728593494228
+            },
+            {
+              "x": "2021",
+              "y": 7.06253713446816
+            },
+            {
+              "x": "2022",
+              "y": 6.39988362730921
+            },
+            {
+              "x": "2023",
+              "y": 6.60000045209176
+            },
+            {
+              "x": "2024",
+              "y": 6.0195346193922
+            },
+            {
+              "x": "2025",
+              "y": 6.4999999999999
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:CI"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-09T00:00:18Z",
+      "until": "2026-12-09T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Ivory Coast",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Ivory Coast",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.607
+            },
+            {
+              "x": "2011",
+              "y": 7.144
+            },
+            {
+              "x": "2012",
+              "y": 7.223
+            },
+            {
+              "x": "2013",
+              "y": 4.255
+            },
+            {
+              "x": "2014",
+              "y": 3.274
+            },
+            {
+              "x": "2015",
+              "y": 2.573
+            },
+            {
+              "x": "2016",
+              "y": 1.896
+            },
+            {
+              "x": "2017",
+              "y": 3.272
+            },
+            {
+              "x": "2018",
+              "y": 2.852
+            },
+            {
+              "x": "2019",
+              "y": 2.401
+            },
+            {
+              "x": "2020",
+              "y": 2.588
+            },
+            {
+              "x": "2021",
+              "y": 2.623
+            },
+            {
+              "x": "2022",
+              "y": 2.31
+            },
+            {
+              "x": "2023",
+              "y": 2.263
+            },
+            {
+              "x": "2024",
+              "y": 2.273
+            },
+            {
+              "x": "2025",
+              "y": 2.323
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:CI"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-09T00:00:18Z",
+      "until": "2026-12-09T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Sub-Saharan Africa",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "South Sudan",
+          "value": 91.4408220769045,
+          "text": "91.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SS"
+          ]
+        },
+        {
+          "label": "Burundi",
+          "value": 34.1339985744831,
+          "text": "34.1%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BI"
+          ]
+        },
+        {
+          "label": "Malawi",
+          "value": 28.3702565330281,
+          "text": "28.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MW"
+          ]
+        },
+        {
+          "label": "Nigeria",
+          "value": 23.0101235833333,
+          "text": "23.0%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NG"
+          ]
+        },
+        {
+          "label": "Angola",
+          "value": 20.1620197572331,
+          "text": "20.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AO"
+          ]
+        },
+        {
+          "label": "Ghana",
+          "value": 14.2046755548989,
+          "text": "14.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:GH"
+          ]
+        },
+        {
+          "label": "Zambia",
+          "value": 13.9099095827735,
+          "text": "13.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:ZM"
+          ]
+        },
+        {
+          "label": "Ethiopia",
+          "value": 13.2296432836808,
+          "text": "13.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:ET"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.51074539609587,
+        "label": "median 3.5%"
+      },
+      "t": "2026-12-09T00:00:36Z",
+      "until": "2026-12-09T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "AllAfrica",
+          "text": "Open",
+          "url": "https://allafrica.com/stories/202612090161.html",
+          "cites": [
+            "news:allafrica:27117429c022"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
+          "cites": [
+            "news:guardian:d140af570f31"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:01Z",
+      "until": "2026-12-09T00:01:16Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390326867:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Ivory_Coast:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q1008:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:sub-saharan-africa"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:17Z",
+      "until": "2026-12-09T00:01:23Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:40:23Z"
+  }
+}

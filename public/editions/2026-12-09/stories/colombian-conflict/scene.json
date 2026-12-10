@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "id": "story-2026-12-09-colombian-conflict",
+  "title": "Colombian conflict",
+  "subtitle": "Conflict · 9 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-09T00:01:19Z"
+  },
+  "focus": "2026-12-09T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -87.27722222,
+    "south": -6.79222222,
+    "east": -67.27722222,
+    "north": 9.20777778
+  },
+  "imagery": {
+    "day": "2026-12-09",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-09T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-09T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-09T00:00:55Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "lon": -39.27722222,
+      "lat": 0.312166668,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T00:00:04Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:14Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:23Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:26Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:29Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:31Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:34Z",
+      "lon": -77.27722222,
+      "lat": -0.79222222,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:44Z",
+      "lon": -77.27722222,
+      "lat": -0.79222222,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:54Z",
+      "lon": -77.27722222,
+      "lat": -0.79222222,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:58Z",
+      "lon": -75.26584384263423,
+      "lat": 2.3054955452596833,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:01:01Z",
+      "lon": -75.26584384263423,
+      "lat": 2.3054955452596833,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:03Z",
+      "lon": -75.26584384263423,
+      "lat": 2.3054955452596833,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:06Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:09Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:11Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:14Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:15Z",
+      "lon": -77.27722222,
+      "lat": 0.52027778,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:19Z",
+      "lon": -102.27722222,
+      "lat": 0.52027778,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "text": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:08Z",
+      "text": "The House of Representatives unanimously approved the plan on November 30, a day after the Senate gave its backing.",
+      "cites": [
+        "wiki:rev:1389544879:14"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:16Z",
+      "text": "The Colombian conflict began on May 27, 1964, and is a low-intensity asymmetric war between the government of Colombia, paramilitary groups, crime syndicates,…",
+      "cites": [
+        "wiki:rev:1389544879:0"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:24Z",
+      "text": "On the map: Pasto, Colombia, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:32Z",
+      "text": "The article lists two sides: Colombian cartels and paramilitaries:, La Oficina (1993–), Clan del Golfo (AGC) (2001–); Colombian rebel guerrilla groups:, FARC dissidents (2016–), CGSB (1987–1990).",
+      "cites": [
+        "wiki:box:1389544879:side-1",
+        "wiki:box:1389544879:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:44Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 4,908 killed since 2004; 20,001 injured since 2004; on the other, 2,200 killed; 35,000 demobilized; 222 killed; 18,506 captured; 2,100 killed.",
+      "cites": [
+        "wiki:box:1389544879:casualties-side-1-",
+        "wiki:box:1389544879:casualties-side-2-"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:55Z",
+      "text": "Also named in the reports: Colombia.",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:04Z",
+      "text": "Reported by Reuters.",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:12Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-09:3",
+        "wiki:rev:1389544879:14",
+        "views:en:Colombian_conflict:30d",
+        "wd:Q169072:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CO",
+    "lon": -77.27722222,
+    "lat": 1.20777778,
+    "label": "Pasto"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-09T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-09T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-09T00:00:55Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-09T00:01:04Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-09T00:01:12Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Colombian cartels and paramilitaries:, La Oficina (1993–), Clan del Golfo (AGC) (2001–)",
+          "cites": [
+            "wiki:box:1389544879:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Colombian rebel guerrilla groups:, FARC dissidents (2016–), CGSB (1987–1990)",
+          "cites": [
+            "wiki:box:1389544879:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "Ongoing; Colombia–FARC peace deal in 2016; Start of Catatumbo campaign in 2018",
+          "cites": [
+            "wiki:box:1389544879:status"
+          ]
+        },
+        {
+          "label": "Casualties (side 1)",
+          "text": "Army and Police:; 4,908 killed since 2004; 20,001 injured since 2004",
+          "cites": [
+            "wiki:box:1389544879:casualties-side-1-"
+          ]
+        },
+        {
+          "label": "Casualties (side 2)",
+          "text": "AUC:; 2,200 killed; 35,000 demobilized; BACRIM:; 222 killed; 18,506 captured; Medellín Cartel:; 2,100 killed",
+          "cites": [
+            "wiki:box:1389544879:casualties-side-2-"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:00:33Z",
+      "until": "2026-12-09T00:00:55Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09",
+          "cites": [
+            "wiki:2026-12-09:3"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:05Z",
+      "until": "2026-12-09T00:01:12Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-09:3"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389544879:14"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Colombian_conflict:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q169072:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:13Z",
+      "until": "2026-12-09T00:01:19Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:40:23Z"
+  }
+}

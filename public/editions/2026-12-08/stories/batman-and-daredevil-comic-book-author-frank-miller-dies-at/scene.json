@@ -1,0 +1,570 @@
+{
+  "version": 1,
+  "id": "story-2026-12-08-batman-and-daredevil-comic-book-author-frank-miller-dies-at",
+  "title": "Frank Miller",
+  "subtitle": "People · 8 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-08T00:00:00Z",
+    "end": "2026-12-08T00:01:33Z"
+  },
+  "focus": "2026-12-08T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 31.14,
+    "south": 29.89,
+    "east": 51.14,
+    "north": 45.89
+  },
+  "imagery": {
+    "day": "2026-12-08",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-08T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-08T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "lon": 79.13999999999999,
+      "lat": 22.3215,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-08T00:00:04Z",
+      "lon": 41.14,
+      "lat": 37.2025,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:14Z",
+      "lon": 41.14,
+      "lat": 37.2025,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:23Z",
+      "lon": 41.14,
+      "lat": 37.2025,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:27Z",
+      "lon": -77.06694444444445,
+      "lat": 38.253055555555555,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:29Z",
+      "lon": -77.06694444444445,
+      "lat": 38.253055555555555,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:31Z",
+      "lon": -77.06694444444445,
+      "lat": 38.253055555555555,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:35Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1869478.6529708966,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:38Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1692884.9210177814,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:41Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1532972.495436135,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:44Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1869478.6529708966,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:50Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1692884.9210177814,
+      "heading": -13.700000000000001,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:55Z",
+      "lon": -74.08280366150159,
+      "lat": 41.45584093657187,
+      "range": 1532972.495436135,
+      "heading": -27.400000000000002,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:58Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:59Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:00Z",
+      "lon": -74.00611111111111,
+      "lat": 39.81277777777778,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:04Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:01:07Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 19921847.303902317,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:09Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 18040000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:12Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:19Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:25Z",
+      "lon": -44.65996409460279,
+      "lat": 49.71132763070413,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:29Z",
+      "lon": 41.14,
+      "lat": 37.2025,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:01:30Z",
+      "lon": 41.14,
+      "lat": 37.2025,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:33Z",
+      "lon": 16.139999999999986,
+      "lat": 37.2025,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "text": "Batman and Daredevil comic book author Frank Miller dies at 69, BBC News reports.",
+      "cites": [
+        "news:bbc:5851a1086411"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:08Z",
+      "text": "On December 6, 2026, Miller died from atherosclerotic cardiovascular disease at a hospital in New York City, at the age of 69.",
+      "cites": [
+        "wiki:rev:1390566825:182"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:16Z",
+      "text": "Frank Miller (January 27, 1957 – December 6, 2026) was an American comic book writer and artist, screenwriter and director known for his comic book stories and graphic novels.",
+      "cites": [
+        "wiki:rev:1390566825:0"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "text": "Frank Miller was born on 27 January 1957 in Olney.",
+      "cites": [
+        "wd:Q207676:P569",
+        "wd:Q207676:P19"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "text": "Educated at Union 32 High School.",
+      "cites": [
+        "wd:Q207676:P69:Q7885340"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:42Z",
+      "text": "9 awards on record, among them Best foreign work published in Spain (2000) and Will Eisner Hall of Fame (2015).",
+      "cites": [
+        "wd:Q207676:P166:Q2687578",
+        "wd:Q207676:P166:Q2687578"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:49Z",
+      "text": "Known for Daredevil, Born Again and Batman: Year One.",
+      "cites": [
+        "wd:Q207676:P800:Q3702512",
+        "wd:Q207676:P800:Q630064",
+        "wd:Q207676:P800:Q383811"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:10Z",
+      "text": "France 24 headlined it: “Prolific comic book artist and filmmaker Frank Miller dies at 69”",
+      "cites": [
+        "news:france24:e28cd1c404e2"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:18Z",
+      "text": "BBC News headlined it: “Batman and Daredevil comic book author Frank Miller dies at 69”",
+      "cites": [
+        "news:bbc:5851a1086411"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:26Z",
+      "text": "Sources: France 24 and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390566825:182",
+        "views:en:Frank_Miller:30d",
+        "wd:Q207676:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "TR",
+    "lon": 41.14,
+    "lat": 37.89,
+    "label": "Batman"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-08T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-08T00:00:56Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-08T00:01:01Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-08T00:01:10Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-08T00:01:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1957 born",
+          "text": "Olney",
+          "cites": [
+            "wd:Q207676:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Union 32 High School",
+          "cites": [
+            "wd:Q207676:P69:Q7885340"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Montpelier",
+          "cites": [
+            "wd:Q207676:P551:Q26426"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "New York City",
+          "cites": [
+            "wd:Q207676:P551:Q60"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "New York City",
+          "cites": [
+            "wd:Q207676:P20"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:33Z",
+      "until": "2026-12-08T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1981",
+          "text": "Inkpot Award",
+          "cites": [
+            "wd:Q207676:P166:Q2687578"
+          ]
+        },
+        {
+          "label": "1986",
+          "text": "Kirby Award for Best Writer/Artist (single or team)",
+          "cites": [
+            "wd:Q207676:P166:Q108677022"
+          ]
+        },
+        {
+          "label": "1987",
+          "text": "Kirby Award for Best Art Team",
+          "cites": [
+            "wd:Q207676:P166:Q108677024"
+          ]
+        },
+        {
+          "label": "1991",
+          "text": "Eisner Award for Best Writer/Artist",
+          "cites": [
+            "wd:Q207676:P166:Q25449425"
+          ]
+        },
+        {
+          "label": "1993",
+          "text": "Eisner Award for Best Penciller/Inker or Penciller/Inker Team",
+          "cites": [
+            "wd:Q207676:P166:Q20052643"
+          ]
+        },
+        {
+          "label": "1993",
+          "text": "Eisner Award for Best Writer/Artist",
+          "cites": [
+            "wd:Q207676:P166:Q25449425"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Daredevil",
+          "cites": [
+            "wd:Q207676:P800:Q3702512"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Born Again",
+          "cites": [
+            "wd:Q207676:P800:Q630064"
+          ]
+        },
+        {
+          "label": "Known for",
+          "text": "Batman: Year One",
+          "cites": [
+            "wd:Q207676:P800:Q383811"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:43Z",
+      "until": "2026-12-08T00:00:56Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69",
+          "cites": [
+            "news:france24:e28cd1c404e2"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+          "cites": [
+            "news:bbc:5851a1086411"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:01:11Z",
+      "until": "2026-12-08T00:01:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390566825:182"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Frank_Miller:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q207676:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:01:27Z",
+      "until": "2026-12-08T00:01:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:38:26Z"
+  }
+}

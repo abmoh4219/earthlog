@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "id": "story-2026-12-09-nancy-pelosi-bids-farewell-to-the-house",
+  "title": "Nancy Pelosi",
+  "subtitle": "People · 9 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-09T00:01:25Z"
+  },
+  "focus": "2026-12-09T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -3.8,
+    "south": 40.68,
+    "east": 16.2,
+    "north": 56.68
+  },
+  "imagery": {
+    "day": "2026-12-09",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-09T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-09T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "lon": 44.200000000000045,
+      "lat": 28.7955,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T00:00:04Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:14Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:23Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:27Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:29Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:31Z",
+      "lon": -76.615,
+      "lat": 38.386388888889,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:35Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 12690810.909532271,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:39Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 11492018.050109072,
+      "heading": 11.700000000000001,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:43Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 10406464.945816461,
+      "heading": 23.400000000000002,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:45Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 12690810.909532271,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:49Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 11492018.050109072,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:53Z",
+      "lon": -91.72183587016723,
+      "lat": 38.65128664444774,
+      "range": 10406464.945816461,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:57Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 15278695.091862047,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:59Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 13835446.846498067,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:02Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 12528529.975326877,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:04Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 15278695.091862047,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:11Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 14654809.511327067,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:18Z",
+      "lon": -39.207391163032014,
+      "lat": 49.02471812129623,
+      "range": 14056399.484513083,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:21Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:01:22Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 2589840.149507301,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:23Z",
+      "lon": 6.2,
+      "lat": 47.9925,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:01:25Z",
+      "lon": -18.799999999999955,
+      "lat": 47.9925,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "text": "Nancy Pelosi bids farewell to the House, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:bf76d37b2685"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:08Z",
+      "text": "On December 8, 2026, Pelosi gave her farewell speech on the House floor.",
+      "cites": [
+        "wiki:rev:1390516485:226"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:16Z",
+      "text": "Nancy Patricia Pelosi (born March 26, 1940) is an American politician who was the 52nd speaker of the United States House of Representatives, serving from 2007 to 2011 and again from 2019 to 2023.",
+      "cites": [
+        "wiki:rev:1390516485:0"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:24Z",
+      "text": "Nancy Pelosi was born on 26 March 1940 in Baltimore.",
+      "cites": [
+        "wd:Q170581:P569",
+        "wd:Q170581:P19"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:32Z",
+      "text": "Educated at Institute of Notre Dame and Trinity Washington University.",
+      "cites": [
+        "wd:Q170581:P69:Q6040666",
+        "wd:Q170581:P69:Q3539296"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:38Z",
+      "text": "Worked in Washington, D.C. and San Francisco.",
+      "cites": [
+        "wd:Q170581:P937:Q61",
+        "wd:Q170581:P937:Q62"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:44Z",
+      "text": "17 awards on record, among them honorary doctorate from University of Paris-II (2023) and Presidential Medal of Freedom (2024).",
+      "cites": [
+        "wd:Q170581:P166:Q14539974",
+        "wd:Q170581:P166:Q14539974"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:03Z",
+      "text": "The Guardian headlined it: “Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech”",
+      "cites": [
+        "news:guardian:0330f3d1bb27"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:11Z",
+      "text": "Al Jazeera headlined it: “Nancy Pelosi bids farewell to the House”",
+      "cites": [
+        "news:aljazeera:bf76d37b2685"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:01:19Z",
+      "text": "Sources: The Guardian and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390516485:226",
+        "views:en:Nancy_Pelosi:30d",
+        "wd:Q170581:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FR",
+    "lon": 6.2,
+    "lat": 48.68,
+    "label": "Nancy"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-09T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-09T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-09T00:00:43Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-09T00:00:53Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-09T00:01:02Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-09T00:01:18Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1940 born",
+          "text": "Baltimore",
+          "cites": [
+            "wd:Q170581:P19"
+          ]
+        },
+        {
+          "label": "1940–63",
+          "text": "Baltimore",
+          "cites": [
+            "wd:Q170581:P551:Q5092"
+          ]
+        },
+        {
+          "label": "1954–58",
+          "text": "Institute of Notre Dame",
+          "cites": [
+            "wd:Q170581:P69:Q6040666"
+          ]
+        },
+        {
+          "label": "1958–62",
+          "text": "Trinity Washington University",
+          "cites": [
+            "wd:Q170581:P69:Q3539296"
+          ]
+        },
+        {
+          "label": "1963–69",
+          "text": "New York",
+          "cites": [
+            "wd:Q170581:P551:Q1384"
+          ]
+        },
+        {
+          "label": "1969–",
+          "text": "San Francisco",
+          "cites": [
+            "wd:Q170581:P551:Q62"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Pacific Heights",
+          "cites": [
+            "wd:Q170581:P551:Q1546101"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Washington, D.C.",
+          "cites": [
+            "wd:Q170581:P937:Q61"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "San Francisco",
+          "cites": [
+            "wd:Q170581:P937:Q62"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:00:33Z",
+      "until": "2026-12-09T00:00:43Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2007",
+          "text": "Knight Grand Cross of the Order of Merit of the Italian Republic",
+          "cites": [
+            "wd:Q170581:P166:Q14539974"
+          ]
+        },
+        {
+          "label": "2013",
+          "text": "National Women's Hall of Fame",
+          "cites": [
+            "wd:Q170581:P166:Q1967852"
+          ]
+        },
+        {
+          "label": "2015",
+          "text": "Grand Cordon of the Order of the Rising Sun",
+          "cites": [
+            "wd:Q170581:P166:Q55339171"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "Dr. Nathan Davis Award for United States Representatives",
+          "cites": [
+            "wd:Q170581:P166:Q90483850"
+          ]
+        },
+        {
+          "label": "2018",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q170581:P166:Q604370"
+          ]
+        },
+        {
+          "label": "2019",
+          "text": "Profile in Courage Award",
+          "cites": [
+            "wd:Q170581:P166:Q219070"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:00:44Z",
+      "until": "2026-12-09T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech",
+          "cites": [
+            "news:guardian:0330f3d1bb27"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house",
+          "cites": [
+            "news:aljazeera:bf76d37b2685"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:03Z",
+      "until": "2026-12-09T00:01:18Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390516485:226"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Nancy_Pelosi:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q170581:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:01:19Z",
+      "until": "2026-12-09T00:01:25Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:40:23Z"
+  }
+}

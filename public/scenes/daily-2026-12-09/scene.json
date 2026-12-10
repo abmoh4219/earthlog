@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-09",
+  "title": "The world on 9 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-10T00:00:00Z"
+  },
+  "focus": "2026-12-09T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-09",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "lon": 80.1,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T00:44:00Z",
+      "lon": 80.1,
+      "lat": -8.299999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T01:20:00Z",
+      "lon": 79.1,
+      "lat": 1.5999999999999999,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T02:04:00Z",
+      "lon": 79.1,
+      "lat": 1.5999999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T02:40:00Z",
+      "lon": 79.1,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T04:00:00Z",
+      "lon": 79.1,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T05:20:00Z",
+      "lon": 7.46,
+      "lat": 45.44,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T06:04:00Z",
+      "lon": 7.46,
+      "lat": 45.44,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T06:40:00Z",
+      "lon": 46.6744,
+      "lat": 24.0713,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T07:24:00Z",
+      "lon": 46.6744,
+      "lat": 24.0713,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T08:00:00Z",
+      "lon": 46.6744,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T09:20:00Z",
+      "lon": -57.63444444,
+      "lat": -25.92,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T10:04:00Z",
+      "lon": -57.63444444,
+      "lat": -25.92,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T10:40:00Z",
+      "lon": -57.63444444,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T12:00:00Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T12:44:00Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T13:20:00Z",
+      "lon": 7.46,
+      "lat": 45.44,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T14:08:59Z",
+      "lon": 7.46,
+      "lat": 45.44,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T14:49:05Z",
+      "lon": 123.7123,
+      "lat": -49.7564,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T15:33:05Z",
+      "lon": 123.7123,
+      "lat": -49.7564,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T16:09:05Z",
+      "lon": 140.71666667,
+      "lat": -3.17333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T17:10:05Z",
+      "lon": 140.71666667,
+      "lat": -3.17333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T18:00:00Z",
+      "lon": -58.40013889,
+      "lat": -35.25125,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T19:19:12Z",
+      "lon": -58.40013889,
+      "lat": -35.25125,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T20:24:00Z",
+      "lon": -77.27722222,
+      "lat": 0.56777778,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-09T21:43:12Z",
+      "lon": -77.27722222,
+      "lat": 0.56777778,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-09T22:48:00Z",
+      "lon": -77.27722222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": -77.27722222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "speed": 600
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 7.1°S, 80.1°E, sustained winds of 130 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-09T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-09T01:20:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Kaani at 2.8°N, 79.1°E, sustained winds of 45 knots.",
+      "cites": [
+        "eonet:EONET_26968:2026-12-09T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-09T02:40:00Z",
+      "text": "00:30 UTC. Internet outage signal in Us Virgin Islands: responsive address blocks down to 56% of normal.",
+      "cites": [
+        "ioda:VI:ping:2026-12-09T00:30Z",
+        "ioda:VI:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-09T04:00:00Z",
+      "text": "00:30 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-09T00:30Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-09T05:20:00Z",
+      "text": "Politics: The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin…",
+      "cites": [
+        "wiki:2026-12-09:11"
+      ]
+    },
+    {
+      "t": "2026-12-09T06:40:00Z",
+      "text": "Conflict: The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
+      "cites": [
+        "wiki:2026-12-09:1"
+      ]
+    },
+    {
+      "t": "2026-12-09T08:00:00Z",
+      "text": "04:30 UTC. Internet outage signal in Paraguay: responsive address blocks down to 18% of normal.",
+      "cites": [
+        "ioda:PY:ping:2026-12-09T04:30Z",
+        "ioda:PY:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-09T09:20:00Z",
+      "text": "Disaster: At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
+      "cites": [
+        "wiki:2026-12-09:5"
+      ]
+    },
+    {
+      "t": "2026-12-09T10:40:00Z",
+      "text": "Business: Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to…",
+      "cites": [
+        "wiki:2026-12-09:4"
+      ]
+    },
+    {
+      "t": "2026-12-09T12:00:00Z",
+      "text": "Law & crime: The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste…",
+      "cites": [
+        "wiki:2026-12-09:6"
+      ]
+    },
+    {
+      "t": "2026-12-09T13:20:00Z",
+      "text": "Politics: Vice president Ignazio Cassis is elected president to succeed Parmelin.",
+      "cites": [
+        "wiki:2026-12-09:12"
+      ]
+    },
+    {
+      "t": "2026-12-09T14:49:05Z",
+      "text": "14:49 UTC. The day's strongest earthquake: magnitude 5.9, 10 km deep, western Indian-Antarctic Ridge.",
+      "cites": [
+        "usgs:us6000uh7x"
+      ]
+    },
+    {
+      "t": "2026-12-09T16:09:05Z",
+      "text": "Conflict: Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an…",
+      "cites": [
+        "wiki:2026-12-09:2"
+      ]
+    },
+    {
+      "t": "2026-12-09T18:00:00Z",
+      "text": "Law & crime: The departmental headquarters of the Justicialist Party in Rosario, Argentina…",
+      "cites": [
+        "wiki:2026-12-09:7"
+      ]
+    },
+    {
+      "t": "2026-12-09T20:24:00Z",
+      "text": "Conflict: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in…",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-09T22:48:00Z",
+      "text": "Law & crime: The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual…",
+      "cites": [
+        "wiki:2026-12-09:8"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:41:09Z"
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "id": "story-2026-12-08-thousands-of-syrians-rally-in-streets-to-celebrate-two-years",
+  "title": "Fall of the Assad regime",
+  "subtitle": "News · 8 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-08T00:00:00Z",
+    "end": "2026-12-08T00:01:19Z"
+  },
+  "focus": "2026-12-08T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 28.28,
+    "south": 27.009999999999998,
+    "east": 48.28,
+    "north": 43.01
+  },
+  "imagery": {
+    "day": "2026-12-08",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-08T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-08T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-08T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "lon": 76.27999999999997,
+      "lat": 19.730999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-08T00:00:04Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:14Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:23Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:26Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:29Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:31Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:34Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 3400000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:38Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 3078830.9469667217,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:41Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 2788000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:44Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:47Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:50Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:53Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:02Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:11Z",
+      "lon": 38.43147416270716,
+      "lat": 34.81342795046114,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:14Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:01:15Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 8004960.462113476,
+      "heading": -8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:16Z",
+      "lon": 38.28,
+      "lat": 32.885,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:01:19Z",
+      "lon": 13.279999999999973,
+      "lat": 32.885,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "text": "Two years after Assad, optimism gives way to realism in Syria, BBC News reports.",
+      "cites": [
+        "news:bbc:70f9fa50ea0a"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:08Z",
+      "text": "On 8 December, Ha'yat Tahrir al-Sham announced on its official X account that it had released its prisoners from Sednaya Prison in Damascus's periphery, one of Syria's largest detention facilities.",
+      "cites": [
+        "wiki:rev:1390434310:51"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:16Z",
+      "text": "On 8 December 2024, the Assad regime in Syria collapsed during a major offensive by opposition forces.",
+      "cites": [
+        "wiki:rev:1390434310:0"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "text": "Date: 8 December 2024. Location: Syria.",
+      "cites": [
+        "wd:Q131404510:P585",
+        "wd:Q131404510:P276"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:51Z",
+      "text": "BBC News headlined it: “Two years after Assad, optimism gives way to realism in Syria”",
+      "cites": [
+        "news:bbc:70f9fa50ea0a"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:58Z",
+      "text": "France 24 headlined it: “Two years after Assad’s fall, Syrians face rebuilding challenges”",
+      "cites": [
+        "news:france24:2167fff8476d"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:05Z",
+      "text": "Al Jazeera headlined it: “Syrians celebrate two years since ouster of Assad dynasty”",
+      "cites": [
+        "news:aljazeera:f1a49abdda9a"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:01:12Z",
+      "text": "Sources: BBC News, France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390434310:51",
+        "views:en:Fall_of_the_Assad_regime:30d",
+        "wd:Q131404510:P585"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SY",
+    "lon": 38.28,
+    "lat": 35.01,
+    "label": "Syria"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-08T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-08T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-08T00:00:51Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-08T00:01:12Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Fall of the Assad regime",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Date",
+          "text": "8 December 2024",
+          "cites": [
+            "wd:Q131404510:P585"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Syria",
+          "cites": [
+            "wd:Q131404510:P276"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Ba'athist Syria",
+          "cites": [
+            "wd:Q131404510:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:33Z",
+      "until": "2026-12-08T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+          "cites": [
+            "news:bbc:70f9fa50ea0a"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+          "cites": [
+            "news:france24:2167fff8476d"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
+          "cites": [
+            "news:aljazeera:f1a49abdda9a"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:52Z",
+      "until": "2026-12-08T00:01:12Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390434310:51"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Fall_of_the_Assad_regime:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q131404510:P585"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:01:13Z",
+      "until": "2026-12-08T00:01:19Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:38:26Z"
+  }
+}

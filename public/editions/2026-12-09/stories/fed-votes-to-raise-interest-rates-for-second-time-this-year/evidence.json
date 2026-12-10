@@ -1,0 +1,106 @@
+[
+  {
+    "id": "news:aljazeera:6dddb9361e8b",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-09T00:00:00Z",
+    "label": "Al Jazeera: US Federal Reserve raises interest rates in final meeting of the year (19:07 UTC)",
+    "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+    "quote": "US Federal Reserve raises interest rates in final meeting of the year",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:adbb1f22f9a3",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-09T00:00:00Z",
+    "label": "The Guardian: Fed votes to raise interest rates for second time this year in bid to curb inflation (19:38 UTC)",
+    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "quote": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1390528414:290",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Federal Reserve\" (revision of 2026-12-09 19:39 UTC)",
+    "quote": "He argues that since the U.S. economy is performing well, the cost of borrowing should be low.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Federal_Reserve&oldid=1390528414"
+  },
+  {
+    "id": "wiki:rev:1390528414:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Federal Reserve\" (revision of 2026-12-09 19:39 UTC)",
+    "quote": "The Federal Reserve System (often shortened to the Federal Reserve, or simply the Fed) is the central banking system of the United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Federal_Reserve&oldid=1390528414"
+  },
+  {
+    "id": "views:en:Federal_Reserve:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Federal Reserve\", 10 November 2026 to 9 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Federal_Reserve&range=latest-30"
+  },
+  {
+    "id": "wd:Q53536:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Federal Reserve System\": founded 23 December 1913",
+    "url": "https://www.wikidata.org/wiki/Q53536#P571"
+  },
+  {
+    "id": "wd:Q53536:P159",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Federal Reserve System\": headquarters Eccles Building",
+    "url": "https://www.wikidata.org/wiki/Q53536#P159"
+  },
+  {
+    "id": "wd:Q53536:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Federal Reserve System\": country United States",
+    "url": "https://www.wikidata.org/wiki/Q53536#P17"
+  },
+  {
+    "id": "wb:FP.CPI.TOTL.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Inflation, consumer prices, United States: 2019 1.8%; 2020 1.2%; 2021 4.7%; 2022 8.0%; 2023 4.1%; 2024 2.9%",
+    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US"
+  },
+  {
+    "id": "wb:NY.GDP.MKTP.KD.ZG:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, GDP growth, United States: 2020 -2.1%; 2021 6.2%; 2022 2.5%; 2023 2.9%; 2024 2.8%; 2025 2.2%",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US"
+  },
+  {
+    "id": "wb:SL.UEM.TOTL.ZS:US",
+    "kind": "sensor",
+    "source": "worldbank",
+    "t": "2026-12-09T00:00:00Z",
+    "precision": "day",
+    "label": "World Bank, Unemployment, United States: 2020 8.1%; 2021 5.3%; 2022 3.6%; 2023 3.6%; 2024 4.0%; 2025 4.2%",
+    "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US"
+  }
+]

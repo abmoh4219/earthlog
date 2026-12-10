@@ -1,0 +1,91 @@
+[
+  {
+    "id": "views:en:2028_United_States_Senate_election_in_New_York:2026-12-08",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-08T00:00:00Z",
+    "label": "English Wikipedia: 40,939 readers of \"2028 United States Senate election in New York\" on 8 Dec 2026",
+    "value": 40939,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_New_York",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:2028_United_States_Senate_election_in_New_York:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-08T00:00:00Z",
+    "label": "\"2028 United States Senate election in New York\": normally a median of 322 readers a day (8 to 60 days before)",
+    "value": 322,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_New_York",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q142392608:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-08T00:00:00Z",
+    "label": "Wikidata: \"2028 United States Senate election in New York\" is an instance of United States Senate election in New York",
+    "url": "https://www.wikidata.org/wiki/Q142392608",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1390550194:7",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2028 United States Senate election in New York\" (revision of 2026-12-09 22:30 UTC)",
+    "quote": "On December 1, 2026, Schumer faced a leadership challenge from Maryland senator Chris Van Hollen, the first contested Democratic leadership election since 1994.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2028_United_States_Senate_election_in_New_York&oldid=1390550194"
+  },
+  {
+    "id": "wiki:rev:1390550194:9",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2028 United States Senate election in New York\" (revision of 2026-12-09 22:30 UTC)",
+    "quote": "On December 6, Schumer announced that he would not seek re-election to a sixth term in the U.S. Senate.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2028_United_States_Senate_election_in_New_York&oldid=1390550194"
+  },
+  {
+    "id": "wiki:rev:1390550194:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2028 United States Senate election in New York\" (revision of 2026-12-09 22:30 UTC)",
+    "quote": "The 2028 United States Senate election in New York will be held on November 7, 2028, to elect a member of the United States Senate to represent the state of New York.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2028_United_States_Senate_election_in_New_York&oldid=1390550194"
+  },
+  {
+    "id": "views:en:2028_United_States_Senate_election_in_New_York:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2028 United States Senate election in New York\", 9 November 2026 to 8 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2028_United_States_Senate_election_in_New_York&range=latest-30"
+  },
+  {
+    "id": "wd:Q142392608:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2028 United States Senate election in New York\": date 7 November 2028",
+    "url": "https://www.wikidata.org/wiki/Q142392608#P585"
+  },
+  {
+    "id": "wd:Q142392608:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-08T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2028 United States Senate election in New York\": country United States",
+    "url": "https://www.wikidata.org/wiki/Q142392608#P17"
+  }
+]

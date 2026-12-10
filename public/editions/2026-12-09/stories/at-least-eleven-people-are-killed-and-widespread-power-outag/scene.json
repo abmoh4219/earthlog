@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "id": "story-2026-12-09-at-least-eleven-people-are-killed-and-widespread-power-outag",
+  "title": "At least eleven people are killed and widespread power outages are reported…",
+  "subtitle": "Accident · 9 December 2026 · Update, day 4",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-09T00:00:00Z",
+    "end": "2026-12-09T00:00:48Z"
+  },
+  "focus": "2026-12-09T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -67.63444444000001,
+    "south": -33.28,
+    "east": -47.63444444,
+    "north": -17.28
+  },
+  "imagery": {
+    "day": "2026-12-09",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-site.json",
+      "name": "site",
+      "from": "2026-12-09T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "lon": -19.63444444000004,
+      "lat": -15.5805,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-09T00:00:04Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:14Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:23Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:26Z",
+      "lon": -57.63444444,
+      "lat": -25.28,
+      "range": 140000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:29Z",
+      "lon": -57.63444444,
+      "lat": -25.28,
+      "range": 126775.39193392382,
+      "heading": 14.3,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:32Z",
+      "lon": -57.63444444,
+      "lat": -25.28,
+      "range": 114800,
+      "heading": 4.600000000000001,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:35Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-09T00:00:38Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:40Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:43Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:44Z",
+      "lon": -57.63444444,
+      "lat": -25.9675,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-09T00:00:48Z",
+      "lon": -82.63444444000004,
+      "lat": -25.9675,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "text": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
+      "cites": [
+        "wiki:2026-12-09:5"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:08Z",
+      "text": "It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and rarely called a \"behemoth\" El Niño.",
+      "cites": [
+        "wiki:rev:1390424704:1"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:16Z",
+      "text": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO).",
+      "cites": [
+        "wiki:rev:1390424704:0"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:33Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-09:5"
+      ]
+    },
+    {
+      "t": "2026-12-09T00:00:41Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-09:5",
+        "wiki:rev:1390424704:1",
+        "views:en:2026–2027_El_Niño_event:30d",
+        "wd:Q140160497:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PY",
+    "lon": -57.63444444,
+    "lat": -25.28,
+    "label": "Asunción"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-09T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-09T00:00:24Z",
+      "title": "The site"
+    },
+    {
+      "t": "2026-12-09T00:00:33Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-09T00:00:41Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159",
+          "cites": [
+            "wiki:2026-12-09:5"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:00:34Z",
+      "until": "2026-12-09T00:00:41Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-09:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390424704:1"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026–2027_El_Niño_event:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q140160497:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-09T00:00:42Z",
+      "until": "2026-12-09T00:00:48Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:40:23Z"
+  }
+}

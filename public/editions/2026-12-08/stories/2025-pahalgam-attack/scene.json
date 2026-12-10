@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "id": "story-2026-12-08-2025-pahalgam-attack",
+  "title": "2025 Pahalgam attack",
+  "subtitle": "Conflict · 8 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-08T00:00:00Z",
+    "end": "2026-12-08T00:00:55Z"
+  },
+  "focus": "2026-12-08T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 65.33361111111111,
+    "south": 26.003611111111113,
+    "east": 85.33361111111111,
+    "north": 42.00361111111111
+  },
+  "imagery": {
+    "day": "2026-12-08",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-08T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-08T00:00:17Z",
+      "until": "2026-12-08T00:00:36Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-08T00:00:36Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-08T00:00:36Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "lon": 113.33361111111117,
+      "lat": 19.98966666666667,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-08T00:00:04Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:10Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:16Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:19Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:22Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:24Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:27Z",
+      "lon": 75.33361111111111,
+      "lat": 32.00361111111111,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:31Z",
+      "lon": 75.33361111111111,
+      "lat": 32.00361111111111,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:35Z",
+      "lon": 75.33361111111111,
+      "lat": 32.00361111111111,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:40Z",
+      "lon": 31.52098356297912,
+      "lat": 45.102529600066426,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:44Z",
+      "lon": 31.52098356297912,
+      "lat": 45.102529600066426,
+      "range": 19921847.303902317,
+      "heading": -12.100000000000001,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:47Z",
+      "lon": 31.52098356297912,
+      "lat": 45.102529600066426,
+      "range": 18040000,
+      "heading": -24.200000000000003,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:51Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-08T00:00:52Z",
+      "lon": 75.33361111111111,
+      "lat": 33.31611111111111,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-08T00:00:55Z",
+      "lon": 50.33361111111117,
+      "lat": 33.31611111111111,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "text": "Following the killings, the terrorists fired shots in the air, supposedly either warning shots or celebratory in nature.",
+      "cites": [
+        "wiki:rev:1389900679:64"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:09Z",
+      "text": "The 2025 Pahalgam attack, also referred to as the 2025 Pahalgam massacre, was an Islamist terrorist attack on tourists by three armed militants near Pahalgam in Indian-administered Jammu and Kashmir in…",
+      "cites": [
+        "wiki:rev:1389900679:0"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:25Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 26; on the other, 20.",
+      "cites": [
+        "wiki:box:1389900679:casualties",
+        "wiki:box:1389900679:injured"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:36Z",
+      "text": "46,752 people read about it on 8 December 2026: about 84× the usual.",
+      "cites": [
+        "views:en:2025_Pahalgam_attack:2026-12-08",
+        "views:en:2025_Pahalgam_attack:prior"
+      ]
+    },
+    {
+      "t": "2026-12-08T00:00:48Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389900679:64",
+        "views:en:2025_Pahalgam_attack:2026-12-08",
+        "wd:Q134044277:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 75.33361111111111,
+    "lat": 34.00361111111111,
+    "label": "Pahalgam tehsil"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-08T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-08T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-08T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-08T00:00:36Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-08T00:00:48Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties",
+          "text": "26",
+          "cites": [
+            "wiki:box:1389900679:casualties"
+          ]
+        },
+        {
+          "label": "Injured",
+          "text": "20",
+          "cites": [
+            "wiki:box:1389900679:injured"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:26Z",
+      "until": "2026-12-08T00:00:36Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2025 Pahalgam attack",
+          "color": "#ec5a52",
+          "points": [
+            {
+              "x": "11-09",
+              "y": 455
+            },
+            {
+              "x": "11-10",
+              "y": 502
+            },
+            {
+              "x": "11-11",
+              "y": 676
+            },
+            {
+              "x": "11-12",
+              "y": 620
+            },
+            {
+              "x": "11-13",
+              "y": 551
+            },
+            {
+              "x": "11-14",
+              "y": 578
+            },
+            {
+              "x": "11-15",
+              "y": 538
+            },
+            {
+              "x": "11-16",
+              "y": 631
+            },
+            {
+              "x": "11-17",
+              "y": 487
+            },
+            {
+              "x": "11-18",
+              "y": 671
+            },
+            {
+              "x": "11-19",
+              "y": 522
+            },
+            {
+              "x": "11-20",
+              "y": 470
+            },
+            {
+              "x": "11-21",
+              "y": 519
+            },
+            {
+              "x": "11-22",
+              "y": 479
+            },
+            {
+              "x": "11-23",
+              "y": 521
+            },
+            {
+              "x": "11-24",
+              "y": 502
+            },
+            {
+              "x": "11-25",
+              "y": 557
+            },
+            {
+              "x": "11-26",
+              "y": 1009
+            },
+            {
+              "x": "11-27",
+              "y": 881
+            },
+            {
+              "x": "11-28",
+              "y": 758
+            },
+            {
+              "x": "11-29",
+              "y": 762
+            },
+            {
+              "x": "11-30",
+              "y": 625
+            },
+            {
+              "x": "12-01",
+              "y": 601
+            },
+            {
+              "x": "12-02",
+              "y": 501
+            },
+            {
+              "x": "12-03",
+              "y": 466
+            },
+            {
+              "x": "12-04",
+              "y": 491
+            },
+            {
+              "x": "12-05",
+              "y": 1459
+            },
+            {
+              "x": "12-06",
+              "y": 14892
+            },
+            {
+              "x": "12-07",
+              "y": 21008
+            },
+            {
+              "x": "12-08",
+              "y": 46752
+            }
+          ],
+          "cites": [
+            "views:en:2025_Pahalgam_attack:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-08T00:00:37Z",
+      "until": "2026-12-08T00:00:48Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 46752,
+          "text": "46,752",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:2025_Pahalgam_attack:2026-12-08"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 39,
+          "text": "39",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Теракт_в_Пахалгаме:2026-12-08"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 38,
+          "text": "38",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Attentat_de_Pahalgam:2026-12-08"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 26,
+          "text": "26",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:2025年帕哈爾加姆襲擊:2026-12-08"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 19,
+          "text": "19",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Attentato_di_Pahalgam:2026-12-08"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 14,
+          "text": "14",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Ataque_de_Pahalgam_de_2025:2026-12-08"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 14,
+          "text": "14",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:2025年パハルガムテロ事件:2026-12-08"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:37Z",
+      "until": "2026-12-08T00:00:48Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389900679:64"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2025_Pahalgam_attack:2026-12-08"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q134044277:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-08T00:00:49Z",
+      "until": "2026-12-08T00:00:55Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-10T01:38:26Z"
+  }
+}
