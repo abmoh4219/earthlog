@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-10",
+  "title": "The world on 10 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-11T00:00:00Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": 79.1,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:54:07Z",
+      "lon": 79.1,
+      "lat": -9,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T01:38:24Z",
+      "lon": 76.5,
+      "lat": 0.30000000000000004,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T02:32:31Z",
+      "lon": 76.5,
+      "lat": 0.30000000000000004,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T03:16:48Z",
+      "lon": 76.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T04:55:12Z",
+      "lon": 35.20527778,
+      "lat": 31.13666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T05:49:19Z",
+      "lon": 35.20527778,
+      "lat": 31.13666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T06:33:36Z",
+      "lon": -174.8281,
+      "lat": -16.3748,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T07:27:43Z",
+      "lon": -174.8281,
+      "lat": -16.3748,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T08:12:00Z",
+      "lon": 89.06666667,
+      "lat": 23.509999999999998,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T09:06:07Z",
+      "lon": 89.06666667,
+      "lat": 23.509999999999998,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T09:50:24Z",
+      "lon": 34.45972222,
+      "lat": 30.8675,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T10:44:31Z",
+      "lon": 34.45972222,
+      "lat": 30.8675,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T11:28:48Z",
+      "lon": 34.45972222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T13:07:12Z",
+      "lon": -2.12,
+      "lat": 53.12,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T14:01:19Z",
+      "lon": -2.12,
+      "lat": 53.12,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T14:45:36Z",
+      "lon": -56.075,
+      "lat": -16.20666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T16:10:31Z",
+      "lon": -56.075,
+      "lat": -16.20666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T17:20:00Z",
+      "lon": -118.2675,
+      "lat": 33.4044,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T18:48:00Z",
+      "lon": -118.2675,
+      "lat": 33.4044,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T20:00:00Z",
+      "lon": -75.6139,
+      "lat": 44.797399999999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T21:28:00Z",
+      "lon": -75.6139,
+      "lat": 44.797399999999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-10T22:40:00Z",
+      "lon": 127.0052,
+      "lat": 36.852199999999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-10T23:24:00Z",
+      "lon": 127.0052,
+      "lat": 36.852199999999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 127.0052,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 738
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 7.8°S, 79.1°E, sustained winds of 95 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-10T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-10T01:38:24Z",
+      "text": "00:00 UTC. Tropical Cyclone Kaani at 1.5°N, 76.5°E, sustained winds of 65 knots.",
+      "cites": [
+        "eonet:EONET_26968:2026-12-10T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-10T03:16:48Z",
+      "text": "01:10 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-10T01:10Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-10T04:55:12Z",
+      "text": "Politics: The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+      "cites": [
+        "wiki:2026-12-10:6"
+      ]
+    },
+    {
+      "t": "2026-12-10T06:33:36Z",
+      "text": "02:07 UTC. The day's strongest earthquake: magnitude 5.1, 273 km deep, 121 km WNW of Hihifo, Tonga.",
+      "cites": [
+        "usgs:us6000uhe5"
+      ]
+    },
+    {
+      "t": "2026-12-10T08:12:00Z",
+      "text": "Conflict: A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on…",
+      "cites": [
+        "wiki:2026-12-10:1"
+      ]
+    },
+    {
+      "t": "2026-12-10T09:50:24Z",
+      "text": "Disaster: Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
+      "cites": [
+        "wiki:2026-12-10:3"
+      ]
+    },
+    {
+      "t": "2026-12-10T11:28:48Z",
+      "text": "Sports: In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½…",
+      "cites": [
+        "wiki:2026-12-10:9"
+      ]
+    },
+    {
+      "t": "2026-12-10T13:07:12Z",
+      "text": "World: British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back…",
+      "cites": [
+        "wiki:2026-12-10:5"
+      ]
+    },
+    {
+      "t": "2026-12-10T14:45:36Z",
+      "text": "Health & environment: The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands…",
+      "cites": [
+        "wiki:2026-12-10:4"
+      ]
+    },
+    {
+      "t": "2026-12-10T17:20:00Z",
+      "text": "Culture: The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States…",
+      "cites": [
+        "wiki:2026-12-10:2"
+      ]
+    },
+    {
+      "t": "2026-12-10T20:00:00Z",
+      "text": "Politics: Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service…",
+      "cites": [
+        "wiki:2026-12-10:7"
+      ]
+    },
+    {
+      "t": "2026-12-10T22:40:00Z",
+      "text": "Politics: The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations…",
+      "cites": [
+        "wiki:2026-12-10:8"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:26:12Z"
+  }
+}

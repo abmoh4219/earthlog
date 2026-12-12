@@ -1,0 +1,69 @@
+[
+  {
+    "id": "news:france24:a8dc240a05c1",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "France 24: US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects' (15:49 UTC)",
+    "url": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
+    "quote": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:7fd0952c7984",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "Al Jazeera: US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects (19:43 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects",
+    "quote": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1390966951:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"TikTok\" (revision of 2026-12-11 18:20 UTC)",
+    "quote": "TikTok is a Chinese social networking service and short-form online video platform.",
+    "url": "https://en.wikipedia.org/w/index.php?title=TikTok&oldid=1390966951"
+  },
+  {
+    "id": "views:en:TikTok:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"TikTok\", 12 November 2026 to 11 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=TikTok&range=latest-30"
+  },
+  {
+    "id": "wd:Q48938223:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"TikTok\": founded 20 September 2016",
+    "url": "https://www.wikidata.org/wiki/Q48938223#P571"
+  },
+  {
+    "id": "wd:Q48938223:P577",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"TikTok\": released 2016-09-00",
+    "url": "https://www.wikidata.org/wiki/Q48938223#P577"
+  },
+  {
+    "id": "wd:Q48938223:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"TikTok\": country People's Republic of China",
+    "url": "https://www.wikidata.org/wiki/Q48938223#P17"
+  }
+]

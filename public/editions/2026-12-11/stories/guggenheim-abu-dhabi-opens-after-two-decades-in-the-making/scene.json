@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-guggenheim-abu-dhabi-opens-after-two-decades-in-the-making",
+  "title": "Guggenheim Abu Dhabi",
+  "subtitle": "News · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:01:05Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 44.37,
+    "south": 16.47,
+    "east": 64.37,
+    "north": 32.47
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-11T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-11T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 92.37,
+      "lat": 14.269499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:26Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:29Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:31Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:38Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:41Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:44Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1100000,
+      "heading": 8,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1055082.9351287982,
+      "heading": 10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:57Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 1012000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:00Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:01:01Z",
+      "lon": 54.37,
+      "lat": 23.7825,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:05Z",
+      "lon": 29.370000000000005,
+      "lat": 23.7825,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "Guggenheim opens in Abu Dhabi, France 24 reports.",
+      "cites": [
+        "news:france24:c81499ec7a1e"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:08Z",
+      "text": "A series of construction delays followed until the museum opened on 11 December 2026.",
+      "cites": [
+        "wiki:rev:1391067184:4"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:16Z",
+      "text": "The Guggenheim Abu Dhabi is an art museum in the Saadiyat Island cultural district in Abu Dhabi, United Arab Emirates.",
+      "cites": [
+        "wiki:rev:1391067184:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "text": "Founded: 11 December 2026. Country: United Arab Emirates.",
+      "cites": [
+        "wd:Q1321116:P571",
+        "wd:Q1321116:P17"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "text": "France 24 headlined it: “More than a landmark: Guggenheim opens in Abu Dhabi”",
+      "cites": [
+        "news:france24:c81499ec7a1e"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:50Z",
+      "text": "NPR headlined it: “Guggenheim Abu Dhabi opens, casting a light on global pop art”",
+      "cites": [
+        "news:npr:677b362639aa"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:58Z",
+      "text": "Sources: France 24 and NPR, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391067184:4",
+        "views:en:Guggenheim_Abu_Dhabi:30d",
+        "wd:Q1321116:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AE",
+    "lon": 54.37,
+    "lat": 24.47,
+    "label": "Abu Dhabi"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-11T00:00:58Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Guggenheim Abu Dhabi",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "11 December 2026",
+          "cites": [
+            "wd:Q1321116:P571"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "United Arab Emirates",
+          "cites": [
+            "wd:Q1321116:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:33Z",
+      "until": "2026-12-11T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
+          "cites": [
+            "news:france24:c81499ec7a1e"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+          "cites": [
+            "news:npr:677b362639aa"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:43Z",
+      "until": "2026-12-11T00:00:58Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391067184:4"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Guggenheim_Abu_Dhabi:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q1321116:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:59Z",
+      "until": "2026-12-11T00:01:05Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

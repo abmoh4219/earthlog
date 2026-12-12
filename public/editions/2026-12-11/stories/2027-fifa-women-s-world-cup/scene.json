@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-2027-fifa-women-s-world-cup",
+  "title": "2027 FIFA Women's World Cup",
+  "subtitle": "Culture · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:00:55Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -58.444,
+    "south": -9.381111,
+    "east": -38.444,
+    "north": 6.618889
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-11T00:00:24Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-11T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": -10.44399999999996,
+      "lat": -1.2411666,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": -48.444,
+      "lat": -2.0686109999999998,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": -48.444,
+      "lat": -2.0686109999999998,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": -48.444,
+      "lat": -2.0686109999999998,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:28Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:38Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:47Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "lon": -48.444,
+      "lat": -2.0686109999999998,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:52Z",
+      "lon": -48.444,
+      "lat": -2.0686109999999998,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:55Z",
+      "lon": -73.44400000000002,
+      "lat": -2.0686109999999998,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "For the draw, the 32 teams were allocated into four pots based on the FIFA Women's World Ranking of 7 December 2026.",
+      "cites": [
+        "wiki:rev:1391059617:47"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:08Z",
+      "text": "The final draw took place on 11 December 2026 at the Museum of Modern Art in Rio de Janeiro at 13:30 BRT (UTC−3), prior to the completion of qualification.",
+      "cites": [
+        "wiki:rev:1391059617:42"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:16Z",
+      "text": "The 2027 FIFA Women's World Cup is scheduled to be the 10th edition of the FIFA Women's World Cup, the quadrennial international women's football championship contested by the national teams of the member associations…",
+      "cites": [
+        "wiki:rev:1391059617:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "text": "55,116 people read about it on 11 December 2026: about 27× the usual.",
+      "cites": [
+        "views:en:2027_FIFA_Women's_World_Cup:2026-12-11",
+        "views:en:2027_FIFA_Women's_World_Cup:prior"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "text": "Read in 11 languages; after English, most in Spanish (7,906).",
+      "cites": [
+        "views:en:2027_FIFA_Women's_World_Cup:2026-12-11",
+        "views:es:Copa_Mundial_Femenina_de_Fútbol_de_2027:2026-12-11"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:40Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:es:Copa_Mundial_Femenina_de_Fútbol_de_2027:2026-12-11",
+        "views:pt:Copa_do_Mundo_Feminina_da_FIFA_de_2027:2026-12-11",
+        "views:fr:Coupe_du_monde_féminine_de_football_2027:2026-12-11",
+        "views:de:Fußball-Weltmeisterschaft_der_Frauen_2027:2026-12-11",
+        "views:ja:2027_FIFA女子ワールドカップ:2026-12-11",
+        "views:it:Campionato_mondiale_femminile_di_calcio_2027:2026-12-11"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:48Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391059617:47",
+        "views:en:2027_FIFA_Women's_World_Cup:2026-12-11",
+        "wd:Q64979822:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BR",
+    "lon": -48.444,
+    "lat": -1.381111,
+    "label": "Estádio Estadual Jornalista Edgar Augusto Proença"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-11T00:00:48Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2027 FIFA Women's World Cup",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-12",
+              "y": 2355
+            },
+            {
+              "x": "11-13",
+              "y": 2135
+            },
+            {
+              "x": "11-14",
+              "y": 2299
+            },
+            {
+              "x": "11-15",
+              "y": 2361
+            },
+            {
+              "x": "11-16",
+              "y": 2366
+            },
+            {
+              "x": "11-17",
+              "y": 2406
+            },
+            {
+              "x": "11-18",
+              "y": 2402
+            },
+            {
+              "x": "11-19",
+              "y": 2078
+            },
+            {
+              "x": "11-20",
+              "y": 1918
+            },
+            {
+              "x": "11-21",
+              "y": 1819
+            },
+            {
+              "x": "11-22",
+              "y": 2299
+            },
+            {
+              "x": "11-23",
+              "y": 9244
+            },
+            {
+              "x": "11-24",
+              "y": 6591
+            },
+            {
+              "x": "11-25",
+              "y": 3206
+            },
+            {
+              "x": "11-26",
+              "y": 2837
+            },
+            {
+              "x": "11-27",
+              "y": 3547
+            },
+            {
+              "x": "11-28",
+              "y": 10274
+            },
+            {
+              "x": "11-29",
+              "y": 7489
+            },
+            {
+              "x": "11-30",
+              "y": 5046
+            },
+            {
+              "x": "12-01",
+              "y": 11207
+            },
+            {
+              "x": "12-02",
+              "y": 10579
+            },
+            {
+              "x": "12-03",
+              "y": 6397
+            },
+            {
+              "x": "12-04",
+              "y": 4620
+            },
+            {
+              "x": "12-05",
+              "y": 28656
+            },
+            {
+              "x": "12-06",
+              "y": 21121
+            },
+            {
+              "x": "12-07",
+              "y": 11204
+            },
+            {
+              "x": "12-08",
+              "y": 7437
+            },
+            {
+              "x": "12-09",
+              "y": 5798
+            },
+            {
+              "x": "12-10",
+              "y": 8006
+            },
+            {
+              "x": "12-11",
+              "y": 55116
+            }
+          ],
+          "cites": [
+            "views:en:2027_FIFA_Women's_World_Cup:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-11T00:00:25Z",
+      "until": "2026-12-11T00:00:48Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 55116,
+          "text": "55,116",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:2027_FIFA_Women's_World_Cup:2026-12-11"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 7906,
+          "text": "7,906",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Copa_Mundial_Femenina_de_Fútbol_de_2027:2026-12-11"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 7522,
+          "text": "7,522",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Copa_do_Mundo_Feminina_da_FIFA_de_2027:2026-12-11"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 3285,
+          "text": "3,285",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Coupe_du_monde_féminine_de_football_2027:2026-12-11"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 2933,
+          "text": "2,933",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Fußball-Weltmeisterschaft_der_Frauen_2027:2026-12-11"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 1768,
+          "text": "1,768",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:2027_FIFA女子ワールドカップ:2026-12-11"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 944,
+          "text": "944",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Campionato_mondiale_femminile_di_calcio_2027:2026-12-11"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:25Z",
+      "until": "2026-12-11T00:00:48Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391059617:47"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2027_FIFA_Women's_World_Cup:2026-12-11"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q64979822:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:49Z",
+      "until": "2026-12-11T00:00:55Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

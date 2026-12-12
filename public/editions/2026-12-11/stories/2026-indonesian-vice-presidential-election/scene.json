@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-2026-indonesian-vice-presidential-election",
+  "title": "2026 Indonesian vice-presidential election",
+  "subtitle": "Election · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:00:39Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 96.8,
+    "south": -14.21027778,
+    "east": 116.8,
+    "north": 1.7897222199999998
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 144.79999999999995,
+      "lat": -4.138666668,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:26Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:29Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:31Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:35Z",
+      "lon": 106.8,
+      "lat": -6.89777778,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:39Z",
+      "lon": 81.79999999999995,
+      "lat": -6.89777778,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+      "cites": [
+        "wiki:2026-12-11:7"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:12Z",
+      "text": "A special election took place on 11 December 2026, during a plenary session of the People's Consultative Assembly (MPR).",
+      "cites": [
+        "wiki:rev:1391021613:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-11:7"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-11:7",
+        "wiki:rev:1391021613:4",
+        "views:en:2026_Indonesian_vice-presidential_election:30d",
+        "wd:Q142294580:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "ID",
+    "lon": 106.8,
+    "lat": -6.21027778,
+    "label": "People's Consultative Assembly"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45",
+          "cites": [
+            "wiki:2026-12-11:7"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:25Z",
+      "until": "2026-12-11T00:00:32Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-11:7"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391021613:4"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Indonesian_vice-presidential_election:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142294580:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:33Z",
+      "until": "2026-12-11T00:00:39Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "views:en:Punch_the_Monkey:2026-12-11",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "English Wikipedia: 164,041 readers of \"Punch the Monkey\" on 11 Dec 2026",
+    "value": 164041,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Punch_the_Monkey:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "\"Punch the Monkey\": no readers 8 to 60 days before (a new article)",
+    "value": 0,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:359f391957fc",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "Al Jazeera: Punch the monkey dies in Japanese zoo (19:33 UTC)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo",
+    "quote": "Punch the monkey dies in Japanese zoo",
+    "precision": "day"
+  },
+  {
+    "id": "news:guardian:01c7d024d3a4",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "The Guardian: Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan (10:32 UTC)",
+    "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+    "quote": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:a3a653a26862",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "BBC News: Punch, the internet-famous monkey, dies aged one at Japanese zoo (12:32 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+    "quote": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:8a43ac46923e",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-11T00:00:00Z",
+    "label": "France 24: Punch the adorable monkey has died (16:54 UTC)",
+    "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
+    "quote": "Punch the adorable monkey has died",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1391063980:3",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Punch the Monkey\" (revision of 2026-12-12 03:47 UTC)",
+    "quote": "He died later that year on December 11 at 16 months old after being suspected of having contracted a parasitic illness.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Punch_the_Monkey&oldid=1391063980"
+  },
+  {
+    "id": "wiki:rev:1391063980:19",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Punch the Monkey\" (revision of 2026-12-12 03:47 UTC)",
+    "quote": "Punch died on December 11, 2026, at the age of 16 months in the animal hospital of the Ichikawa City Zoological and Botanical Garden.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Punch_the_Monkey&oldid=1391063980"
+  },
+  {
+    "id": "wiki:rev:1391063980:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-11T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Punch the Monkey\" (revision of 2026-12-12 03:47 UTC)",
+    "quote": ", or simply Punch, also referred to as Punch Monkey or Punch the Monkey, was a baby Japanese macaque, or snow monkey, at the Ichikawa City Zoo in Japan.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Punch_the_Monkey&oldid=1391063980"
+  }
+]

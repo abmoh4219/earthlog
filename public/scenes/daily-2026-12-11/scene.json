@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-11",
+  "title": "The world on 11 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-12T00:00:00Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 76.7,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:58:40Z",
+      "lon": 76.7,
+      "lat": -10.2,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T01:46:40Z",
+      "lon": 72.8,
+      "lat": 0.9000000000000001,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T02:45:20Z",
+      "lon": 72.8,
+      "lat": 0.9000000000000001,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T03:33:20Z",
+      "lon": 106.8,
+      "lat": -6.85027778,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T04:32:00Z",
+      "lon": 106.8,
+      "lat": -6.85027778,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T05:20:00Z",
+      "lon": 34.45,
+      "lat": 30.86,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T06:18:40Z",
+      "lon": 34.45,
+      "lat": 30.86,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T07:06:40Z",
+      "lon": -149.4,
+      "lat": 64.348,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T08:05:20Z",
+      "lon": -149.4,
+      "lat": 64.348,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T08:53:20Z",
+      "lon": 43.65,
+      "lat": 2.4766666699999997,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T09:52:00Z",
+      "lon": 43.65,
+      "lat": 2.4766666699999997,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T10:40:00Z",
+      "lon": 79.36,
+      "lat": 21.41,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T11:38:40Z",
+      "lon": 79.36,
+      "lat": 21.41,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T12:26:40Z",
+      "lon": 134.05,
+      "lat": -25.41,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T13:40:00Z",
+      "lon": 134.05,
+      "lat": -25.41,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T14:40:00Z",
+      "lon": 30.52333333,
+      "lat": 49.81,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T16:08:00Z",
+      "lon": 30.52333333,
+      "lat": 49.81,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T17:20:00Z",
+      "lon": 106.5504,
+      "lat": 28.9237,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T18:48:00Z",
+      "lon": 106.5504,
+      "lat": 28.9237,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T20:00:00Z",
+      "lon": -87.95,
+      "lat": 42.41,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T21:28:00Z",
+      "lon": -87.95,
+      "lat": 42.41,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-11T22:40:00Z",
+      "lon": 35.1175,
+      "lat": 47.21,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-11T23:24:00Z",
+      "lon": 35.1175,
+      "lat": 47.21,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": 35.1175,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 9.0°S, 76.7°E, sustained winds of 115 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-11T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-11T01:46:40Z",
+      "text": "00:00 UTC. Tropical Cyclone Kaani at 2.1°N, 72.8°E, sustained winds of 35 knots.",
+      "cites": [
+        "eonet:EONET_26968:2026-12-11T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-11T03:33:20Z",
+      "text": "Politics: Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+      "cites": [
+        "wiki:2026-12-11:7"
+      ]
+    },
+    {
+      "t": "2026-12-11T05:20:00Z",
+      "text": "Conflict: Israeli attacks kill eight people and injure 18 others in Gaza.",
+      "cites": [
+        "wiki:2026-12-11:1"
+      ]
+    },
+    {
+      "t": "2026-12-11T07:06:40Z",
+      "text": "05:00 UTC. The day's strongest earthquake: magnitude 5.2, 5 km deep, 8 km NNW of Minto, Alaska.",
+      "cites": [
+        "usgs:aka2026yltogv"
+      ]
+    },
+    {
+      "t": "2026-12-11T08:53:20Z",
+      "text": "Disaster: A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
+      "cites": [
+        "wiki:2026-12-11:4"
+      ]
+    },
+    {
+      "t": "2026-12-11T10:40:00Z",
+      "text": "Sports: The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023…",
+      "cites": [
+        "wiki:2026-12-11:8"
+      ]
+    },
+    {
+      "t": "2026-12-11T12:26:40Z",
+      "text": "Law & crime: Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
+      "cites": [
+        "wiki:2026-12-11:5"
+      ]
+    },
+    {
+      "t": "2026-12-11T14:40:00Z",
+      "text": "Conflict: A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
+      "cites": [
+        "wiki:2026-12-11:2"
+      ]
+    },
+    {
+      "t": "2026-12-11T17:20:00Z",
+      "text": "Sports: In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China…",
+      "cites": [
+        "wiki:2026-12-11:9"
+      ]
+    },
+    {
+      "t": "2026-12-11T20:00:00Z",
+      "text": "Law & crime: Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee…",
+      "cites": [
+        "wiki:2026-12-11:6"
+      ]
+    },
+    {
+      "t": "2026-12-11T22:40:00Z",
+      "text": "Conflict: Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+      "cites": [
+        "wiki:2026-12-11:3"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:28:15Z"
+  }
+}

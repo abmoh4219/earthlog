@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-punch-the-monkey",
+  "title": "Punch the Monkey",
+  "subtitle": "News · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:00:52Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 38,
+      "lat": 12,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 31874955.686243705,
+      "heading": 14,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 28864000,
+      "heading": 28,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:26Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": -12,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:35Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 33762653.924121544,
+      "heading": -10,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:44Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 32384000,
+      "heading": -8,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:47Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 41600000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:48Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 34112000,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:52Z",
+      "lon": -25,
+      "lat": 20,
+      "range": 102336000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "Punch died on December 11, 2026, at the age of 16 months in the animal hospital of the Ichikawa City Zoological and Botanical Garden.",
+      "cites": [
+        "wiki:rev:1391063980:19"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:12Z",
+      "text": ", or simply Punch, also referred to as Punch Monkey or Punch the Monkey, was a baby Japanese macaque, or snow monkey, at the Ichikawa City Zoo in Japan.",
+      "cites": [
+        "wiki:rev:1391063980:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "text": "Al Jazeera headlined it: “Punch the monkey dies in Japanese zoo”",
+      "cites": [
+        "news:aljazeera:359f391957fc"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:31Z",
+      "text": "The Guardian headlined it: “Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan”",
+      "cites": [
+        "news:guardian:01c7d024d3a4"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:38Z",
+      "text": "BBC News headlined it: “Punch, the internet-famous monkey, dies aged one at Japanese zoo”",
+      "cites": [
+        "news:bbc:a3a653a26862"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:45Z",
+      "text": "Sources: Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391063980:3",
+        "views:en:Punch_the_Monkey:2026-12-11"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-11T00:00:45Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo",
+          "cites": [
+            "news:aljazeera:359f391957fc"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "cites": [
+            "news:guardian:01c7d024d3a4"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+          "cites": [
+            "news:bbc:a3a653a26862"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
+          "cites": [
+            "news:france24:8a43ac46923e"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:25Z",
+      "until": "2026-12-11T00:00:45Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391063980:3"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Punch_the_Monkey:2026-12-11"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:46Z",
+      "until": "2026-12-11T00:00:52Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-javokhir-sindarov",
+  "title": "Javokhir Sindarov",
+  "subtitle": "People · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:01:48Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 54.010000000000005,
+    "south": 33.69,
+    "east": 74.01,
+    "north": 49.69
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-11T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-11T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-11T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-11T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 102.00999999999999,
+      "lat": 23.738999999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": 64.01,
+      "lat": 39.565,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": 64.01,
+      "lat": 39.565,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": 64.01,
+      "lat": 39.565,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:27Z",
+      "lon": 69.27972222222222,
+      "lat": 40.41111111111111,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:29Z",
+      "lon": 69.27972222222222,
+      "lat": 40.41111111111111,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:31Z",
+      "lon": 69.27972222222222,
+      "lat": 40.41111111111111,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:38Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1358307.7707206125,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:41Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1230000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:44Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:48Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1358307.7707206125,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1230000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:54Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:57Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:00Z",
+      "lon": 66.65257443848215,
+      "lat": 41.230634451910696,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:05Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:01:14Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:24Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:27Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:34Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:40Z",
+      "lon": 22.7512413400732,
+      "lat": 40.879273317977784,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:44Z",
+      "lon": 64.01,
+      "lat": 39.565,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:01:45Z",
+      "lon": 64.01,
+      "lat": 39.565,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:48Z",
+      "lon": 39.00999999999999,
+      "lat": 39.565,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "On 10 December 2026, he defeated reigning champion Gukesh Dommaraju to claim the World Chess Champion title.",
+      "cites": [
+        "wiki:rev:1391036087:5"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:08Z",
+      "text": "On 10 December 2026, Sindarov won the World Chess Championship after defeating reigning Champion Gukesh Dommaraju in a 13 game match.",
+      "cites": [
+        "wiki:rev:1391036087:50"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:16Z",
+      "text": "Javokhir Sanjarbekovich Sindarov (born 8 December 2005) is an Uzbek chess grandmaster and the reigning World Chess Champion.",
+      "cites": [
+        "wiki:rev:1391036087:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "text": "Javokhir Sindarov was born on 8 December 2005 in Tashkent.",
+      "cites": [
+        "wd:Q27532037:P569",
+        "wd:Q27532037:P19"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "text": "1 places on record across a life.",
+      "cites": [
+        "wd:Q27532037:P54:Q113494762"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "text": "3 awards on record, among them \"Mehnat shuhrati\" order (2026).",
+      "cites": [
+        "wd:Q27532037:P166:Q12827039"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:01Z",
+      "text": "63,969 people read about it on 11 December 2026: about 67× the usual.",
+      "cites": [
+        "views:en:Javokhir_Sindarov:2026-12-11",
+        "views:en:Javokhir_Sindarov:prior"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:09Z",
+      "text": "Read in 11 languages; after English, most in Russian (24,700).",
+      "cites": [
+        "views:en:Javokhir_Sindarov:2026-12-11",
+        "views:ru:Синдаров,_Жавохир_Санжарбекович:2026-12-11"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:17Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:ru:Синдаров,_Жавохир_Санжарбекович:2026-12-11",
+        "views:de:Javohir_Sindarov:2026-12-11",
+        "views:fr:Javokhir_Sindarov:2026-12-11",
+        "views:es:Javojir_Sindarov:2026-12-11",
+        "views:pl:Javohir_Sindarov:2026-12-11",
+        "views:it:Javokhir_Sindarov:2026-12-11"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:25Z",
+      "text": "Al Jazeera headlined it: “Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21”",
+      "cites": [
+        "news:aljazeera:d58806372d69"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:33Z",
+      "text": "DW headlined it: “Sindarov wins World Chess Championship”",
+      "cites": [
+        "news:dw:a39aeb6911ab"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:41Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391036087:5",
+        "views:en:Javokhir_Sindarov:2026-12-11",
+        "wd:Q27532037:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UZ",
+    "lon": 64.01,
+    "lat": 41.69,
+    "label": "Uzbekistan"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-11T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-11T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-11T00:01:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-11T00:01:41Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "2005 born",
+          "text": "Tashkent",
+          "cites": [
+            "wd:Q27532037:P19"
+          ]
+        },
+        {
+          "label": "played for",
+          "text": "Uzbekistan men's national chess team",
+          "cites": [
+            "wd:Q27532037:P54:Q113494762"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:33Z",
+      "until": "2026-12-11T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2026",
+          "text": "\"Mehnat shuhrati\" order",
+          "cites": [
+            "wd:Q27532037:P166:Q12827039"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "The Pride of Uzbekistan",
+          "cites": [
+            "wd:Q27532037:P166:Q1803257"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of Outstanding Merit",
+          "cites": [
+            "wd:Q27532037:P166:Q919396"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:43Z",
+      "until": "2026-12-11T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Javokhir Sindarov",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-12",
+              "y": 924
+            },
+            {
+              "x": "11-13",
+              "y": 1000
+            },
+            {
+              "x": "11-14",
+              "y": 1188
+            },
+            {
+              "x": "11-15",
+              "y": 1175
+            },
+            {
+              "x": "11-16",
+              "y": 1090
+            },
+            {
+              "x": "11-17",
+              "y": 1923
+            },
+            {
+              "x": "11-18",
+              "y": 2224
+            },
+            {
+              "x": "11-19",
+              "y": 1533
+            },
+            {
+              "x": "11-20",
+              "y": 1525
+            },
+            {
+              "x": "11-21",
+              "y": 2203
+            },
+            {
+              "x": "11-22",
+              "y": 3736
+            },
+            {
+              "x": "11-23",
+              "y": 5224
+            },
+            {
+              "x": "11-24",
+              "y": 10303
+            },
+            {
+              "x": "11-25",
+              "y": 9298
+            },
+            {
+              "x": "11-26",
+              "y": 8673
+            },
+            {
+              "x": "11-27",
+              "y": 6287
+            },
+            {
+              "x": "11-28",
+              "y": 6397
+            },
+            {
+              "x": "11-29",
+              "y": 10290
+            },
+            {
+              "x": "11-30",
+              "y": 19551
+            },
+            {
+              "x": "12-01",
+              "y": 16853
+            },
+            {
+              "x": "12-02",
+              "y": 13149
+            },
+            {
+              "x": "12-03",
+              "y": 10537
+            },
+            {
+              "x": "12-04",
+              "y": 9623
+            },
+            {
+              "x": "12-05",
+              "y": 6858
+            },
+            {
+              "x": "12-06",
+              "y": 8021
+            },
+            {
+              "x": "12-07",
+              "y": 12105
+            },
+            {
+              "x": "12-08",
+              "y": 20568
+            },
+            {
+              "x": "12-09",
+              "y": 17340
+            },
+            {
+              "x": "12-10",
+              "y": 36706
+            },
+            {
+              "x": "12-11",
+              "y": 63969
+            }
+          ],
+          "cites": [
+            "views:en:Javokhir_Sindarov:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-11T00:01:02Z",
+      "until": "2026-12-11T00:01:25Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 63969,
+          "text": "63,969",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Javokhir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 24700,
+          "text": "24,700",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Синдаров,_Жавохир_Санжарбекович:2026-12-11"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 6157,
+          "text": "6,157",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Javohir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 3008,
+          "text": "3,008",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Javokhir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 2250,
+          "text": "2,250",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Javojir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 1631,
+          "text": "1,631",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:Javohir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 1498,
+          "text": "1,498",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Javokhir_Sindarov:2026-12-11"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:02Z",
+      "until": "2026-12-11T00:01:25Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+          "cites": [
+            "news:aljazeera:d58806372d69"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124",
+          "cites": [
+            "news:dw:a39aeb6911ab"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:26Z",
+      "until": "2026-12-11T00:01:41Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391036087:5"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Javokhir_Sindarov:2026-12-11"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q27532037:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:42Z",
+      "until": "2026-12-11T00:01:48Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

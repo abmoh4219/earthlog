@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-2026-milwaukee-islamic-dawa-center-shooting",
+  "title": "2026 Milwaukee Islamic Dawa Center shooting",
+  "subtitle": "Conflict · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:01:28Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -97.95,
+    "south": 35.05,
+    "east": -77.95,
+    "north": 51.05
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-11T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-11T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-11T00:00:43Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": -49.94999999999999,
+      "lat": 25.417499999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:14Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:23Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:26Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:29Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:31Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "lon": -87.95,
+      "lat": 41.05,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:38Z",
+      "lon": -87.95,
+      "lat": 41.05,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "lon": -87.95,
+      "lat": 41.05,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:45Z",
+      "lon": -88.96692800982068,
+      "lat": 43.22957812060512,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:48Z",
+      "lon": -88.96692800982068,
+      "lat": 43.22957812060512,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "lon": -88.96692800982068,
+      "lat": 43.22957812060512,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:54Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:57Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:59Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:02Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:11Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:20Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:23Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:24Z",
+      "lon": -87.95,
+      "lat": 42.3625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:28Z",
+      "lon": -112.94999999999999,
+      "lat": 42.3625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States.",
+      "cites": [
+        "wiki:2026-12-11:6"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:08Z",
+      "text": "The Federal Bureau of Investigation (FBI) assisted the Milwaukee Police Department in investigating the incident; the identities of the dead had not been made public as of December 11.",
+      "cites": [
+        "wiki:rev:1391066543:5"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:16Z",
+      "text": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community hub on North Teutonia Avenue in Milwaukee, Wisconsin, United States.",
+      "cites": [
+        "wiki:rev:1391066543:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "text": "On the map: Milwaukee, United States, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-11:6"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 2 (including the perpetrator); on the other, 1.",
+      "cites": [
+        "wiki:box:1391066543:casualties",
+        "wiki:box:1391066543:injured"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:43Z",
+      "text": "Also named in the reports: Wisconsin.",
+      "cites": [
+        "wiki:2026-12-11:6"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:52Z",
+      "text": "Reported by ABC News.",
+      "cites": [
+        "wiki:2026-12-11:6"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:00Z",
+      "text": "The Guardian headlined it: “Police respond to shooting at the Milwaukee Islamic Da’wa Center”",
+      "cites": [
+        "news:guardian:523af0d1e4a8"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:07Z",
+      "text": "Sky News headlined it: “'Multiple victims' feared in mass shooting at mosque in Milwaukee”",
+      "cites": [
+        "news:sky:17a7df7e5e69"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:14Z",
+      "text": "Al Jazeera headlined it: “Police responding to reported shooting at Milwaukee Islamic centre”",
+      "cites": [
+        "news:aljazeera:b6ee8fb43d60"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:21Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-11:6",
+        "wiki:rev:1391066543:5",
+        "wd:Q142495178:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -87.95,
+    "lat": 43.05,
+    "label": "Milwaukee"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-11T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-11T00:00:43Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-11T00:00:52Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-11T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-11T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties",
+          "text": "2 (including the perpetrator)",
+          "cites": [
+            "wiki:box:1391066543:casualties"
+          ]
+        },
+        {
+          "label": "Injured",
+          "text": "1",
+          "cites": [
+            "wiki:box:1391066543:injured"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:33Z",
+      "until": "2026-12-11T00:00:43Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "ABC News",
+          "text": "Open",
+          "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+          "cites": [
+            "wiki:2026-12-11:6"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:53Z",
+      "until": "2026-12-11T00:01:00Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "cites": [
+            "news:guardian:523af0d1e4a8"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/multiple-victims-feared-in-mass-shooting-at-mosque-in-milwaukee-13622810",
+          "cites": [
+            "news:sky:17a7df7e5e69"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
+          "cites": [
+            "news:aljazeera:b6ee8fb43d60"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+          "cites": [
+            "news:france24:e92275a725e4"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:01Z",
+      "until": "2026-12-11T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-11:6"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391066543:5"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142495178:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:22Z",
+      "until": "2026-12-11T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}

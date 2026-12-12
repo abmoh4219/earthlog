@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "id": "story-2026-12-10-world-chess-championship-2026",
+  "title": "World Chess Championship 2026",
+  "subtitle": "Culture · 10 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-10T00:00:50Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -3.8499999999999996,
+    "south": 38.2,
+    "east": 16.15,
+    "north": 54.2
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": 44.14999999999998,
+      "lat": 27.3075,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:04Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:14Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:23Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:26Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:29Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:31Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:34Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:38Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:45Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:46Z",
+      "lon": 6.15,
+      "lat": 45.5125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:50Z",
+      "lon": -18.850000000000023,
+      "lat": 45.5125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+      "cites": [
+        "wiki:2026-12-10:9"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:08Z",
+      "text": "The match took place from 24 November to 10 December 2026 in Cologny, Geneva, Switzerland.",
+      "cites": [
+        "wiki:rev:1391037445:2"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:16Z",
+      "text": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion.",
+      "cites": [
+        "wiki:rev:1391037445:0"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "text": "Reported by The Times of India.",
+      "cites": [
+        "wiki:2026-12-10:9"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:32Z",
+      "text": "Al Jazeera headlined it: “Sindarov beats Gukesh to become world chess champion”",
+      "cites": [
+        "news:aljazeera:0eadf4773dcc"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:43Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-10:9",
+        "wiki:rev:1391037445:2",
+        "views:en:World_Chess_Championship_2026:30d",
+        "wd:Q124485722:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CH",
+    "lon": 6.15,
+    "lat": 46.2,
+    "label": "Geneva"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-10T00:00:32Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-10T00:00:43Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "The Times of India",
+          "text": "Open",
+          "url": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms",
+          "cites": [
+            "wiki:2026-12-10:9"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:25Z",
+      "until": "2026-12-10T00:00:32Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion",
+          "cites": [
+            "news:aljazeera:0eadf4773dcc"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:33Z",
+      "until": "2026-12-10T00:00:43Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-10:9"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391037445:2"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:World_Chess_Championship_2026:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q124485722:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:44Z",
+      "until": "2026-12-10T00:00:50Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:25:01Z"
+  }
+}

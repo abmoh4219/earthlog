@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "id": "story-2026-12-10-colombian-president-says-his-helicopter-was-targeted-in-dron",
+  "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+  "subtitle": "Politics · 10 December 2026 · headline from BBC News",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-10T00:01:28Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -83.17,
+    "south": -4.63,
+    "east": -63.17,
+    "north": 11.370000000000001
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-10T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-10T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": -35.170000000000016,
+      "lat": 0.747,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:04Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:10Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:16Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:20Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:27Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:34Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:38Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 3500000,
+      "heading": 2.3036994582517076,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:43Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 3169384.7983480957,
+      "heading": 16.00369945825171,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:48Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 2870000,
+      "heading": 29.70369945825171,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:52Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:55Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:59Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:02Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:11Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:20Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:23Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:24Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:28Z",
+      "lon": -98.17000000000002,
+      "lat": 1.245,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "Colombian president says his helicopter was targeted in drone attack that killed woman, BBC News reports.",
+      "cites": [
+        "news:bbc:77812dc6184b"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:09Z",
+      "text": "Also reported by DW and Al Jazeera.",
+      "cites": [
+        "news:dw:10d3f2debb0d",
+        "news:aljazeera:0427c3abda61"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:17Z",
+      "text": "Inflation in Colombia was 5.1% in 2025, down from 11.7% in 2023.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:CO"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:26Z",
+      "text": "The economy grew 2.6% in 2025; unemployment stood at 8.3%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:CO",
+        "wb:SL.UEM.TOTL.ZS:CO"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:35Z",
+      "text": "Across Latin America & Caribbean, Colombia's 5.1% compares with a median of 3.8%; the highest is Argentina at 219.9%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:latin-america-caribbean"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:49Z",
+      "text": "Colombia, officially the Republic of Colombia, is a country located in South America, with insular regions in North America.",
+      "cites": [
+        "wiki:rev:1389890713:0"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:00Z",
+      "text": "DW headlined it: “Colombia president says he was targeted by drone strike”",
+      "cites": [
+        "news:dw:10d3f2debb0d"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:07Z",
+      "text": "Al Jazeera headlined it: “Colombia’s president says drone missed him but killed a woman”",
+      "cites": [
+        "news:aljazeera:0427c3abda61"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:14Z",
+      "text": "BBC News headlined it: “Colombian president says his helicopter was targeted in drone attack that killed woman”",
+      "cites": [
+        "news:bbc:77812dc6184b"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:21Z",
+      "text": "Sources: DW, Al Jazeera and BBC News, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389890713:0",
+        "views:en:Colombia:30d",
+        "wd:Q739:P571",
+        "wb:FP.CPI.TOTL.ZG:region:latin-america-caribbean"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CO",
+    "lon": -73.17,
+    "lat": 3.37,
+    "label": "Colombia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-10T00:00:17Z",
+      "title": "Colombia in numbers"
+    },
+    {
+      "t": "2026-12-10T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-10T00:00:49Z",
+      "title": "About Colombia"
+    },
+    {
+      "t": "2026-12-10T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-10T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Colombia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 2.27200227892008
+            },
+            {
+              "x": "2011",
+              "y": 3.4150334477625
+            },
+            {
+              "x": "2012",
+              "y": 3.16930188840055
+            },
+            {
+              "x": "2013",
+              "y": 2.01699224310383
+            },
+            {
+              "x": "2014",
+              "y": 2.89883787761737
+            },
+            {
+              "x": "2015",
+              "y": 4.98983115849529
+            },
+            {
+              "x": "2016",
+              "y": 7.51346024627674
+            },
+            {
+              "x": "2017",
+              "y": 4.3143132569501
+            },
+            {
+              "x": "2018",
+              "y": 3.24056932930569
+            },
+            {
+              "x": "2019",
+              "y": 3.52301932741446
+            },
+            {
+              "x": "2020",
+              "y": 2.52663500084706
+            },
+            {
+              "x": "2021",
+              "y": 3.49505757399448
+            },
+            {
+              "x": "2022",
+              "y": 10.1772313546166
+            },
+            {
+              "x": "2023",
+              "y": 11.7359044948689
+            },
+            {
+              "x": "2024",
+              "y": 6.60908593728228
+            },
+            {
+              "x": "2025",
+              "y": 5.14222911946201
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-10T00:00:18Z",
+      "until": "2026-12-10T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Colombia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 4.49465897070922
+            },
+            {
+              "x": "2011",
+              "y": 6.94789198173555
+            },
+            {
+              "x": "2012",
+              "y": 3.91263576716115
+            },
+            {
+              "x": "2013",
+              "y": 5.13399351995672
+            },
+            {
+              "x": "2014",
+              "y": 4.49903000110972
+            },
+            {
+              "x": "2015",
+              "y": 2.95590137527523
+            },
+            {
+              "x": "2016",
+              "y": 2.08738250162794
+            },
+            {
+              "x": "2017",
+              "y": 1.35936086788746
+            },
+            {
+              "x": "2018",
+              "y": 2.56432428277704
+            },
+            {
+              "x": "2019",
+              "y": 3.18685539245533
+            },
+            {
+              "x": "2020",
+              "y": -7.18591413760859
+            },
+            {
+              "x": "2021",
+              "y": 10.8011981904878
+            },
+            {
+              "x": "2022",
+              "y": 7.32827729427979
+            },
+            {
+              "x": "2023",
+              "y": 0.841819555752039
+            },
+            {
+              "x": "2024",
+              "y": 1.49330728771066
+            },
+            {
+              "x": "2025",
+              "y": 2.64201548985928
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-10T00:00:18Z",
+      "until": "2026-12-10T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Colombia",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 11.153
+            },
+            {
+              "x": "2011",
+              "y": 10.288
+            },
+            {
+              "x": "2012",
+              "y": 9.959
+            },
+            {
+              "x": "2013",
+              "y": 9.246
+            },
+            {
+              "x": "2014",
+              "y": 8.799
+            },
+            {
+              "x": "2015",
+              "y": 8.572
+            },
+            {
+              "x": "2016",
+              "y": 8.922
+            },
+            {
+              "x": "2017",
+              "y": 9.086
+            },
+            {
+              "x": "2018",
+              "y": 9.36
+            },
+            {
+              "x": "2019",
+              "y": 10.28
+            },
+            {
+              "x": "2020",
+              "y": 15.983
+            },
+            {
+              "x": "2021",
+              "y": 13.898
+            },
+            {
+              "x": "2022",
+              "y": 10.541
+            },
+            {
+              "x": "2023",
+              "y": 9.591
+            },
+            {
+              "x": "2024",
+              "y": 9.619
+            },
+            {
+              "x": "2025",
+              "y": 8.29
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-10T00:00:18Z",
+      "until": "2026-12-10T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Latin America & Caribbean",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Argentina",
+          "value": 219.883929014578,
+          "text": "219.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AR"
+          ]
+        },
+        {
+          "label": "Haiti",
+          "value": 28.6427976686095,
+          "text": "28.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:HT"
+          ]
+        },
+        {
+          "label": "Bolivia",
+          "value": 19.5171208047329,
+          "text": "19.5%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BO"
+          ]
+        },
+        {
+          "label": "Suriname",
+          "value": 9.2054681878919,
+          "text": "9.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SR"
+          ]
+        },
+        {
+          "label": "Colombia",
+          "value": 5.14222911946201,
+          "text": "5.1%",
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:CO"
+          ]
+        },
+        {
+          "label": "Brazil",
+          "value": 5.01675279604836,
+          "text": "5.0%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BR"
+          ]
+        },
+        {
+          "label": "Uruguay",
+          "value": 4.65032720433323,
+          "text": "4.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UY"
+          ]
+        },
+        {
+          "label": "Honduras",
+          "value": 4.59657982325258,
+          "text": "4.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:HN"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.84134859042761,
+        "label": "median 3.8%"
+      },
+      "t": "2026-12-10T00:00:36Z",
+      "until": "2026-12-10T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004",
+          "cites": [
+            "news:dw:10d3f2debb0d"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman",
+          "cites": [
+            "news:aljazeera:0427c3abda61"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+          "cites": [
+            "news:bbc:77812dc6184b"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:01:01Z",
+      "until": "2026-12-10T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389890713:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Colombia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q739:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:latin-america-caribbean"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:01:22Z",
+      "until": "2026-12-10T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:25:01Z"
+  }
+}

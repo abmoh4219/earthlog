@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "id": "story-2026-12-10-afd-takes-power-in-saxony-anhalt",
+  "title": "AfD Saxony-Anhalt",
+  "subtitle": "Tech & business · 10 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-10T00:01:03Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -0.3200000000000003,
+    "south": 42.96,
+    "east": 19.68,
+    "north": 58.96
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-10T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": 47.680000000000064,
+      "lat": 29.301,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:04Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:10Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:16Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:20Z",
+      "lon": 13.383333333333,
+      "lat": 51.716666666667,
+      "range": 800000,
+      "heading": 18,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:22Z",
+      "lon": 13.383333333333,
+      "lat": 51.716666666667,
+      "range": 724430.8110509933,
+      "heading": 9.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "lon": 13.383333333333,
+      "lat": 51.716666666667,
+      "range": 656000,
+      "heading": 0.1999999999999993,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:27Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2600000,
+      "heading": -10,
+      "pitch": -46,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:31Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2354400.1359157283,
+      "heading": 0.5,
+      "pitch": -43.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:34Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2132000,
+      "heading": 11,
+      "pitch": -41,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:37Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2600000,
+      "heading": -22,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:46Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2493832.392122614,
+      "heading": -20,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:55Z",
+      "lon": 13.383333333333,
+      "lat": 50.516666666667,
+      "range": 2392000,
+      "heading": -18,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:58Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:59Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:00Z",
+      "lon": 9.68,
+      "lat": 48.835,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:03Z",
+      "lon": -15.319999999999936,
+      "lat": 48.835,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "Jewish voices sound alarm as far-right AfD takes power in German state, DW reports.",
+      "cites": [
+        "news:dw:b89fc348425d"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:09Z",
+      "text": "The AfD Saxony-Anhalt is the state association of the Alternative for Germany (AfD) party in the state of Saxony-Anhalt.",
+      "cites": [
+        "wiki:rev:1390410834:0"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:17Z",
+      "text": "AfD Saxony-Anhalt is run by Alternative for Germany, based in Berlin.",
+      "cites": [
+        "wd:Q23786395:P137"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:25Z",
+      "text": "Founded in 2013.",
+      "cites": [
+        "wd:Q23786395:P571"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:35Z",
+      "text": "The Guardian headlined it: “Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?”",
+      "cites": [
+        "news:guardian:33cfa0a18b9e"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "text": "DW headlined it: “Jewish voices sound alarm as far-right AfD takes power in German state”",
+      "cites": [
+        "news:dw:b89fc348425d"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:49Z",
+      "text": "BBC News headlined it: “What can Germany's far-right AfD do with its new power in east?”",
+      "cites": [
+        "news:bbc:7f1a7063a10a"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:56Z",
+      "text": "Sources: The Guardian, DW and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390410834:0",
+        "views:en:AfD_Saxony-Anhalt:30d",
+        "wd:Q23786395:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "DE",
+    "lon": 9.68,
+    "lat": 50.96,
+    "label": "Germany"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-10T00:00:17Z",
+      "title": "Headquarters"
+    },
+    {
+      "t": "2026-12-10T00:00:25Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-10T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-10T00:00:56Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: AfD Saxony-Anhalt",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "5 April 2013",
+          "cites": [
+            "wd:Q23786395:P571"
+          ]
+        },
+        {
+          "label": "Chair",
+          "text": "Martin Reichardt",
+          "cites": [
+            "wd:Q23786395:P488"
+          ]
+        },
+        {
+          "label": "Parent",
+          "text": "Alternative for Germany",
+          "cites": [
+            "wd:Q23786395:P749"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "afd-lsa.de",
+          "url": "https://afd-lsa.de/",
+          "cites": [
+            "wd:Q23786395:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:26Z",
+      "until": "2026-12-10T00:00:35Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+          "cites": [
+            "news:guardian:33cfa0a18b9e"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629",
+          "cites": [
+            "news:dw:b89fc348425d"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+          "cites": [
+            "news:bbc:7f1a7063a10a"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:36Z",
+      "until": "2026-12-10T00:00:56Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390410834:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:AfD_Saxony-Anhalt:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q23786395:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:57Z",
+      "until": "2026-12-10T00:01:03Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:25:01Z"
+  }
+}

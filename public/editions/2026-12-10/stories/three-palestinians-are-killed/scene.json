@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "id": "story-2026-12-10-three-palestinians-are-killed",
+  "title": "Three Palestinians are killed",
+  "subtitle": "Accident · 10 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-10T00:00:57Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.459722220000003,
+    "south": 23.5075,
+    "east": 44.45972222,
+    "north": 39.5075
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-10T00:00:24Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": 72.45972222,
+      "lat": 18.492,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:04Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:14Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:23Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:26Z",
+      "lon": 34.45972222,
+      "lat": 31.5075,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:29Z",
+      "lon": 34.45972222,
+      "lat": 31.5075,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:31Z",
+      "lon": 34.45972222,
+      "lat": 31.5075,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:34Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:38Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:41Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:44Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:47Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:49Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:52Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:53Z",
+      "lon": 34.45972222,
+      "lat": 30.82,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:57Z",
+      "lon": 9.459722220000003,
+      "lat": 30.82,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
+      "cites": [
+        "wiki:2026-12-10:3"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:08Z",
+      "text": "Doctors Without Borders stated on 10 December stated that the Israeli army had forced them to evacuate the Martyrs and Beni Shueila clinics, and that healthcare had completely collapsed.",
+      "cites": [
+        "wiki:rev:1388022924:212"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:16Z",
+      "text": "The Gaza Strip is experiencing a humanitarian crisis as a result of the Gaza war and genocide.",
+      "cites": [
+        "wiki:rev:1388022924:0"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "text": "On the map: Gaza City, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-10:3"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:32Z",
+      "text": "Began: 7 October 2023. Location: Gaza Strip.",
+      "cites": [
+        "wd:Q123392381:P580",
+        "wd:Q123392381:P276"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-10:3"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:50Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-10:3",
+        "wiki:rev:1388022924:212",
+        "views:en:Gaza_humanitarian_crisis:30d",
+        "wd:Q123392381:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45972222,
+    "lat": 31.5075,
+    "label": "Gaza City"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-10T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-10T00:00:50Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Gaza humanitarian crisis (2023–present)",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Began",
+          "text": "7 October 2023",
+          "cites": [
+            "wd:Q123392381:P580"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Gaza Strip",
+          "cites": [
+            "wd:Q123392381:P276"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Palestine",
+          "cites": [
+            "wd:Q123392381:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:33Z",
+      "until": "2026-12-10T00:00:42Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://aje.news/kmds9h?update=5230940",
+          "cites": [
+            "wiki:2026-12-10:3"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:43Z",
+      "until": "2026-12-10T00:00:50Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-10:3"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1388022924:212"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Gaza_humanitarian_crisis:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q123392381:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:51Z",
+      "until": "2026-12-10T00:00:57Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:25:01Z"
+  }
+}

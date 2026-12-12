@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "id": "story-2026-12-10-the-game-awards-2026",
+  "title": "The Game Awards 2026",
+  "subtitle": "Culture · 10 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-10T00:00:00Z",
+    "end": "2026-12-10T00:01:30Z"
+  },
+  "focus": "2026-12-10T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -128.26749999999998,
+    "south": 26.044400000000003,
+    "east": -108.2675,
+    "north": 42.0444
+  },
+  "imagery": {
+    "day": "2026-12-10",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-10T00:00:42Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-10T00:00:51Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-10T00:00:51Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "lon": -80.26749999999998,
+      "lat": 20.01414,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-10T00:00:04Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:14Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:23Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:27Z",
+      "lon": -109,
+      "lat": 53.8,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:34Z",
+      "lon": -109,
+      "lat": 53.8,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:41Z",
+      "lon": -109,
+      "lat": 53.8,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:45Z",
+      "lon": -119.11779526582674,
+      "lat": 35.22529575749546,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:00:48Z",
+      "lon": -119.11779526582674,
+      "lat": 35.22529575749546,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:50Z",
+      "lon": -119.11779526582674,
+      "lat": 35.22529575749546,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:00:55Z",
+      "lon": 40.451185105384305,
+      "lat": 38.93496152605381,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:01:05Z",
+      "lon": 40.451185105384305,
+      "lat": 38.93496152605381,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:14Z",
+      "lon": 40.451185105384305,
+      "lat": 38.93496152605381,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:18Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-10T00:01:20Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:22Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:25Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:26Z",
+      "lon": -118.2675,
+      "lat": 33.3569,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-10T00:01:30Z",
+      "lon": -143.26749999999998,
+      "lat": 33.3569,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "text": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+      "cites": [
+        "wiki:2026-12-10:2"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:08Z",
+      "text": "It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California,…",
+      "cites": [
+        "wiki:rev:1391061468:1"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:16Z",
+      "text": "The Game Awards 2026 was an award show honoring the best video games of 2026.",
+      "cites": [
+        "wiki:rev:1391061468:0"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "text": "The Game Awards 2026 is directed by Richard Preuss.",
+      "cites": [
+        "wiki:box:1391061468:directed-by"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "text": "Also named in the reports: California.",
+      "cites": [
+        "wiki:2026-12-10:2"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:51Z",
+      "text": "66,047 people read about it on 10 December 2026: about 309× the usual.",
+      "cites": [
+        "views:en:The_Game_Awards_2026:2026-12-10",
+        "views:en:The_Game_Awards_2026:prior"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:00:59Z",
+      "text": "Read in 9 languages; after English, most in Russian (2,430).",
+      "cites": [
+        "views:en:The_Game_Awards_2026:2026-12-10",
+        "views:ru:The_Game_Awards_2026:2026-12-10"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:07Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:ru:The_Game_Awards_2026:2026-12-10",
+        "views:fr:The_Game_Awards_2026:2026-12-10",
+        "views:es:The_Game_Awards_2026:2026-12-10",
+        "views:pt:The_Game_Awards_2026:2026-12-10",
+        "views:zh:2026年遊戲大獎:2026-12-10",
+        "views:fa:گیم_آواردز_۲۰۲۶:2026-12-10"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:15Z",
+      "text": "Reported by BBC News.",
+      "cites": [
+        "wiki:2026-12-10:2"
+      ]
+    },
+    {
+      "t": "2026-12-10T00:01:23Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-10:2",
+        "wiki:rev:1391061468:1",
+        "views:en:The_Game_Awards_2026:2026-12-10",
+        "wd:Q137363932:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -118.2675,
+    "lat": 34.0444,
+    "label": "Peacock Theater"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-10T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-10T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-10T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-10T00:00:51Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-10T00:01:15Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-10T00:01:23Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-12).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Richard Preuss",
+          "cites": [
+            "wiki:box:1391061468:directed-by"
+          ]
+        },
+        {
+          "label": "Hosts",
+          "text": "Geoff Keighley",
+          "cites": [
+            "wiki:box:1391061468:hosts"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "3 hours, 16 minutes",
+          "cites": [
+            "wiki:box:1391061468:runtime"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:25Z",
+      "until": "2026-12-10T00:00:42Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "The Game Awards 2026",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-11",
+              "y": 383
+            },
+            {
+              "x": "11-12",
+              "y": 563
+            },
+            {
+              "x": "11-13",
+              "y": 476
+            },
+            {
+              "x": "11-14",
+              "y": 491
+            },
+            {
+              "x": "11-15",
+              "y": 498
+            },
+            {
+              "x": "11-16",
+              "y": 599
+            },
+            {
+              "x": "11-17",
+              "y": 15240
+            },
+            {
+              "x": "11-18",
+              "y": 16017
+            },
+            {
+              "x": "11-19",
+              "y": 9888
+            },
+            {
+              "x": "11-20",
+              "y": 6830
+            },
+            {
+              "x": "11-21",
+              "y": 5515
+            },
+            {
+              "x": "11-22",
+              "y": 5154
+            },
+            {
+              "x": "11-23",
+              "y": 5712
+            },
+            {
+              "x": "11-24",
+              "y": 4466
+            },
+            {
+              "x": "11-25",
+              "y": 3833
+            },
+            {
+              "x": "11-26",
+              "y": 3489
+            },
+            {
+              "x": "11-27",
+              "y": 3522
+            },
+            {
+              "x": "11-28",
+              "y": 3347
+            },
+            {
+              "x": "11-29",
+              "y": 3811
+            },
+            {
+              "x": "11-30",
+              "y": 4565
+            },
+            {
+              "x": "12-01",
+              "y": 4757
+            },
+            {
+              "x": "12-02",
+              "y": 4433
+            },
+            {
+              "x": "12-03",
+              "y": 5601
+            },
+            {
+              "x": "12-04",
+              "y": 5189
+            },
+            {
+              "x": "12-05",
+              "y": 5070
+            },
+            {
+              "x": "12-06",
+              "y": 5619
+            },
+            {
+              "x": "12-07",
+              "y": 7409
+            },
+            {
+              "x": "12-08",
+              "y": 8259
+            },
+            {
+              "x": "12-09",
+              "y": 11461
+            },
+            {
+              "x": "12-10",
+              "y": 66047
+            }
+          ],
+          "cites": [
+            "views:en:The_Game_Awards_2026:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-10T00:00:52Z",
+      "until": "2026-12-10T00:01:15Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 66047,
+          "text": "66,047",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 2430,
+          "text": "2,430",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 2180,
+          "text": "2,180",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 2080,
+          "text": "2,080",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 1012,
+          "text": "1,012",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 596,
+          "text": "596",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:2026年遊戲大獎:2026-12-10"
+          ]
+        },
+        {
+          "label": "Persian",
+          "value": 304,
+          "text": "304",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fa:گیم_آواردز_۲۰۲۶:2026-12-10"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:00:52Z",
+      "until": "2026-12-10T00:01:15Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+          "cites": [
+            "wiki:2026-12-10:2"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:01:16Z",
+      "until": "2026-12-10T00:01:23Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-10:2"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391061468:1"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:The_Game_Awards_2026:2026-12-10"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q137363932:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-10T00:01:24Z",
+      "until": "2026-12-10T00:01:30Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:25:01Z"
+  }
+}

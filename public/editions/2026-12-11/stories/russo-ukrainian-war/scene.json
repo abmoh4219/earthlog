@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "id": "story-2026-12-11-russo-ukrainian-war",
+  "title": "Russo-Ukrainian war",
+  "subtitle": "Conflict · 11 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-11T00:00:00Z",
+    "end": "2026-12-11T00:01:22Z"
+  },
+  "focus": "2026-12-11T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 20.52333333,
+    "south": 42.45,
+    "east": 40.52333333,
+    "north": 58.45
+  },
+  "imagery": {
+    "day": "2026-12-11",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-11T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-11T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-11T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "lon": 68.52333333000001,
+      "lat": 29.8575,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-11T00:00:04Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:10Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:16Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:19Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:22Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:24Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:27Z",
+      "lon": 30.52333333,
+      "lat": 48.45,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "lon": 30.52333333,
+      "lat": 48.45,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:41Z",
+      "lon": 30.52333333,
+      "lat": 48.45,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:44Z",
+      "lon": 33.90266142754854,
+      "lat": 47.940390484546306,
+      "range": 1650055.712939301,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:47Z",
+      "lon": 33.90266142754854,
+      "lat": 47.940390484546306,
+      "range": 1494188.9980049285,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:50Z",
+      "lon": 33.90266142754854,
+      "lat": 47.940390484546306,
+      "range": 1353045.6846102267,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:53Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-11T00:00:56Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:00:58Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:01Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:08Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:14Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:17Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:18Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-11T00:01:22Z",
+      "lon": 5.523333330000014,
+      "lat": 49.7625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "text": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
+      "cites": [
+        "wiki:2026-12-11:2"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:09Z",
+      "text": "The Russo-Ukrainian war began in February 2014 and is ongoing.",
+      "cites": [
+        "wiki:rev:1390973492:0"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:17Z",
+      "text": "On the map: Kyiv, Ukraine, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-11:2"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:25Z",
+      "text": "The article lists two sides: Donetsk PR, Luhansk PR, Supplied by:; Supplied by:, For details, see military aid to Ukraine.",
+      "cites": [
+        "wiki:box:1390973492:side-1",
+        "wiki:box:1390973492:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:34Z",
+      "text": "Wikipedia lists it as ongoing.",
+      "cites": [
+        "wiki:box:1390973492:status"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "text": "Also named in the reports: Sea of Azov.",
+      "cites": [
+        "wiki:2026-12-11:2"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "text": "Reported by BBC.",
+      "cites": [
+        "wiki:2026-12-11:2"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:00:59Z",
+      "text": "DW headlined it: “Ukrainian general among those killed in car blast in Kyiv”",
+      "cites": [
+        "news:dw:6778bbc91582"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:07Z",
+      "text": "BBC News headlined it: “At scene of Kyiv car bomb attack that killed Ukrainian military chiefs”",
+      "cites": [
+        "news:bbc:b51b123cb07c"
+      ]
+    },
+    {
+      "t": "2026-12-11T00:01:15Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-11:2",
+        "wiki:rev:1390973492:0",
+        "views:en:Russo-Ukrainian_war:30d",
+        "wd:Q15860072:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UA",
+    "lon": 30.52333333,
+    "lat": 50.45,
+    "label": "Kyiv"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-11T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-11T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-11T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-11T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-11T00:00:51Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-11T00:00:59Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-11T00:01:15Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Donetsk PR, Luhansk PR, Supplied by:",
+          "cites": [
+            "wiki:box:1390973492:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Supplied by:, For details, see military aid to Ukraine",
+          "cites": [
+            "wiki:box:1390973492:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "Ongoing",
+          "cites": [
+            "wiki:box:1390973492:status"
+          ]
+        },
+        {
+          "label": "Casualties",
+          "text": "Hundreds of thousands, reports vary widely. See Casualties of the Russo-Ukrainian war for details.",
+          "cites": [
+            "wiki:box:1390973492:casualties"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:26Z",
+      "until": "2026-12-11T00:00:42Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "BBC",
+          "text": "Open",
+          "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko",
+          "cites": [
+            "wiki:2026-12-11:2"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:00:52Z",
+      "until": "2026-12-11T00:00:59Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258",
+          "cites": [
+            "news:dw:6778bbc91582"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "cites": [
+            "news:bbc:b51b123cb07c"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:00Z",
+      "until": "2026-12-11T00:01:15Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-11:2"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390973492:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Russo-Ukrainian_war:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q15860072:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-11T00:01:16Z",
+      "until": "2026-12-11T00:01:22Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-12T04:27:08Z"
+  }
+}
