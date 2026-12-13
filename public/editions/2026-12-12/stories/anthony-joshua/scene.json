@@ -1,0 +1,864 @@
+{
+  "version": 1,
+  "id": "story-2026-12-12-anthony-joshua",
+  "title": "Anthony Joshua",
+  "subtitle": "People · 12 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-12T00:01:20Z"
+  },
+  "focus": "2026-12-12T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -2.5,
+    "south": 1.4399999999999995,
+    "east": 17.5,
+    "north": 17.439999999999998
+  },
+  "imagery": {
+    "day": "2026-12-12",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-12T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-12T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": 45.5,
+      "lat": 4.388999999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T00:00:04Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:14Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:23Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:27Z",
+      "lon": -0.3958333333333333,
+      "lat": 50.75527777777778,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:29Z",
+      "lon": -0.3958333333333333,
+      "lat": 50.75527777777778,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:31Z",
+      "lon": -0.3958333333333333,
+      "lat": 50.75527777777778,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:35Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 16158293.100212842,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:38Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 14631956.719733573,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:41Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 13249800.34217453,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:44Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 16158293.100212842,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:48Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 14631956.719733573,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:51Z",
+      "lon": 1.417125713655172,
+      "lat": 33.88868629893425,
+      "range": 13249800.34217453,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:55Z",
+      "lon": 4.452835067941555,
+      "lat": 28.328686223181066,
+      "range": 11377331.083023783,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:58Z",
+      "lon": 4.452835067941555,
+      "lat": 28.328686223181066,
+      "range": 10302611.480088243,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:00Z",
+      "lon": 4.452835067941555,
+      "lat": 28.328686223181066,
+      "range": 9329411.488079501,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:04Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 5440000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:01:08Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 4926129.515146755,
+      "heading": -27.1,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:12Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 4460800,
+      "heading": -39.2,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:15Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:16Z",
+      "lon": 7.5,
+      "lat": 7.3149999999999995,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:20Z",
+      "lon": -17.5,
+      "lat": 7.3149999999999995,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "text": "Hearn stated a fight with Fury would likely take place in November 2026.",
+      "cites": [
+        "wiki:rev:1391217756:424"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:08Z",
+      "text": "He is a three-time heavyweight champion, having held the World Boxing Association (WBA) (Super version) title since December 2026.",
+      "cites": [
+        "wiki:rev:1391217756:1"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:16Z",
+      "text": "Anthony Oluwafemi Olaseni Joshua (born 15 October 1989) is a British professional boxer.",
+      "cites": [
+        "wiki:rev:1391217756:0"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "text": "Anthony Joshua was born on 15 October 1989 in Watford.",
+      "cites": [
+        "wd:Q573463:P569",
+        "wd:Q573463:P19"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "text": "Educated at Kings Langley School and Mayflower School.",
+      "cites": [
+        "wd:Q573463:P69:Q15238541",
+        "wd:Q573463:P69:Q6797236"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:42Z",
+      "text": "12 awards on record, among them WBA World Heavyweight Champion (2019) and IBO World Heavyweight Champion (2019).",
+      "cites": [
+        "wd:Q573463:P166:Q12201526",
+        "wd:Q573463:P166:Q12201526"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:52Z",
+      "text": "Readers also turned to Tyson Fury (384,550), Deontay Wilder (215,453), Oleksandr Usyk (171,394).",
+      "cites": [
+        "views:en:Tyson_Fury:2026-12-12",
+        "views:en:Deontay_Wilder:2026-12-12",
+        "views:en:Oleksandr_Usyk:2026-12-12"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:01:01Z",
+      "text": "440,358 people read about it on 12 December 2026: about 111× the usual.",
+      "cites": [
+        "views:en:Anthony_Joshua:2026-12-12",
+        "views:en:Anthony_Joshua:prior"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:01:13Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391217756:424",
+        "views:en:Anthony_Joshua:2026-12-12",
+        "wd:Q573463:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NG",
+    "lon": 7.5,
+    "lat": 9.44,
+    "label": "Nigeria"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-12T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-12T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-12T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-12T00:01:13Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1989 born",
+          "text": "Watford",
+          "cites": [
+            "wd:Q573463:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Kings Langley School",
+          "cites": [
+            "wd:Q573463:P69:Q15238541"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Mayflower School",
+          "cites": [
+            "wd:Q573463:P69:Q6797236"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:33Z",
+      "until": "2026-12-12T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2013",
+          "text": "Member of the Order of the British Empire",
+          "cites": [
+            "wd:Q573463:P166:Q12201526"
+          ]
+        },
+        {
+          "label": "2014",
+          "text": "The Ring magazine Prospect of the Year",
+          "cites": [
+            "wd:Q573463:P166:Q4359245"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "IBF World Heavyweight Champion",
+          "cites": [
+            "wd:Q573463:P166:Q137999429"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "Ali–Frazier Award",
+          "cites": [
+            "wd:Q573463:P166:Q5670887"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "WBA World Heavyweight Champion",
+          "cites": [
+            "wd:Q573463:P166:Q137999411"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "IBO World Heavyweight Champion",
+          "cites": [
+            "wd:Q573463:P166:Q137999463"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:43Z",
+      "until": "2026-12-12T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Anthony Joshua",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-13",
+              "y": 3697
+            },
+            {
+              "x": "11-14",
+              "y": 3993
+            },
+            {
+              "x": "11-15",
+              "y": 4095
+            },
+            {
+              "x": "11-16",
+              "y": 3321
+            },
+            {
+              "x": "11-17",
+              "y": 3910
+            },
+            {
+              "x": "11-18",
+              "y": 5002
+            },
+            {
+              "x": "11-19",
+              "y": 8699
+            },
+            {
+              "x": "11-20",
+              "y": 4999
+            },
+            {
+              "x": "11-21",
+              "y": 4225
+            },
+            {
+              "x": "11-22",
+              "y": 3689
+            },
+            {
+              "x": "11-23",
+              "y": 5329
+            },
+            {
+              "x": "11-24",
+              "y": 4174
+            },
+            {
+              "x": "11-25",
+              "y": 4328
+            },
+            {
+              "x": "11-26",
+              "y": 6859
+            },
+            {
+              "x": "11-27",
+              "y": 6398
+            },
+            {
+              "x": "11-28",
+              "y": 6552
+            },
+            {
+              "x": "11-29",
+              "y": 6654
+            },
+            {
+              "x": "11-30",
+              "y": 5984
+            },
+            {
+              "x": "12-01",
+              "y": 7497
+            },
+            {
+              "x": "12-02",
+              "y": 6507
+            },
+            {
+              "x": "12-03",
+              "y": 6190
+            },
+            {
+              "x": "12-04",
+              "y": 6996
+            },
+            {
+              "x": "12-05",
+              "y": 7728
+            },
+            {
+              "x": "12-06",
+              "y": 8958
+            },
+            {
+              "x": "12-07",
+              "y": 11852
+            },
+            {
+              "x": "12-08",
+              "y": 22833
+            },
+            {
+              "x": "12-09",
+              "y": 43064
+            },
+            {
+              "x": "12-10",
+              "y": 61975
+            },
+            {
+              "x": "12-11",
+              "y": 109759
+            },
+            {
+              "x": "12-12",
+              "y": 440358
+            }
+          ],
+          "cites": [
+            "views:en:Anthony_Joshua:30d"
+          ]
+        },
+        {
+          "label": "Tyson Fury",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-13",
+              "y": 2934
+            },
+            {
+              "x": "11-14",
+              "y": 3602
+            },
+            {
+              "x": "11-15",
+              "y": 3409
+            },
+            {
+              "x": "11-16",
+              "y": 2707
+            },
+            {
+              "x": "11-17",
+              "y": 3980
+            },
+            {
+              "x": "11-18",
+              "y": 3193
+            },
+            {
+              "x": "11-19",
+              "y": 2721
+            },
+            {
+              "x": "11-20",
+              "y": 3025
+            },
+            {
+              "x": "11-21",
+              "y": 3353
+            },
+            {
+              "x": "11-22",
+              "y": 3472
+            },
+            {
+              "x": "11-23",
+              "y": 17235
+            },
+            {
+              "x": "11-24",
+              "y": 10914
+            },
+            {
+              "x": "11-25",
+              "y": 10252
+            },
+            {
+              "x": "11-26",
+              "y": 12687
+            },
+            {
+              "x": "11-27",
+              "y": 20530
+            },
+            {
+              "x": "11-28",
+              "y": 21533
+            },
+            {
+              "x": "11-29",
+              "y": 20872
+            },
+            {
+              "x": "11-30",
+              "y": 18963
+            },
+            {
+              "x": "12-01",
+              "y": 20002
+            },
+            {
+              "x": "12-02",
+              "y": 16902
+            },
+            {
+              "x": "12-03",
+              "y": 14643
+            },
+            {
+              "x": "12-04",
+              "y": 14484
+            },
+            {
+              "x": "12-05",
+              "y": 14586
+            },
+            {
+              "x": "12-06",
+              "y": 14929
+            },
+            {
+              "x": "12-07",
+              "y": 16411
+            },
+            {
+              "x": "12-08",
+              "y": 23821
+            },
+            {
+              "x": "12-09",
+              "y": 40950
+            },
+            {
+              "x": "12-10",
+              "y": 58046
+            },
+            {
+              "x": "12-11",
+              "y": 113078
+            }
+          ],
+          "cites": [
+            "views:en:Tyson_Fury:30d"
+          ]
+        },
+        {
+          "label": "Deontay Wilder",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-13",
+              "y": 1417
+            },
+            {
+              "x": "11-14",
+              "y": 1526
+            },
+            {
+              "x": "11-15",
+              "y": 1657
+            },
+            {
+              "x": "11-16",
+              "y": 1608
+            },
+            {
+              "x": "11-17",
+              "y": 2157
+            },
+            {
+              "x": "11-18",
+              "y": 2471
+            },
+            {
+              "x": "11-19",
+              "y": 1945
+            },
+            {
+              "x": "11-20",
+              "y": 1882
+            },
+            {
+              "x": "11-21",
+              "y": 1563
+            },
+            {
+              "x": "11-22",
+              "y": 2636
+            },
+            {
+              "x": "11-23",
+              "y": 4145
+            },
+            {
+              "x": "11-24",
+              "y": 3117
+            },
+            {
+              "x": "11-25",
+              "y": 2319
+            },
+            {
+              "x": "11-26",
+              "y": 2593
+            },
+            {
+              "x": "11-27",
+              "y": 3471
+            },
+            {
+              "x": "11-28",
+              "y": 4814
+            },
+            {
+              "x": "11-29",
+              "y": 5152
+            },
+            {
+              "x": "11-30",
+              "y": 4560
+            },
+            {
+              "x": "12-01",
+              "y": 4616
+            },
+            {
+              "x": "12-02",
+              "y": 4368
+            },
+            {
+              "x": "12-03",
+              "y": 3890
+            },
+            {
+              "x": "12-04",
+              "y": 3876
+            },
+            {
+              "x": "12-05",
+              "y": 3756
+            },
+            {
+              "x": "12-06",
+              "y": 4891
+            },
+            {
+              "x": "12-07",
+              "y": 4401
+            },
+            {
+              "x": "12-08",
+              "y": 5682
+            },
+            {
+              "x": "12-09",
+              "y": 8908
+            },
+            {
+              "x": "12-10",
+              "y": 13885
+            },
+            {
+              "x": "12-11",
+              "y": 31604
+            }
+          ],
+          "cites": [
+            "views:en:Deontay_Wilder:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-12T00:01:02Z",
+      "until": "2026-12-12T00:01:13Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391217756:424"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Anthony_Joshua:2026-12-12"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q573463:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:01:14Z",
+      "until": "2026-12-12T00:01:20Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-13T03:05:35Z"
+  }
+}

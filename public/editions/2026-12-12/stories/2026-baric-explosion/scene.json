@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "id": "story-2026-12-12-2026-baric-explosion",
+  "title": "2026 Barič explosion",
+  "subtitle": "Accident · 12 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-12T00:01:16Z"
+  },
+  "focus": "2026-12-12T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 10.25944444,
+    "south": 36.65222222,
+    "east": 30.25944444,
+    "north": 52.65222222
+  },
+  "imagery": {
+    "day": "2026-12-12",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-site.json",
+      "name": "site",
+      "from": "2026-12-12T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": 58.259444439999925,
+      "lat": 26.378833332,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T00:00:04Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:14Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:23Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:26Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 140000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:27Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 126775.39193392382,
+      "heading": 17.5,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:28Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 114800,
+      "heading": 11,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:31Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 90000,
+      "heading": 70,
+      "pitch": -24,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:35Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 81498.46624323675,
+      "heading": 81.3,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:39Z",
+      "lon": 20.259166666666665,
+      "lat": 44.65555555555555,
+      "range": 73800,
+      "heading": 92.6,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:42Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:45Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:47Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:50Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:59Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:08Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:11Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:12Z",
+      "lon": 20.25944444,
+      "lat": 43.96472222,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:16Z",
+      "lon": -4.740555559999962,
+      "lat": 43.96472222,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "text": "A series of explosions at the Prva Iskra munitions factory in the Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
+      "cites": [
+        "wiki:2026-12-12:4"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:08Z",
+      "text": "The Government of Montenegro declared a day of mourning for 14 and 15 December.",
+      "cites": [
+        "wiki:rev:1391202370:42"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:16Z",
+      "text": "On 12 December 2026, an explosion occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia.",
+      "cites": [
+        "wiki:rev:1391202370:0"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:29Z",
+      "text": "The article records 11 deaths.",
+      "cites": [
+        "wiki:box:1391202370:fatalities"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:40Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-12:4"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:48Z",
+      "text": "Al Jazeera headlined it: “Serbia live: Blasts tear through Baric explosives factory, killing several”",
+      "cites": [
+        "news:aljazeera:636b22dab907"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:55Z",
+      "text": "France 24 headlined it: “Several killed in Serbia explosions”",
+      "cites": [
+        "news:france24:f0661cd77d8d"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:01:02Z",
+      "text": "NPR headlined it: “Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700”",
+      "cites": [
+        "news:npr:2e2fea1f80d6"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:01:09Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-12:4",
+        "wiki:rev:1391202370:42",
+        "wd:Q142511293:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "RS",
+    "lon": 20.25944444,
+    "lat": 44.65222222,
+    "label": "Barič"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "title": "The site"
+    },
+    {
+      "t": "2026-12-12T00:00:29Z",
+      "title": "On board"
+    },
+    {
+      "t": "2026-12-12T00:00:40Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-12T00:00:48Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-12T00:01:09Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "on-board",
+      "kind": "bars",
+      "title": "People",
+      "unit": "people",
+      "note": "As the article's infobox records them; figures may change as the investigation goes on.",
+      "items": [
+        {
+          "label": "Fatalities",
+          "value": 11,
+          "text": "11",
+          "color": "#ff5a5f",
+          "cites": [
+            "wiki:box:1391202370:fatalities"
+          ]
+        },
+        {
+          "label": "Injuries",
+          "value": 1772,
+          "text": "1,772",
+          "color": "#9ad9ff",
+          "cites": [
+            "wiki:box:1391202370:injuries"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:30Z",
+      "until": "2026-12-12T00:00:40Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+          "cites": [
+            "wiki:2026-12-12:4"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:41Z",
+      "until": "2026-12-12T00:00:48Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+          "cites": [
+            "news:aljazeera:636b22dab907"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+          "cites": [
+            "news:france24:f0661cd77d8d"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "cites": [
+            "news:npr:2e2fea1f80d6"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839",
+          "cites": [
+            "news:dw:3956c8391737"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "cites": [
+            "news:bbc:7c79d1c666f9"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "cites": [
+            "news:guardian:04f61fcd5cc8"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:49Z",
+      "until": "2026-12-12T00:01:09Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-12:4"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391202370:42"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142511293:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:01:10Z",
+      "until": "2026-12-12T00:01:16Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-13T03:05:35Z"
+  }
+}

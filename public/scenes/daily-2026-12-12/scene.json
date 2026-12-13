@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-12",
+  "title": "The world on 12 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-13T00:00:00Z"
+  },
+  "focus": "2026-12-12T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-12",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": 73.3,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T05:13:30Z",
+      "lon": 73.3,
+      "lat": -12.6,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-12T09:30:00Z",
+      "lon": 73.3,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T13:30:00Z",
+      "lon": 126.5693,
+      "lat": 1.923,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-12T16:31:30Z",
+      "lon": 126.5693,
+      "lat": 1.923,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-12T19:00:00Z",
+      "lon": 126.5693,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": 126.5693,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "speed": 1800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 11.4°S, 73.3°E, sustained winds of 125 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-12T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-12T09:30:00Z",
+      "text": "09:30 UTC. Internet outage signal in Paraguay: responsive address blocks down to 75% of normal.",
+      "cites": [
+        "ioda:PY:ping:2026-12-12T09:30Z",
+        "ioda:PY:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-12T13:30:00Z",
+      "text": "11:20 UTC. The day's strongest earthquake: magnitude 5.4, 51 km deep, 199 km NW of Tobelo, Indonesia.",
+      "cites": [
+        "usgs:us7000u5ua"
+      ]
+    },
+    {
+      "t": "2026-12-12T19:00:00Z",
+      "text": "19:00 UTC. Internet outage signal in Burundi: responsive address blocks down to 68% of normal.",
+      "cites": [
+        "ioda:BI:ping:2026-12-12T19:00Z",
+        "ioda:BI:ping:baseline"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-13T03:06:26Z"
+  }
+}

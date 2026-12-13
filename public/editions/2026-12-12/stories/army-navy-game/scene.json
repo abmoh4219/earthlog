@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "id": "story-2026-12-12-army-navy-game",
+  "title": "Army–Navy Game",
+  "subtitle": "Sports · 12 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-12T00:00:51Z"
+  },
+  "focus": "2026-12-12T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-12",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-12T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:26Z",
+      "lon": -97.48,
+      "lat": 39.04,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:29Z",
+      "lon": -97.48,
+      "lat": 39.04,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:31Z",
+      "lon": -97.48,
+      "lat": 39.04,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:34Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5440000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:39Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 4926129.515146755,
+      "heading": -2.8999999999999986,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:43Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 4460800,
+      "heading": 9.200000000000003,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:46Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:47Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:51Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "text": "In November 2026, the CFP officially announced that it would expand to 24 teams beginning in 2027.",
+      "cites": [
+        "wiki:rev:1391204617:58"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:08Z",
+      "text": "Through the 2026 meeting, Navy leads the series.",
+      "cites": [
+        "wiki:rev:1391204617:5"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:16Z",
+      "text": "The Army–Navy Game is an annual college football game played by the Army Black Knights of the United States Military Academy in West Point, New York,…",
+      "cites": [
+        "wiki:rev:1391204617:0"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "text": "Army–Navy Game took place at United States of America.",
+      "cites": [
+        "wiki:box:1391204617:venue"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "text": "57,403 people read about it on 12 December 2026: about 94× the usual.",
+      "cites": [
+        "views:en:Army–Navy_Game:2026-12-12",
+        "views:en:Army–Navy_Game:prior"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:44Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391204617:58",
+        "views:en:Army–Navy_Game:2026-12-12",
+        "wd:Q1439106:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-12T00:00:44Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Army–Navy Game",
+          "color": "#4cc38a",
+          "points": [
+            {
+              "x": "11-13",
+              "y": 600
+            },
+            {
+              "x": "11-14",
+              "y": 838
+            },
+            {
+              "x": "11-15",
+              "y": 668
+            },
+            {
+              "x": "11-16",
+              "y": 544
+            },
+            {
+              "x": "11-17",
+              "y": 1056
+            },
+            {
+              "x": "11-18",
+              "y": 666
+            },
+            {
+              "x": "11-19",
+              "y": 475
+            },
+            {
+              "x": "11-20",
+              "y": 848
+            },
+            {
+              "x": "11-21",
+              "y": 1145
+            },
+            {
+              "x": "11-22",
+              "y": 1182
+            },
+            {
+              "x": "11-23",
+              "y": 676
+            },
+            {
+              "x": "11-24",
+              "y": 684
+            },
+            {
+              "x": "11-25",
+              "y": 647
+            },
+            {
+              "x": "11-26",
+              "y": 1004
+            },
+            {
+              "x": "11-27",
+              "y": 1090
+            },
+            {
+              "x": "11-28",
+              "y": 1741
+            },
+            {
+              "x": "11-29",
+              "y": 1483
+            },
+            {
+              "x": "11-30",
+              "y": 983
+            },
+            {
+              "x": "12-01",
+              "y": 795
+            },
+            {
+              "x": "12-02",
+              "y": 885
+            },
+            {
+              "x": "12-03",
+              "y": 903
+            },
+            {
+              "x": "12-04",
+              "y": 1147
+            },
+            {
+              "x": "12-05",
+              "y": 2331
+            },
+            {
+              "x": "12-06",
+              "y": 2758
+            },
+            {
+              "x": "12-07",
+              "y": 2723
+            },
+            {
+              "x": "12-08",
+              "y": 2687
+            },
+            {
+              "x": "12-09",
+              "y": 3362
+            },
+            {
+              "x": "12-10",
+              "y": 4384
+            },
+            {
+              "x": "12-11",
+              "y": 6395
+            }
+          ],
+          "cites": [
+            "views:en:Army–Navy_Game:30d"
+          ]
+        }
+      ],
+      "mark": 28,
+      "t": "2026-12-12T00:00:33Z",
+      "until": "2026-12-12T00:00:44Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391204617:58"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Army–Navy_Game:2026-12-12"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q1439106:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:45Z",
+      "until": "2026-12-12T00:00:51Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-13T03:05:35Z"
+  }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "views:en:2027_PDC_World_Darts_Championship:2026-12-12",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "label": "English Wikipedia: 60,375 readers of \"2027 PDC World Darts Championship\" on 12 Dec 2026",
+    "value": 60375,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:2027_PDC_World_Darts_Championship:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "label": "\"2027 PDC World Darts Championship\": normally a median of 1,602 readers a day (8 to 60 days before)",
+    "value": 1602,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Beau_Greaves:2026-12-12",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "label": "English Wikipedia: 53,459 readers of \"Beau Greaves\" on 12 Dec 2026",
+    "value": 53459,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Beau_Greaves:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "label": "\"Beau Greaves\": normally a median of 294 readers a day (8 to 60 days before)",
+    "value": 294,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q139379985:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-12T00:00:00Z",
+    "label": "Wikidata: \"2027 PDC World Darts Championship\" is an instance of sports season",
+    "url": "https://www.wikidata.org/wiki/Q139379985",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1391207297:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2027 PDC World Darts Championship\" (revision of 2026-12-13 00:52 UTC)",
+    "quote": "The 2027 PDC World Darts Championship (known for sponsorship reasons as the 2026/27 Paddy Power World Darts Championship) is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2027_PDC_World_Darts_Championship&oldid=1391207297"
+  },
+  {
+    "id": "wiki:rev:1391207297:11",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2027 PDC World Darts Championship\" (revision of 2026-12-13 00:52 UTC)",
+    "quote": "The 2027 tournament is being held from 11 December 2026 to 3 January 2027 in London, England.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2027_PDC_World_Darts_Championship&oldid=1391207297"
+  },
+  {
+    "id": "wiki:rev:1391207297:70",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2027 PDC World Darts Championship\" (revision of 2026-12-13 00:52 UTC)",
+    "quote": "The tournament is scheduled to be played over 36 sessions across 20 days, from 11 December 2026 to the final on 3 January 2027.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2027_PDC_World_Darts_Championship&oldid=1391207297"
+  },
+  {
+    "id": "views:en:2027_PDC_World_Darts_Championship:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2027 PDC World Darts Championship\", 13 November 2026 to 12 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2027_PDC_World_Darts_Championship&range=latest-30"
+  },
+  {
+    "id": "views:en:Beau_Greaves:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Beau Greaves\", 13 November 2026 to 12 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Beau_Greaves&range=latest-30"
+  },
+  {
+    "id": "wd:Q139379985:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2027 PDC World Darts Championship\": date 2027",
+    "url": "https://www.wikidata.org/wiki/Q139379985#P585"
+  },
+  {
+    "id": "wd:Q139379985:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2027 PDC World Darts Championship\": location Alexandra Palace",
+    "url": "https://www.wikidata.org/wiki/Q139379985#P276"
+  },
+  {
+    "id": "wd:Q139379985:P641",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2027 PDC World Darts Championship\": sport darts",
+    "url": "https://www.wikidata.org/wiki/Q139379985#P641"
+  }
+]

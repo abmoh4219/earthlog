@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "id": "story-2026-12-12-2026-strait-of-hormuz-crisis",
+  "title": "2026 Strait of Hormuz crisis",
+  "subtitle": "Conflict · 12 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-12T00:00:58Z"
+  },
+  "focus": "2026-12-12T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 46.5,
+    "south": 18.6,
+    "east": 66.5,
+    "north": 34.6
+  },
+  "imagery": {
+    "day": "2026-12-12",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-12T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "lon": 94.5,
+      "lat": 15.5475,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-12T00:00:04Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:14Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:23Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:26Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:29Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:31Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:34Z",
+      "lon": 56.5,
+      "lat": 24.6,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:38Z",
+      "lon": 56.5,
+      "lat": 24.6,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:42Z",
+      "lon": 56.5,
+      "lat": 24.6,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:45Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:48Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:50Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:53Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:54Z",
+      "lon": 56.5,
+      "lat": 25.9125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:00:58Z",
+      "lon": 31.5,
+      "lat": 25.9125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "text": "The Iranian military says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route…",
+      "cites": [
+        "wiki:2026-12-12:1"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:08Z",
+      "text": "On December 11, the Navy of Iran’s Islamic Revolutionary Guard Corps (IRGC) reported that a \"rogue\" supertanker, transporting more than two million barrels of crude oil…",
+      "cites": [
+        "wiki:rev:1391160878:300"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:16Z",
+      "text": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States…",
+      "cites": [
+        "wiki:rev:1391160878:0"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "text": "On the map: Strait of Hormuz, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-12:1"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 24 seafarers; 1 port worker; on the other, 35+.",
+      "cites": [
+        "wiki:box:1391160878:casualties",
+        "wiki:box:1391160878:injured"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:43Z",
+      "text": "Reported by Dawn and Middle East Monitor.",
+      "cites": [
+        "wiki:2026-12-12:1"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:51Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-12:1",
+        "wiki:rev:1391160878:300",
+        "views:en:2026_Strait_of_Hormuz_crisis:30d",
+        "wd:Q138521100:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 56.5,
+    "lat": 26.6,
+    "label": "Strait of Hormuz"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-12T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-12T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-12T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-12T00:00:43Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-12T00:00:51Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties",
+          "text": "24 seafarers; 1 port worker",
+          "cites": [
+            "wiki:box:1391160878:casualties"
+          ]
+        },
+        {
+          "label": "Injured",
+          "text": "35+",
+          "cites": [
+            "wiki:box:1391160878:injured"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:33Z",
+      "until": "2026-12-12T00:00:43Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Dawn",
+          "text": "Open",
+          "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
+          "cites": [
+            "wiki:2026-12-12:1"
+          ]
+        },
+        {
+          "label": "Middle East Monitor",
+          "text": "Open",
+          "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc",
+          "cites": [
+            "wiki:2026-12-12:1"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:44Z",
+      "until": "2026-12-12T00:00:51Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-12:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391160878:300"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Strait_of_Hormuz_crisis:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q138521100:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:52Z",
+      "until": "2026-12-12T00:00:58Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-13T03:05:35Z"
+  }
+}
