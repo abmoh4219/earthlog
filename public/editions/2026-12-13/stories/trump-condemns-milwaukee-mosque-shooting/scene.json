@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "id": "story-2026-12-13-trump-condemns-milwaukee-mosque-shooting",
+  "title": "Zohran Mamdani",
+  "subtitle": "People · 13 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-13T00:01:27Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -97.92,
+    "south": 35.05,
+    "east": -77.92,
+    "north": 51.05
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-13T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-13T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": -49.920000000000016,
+      "lat": 25.417499999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:04Z",
+      "lon": -87.92,
+      "lat": 42.3625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:14Z",
+      "lon": -87.92,
+      "lat": 42.3625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:23Z",
+      "lon": -87.92,
+      "lat": 42.3625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:27Z",
+      "lon": 32.585,
+      "lat": -0.59833333,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:29Z",
+      "lon": 32.585,
+      "lat": -0.59833333,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:31Z",
+      "lon": 32.585,
+      "lat": -0.59833333,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:36Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:40Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 19921847.303902317,
+      "heading": 12.9,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:44Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 18040000,
+      "heading": 25.8,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:47Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:51Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:54Z",
+      "lon": -53.44343481322932,
+      "lat": 33.46509670929985,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:59Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:01:01Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 19921847.303902317,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:03Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 18040000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:06Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:13Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:19Z",
+      "lon": -12.44080723954729,
+      "lat": 33.30117717103441,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:23Z",
+      "lon": -87.92,
+      "lat": 42.3625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:01:24Z",
+      "lon": -87.92,
+      "lat": 42.3625,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:27Z",
+      "lon": -112.92000000000002,
+      "lat": 42.3625,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’, The Guardian reports.",
+      "cites": [
+        "news:guardian:9bb4a1b175f0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:08Z",
+      "text": "Mamdani was born in Kampala, Uganda, to filmmaker Mira Nair and academic Mahmood Mamdani, both of Indian descent.",
+      "cites": [
+        "wiki:rev:1391379290:3"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:16Z",
+      "text": "Zohran Kwame Mamdani (born October 18, 1991) is an American politician who has served as the 112th mayor of New York City since 2026.",
+      "cites": [
+        "wiki:rev:1391379290:0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "text": "Zohran Mamdani was born on 18 October 1991 in Nsambya Hospital.",
+      "cites": [
+        "wd:Q28034971:P569",
+        "wd:Q28034971:P19"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "text": "Educated at St. George's Grammar School, Bank Street College of Education, Bronx High School of Science and Bowdoin College.",
+      "cites": [
+        "wd:Q28034971:P69:Q7588139",
+        "wd:Q28034971:P69:Q2882628",
+        "wd:Q28034971:P69:Q751612",
+        "wd:Q28034971:P69:Q895401"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:39Z",
+      "text": "Worked in Albany and New York City.",
+      "cites": [
+        "wd:Q28034971:P937:Q24861",
+        "wd:Q28034971:P937:Q60"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:45Z",
+      "text": "One award on record: Time 100 (2026).",
+      "cites": [
+        "wd:Q28034971:P166:Q604370"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:04Z",
+      "text": "The Guardian headlined it: “Brother of security guard killed at Milwaukee mosque: ‘That was my baby’”",
+      "cites": [
+        "news:guardian:9bb4a1b175f0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:12Z",
+      "text": "Al Jazeera headlined it: “How X amplified Milwaukee mosque shooter’s video, manifesto”",
+      "cites": [
+        "news:aljazeera:4a8a02ed8f5d"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:20Z",
+      "text": "Sources: The Guardian and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391379290:3",
+        "views:en:Zohran_Mamdani:30d",
+        "wd:Q28034971:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -87.92,
+    "lat": 43.05,
+    "label": "Milwaukee"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-13T00:00:45Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-13T00:00:55Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-13T00:01:04Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-13T00:01:20Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1991 born",
+          "text": "Nsambya Hospital",
+          "cites": [
+            "wd:Q28034971:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "St. George's Grammar School",
+          "cites": [
+            "wd:Q28034971:P69:Q7588139"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Bank Street College of Education",
+          "cites": [
+            "wd:Q28034971:P69:Q2882628"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Bronx High School of Science",
+          "cites": [
+            "wd:Q28034971:P69:Q751612"
+          ]
+        },
+        {
+          "label": "2014",
+          "text": "Bowdoin College",
+          "cites": [
+            "wd:Q28034971:P69:Q895401"
+          ]
+        },
+        {
+          "label": "2019–26",
+          "text": "Astoria",
+          "cites": [
+            "wd:Q28034971:P551:Q121765"
+          ]
+        },
+        {
+          "label": "2026–",
+          "text": "Gracie Mansion",
+          "cites": [
+            "wd:Q28034971:P551:Q3025091"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Albany",
+          "cites": [
+            "wd:Q28034971:P937:Q24861"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "New York City",
+          "cites": [
+            "wd:Q28034971:P937:Q60"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:33Z",
+      "until": "2026-12-13T00:00:45Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2026",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q28034971:P166:Q604370"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:46Z",
+      "until": "2026-12-13T00:00:55Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+          "cites": [
+            "news:guardian:9bb4a1b175f0"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto",
+          "cites": [
+            "news:aljazeera:4a8a02ed8f5d"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:05Z",
+      "until": "2026-12-13T00:01:20Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391379290:3"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Zohran_Mamdani:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q28034971:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:21Z",
+      "until": "2026-12-13T00:01:27Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:34:53Z"
+  }
+}

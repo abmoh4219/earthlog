@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "id": "story-2026-12-13-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-and-no-z",
+  "title": "2026 G20 Miami summit",
+  "subtitle": "News · 13 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-13T00:01:10Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -90.23,
+    "south": 17.79,
+    "east": -70.23,
+    "north": 33.79
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-13T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-13T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": -42.23000000000002,
+      "lat": 15.061499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:04Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:14Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:23Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:26Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:29Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:31Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:34Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:38Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:41Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:44Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1100000,
+      "heading": 8,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:53Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1055082.9351287982,
+      "heading": 10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:02Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 1012000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:05Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:01:06Z",
+      "lon": -80.23,
+      "lat": 25.1025,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:10Z",
+      "lon": -105.23000000000002,
+      "lat": 25.1025,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky, France 24 reports.",
+      "cites": [
+        "news:france24:20be57035364"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:12Z",
+      "text": "The 2026 G20 Miami Summit will be the twenty-first meeting of the Group of Twenty (G20), a meeting of heads of state and government planned from 14 to 15 December 2026.",
+      "cites": [
+        "wiki:rev:1391396627:0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "text": "Began: 14 December 2026. Ended: 15 December 2026.",
+      "cites": [
+        "wd:Q136595417:P580",
+        "wd:Q136595417:P582"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:42Z",
+      "text": "France 24 headlined it: “Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky”",
+      "cites": [
+        "news:france24:20be57035364"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:49Z",
+      "text": "DW headlined it: “G20 summit: US downplays expectations for Trump-Xi dinner”",
+      "cites": [
+        "news:dw:b572d84e1d3f"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:56Z",
+      "text": "The Guardian headlined it: “Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit”",
+      "cites": [
+        "news:guardian:6443641e3f5f"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:03Z",
+      "text": "Sources: France 24, DW and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391396627:0",
+        "views:en:2026_G20_Miami_summit:30d",
+        "wd:Q136595417:P580"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -80.23,
+    "lat": 25.79,
+    "label": "Miami"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-13T00:00:42Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-13T00:01:03Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: 2026 G20 Doral summit",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Began",
+          "text": "14 December 2026",
+          "cites": [
+            "wd:Q136595417:P580"
+          ]
+        },
+        {
+          "label": "Ended",
+          "text": "15 December 2026",
+          "cites": [
+            "wd:Q136595417:P582"
+          ]
+        },
+        {
+          "label": "Location",
+          "text": "Doral",
+          "cites": [
+            "wd:Q136595417:P276"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "United States",
+          "cites": [
+            "wd:Q136595417:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:33Z",
+      "until": "2026-12-13T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+          "cites": [
+            "news:france24:20be57035364"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928",
+          "cites": [
+            "news:dw:b572d84e1d3f"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "cites": [
+            "news:guardian:6443641e3f5f"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:43Z",
+      "until": "2026-12-13T00:01:03Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391396627:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_G20_Miami_summit:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q136595417:P580"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:04Z",
+      "until": "2026-12-13T00:01:10Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:34:53Z"
+  }
+}

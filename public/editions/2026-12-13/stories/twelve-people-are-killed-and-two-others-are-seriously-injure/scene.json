@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "id": "story-2026-12-13-twelve-people-are-killed-and-two-others-are-seriously-injure",
+  "title": "Twelve people are killed and two others are seriously injured after a minibus…",
+  "subtitle": "Accident · 13 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-13T00:00:33Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 27.96083333,
+    "south": -10.41777778,
+    "east": 47.96083333,
+    "north": 5.58222222
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-13T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-13T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": 75.96083333000001,
+      "lat": -1.863166668,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:04Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:07Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:09Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:12Z",
+      "lon": 37.96083333,
+      "lat": -2.41777778,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:15Z",
+      "lon": 37.96083333,
+      "lat": -2.41777778,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:17Z",
+      "lon": 37.96083333,
+      "lat": -2.41777778,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:20Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:23Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:25Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:28Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:29Z",
+      "lon": 37.96083333,
+      "lat": -3.10527778,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:33Z",
+      "lon": 12.960833330000014,
+      "lat": -3.10527778,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
+      "cites": [
+        "wiki:2026-12-13:3"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:10Z",
+      "text": "On the map: Mombasa–Nairobi Expressway, Kenya, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-13:3"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:18Z",
+      "text": "Reported by Xinhua.",
+      "cites": [
+        "wiki:2026-12-13:3"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:26Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-13:3"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "KE",
+    "lon": 37.96083333,
+    "lat": -2.41777778,
+    "label": "Mombasa–Nairobi Expressway"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-13T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-13T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-13T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Xinhua",
+          "text": "Open",
+          "url": "https://english.news.cn/20261213/ba6c7b5bd0bb49dea4454b6b8ce28adb/c.html",
+          "cites": [
+            "wiki:2026-12-13:3"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:19Z",
+      "until": "2026-12-13T00:00:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-13:3"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:27Z",
+      "until": "2026-12-13T00:00:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:34:53Z"
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "id": "story-2026-12-13-israel-to-probe-october-7-failures",
+  "title": "October 7 attacks",
+  "subtitle": "Conflict · 13 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-13T00:01:11Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.85,
+    "south": 22.91,
+    "east": 44.85,
+    "north": 38.91
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-13T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-13T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": 72.85000000000002,
+      "lat": 17.271,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:04Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:14Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:23Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:26Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:29Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:31Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:34Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:38Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:42Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:45Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 1200000,
+      "heading": -28,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:54Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 1150999.5655950527,
+      "heading": -26,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:03Z",
+      "lon": 34.85,
+      "lat": 28.91,
+      "range": 1104000,
+      "heading": -24,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:06Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:01:07Z",
+      "lon": 34.85,
+      "lat": 28.785,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:11Z",
+      "lon": 9.850000000000023,
+      "lat": 28.785,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "Israel to probe October 7 failures, France 24 reports.",
+      "cites": [
+        "news:france24:fd588805f237"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:08Z",
+      "text": "According to Haaretz, Israeli prime minister Benjamin Netanyahu was warned of a Hamas plot to attack Israel in a September 2023 phone call with UAE president Mohamed bin Zayed Al Nahyan about 10 days before October 7.",
+      "cites": [
+        "wiki:rev:1391382274:33"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:16Z",
+      "text": "On October 7, 2023, a series of coordinated armed incursions from the blockaded Gaza Strip into the Gaza envelope of southern Israel were carried out by Hamas and several other Palestinian militant groups.",
+      "cites": [
+        "wiki:rev:1391382274:0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "text": "Casualties, as Wikipedia records them from its sources: 1,200 fighters killed; 149 fighters captured.",
+      "cites": [
+        "wiki:box:1391382274:casualties-side-1-"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:43Z",
+      "text": "France 24 headlined it: “Israel to probe October 7 failures”",
+      "cites": [
+        "news:france24:fd588805f237"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:50Z",
+      "text": "Al Jazeera headlined it: “Israel’s Eisenkot to establish inquiry into October 7 attack failures”",
+      "cites": [
+        "news:aljazeera:b4ee5f7a6559"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:57Z",
+      "text": "DW headlined it: “Israeli PM Eisenkot to launch independent probe into October 7 attacks”",
+      "cites": [
+        "news:dw:f9756aa7ef8a"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:04Z",
+      "text": "Sources: France 24, Al Jazeera and DW, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391382274:33",
+        "views:en:October_7_attacks:30d",
+        "wd:Q122976243:P585"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IL",
+    "lon": 34.85,
+    "lat": 30.91,
+    "label": "Israel"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-13T00:00:43Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-13T00:01:04Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties (side 1)",
+          "text": "Per Israel:; 1,200 fighters killed; 149 fighters captured",
+          "cites": [
+            "wiki:box:1391382274:casualties-side-1-"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:33Z",
+      "until": "2026-12-13T00:00:43Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+          "cites": [
+            "news:france24:fd588805f237"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
+          "cites": [
+            "news:aljazeera:b4ee5f7a6559"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057",
+          "cites": [
+            "news:dw:f9756aa7ef8a"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:44Z",
+      "until": "2026-12-13T00:01:04Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391382274:33"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:October_7_attacks:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q122976243:P585"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:05Z",
+      "until": "2026-12-13T00:01:11Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:34:53Z"
+  }
+}

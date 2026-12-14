@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "id": "story-2026-12-13-france-s-hard-left-hails-greens-backing-of-melenchon-for-pre",
+  "title": "Jean-Luc Mélenchon",
+  "subtitle": "People · 13 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-13T00:01:30Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -7.45,
+    "south": 38.7,
+    "east": 12.55,
+    "north": 54.7
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-13T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-13T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": 40.549999999999955,
+      "lat": 26.745,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:00:04Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:14Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:23Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:27Z",
+      "lon": -5.8044679,
+      "lat": 34.8694908,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:29Z",
+      "lon": -5.8044679,
+      "lat": 34.8694908,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:31Z",
+      "lon": -5.8044679,
+      "lat": 34.8694908,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:35Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 5787778.950711151,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:39Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 5241056.749309433,
+      "heading": 11.700000000000001,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:43Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 4745978.739583143,
+      "heading": 23.400000000000002,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:45Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 5787778.950711151,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:49Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 5241056.749309433,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:53Z",
+      "lon": 0.9820196291470973,
+      "lat": 44.184207659797686,
+      "range": 4745978.739583143,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:56Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 3354115.1309927977,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:00:59Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 3037280.4308794015,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:02Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 2750374.407414094,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:04Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 3354115.1309927977,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:14Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 3217154.215607086,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:23Z",
+      "lon": -1.9781604852547925,
+      "lat": 40.63894972361059,
+      "range": 3085785.920513374,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:26Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-13T00:01:27Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:28Z",
+      "lon": 2.55,
+      "lat": 44.575,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:01:30Z",
+      "lon": -22.450000000000045,
+      "lat": 44.575,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "France's hard left hails Greens' backing of Melenchon for president, DW reports.",
+      "cites": [
+        "news:dw:389ed1c48c5b"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:08Z",
+      "text": "In December 2026, left-wing investigative publication Mediapart accused Mélenchon of posting antisemetic content and conspiracy theories on his social media accounts.",
+      "cites": [
+        "wiki:rev:1391006867:306"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:16Z",
+      "text": "Jean-Luc Antoine Pierre Mélenchon (born 19 August 1951) is a French politician who has been the de facto leader of La France Insoumise (LFI) since 2016.",
+      "cites": [
+        "wiki:rev:1391006867:0"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "text": "Jean-Luc Mélenchon was born on 19 August 1951 in Tangier.",
+      "cites": [
+        "wd:Q5829:P569",
+        "wd:Q5829:P19"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "text": "Educated at Lycée Regnault, Lycée Pierre-Corneille and Marie and Louis Pasteur University.",
+      "cites": [
+        "wd:Q5829:P69:Q3268901",
+        "wd:Q5829:P69:Q3268638",
+        "wd:Q5829:P69:Q829449"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:38Z",
+      "text": "Worked in Strasbourg, Brussels and Paris.",
+      "cites": [
+        "wd:Q5829:P937:Q6602",
+        "wd:Q5829:P937:Q239",
+        "wd:Q5829:P937:Q90"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:44Z",
+      "text": "One award on record: Grand Officer of the Order of May (1988).",
+      "cites": [
+        "wd:Q5829:P166:Q111537166"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:03Z",
+      "text": "France 24 headlined it: “French Green Party members approve alliance with far-left Mélenchon”",
+      "cites": [
+        "news:france24:f7ec3d8842af"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:10Z",
+      "text": "DW headlined it: “France's hard left hails Greens' backing of Melenchon for president”",
+      "cites": [
+        "news:dw:389ed1c48c5b"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:17Z",
+      "text": "Al Jazeera headlined it: “France’s Greens vote to back Melenchon for president”",
+      "cites": [
+        "news:aljazeera:7ead4e137fac"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:01:24Z",
+      "text": "Sources: France 24, DW and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391006867:306",
+        "views:en:Jean-Luc_Mélenchon:30d",
+        "wd:Q5829:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FR",
+    "lon": 2.55,
+    "lat": 46.7,
+    "label": "France"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-13T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-13T00:00:43Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-13T00:00:53Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-13T00:01:02Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-13T00:01:23Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1951 born",
+          "text": "Tangier",
+          "cites": [
+            "wd:Q5829:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Lycée Regnault",
+          "cites": [
+            "wd:Q5829:P69:Q3268901"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Lycée Pierre-Corneille",
+          "cites": [
+            "wd:Q5829:P69:Q3268638"
+          ]
+        },
+        {
+          "label": "1969–72",
+          "text": "Marie and Louis Pasteur University",
+          "cites": [
+            "wd:Q5829:P69:Q829449"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Strasbourg",
+          "cites": [
+            "wd:Q5829:P937:Q6602"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Brussels",
+          "cites": [
+            "wd:Q5829:P937:Q239"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Paris",
+          "cites": [
+            "wd:Q5829:P937:Q90"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:33Z",
+      "until": "2026-12-13T00:00:43Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1988",
+          "text": "Grand Officer of the Order of May",
+          "cites": [
+            "wd:Q5829:P166:Q111537166"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:44Z",
+      "until": "2026-12-13T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+          "cites": [
+            "news:france24:f7ec3d8842af"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184",
+          "cites": [
+            "news:dw:389ed1c48c5b"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president",
+          "cites": [
+            "news:aljazeera:7ead4e137fac"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:03Z",
+      "until": "2026-12-13T00:01:23Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391006867:306"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Jean-Luc_Mélenchon:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q5829:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:01:24Z",
+      "until": "2026-12-13T00:01:30Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:34:53Z"
+  }
+}

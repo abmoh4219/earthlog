@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-13",
+  "title": "The world on 13 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-13T00:00:00Z",
+    "end": "2026-12-14T00:00:00Z"
+  },
+  "focus": "2026-12-13T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-13",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "lon": 69.7,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T00:58:40Z",
+      "lon": 69.7,
+      "lat": -15.299999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T01:46:40Z",
+      "lon": 69.7,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T03:33:20Z",
+      "lon": 28.49,
+      "lat": 46.15,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T04:32:00Z",
+      "lon": 28.49,
+      "lat": 46.15,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T05:20:00Z",
+      "lon": -73.2,
+      "lat": 7.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T07:06:51Z",
+      "lon": -73.2,
+      "lat": 7.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T08:34:17Z",
+      "lon": 20.79,
+      "lat": 42.91,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T09:32:57Z",
+      "lon": 20.79,
+      "lat": 42.91,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T10:20:57Z",
+      "lon": 20.79,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T12:07:37Z",
+      "lon": 120.153,
+      "lat": 29.627,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T13:53:25Z",
+      "lon": 120.153,
+      "lat": 29.627,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T15:20:00Z",
+      "lon": 120.153,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-13T17:06:40Z",
+      "lon": -76.79666667,
+      "lat": 38.73527778,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T18:05:20Z",
+      "lon": -76.79666667,
+      "lat": 38.73527778,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T18:53:20Z",
+      "lon": 37.96083333,
+      "lat": -3.0577777800000003,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T19:52:00Z",
+      "lon": 37.96083333,
+      "lat": -3.0577777800000003,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T20:40:00Z",
+      "lon": 176.6626,
+      "lat": 50.864599999999996,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-13T21:38:40Z",
+      "lon": 176.6626,
+      "lat": 50.864599999999996,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-13T22:26:40Z",
+      "lon": 176.6626,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": 176.6626,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "speed": 800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-13T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 14.1°S, 69.7°E, sustained winds of 120 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-13T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-13T01:46:40Z",
+      "text": "01:20 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-13T01:20Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-13T03:33:20Z",
+      "text": "Politics: Moldova's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff. The only two approved…",
+      "cites": [
+        "wiki:2026-12-13:6"
+      ]
+    },
+    {
+      "t": "2026-12-13T05:20:00Z",
+      "text": "Conflict: A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department…",
+      "cites": [
+        "wiki:2026-12-13:1"
+      ]
+    },
+    {
+      "t": "2026-12-13T08:34:17Z",
+      "text": "Disaster: Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
+      "cites": [
+        "wiki:2026-12-13:2"
+      ]
+    },
+    {
+      "t": "2026-12-13T10:20:57Z",
+      "text": "08:50 UTC. Internet outage signal in Eritrea: responsive address blocks down to 82% of normal.",
+      "cites": [
+        "ioda:ER:ping:2026-12-13T08:50Z",
+        "ioda:ER:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-13T12:07:37Z",
+      "text": "Sports: In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles…",
+      "cites": [
+        "wiki:2026-12-13:7"
+      ]
+    },
+    {
+      "t": "2026-12-13T15:20:00Z",
+      "text": "15:20 UTC. Internet outage signal in Comoros: responsive address blocks down to 84% of normal.",
+      "cites": [
+        "ioda:KM:ping:2026-12-13T15:20Z",
+        "ioda:KM:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-13T17:06:40Z",
+      "text": "Law & crime: A shooting in a home in Randallstown, Maryland with an off-duty MTA officer results in two casualties, one injury, and one death.",
+      "cites": [
+        "wiki:2026-12-13:5"
+      ]
+    },
+    {
+      "t": "2026-12-13T18:53:20Z",
+      "text": "Disaster: Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi…",
+      "cites": [
+        "wiki:2026-12-13:3"
+      ]
+    },
+    {
+      "t": "2026-12-13T20:40:00Z",
+      "text": "19:45 UTC. The day's strongest earthquake: magnitude 5.4, 10 km deep, 266 km ESE of Attu Station, Alaska.",
+      "cites": [
+        "usgs:us7000u61d"
+      ]
+    },
+    {
+      "t": "2026-12-13T22:26:40Z",
+      "text": "Disaster: An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
+      "cites": [
+        "wiki:2026-12-13:4"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-14T02:37:01Z"
+  }
+}
