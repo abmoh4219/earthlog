@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "id": "story-2026-12-14-canada-s-former-prime-minister-paul-martin-dies-aged-88",
+  "title": "Paul Martin",
+  "subtitle": "People · 14 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-14T00:00:00Z",
+    "end": "2026-12-14T00:01:34Z"
+  },
+  "focus": "2026-12-14T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -111.91,
+    "south": 52.32,
+    "east": -91.91,
+    "north": 68.32
+  },
+  "imagery": {
+    "day": "2026-12-14",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-14T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-14T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": -63.90999999999997,
+      "lat": 34.917,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:00:04Z",
+      "lon": -101.91,
+      "lat": 58.195,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:14Z",
+      "lon": -101.91,
+      "lat": 58.195,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:23Z",
+      "lon": -101.91,
+      "lat": 58.195,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:27Z",
+      "lon": -83.03526,
+      "lat": 41.41729,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:29Z",
+      "lon": -83.03526,
+      "lat": 41.41729,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:31Z",
+      "lon": -83.03526,
+      "lat": 41.41729,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:35Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 2088685.8692911852,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:38Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 1891385.4979017028,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:41Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 1712722.4128187718,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:44Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 2088685.8692911852,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:48Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 1891385.4979017028,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:51Z",
+      "lon": -78.28606887435704,
+      "lat": 43.74486748550088,
+      "range": 1712722.4128187718,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:54Z",
+      "lon": -73.5868411,
+      "lat": 44.603342600000005,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:55Z",
+      "lon": -73.5868411,
+      "lat": 44.603342600000005,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:56Z",
+      "lon": -73.5868411,
+      "lat": 44.603342600000005,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:00Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 7659368.501153587,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:01:03Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 6935853.169286406,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:05Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 6280682.1709459415,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:08Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 7659368.501153587,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:17Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 7346608.181300174,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:26Z",
+      "lon": -84.39638082369632,
+      "lat": 48.35789931651459,
+      "range": 7046619.0210613,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:30Z",
+      "lon": -101.91,
+      "lat": 58.195,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:01:31Z",
+      "lon": -101.91,
+      "lat": 58.195,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:34Z",
+      "lon": -126.90999999999997,
+      "lat": 58.195,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "text": "Canada's former Prime Minister Paul Martin dies aged 88, BBC News reports.",
+      "cites": [
+        "news:bbc:b248e94cc4c9"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:08Z",
+      "text": "Martin died at a hospital in Montreal, from natural causes, on December 13, 2026, at the age of 88.",
+      "cites": [
+        "wiki:rev:1391606364:240"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:16Z",
+      "text": "Paul Edgar Philippe Martin (August 28, 1938 – December 13, 2026), also known as Paul Martin Jr., was a Canadian lawyer, businessman, author and politician who served as the 21st prime minister of Canada…",
+      "cites": [
+        "wiki:rev:1391606364:0"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "text": "Paul Martin was born on 28 August 1938 in Windsor.",
+      "cites": [
+        "wd:Q128529:P569",
+        "wd:Q128529:P19"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:32Z",
+      "text": "Educated at University of St. Michael's College and Henry N.R. Jackman Faculty of Law.",
+      "cites": [
+        "wd:Q128529:P69:Q3551675",
+        "wd:Q128529:P69:Q7896483"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:37Z",
+      "text": "Worked in Ottawa.",
+      "cites": [
+        "wd:Q128529:P937:Q1930"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:42Z",
+      "text": "4 awards on record, among them Canadian Newsmaker of the Year (2003).",
+      "cites": [
+        "wd:Q128529:P166:Q5030382"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:06Z",
+      "text": "BBC News headlined it: “Canada's former Prime Minister Paul Martin dies aged 88”",
+      "cites": [
+        "news:bbc:b248e94cc4c9"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:13Z",
+      "text": "The Guardian headlined it: “Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88”",
+      "cites": [
+        "news:guardian:132984f1419a"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:20Z",
+      "text": "Al Jazeera headlined it: “Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88”",
+      "cites": [
+        "news:aljazeera:c64b0ac65ee8"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:27Z",
+      "text": "Sources: BBC News, The Guardian, Al Jazeera and DW, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391606364:240",
+        "views:en:Paul_Martin:30d",
+        "wd:Q128529:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CA",
+    "lon": -101.91,
+    "lat": 60.32,
+    "label": "Canada"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-14T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-14T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-14T00:00:52Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-14T00:00:57Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-14T00:01:06Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-14T00:01:27Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1938 born",
+          "text": "Windsor",
+          "cites": [
+            "wd:Q128529:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "University of St. Michael's College",
+          "cites": [
+            "wd:Q128529:P69:Q3551675"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Henry N.R. Jackman Faculty of Law",
+          "cites": [
+            "wd:Q128529:P69:Q7896483"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Ottawa",
+          "cites": [
+            "wd:Q128529:P937:Q1930"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "Montreal",
+          "cites": [
+            "wd:Q128529:P20"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:33Z",
+      "until": "2026-12-14T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2003",
+          "text": "Canadian Newsmaker of the Year",
+          "cites": [
+            "wd:Q128529:P166:Q5030382"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Companion of the Order of Canada",
+          "cites": [
+            "wd:Q128529:P166:Q15278107"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "honorary doctorate at the Laval University",
+          "cites": [
+            "wd:Q128529:P166:Q51527076"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Honorary doctor of the University of Ottawa",
+          "cites": [
+            "wd:Q128529:P166:Q62592341"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:43Z",
+      "until": "2026-12-14T00:00:52Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+          "cites": [
+            "news:bbc:b248e94cc4c9"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "cites": [
+            "news:guardian:132984f1419a"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+          "cites": [
+            "news:aljazeera:c64b0ac65ee8"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602",
+          "cites": [
+            "news:dw:ebe687b8de87"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:07Z",
+      "until": "2026-12-14T00:01:27Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391606364:240"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Paul_Martin:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q128529:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:28Z",
+      "until": "2026-12-14T00:01:34Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-15T08:50:15Z"
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "version": 1,
+  "id": "story-2026-12-14-g20",
+  "title": "G20",
+  "subtitle": "Tech & business · 14 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-14T00:00:00Z",
+    "end": "2026-12-14T00:01:43Z"
+  },
+  "focus": "2026-12-14T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -90.37166667,
+    "south": 17.82388889,
+    "east": -70.37166667,
+    "north": 33.82388889
+  },
+  "imagery": {
+    "day": "2026-12-14",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-14T00:00:43Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-14T00:00:43Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": -42.37166666999997,
+      "lat": 15.081833333999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:00:04Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:14Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:23Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:28Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 16000000,
+      "heading": 0,
+      "pitch": -45,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:31Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 14488616.221019866,
+      "heading": -10.5,
+      "pitch": -42.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:33Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 13120000,
+      "heading": -21,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:38Z",
+      "lon": -81.17798392160718,
+      "lat": 26.614279063065293,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:40Z",
+      "lon": -81.17798392160718,
+      "lat": 26.614279063065293,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:42Z",
+      "lon": -81.17798392160718,
+      "lat": 26.614279063065293,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:47Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:57Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:06Z",
+      "lon": 26.17305788741953,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:10Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:01:12Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:14Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:17Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:26Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:35Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:38Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:39Z",
+      "lon": -80.37166667,
+      "lat": 25.13638889,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:43Z",
+      "lon": -105.37166666999997,
+      "lat": 25.13638889,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "text": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 million trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
+      "cites": [
+        "wiki:2026-12-14:2"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:08Z",
+      "text": "The 2026 G20 Miami summit was held on 14–15 December 2026 at Trump National Doral Miami in Doral, Florida, the first G20 leaders' summit hosted in the United States since the 2009 G20 Pittsburgh summit.",
+      "cites": [
+        "wiki:rev:1391632668:110"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:16Z",
+      "text": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU).",
+      "cites": [
+        "wiki:rev:1391632668:0"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "text": "Founded in 1999 by G7 and Paul Martin.",
+      "cites": [
+        "wd:Q19771:P571",
+        "wd:Q19771:P112"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:34Z",
+      "text": "Readers also turned to Paul Martin (105,055), 2026 G20 Miami summit (50,405).",
+      "cites": [
+        "views:en:Paul_Martin:2026-12-14",
+        "views:en:2026_G20_Miami_summit:2026-12-14"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:43Z",
+      "text": "107,176 people read about it on 14 December 2026: about 67× the usual.",
+      "cites": [
+        "views:en:G20:2026-12-14",
+        "views:en:G20:prior"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:51Z",
+      "text": "Read in 11 languages; after English, most in Polish (40,271).",
+      "cites": [
+        "views:en:G20:2026-12-14",
+        "views:pl:G20:2026-12-14"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:59Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:pl:G20:2026-12-14",
+        "views:es:G20:2026-12-14",
+        "views:ru:Большая_двадцатка:2026-12-14",
+        "views:fr:Groupe_des_vingt:2026-12-14",
+        "views:de:G20:2026-12-14",
+        "views:it:G20_(paesi_industrializzati):2026-12-14"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:07Z",
+      "text": "Reported by Reuters.",
+      "cites": [
+        "wiki:2026-12-14:2"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:15Z",
+      "text": "DW headlined it: “India news: Modi arrives in Miami for G20”",
+      "cites": [
+        "news:dw:d5f571e2f085"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:22Z",
+      "text": "Al Jazeera headlined it: “US and India announce trade deal at G20 summit”",
+      "cites": [
+        "news:aljazeera:0871bbf9d3cd"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:29Z",
+      "text": "France 24 headlined it: “Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20”",
+      "cites": [
+        "news:france24:2833a3abc118"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:36Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-14:2",
+        "wiki:rev:1391632668:110",
+        "views:en:G20:2026-12-14",
+        "wd:Q19771:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -80.37166667,
+    "lat": 25.82388889,
+    "label": "Doral, Florida"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-14T00:00:34Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-14T00:00:43Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-14T00:01:07Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-14T00:01:15Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-14T00:01:36Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: G20",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "26 September 1999",
+          "cites": [
+            "wd:Q19771:P571"
+          ]
+        },
+        {
+          "label": "Founded by",
+          "text": "G7 and Paul Martin",
+          "cites": [
+            "wd:Q19771:P112"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "g20.org",
+          "url": "https://g20.org",
+          "cites": [
+            "wd:Q19771:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:25Z",
+      "until": "2026-12-14T00:00:34Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "G20",
+          "color": "#4cc9e8",
+          "points": [
+            {
+              "x": "11-15",
+              "y": 1127
+            },
+            {
+              "x": "11-16",
+              "y": 1705
+            },
+            {
+              "x": "11-17",
+              "y": 1922
+            },
+            {
+              "x": "11-18",
+              "y": 2231
+            },
+            {
+              "x": "11-19",
+              "y": 2735
+            },
+            {
+              "x": "11-20",
+              "y": 2299
+            },
+            {
+              "x": "11-21",
+              "y": 1553
+            },
+            {
+              "x": "11-22",
+              "y": 1338
+            },
+            {
+              "x": "11-23",
+              "y": 1437
+            },
+            {
+              "x": "11-24",
+              "y": 1469
+            },
+            {
+              "x": "11-25",
+              "y": 1546
+            },
+            {
+              "x": "11-26",
+              "y": 1373
+            },
+            {
+              "x": "11-27",
+              "y": 1675
+            },
+            {
+              "x": "11-28",
+              "y": 1130
+            },
+            {
+              "x": "11-29",
+              "y": 1124
+            },
+            {
+              "x": "11-30",
+              "y": 1903
+            },
+            {
+              "x": "12-01",
+              "y": 2105
+            },
+            {
+              "x": "12-02",
+              "y": 2645
+            },
+            {
+              "x": "12-03",
+              "y": 2645
+            },
+            {
+              "x": "12-04",
+              "y": 2712
+            },
+            {
+              "x": "12-05",
+              "y": 2593
+            },
+            {
+              "x": "12-06",
+              "y": 3893
+            },
+            {
+              "x": "12-07",
+              "y": 5019
+            },
+            {
+              "x": "12-08",
+              "y": 4882
+            },
+            {
+              "x": "12-09",
+              "y": 4388
+            },
+            {
+              "x": "12-10",
+              "y": 5124
+            },
+            {
+              "x": "12-11",
+              "y": 5853
+            },
+            {
+              "x": "12-12",
+              "y": 7170
+            },
+            {
+              "x": "12-13",
+              "y": 26133
+            },
+            {
+              "x": "12-14",
+              "y": 107176
+            }
+          ],
+          "cites": [
+            "views:en:G20:30d"
+          ]
+        },
+        {
+          "label": "Paul Martin",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-15",
+              "y": 330
+            },
+            {
+              "x": "11-16",
+              "y": 342
+            },
+            {
+              "x": "11-17",
+              "y": 370
+            },
+            {
+              "x": "11-18",
+              "y": 391
+            },
+            {
+              "x": "11-19",
+              "y": 398
+            },
+            {
+              "x": "11-20",
+              "y": 345
+            },
+            {
+              "x": "11-21",
+              "y": 339
+            },
+            {
+              "x": "11-22",
+              "y": 503
+            },
+            {
+              "x": "11-23",
+              "y": 398
+            },
+            {
+              "x": "11-24",
+              "y": 380
+            },
+            {
+              "x": "11-25",
+              "y": 345
+            },
+            {
+              "x": "11-26",
+              "y": 336
+            },
+            {
+              "x": "11-27",
+              "y": 349
+            },
+            {
+              "x": "11-28",
+              "y": 346
+            },
+            {
+              "x": "11-29",
+              "y": 346
+            },
+            {
+              "x": "11-30",
+              "y": 377
+            },
+            {
+              "x": "12-01",
+              "y": 1056
+            },
+            {
+              "x": "12-02",
+              "y": 504
+            },
+            {
+              "x": "12-03",
+              "y": 473
+            },
+            {
+              "x": "12-04",
+              "y": 359
+            },
+            {
+              "x": "12-05",
+              "y": 376
+            },
+            {
+              "x": "12-06",
+              "y": 391
+            },
+            {
+              "x": "12-07",
+              "y": 338
+            },
+            {
+              "x": "12-08",
+              "y": 412
+            },
+            {
+              "x": "12-09",
+              "y": 368
+            },
+            {
+              "x": "12-10",
+              "y": 389
+            },
+            {
+              "x": "12-11",
+              "y": 357
+            },
+            {
+              "x": "12-12",
+              "y": 484
+            },
+            {
+              "x": "12-13",
+              "y": 47922
+            },
+            {
+              "x": "12-14",
+              "y": 105055
+            }
+          ],
+          "cites": [
+            "views:en:Paul_Martin:30d"
+          ]
+        },
+        {
+          "label": "2026 G20 Miami summit",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-15",
+              "y": 940
+            },
+            {
+              "x": "11-16",
+              "y": 1544
+            },
+            {
+              "x": "11-17",
+              "y": 1701
+            },
+            {
+              "x": "11-18",
+              "y": 2147
+            },
+            {
+              "x": "11-19",
+              "y": 3044
+            },
+            {
+              "x": "11-20",
+              "y": 2291
+            },
+            {
+              "x": "11-21",
+              "y": 1461
+            },
+            {
+              "x": "11-22",
+              "y": 1279
+            },
+            {
+              "x": "11-23",
+              "y": 1203
+            },
+            {
+              "x": "11-24",
+              "y": 1095
+            },
+            {
+              "x": "11-25",
+              "y": 1230
+            },
+            {
+              "x": "11-26",
+              "y": 1052
+            },
+            {
+              "x": "11-27",
+              "y": 1464
+            },
+            {
+              "x": "11-28",
+              "y": 960
+            },
+            {
+              "x": "11-29",
+              "y": 910
+            },
+            {
+              "x": "11-30",
+              "y": 1785
+            },
+            {
+              "x": "12-01",
+              "y": 2432
+            },
+            {
+              "x": "12-02",
+              "y": 3727
+            },
+            {
+              "x": "12-03",
+              "y": 3775
+            },
+            {
+              "x": "12-04",
+              "y": 3554
+            },
+            {
+              "x": "12-05",
+              "y": 3169
+            },
+            {
+              "x": "12-06",
+              "y": 3484
+            },
+            {
+              "x": "12-07",
+              "y": 4866
+            },
+            {
+              "x": "12-08",
+              "y": 5128
+            },
+            {
+              "x": "12-09",
+              "y": 5126
+            },
+            {
+              "x": "12-10",
+              "y": 6106
+            },
+            {
+              "x": "12-11",
+              "y": 7172
+            },
+            {
+              "x": "12-12",
+              "y": 8229
+            },
+            {
+              "x": "12-13",
+              "y": 17723
+            },
+            {
+              "x": "12-14",
+              "y": 50405
+            }
+          ],
+          "cites": [
+            "views:en:2026_G20_Miami_summit:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-14T00:00:44Z",
+      "until": "2026-12-14T00:01:07Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 107176,
+          "text": "107,176",
+          "color": "#4cc9e8",
+          "cites": [
+            "views:en:G20:2026-12-14"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 40271,
+          "text": "40,271",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:G20:2026-12-14"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 22007,
+          "text": "22,007",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:G20:2026-12-14"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 21685,
+          "text": "21,685",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Большая_двадцатка:2026-12-14"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 14144,
+          "text": "14,144",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Groupe_des_vingt:2026-12-14"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 13163,
+          "text": "13,163",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:G20:2026-12-14"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 8661,
+          "text": "8,661",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:G20_(paesi_industrializzati):2026-12-14"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:44Z",
+      "until": "2026-12-14T00:01:07Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/",
+          "cites": [
+            "wiki:2026-12-14:2"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:08Z",
+      "until": "2026-12-14T00:01:15Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839",
+          "cites": [
+            "news:dw:d5f571e2f085"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+          "cites": [
+            "news:aljazeera:0871bbf9d3cd"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
+          "cites": [
+            "news:france24:2833a3abc118"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+          "cites": [
+            "news:bbc:5fb508956b51"
+          ]
+        },
+        {
+          "label": "AllAfrica",
+          "text": "Open",
+          "url": "https://allafrica.com/stories/202612140045.html",
+          "cites": [
+            "news:allafrica:5e529aedeff7"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:16Z",
+      "until": "2026-12-14T00:01:36Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-14:2"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391632668:110"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:G20:2026-12-14"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q19771:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:37Z",
+      "until": "2026-12-14T00:01:43Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-15T08:50:15Z"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-14",
+  "title": "The world on 14 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-14T00:00:00Z",
+    "end": "2026-12-15T00:00:00Z"
+  },
+  "focus": "2026-12-14T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-14",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": 67.8,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:54:07Z",
+      "lon": 67.8,
+      "lat": -16.7,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T01:38:24Z",
+      "lon": -165.7,
+      "lat": -11.5,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T02:32:31Z",
+      "lon": -165.7,
+      "lat": -11.5,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T03:16:48Z",
+      "lon": -165.7,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T04:55:12Z",
+      "lon": 28.49,
+      "lat": 46.15,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T05:49:19Z",
+      "lon": 28.49,
+      "lat": 46.15,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T06:33:36Z",
+      "lon": 120.9389,
+      "lat": 14.7839,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T07:27:43Z",
+      "lon": 120.9389,
+      "lat": 14.7839,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T08:12:00Z",
+      "lon": 55.27083333,
+      "lat": 24.56472222,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T09:06:07Z",
+      "lon": 55.27083333,
+      "lat": 24.56472222,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T09:50:24Z",
+      "lon": -80.37166667,
+      "lat": 25.18388889,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T10:44:31Z",
+      "lon": -80.37166667,
+      "lat": 25.18388889,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T11:28:48Z",
+      "lon": 163.8266,
+      "lat": 58.5269,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T12:22:55Z",
+      "lon": 163.8266,
+      "lat": 58.5269,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T13:07:12Z",
+      "lon": -72.9,
+      "lat": -14.26,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T14:01:19Z",
+      "lon": -72.9,
+      "lat": -14.26,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T14:45:36Z",
+      "lon": -72.9,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T17:20:00Z",
+      "lon": 5.35699,
+      "lat": 58.90449,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T18:48:00Z",
+      "lon": 5.35699,
+      "lat": 58.90449,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-14T20:00:00Z",
+      "lon": 5.35699,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T22:40:00Z",
+      "lon": 122.28,
+      "lat": 11.91,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-14T23:24:00Z",
+      "lon": 122.28,
+      "lat": 11.91,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "lon": 122.28,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "speed": 738
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 15.5°S, 67.8°E, sustained winds of 100 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-14T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-14T01:38:24Z",
+      "text": "00:00 UTC. Tropical Cyclone Yani at 10.3°S, 165.7°W, sustained winds of 85 knots.",
+      "cites": [
+        "eonet:EONET_27088:2026-12-14T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-14T03:16:48Z",
+      "text": "00:40 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-14T00:40Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-14T04:55:12Z",
+      "text": "Politics: In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria…",
+      "cites": [
+        "wiki:2026-12-14:8"
+      ]
+    },
+    {
+      "t": "2026-12-14T06:33:36Z",
+      "text": "Disaster: Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
+      "cites": [
+        "wiki:2026-12-14:4"
+      ]
+    },
+    {
+      "t": "2026-12-14T08:12:00Z",
+      "text": "Science & tech: Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates…",
+      "cites": [
+        "wiki:2026-12-14:9"
+      ]
+    },
+    {
+      "t": "2026-12-14T09:50:24Z",
+      "text": "Business: Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 million trade deal between…",
+      "cites": [
+        "wiki:2026-12-14:2"
+      ]
+    },
+    {
+      "t": "2026-12-14T11:28:48Z",
+      "text": "10:08 UTC. The day's strongest earthquake: magnitude 5.7, 10 km deep, 46 km ENE of Ossora, Russia.",
+      "cites": [
+        "usgs:us7000u63y"
+      ]
+    },
+    {
+      "t": "2026-12-14T13:07:12Z",
+      "text": "Health & environment: The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated…",
+      "cites": [
+        "wiki:2026-12-14:5"
+      ]
+    },
+    {
+      "t": "2026-12-14T14:45:36Z",
+      "text": "Culture: Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
+      "cites": [
+        "wiki:2026-12-14:1"
+      ]
+    },
+    {
+      "t": "2026-12-14T17:20:00Z",
+      "text": "Law & crime: A politician from the Norwegian Progress Party in Sveio, near Haugesund is found killed in his own garage…",
+      "cites": [
+        "wiki:2026-12-14:7"
+      ]
+    },
+    {
+      "t": "2026-12-14T20:00:00Z",
+      "text": "Business: A survey has selected a new design for the Euro banknote that features birds and rivers. It is expected to enter circulation by 2030 or…",
+      "cites": [
+        "wiki:2026-12-14:3"
+      ]
+    },
+    {
+      "t": "2026-12-14T22:40:00Z",
+      "text": "Health & environment: In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's…",
+      "cites": [
+        "wiki:2026-12-14:6"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-15T08:51:06Z"
+  }
+}

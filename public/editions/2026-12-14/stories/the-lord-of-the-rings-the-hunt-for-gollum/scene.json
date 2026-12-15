@@ -1,0 +1,691 @@
+{
+  "version": 1,
+  "id": "story-2026-12-14-the-lord-of-the-rings-the-hunt-for-gollum",
+  "title": "The Lord of the Rings: The Hunt for Gollum",
+  "subtitle": "Culture · 14 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-14T00:00:00Z",
+    "end": "2026-12-14T00:01:31Z"
+  },
+  "focus": "2026-12-14T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 162.79,
+    "south": -47.76,
+    "east": 182.79,
+    "north": -31.759999999999998
+  },
+  "imagery": {
+    "day": "2026-12-14",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-14T00:01:00Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-14T00:01:00Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-14T00:00:24Z",
+      "until": "2026-12-14T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-14T00:00:42Z",
+      "until": "2026-12-14T00:01:00Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-14T00:00:42Z",
+      "until": "2026-12-14T00:01:00Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": -149.21000000000004,
+      "lat": -25.130999999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:00:04Z",
+      "lon": 172.79,
+      "lat": -41.885,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:14Z",
+      "lon": 172.79,
+      "lat": -41.885,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:23Z",
+      "lon": 172.79,
+      "lat": -41.885,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:28Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:35Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:41Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:46Z",
+      "lon": -44.841543792301415,
+      "lat": 52.07577250055894,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:53Z",
+      "lon": -44.841543792301415,
+      "lat": 52.07577250055894,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:59Z",
+      "lon": -44.841543792301415,
+      "lat": 52.07577250055894,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:04Z",
+      "lon": 46.541468613657436,
+      "lat": 42.21450846764305,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:01:14Z",
+      "lon": 46.541468613657436,
+      "lat": 42.21450846764305,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:23Z",
+      "lon": 46.541468613657436,
+      "lat": 42.21450846764305,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:27Z",
+      "lon": 172.79,
+      "lat": -41.885,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:01:28Z",
+      "lon": 172.79,
+      "lat": -41.885,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:01:31Z",
+      "lon": 147.78999999999996,
+      "lat": -41.885,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "text": "Alongside the release of the first trailer on 14 December 2026, it was announced that Nitin Sawhney—who previously collaborated with Serkis on Breathe and Mowgli: Legend of the Jungle—would be scoring the film…",
+      "cites": [
+        "wiki:rev:1391628568:59"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:08Z",
+      "text": "Serkis stars as Gollum alongside returning cast members Ian McKellen, Lee Pace, and Elijah Wood, with Kate Winslet, Jamie Dornan, Leo Woodall and Anya Taylor-Joy joining the cast.",
+      "cites": [
+        "wiki:rev:1391628568:2"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:16Z",
+      "text": "The Lord of the Rings: The Hunt for Gollum is an upcoming fantasy film directed by Andy Serkis, written by Fran Walsh, Philippa Boyens, Phoebe Gittins, and Arty Papageorgiou, and based on characters created by J. R. R.",
+      "cites": [
+        "wiki:rev:1391628568:0"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "text": "The Lord of the Rings: The Hunt for Gollum stars Andy Serkis, Ian McKellen, Kate Winslet and Jamie Dornan among others; with music by Nitin Sawhney.",
+      "cites": [
+        "wiki:box:1391628568:starring",
+        "wiki:box:1391628568:music"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:33Z",
+      "text": "Released: 17 December 2027.",
+      "cites": [
+        "wiki:box:1391628568:released"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:42Z",
+      "text": "9 of the people credited have a birthplace on record; 6 were born in the United Kingdom.",
+      "cites": [
+        "wd:Q1396434:P19",
+        "wd:Q170510:P19",
+        "wd:Q202765:P19",
+        "wd:Q206922:P19",
+        "wd:Q20882479:P19",
+        "wd:Q355168:P19",
+        "wd:Q483771:P19",
+        "wd:Q75571953:P19",
+        "wd:Q976022:P19"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:51Z",
+      "text": "Born further afield: Anya Taylor-Joy in Miami, United States, Lee Pace in Chickasha, United States and Elijah Wood in Cedar Rapids, United States.",
+      "cites": [
+        "wd:Q20882479:P19",
+        "wd:Q355168:P19",
+        "wd:Q483771:P19"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:00Z",
+      "text": "130,078 people read about it on 14 December 2026: about 29× the usual.",
+      "cites": [
+        "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14",
+        "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:prior"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:08Z",
+      "text": "Read in 10 languages; after English, most in French (8,234).",
+      "cites": [
+        "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14",
+        "views:fr:Le_Seigneur_des_anneaux_:_La_Traque_de_Gollum:2026-12-14"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:16Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:fr:Le_Seigneur_des_anneaux_:_La_Traque_de_Gollum:2026-12-14",
+        "views:ru:Властелин_колец:_Охота_на_Голлума:2026-12-14",
+        "views:es:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14",
+        "views:de:Der_Herr_der_Ringe:_The_Hunt_for_Gollum:2026-12-14",
+        "views:zh:魔戒：獵捕咕嚕:2026-12-14",
+        "views:uk:Володар_перснів:_Полювання_на_Голума:2026-12-14"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:01:24Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391628568:59",
+        "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14",
+        "wd:Q125858982:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NZ",
+    "lon": 172.79,
+    "lat": -39.76,
+    "label": "New Zealand"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-14T00:00:42Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-14T00:01:00Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-14T00:01:24Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-15).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Andy Serkis",
+          "cites": [
+            "wiki:box:1391628568:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Andy Serkis, Ian McKellen, Kate Winslet, Jamie Dornan and 4 more",
+          "cites": [
+            "wiki:box:1391628568:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Nitin Sawhney",
+          "cites": [
+            "wiki:box:1391628568:music"
+          ]
+        },
+        {
+          "label": "Based on",
+          "text": "Characters created by J. R. R. Tolkien",
+          "cites": [
+            "wiki:box:1391628568:based-on"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "New Line Cinema, WingNut Films, The Imaginarium Studios",
+          "cites": [
+            "wiki:box:1391628568:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "17 December 2027",
+          "cites": [
+            "wiki:box:1391628568:released"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1391628568:language"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:25Z",
+      "until": "2026-12-14T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United Kingdom",
+          "value": 6,
+          "text": "6",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q1396434:P19",
+            "wd:Q170510:P19",
+            "wd:Q202765:P19",
+            "wd:Q206922:P19",
+            "wd:Q75571953:P19",
+            "wd:Q976022:P19"
+          ]
+        },
+        {
+          "label": "United States",
+          "value": 3,
+          "text": "3",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q20882479:P19",
+            "wd:Q355168:P19",
+            "wd:Q483771:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:43Z",
+      "until": "2026-12-14T00:01:00Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "The Lord of the Rings: The Hunt for Gollum",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-15",
+              "y": 6587
+            },
+            {
+              "x": "11-16",
+              "y": 5877
+            },
+            {
+              "x": "11-17",
+              "y": 5686
+            },
+            {
+              "x": "11-18",
+              "y": 4890
+            },
+            {
+              "x": "11-19",
+              "y": 4601
+            },
+            {
+              "x": "11-20",
+              "y": 3873
+            },
+            {
+              "x": "11-21",
+              "y": 4310
+            },
+            {
+              "x": "11-22",
+              "y": 4730
+            },
+            {
+              "x": "11-23",
+              "y": 4177
+            },
+            {
+              "x": "11-24",
+              "y": 5616
+            },
+            {
+              "x": "11-25",
+              "y": 7460
+            },
+            {
+              "x": "11-26",
+              "y": 12822
+            },
+            {
+              "x": "11-27",
+              "y": 9977
+            },
+            {
+              "x": "11-28",
+              "y": 8909
+            },
+            {
+              "x": "11-29",
+              "y": 8853
+            },
+            {
+              "x": "11-30",
+              "y": 13632
+            },
+            {
+              "x": "12-01",
+              "y": 12067
+            },
+            {
+              "x": "12-02",
+              "y": 11419
+            },
+            {
+              "x": "12-03",
+              "y": 9477
+            },
+            {
+              "x": "12-04",
+              "y": 7475
+            },
+            {
+              "x": "12-05",
+              "y": 6660
+            },
+            {
+              "x": "12-06",
+              "y": 6762
+            },
+            {
+              "x": "12-07",
+              "y": 6726
+            },
+            {
+              "x": "12-08",
+              "y": 5846
+            },
+            {
+              "x": "12-09",
+              "y": 5064
+            },
+            {
+              "x": "12-10",
+              "y": 5017
+            },
+            {
+              "x": "12-11",
+              "y": 4527
+            },
+            {
+              "x": "12-12",
+              "y": 4954
+            },
+            {
+              "x": "12-13",
+              "y": 5331
+            },
+            {
+              "x": "12-14",
+              "y": 130078
+            }
+          ],
+          "cites": [
+            "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-14T00:01:01Z",
+      "until": "2026-12-14T00:01:24Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 130078,
+          "text": "130,078",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 8234,
+          "text": "8,234",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Le_Seigneur_des_anneaux_:_La_Traque_de_Gollum:2026-12-14"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 8201,
+          "text": "8,201",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Властелин_колец:_Охота_на_Голлума:2026-12-14"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 6058,
+          "text": "6,058",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 5170,
+          "text": "5,170",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Der_Herr_der_Ringe:_The_Hunt_for_Gollum:2026-12-14"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 1032,
+          "text": "1,032",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:魔戒：獵捕咕嚕:2026-12-14"
+          ]
+        },
+        {
+          "label": "Ukrainian",
+          "value": 799,
+          "text": "799",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:uk:Володар_перснів:_Полювання_на_Голума:2026-12-14"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:01Z",
+      "until": "2026-12-14T00:01:24Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391628568:59"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:The_Lord_of_the_Rings:_The_Hunt_for_Gollum:2026-12-14"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q125858982:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:01:25Z",
+      "until": "2026-12-14T00:01:31Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-15T08:50:15Z"
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "news:guardian:ed28bfa1c5cc",
+    "kind": "report",
+    "source": "outlet:guardian",
+    "t": "2026-12-14T00:00:00Z",
+    "label": "The Guardian: BP announces $3.6bn deal to exit North Sea after more than 60 years (20:52 UTC)",
+    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "quote": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:811864d03555",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-14T00:00:00Z",
+    "label": "France 24: BP inks $3.6 billion deal to exit North Sea production (22:09 UTC)",
+    "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+    "quote": "BP inks $3.6 billion deal to exit North Sea production",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1388826636:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-14T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"North Sea\" (revision of 2026-11-30 08:28 UTC)",
+    "quote": "The North Sea lies between Great Britain, Denmark, Norway, Germany, the Netherlands, Belgium, and France.",
+    "url": "https://en.wikipedia.org/w/index.php?title=North_Sea&oldid=1388826636"
+  },
+  {
+    "id": "views:en:North_Sea:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-14T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"North Sea\", 15 November 2026 to 14 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=North_Sea&range=latest-30"
+  },
+  {
+    "id": "wd:Q1693:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-14T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"North Sea\": country Norway, Denmark",
+    "url": "https://www.wikidata.org/wiki/Q1693#P17"
+  }
+]

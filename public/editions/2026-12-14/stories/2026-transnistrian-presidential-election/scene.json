@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "id": "story-2026-12-14-2026-transnistrian-presidential-election",
+  "title": "2026 Transnistrian presidential election",
+  "subtitle": "Election · 14 December 2026 · Update, day 2",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-14T00:00:00Z",
+    "end": "2026-12-14T00:00:53Z"
+  },
+  "focus": "2026-12-14T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 18.49,
+    "south": 39.43,
+    "east": 38.489999999999995,
+    "north": 55.43
+  },
+  "imagery": {
+    "day": "2026-12-14",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-12-14T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "lon": 66.49000000000001,
+      "lat": 27.183,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-14T00:00:04Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-14T00:00:14Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:23Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:26Z",
+      "lon": 28.49,
+      "lat": 43.305,
+      "range": 3400000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:32Z",
+      "lon": 28.49,
+      "lat": 43.305,
+      "range": 3078830.9469667217,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:37Z",
+      "lon": 28.49,
+      "lat": 43.305,
+      "range": 2788000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:40Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:43Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:45Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:48Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:49Z",
+      "lon": 28.49,
+      "lat": 45.305,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-14T00:00:53Z",
+      "lon": 3.490000000000009,
+      "lat": 45.305,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "text": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
+      "cites": [
+        "wiki:2026-12-14:8"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:08Z",
+      "text": "Transnistria's electoral commission announced on 14 December that Neagu received 141,014 votes, winning 72.77% of the vote.",
+      "cites": [
+        "wiki:rev:1391531719:10"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:16Z",
+      "text": "Presidential elections were held in Moldova's unrecognized breakaway region of Transnistria on 13 December 2026.",
+      "cites": [
+        "wiki:rev:1391531719:0"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "text": "Turnout: 50.21%.",
+      "cites": [
+        "elex:2026-transnistrian-presidential-election:summary"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:38Z",
+      "text": "Reported by Reuters.",
+      "cites": [
+        "wiki:2026-12-14:8"
+      ]
+    },
+    {
+      "t": "2026-12-14T00:00:46Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-14:8",
+        "wiki:rev:1391531719:10",
+        "views:en:2026_Transnistrian_presidential_election:30d",
+        "wd:Q141601052:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MD",
+    "lon": 28.49,
+    "lat": 47.43,
+    "label": "Moldova"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-14T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-14T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-14T00:00:38Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-14T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "votes",
+      "kind": "bars",
+      "title": "Share of the vote",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Independent",
+          "value": 72.77,
+          "text": "72.77%",
+          "color": "#ec5a52",
+          "cites": [
+            "elex:2026-transnistrian-presidential-election:party1"
+          ]
+        },
+        {
+          "label": "Independent",
+          "value": 22.28,
+          "text": "22.28%",
+          "color": "#ec5a52",
+          "cites": [
+            "elex:2026-transnistrian-presidential-election:party2"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:25Z",
+      "until": "2026-12-14T00:00:38Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/",
+          "cites": [
+            "wiki:2026-12-14:8"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:39Z",
+      "until": "2026-12-14T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-14:8"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391531719:10"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Transnistrian_presidential_election:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q141601052:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-14T00:00:47Z",
+      "until": "2026-12-14T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-15T08:50:15Z"
+  }
+}
