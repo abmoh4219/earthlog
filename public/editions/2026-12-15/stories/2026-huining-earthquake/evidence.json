@@ -1,0 +1,278 @@
+[
+  {
+    "id": "wiki:2026-12-15:5",
+    "kind": "report",
+    "source": "wikipedia",
+    "t": "2026-12-15T00:00:00Z",
+    "lon": 102,
+    "lat": 38,
+    "label": "Disaster: The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_15&oldid=1391823873",
+    "quote": "The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+    "precision": "day",
+    "links": [
+      {
+        "name": "AFP via Hong Kong Free Press",
+        "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+      }
+    ]
+  },
+  {
+    "id": "wd:Q142564030:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "Wikidata: \"2026 Huining earthquake\" is an instance of earthquake",
+    "url": "https://www.wikidata.org/wiki/Q142564030",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1391819074:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Xiji earthquake\" (revision of 2026-12-16 04:24 UTC)",
+    "quote": "On 14 December 2026 at 05:13 local time, a earthquake struck Huining County in Gansu, China.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Xiji_earthquake&oldid=1391819074"
+  },
+  {
+    "id": "views:en:2026_Huining_earthquake:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2026 Huining earthquake\", 14 December 2026 to 15 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Huining_earthquake&range=latest-30"
+  },
+  {
+    "id": "wd:Q142564030:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Huining earthquake\": date 14 December 2026",
+    "url": "https://www.wikidata.org/wiki/Q142564030#P585"
+  },
+  {
+    "id": "wd:Q142564030:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Huining earthquake\": country People's Republic of China",
+    "url": "https://www.wikidata.org/wiki/Q142564030#P17"
+  },
+  {
+    "id": "usgs:us7000u61t:event",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): magnitude 5.4, depth 10 km",
+    "value": 5.4,
+    "unit": "magnitude",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:shakemap",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): ShakeMap estimated intensity contours, strongest MMI 6",
+    "value": 6,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:pingtouchuanxiang",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Pingtouchuanxiang: MMI 6.1",
+    "value": 6.0946741104,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:dijiasuoxiang",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Dijiasuoxiang: MMI 4.7",
+    "value": 4.7447967529,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:huishi",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Huishi: MMI 4.2",
+    "value": 4.2365837097,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:hongsi",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Hongsi: MMI 4.2",
+    "value": 4.1517066956,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:dingjiagouxiang",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Dingjiagouxiang: MMI 3.9",
+    "value": 3.9001467228,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:caotan",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Caotan: MMI 3.9",
+    "value": 3.8774487972,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:shuangxianxiang",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Shuangxianxiang: MMI 3.8",
+    "value": 3.7973451614,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:sanchahe",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Sanchahe: MMI 3.7",
+    "value": 3.7378623486,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:guyuan",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Guyuan: MMI 3.7",
+    "value": 3.7000000477,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:gaoya",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Gaoya: MMI 3.7",
+    "value": 3.7000000477,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:sanhe",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Sanhe: MMI 3.7",
+    "value": 3.657463789,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:city:dingxi",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): estimated intensity in Dingxi: MMI 3.7",
+    "value": 3.6537799835,
+    "unit": "MMI",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:exposure:4",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): PAGER estimate: 2,938,343 people exposed to intensity IV",
+    "value": 2938343,
+    "unit": "people",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:exposure:5",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): PAGER estimate: 135,776 people exposed to intensity V",
+    "value": 135776,
+    "unit": "people",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:exposure:6",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): PAGER estimate: 43,857 people exposed to intensity VI",
+    "value": 43857,
+    "unit": "people",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:alert",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): PAGER alert level yellow",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  },
+  {
+    "id": "usgs:us7000u61t:dyfi",
+    "kind": "sensor",
+    "source": "usgs",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "USGS, 73 km ENE of Dingxi, China (2026-12-13 21:13 UTC): 8 \"Did You Feel It?\" responses",
+    "value": 8,
+    "unit": "responses",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+  }
+]

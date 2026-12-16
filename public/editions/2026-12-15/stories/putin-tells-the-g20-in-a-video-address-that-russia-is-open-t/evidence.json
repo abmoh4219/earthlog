@@ -1,0 +1,90 @@
+[
+  {
+    "id": "news:bbc:4c3144b68ee8",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "BBC News: Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 (04:15 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+    "quote": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "precision": "day"
+  },
+  {
+    "id": "news:npr:998d6a05c3b6",
+    "kind": "report",
+    "source": "outlet:npr",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "NPR: Putin tells the G20 in a video address that Russia is open to peace with Ukraine (10:16 UTC)",
+    "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+    "quote": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1391749252:112",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"G20\" (revision of 2026-12-15 21:15 UTC)",
+    "quote": "The 2026 G20 Miami summit was held on 14–15 December 2026 at Trump National Doral Miami in Doral, Florida, the first G20 leaders' summit hosted in the United States since the 2009 G20 Pittsburgh summit.",
+    "url": "https://en.wikipedia.org/w/index.php?title=G20&oldid=1391749252"
+  },
+  {
+    "id": "wiki:rev:1391749252:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"G20\" (revision of 2026-12-15 21:15 UTC)",
+    "quote": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU).",
+    "url": "https://en.wikipedia.org/w/index.php?title=G20&oldid=1391749252"
+  },
+  {
+    "id": "views:en:G20:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"G20\", 16 November 2026 to 15 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=G20&range=latest-30"
+  },
+  {
+    "id": "wd:Q19771:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"G20\": founded 26 September 1999",
+    "url": "https://www.wikidata.org/wiki/Q19771#P571"
+  },
+  {
+    "id": "hn:2026-12-15:Q19771",
+    "kind": "sensor",
+    "source": "hackernews",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Hacker News: 3 stories with \"G20\" in the title in the 14 days to 15 December 2026",
+    "value": 3,
+    "unit": "stories",
+    "url": "https://hn.algolia.com/?q=G20&type=story&dateRange=pastMonth"
+  },
+  {
+    "id": "wd:Q19771:P112",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"G20\": founded by: G7 and Paul Martin",
+    "url": "https://www.wikidata.org/wiki/Q19771#P112"
+  },
+  {
+    "id": "wd:Q19771:P856",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"G20\": official website https://g20.org",
+    "url": "https://www.wikidata.org/wiki/Q19771#P856"
+  }
+]

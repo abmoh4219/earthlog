@@ -1,0 +1,829 @@
+{
+  "version": 1,
+  "id": "story-2026-12-15-colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua",
+  "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+  "subtitle": "Politics · 15 December 2026 · headline from DW",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-15T00:00:00Z",
+    "end": "2026-12-15T00:01:39Z"
+  },
+  "focus": "2026-12-15T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -83.17,
+    "south": -4.63,
+    "east": -63.17,
+    "north": 11.370000000000001
+  },
+  "imagery": {
+    "day": "2026-12-15",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-15T00:00:49Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-12-15T00:00:49Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-15T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-15T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "lon": -35.170000000000016,
+      "lat": 0.747,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T00:00:04Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:10Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:16Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:20Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:27Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:34Z",
+      "lon": -73.17,
+      "lat": -4.63,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:38Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 3500000,
+      "heading": 2.3036994582517076,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:43Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 3169384.7983480957,
+      "heading": 16.00369945825171,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:48Z",
+      "lon": -73.1106,
+      "lat": 4.844,
+      "range": 2870000,
+      "heading": 29.70369945825171,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:51Z",
+      "lon": -75.2483570624485,
+      "lat": 4.185134913948342,
+      "range": 2108285.4739373205,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:58Z",
+      "lon": -75.2483570624485,
+      "lat": 4.185134913948342,
+      "range": 1909133.6947643012,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:04Z",
+      "lon": -75.2483570624485,
+      "lat": 4.185134913948342,
+      "range": 1728794.0886286027,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:08Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:01:11Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9236492.840900164,
+      "heading": 21.3,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:15Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 8363999.999999999,
+      "heading": 32.6,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:18Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:25Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:31Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:34Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:35Z",
+      "lon": -73.17,
+      "lat": 1.245,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:39Z",
+      "lon": -98.17000000000002,
+      "lat": 1.245,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "text": "Colombia cuts diplomatic ties with Cuba and Nicaragua, DW reports.",
+      "cites": [
+        "news:dw:0f53cc30bb9e"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:09Z",
+      "text": "Also reported by Al Jazeera.",
+      "cites": [
+        "news:aljazeera:618419dfc010"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:17Z",
+      "text": "Inflation in Colombia was 5.1% in 2025, down from 11.7% in 2023.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:CO"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:26Z",
+      "text": "The economy grew 2.6% in 2025; unemployment stood at 8.3%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:CO",
+        "wb:SL.UEM.TOTL.ZS:CO"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:35Z",
+      "text": "Across Latin America & Caribbean, Colombia's 5.1% compares with a median of 3.8%; the highest is Argentina at 219.9%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:latin-america-caribbean"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:49Z",
+      "text": "9 December: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department.",
+      "cites": [
+        "wiki:2026-12-09:3"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:57Z",
+      "text": "13 December: A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia.",
+      "cites": [
+        "wiki:2026-12-13:1"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:05Z",
+      "text": "Colombia, officially the Republic of Colombia, is a country located in South America, with insular regions in North America.",
+      "cites": [
+        "wiki:rev:1389890713:0"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:16Z",
+      "text": "Al Jazeera headlined it: “Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave”",
+      "cites": [
+        "news:aljazeera:618419dfc010"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:24Z",
+      "text": "DW headlined it: “Colombia cuts diplomatic ties with Cuba and Nicaragua”",
+      "cites": [
+        "news:dw:0f53cc30bb9e"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:32Z",
+      "text": "Sources: 2 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, Wikipedia, Portal:Current events/2026 December 9 and Wikipedia, Portal:Current events/2026 December 13. Every caption links to the evidence it rests ",
+      "cites": [
+        "wiki:rev:1389890713:0",
+        "views:en:Colombia:30d",
+        "wd:Q739:P571",
+        "wiki:2026-12-09:3",
+        "wiki:2026-12-13:1"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CO",
+    "lon": -73.17,
+    "lat": 3.37,
+    "label": "Colombia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-15T00:00:17Z",
+      "title": "Colombia in numbers"
+    },
+    {
+      "t": "2026-12-15T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-15T00:00:49Z",
+      "title": "The week in Colombia"
+    },
+    {
+      "t": "2026-12-15T00:01:05Z",
+      "title": "About Colombia"
+    },
+    {
+      "t": "2026-12-15T00:01:16Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-15T00:01:32Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Colombia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 2.27200227892008
+            },
+            {
+              "x": "2011",
+              "y": 3.4150334477625
+            },
+            {
+              "x": "2012",
+              "y": 3.16930188840055
+            },
+            {
+              "x": "2013",
+              "y": 2.01699224310383
+            },
+            {
+              "x": "2014",
+              "y": 2.89883787761737
+            },
+            {
+              "x": "2015",
+              "y": 4.98983115849529
+            },
+            {
+              "x": "2016",
+              "y": 7.51346024627674
+            },
+            {
+              "x": "2017",
+              "y": 4.3143132569501
+            },
+            {
+              "x": "2018",
+              "y": 3.24056932930569
+            },
+            {
+              "x": "2019",
+              "y": 3.52301932741446
+            },
+            {
+              "x": "2020",
+              "y": 2.52663500084706
+            },
+            {
+              "x": "2021",
+              "y": 3.49505757399448
+            },
+            {
+              "x": "2022",
+              "y": 10.1772313546166
+            },
+            {
+              "x": "2023",
+              "y": 11.7359044948689
+            },
+            {
+              "x": "2024",
+              "y": 6.60908593728228
+            },
+            {
+              "x": "2025",
+              "y": 5.14222911946201
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-15T00:00:18Z",
+      "until": "2026-12-15T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Colombia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 4.49465897070922
+            },
+            {
+              "x": "2011",
+              "y": 6.94789198173555
+            },
+            {
+              "x": "2012",
+              "y": 3.91263576716115
+            },
+            {
+              "x": "2013",
+              "y": 5.13399351995672
+            },
+            {
+              "x": "2014",
+              "y": 4.49903000110972
+            },
+            {
+              "x": "2015",
+              "y": 2.95590137527523
+            },
+            {
+              "x": "2016",
+              "y": 2.08738250162794
+            },
+            {
+              "x": "2017",
+              "y": 1.35936086788746
+            },
+            {
+              "x": "2018",
+              "y": 2.56432428277704
+            },
+            {
+              "x": "2019",
+              "y": 3.18685539245533
+            },
+            {
+              "x": "2020",
+              "y": -7.18591413760859
+            },
+            {
+              "x": "2021",
+              "y": 10.8011981904878
+            },
+            {
+              "x": "2022",
+              "y": 7.32827729427979
+            },
+            {
+              "x": "2023",
+              "y": 0.841819555752039
+            },
+            {
+              "x": "2024",
+              "y": 1.49330728771066
+            },
+            {
+              "x": "2025",
+              "y": 2.64201548985928
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-15T00:00:18Z",
+      "until": "2026-12-15T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Colombia",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Colombia",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 11.153
+            },
+            {
+              "x": "2011",
+              "y": 10.288
+            },
+            {
+              "x": "2012",
+              "y": 9.959
+            },
+            {
+              "x": "2013",
+              "y": 9.246
+            },
+            {
+              "x": "2014",
+              "y": 8.799
+            },
+            {
+              "x": "2015",
+              "y": 8.572
+            },
+            {
+              "x": "2016",
+              "y": 8.922
+            },
+            {
+              "x": "2017",
+              "y": 9.086
+            },
+            {
+              "x": "2018",
+              "y": 9.36
+            },
+            {
+              "x": "2019",
+              "y": 10.28
+            },
+            {
+              "x": "2020",
+              "y": 15.983
+            },
+            {
+              "x": "2021",
+              "y": 13.898
+            },
+            {
+              "x": "2022",
+              "y": 10.541
+            },
+            {
+              "x": "2023",
+              "y": 9.591
+            },
+            {
+              "x": "2024",
+              "y": 9.619
+            },
+            {
+              "x": "2025",
+              "y": 8.29
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:CO"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-15T00:00:18Z",
+      "until": "2026-12-15T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Latin America & Caribbean",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Argentina",
+          "value": 219.883929014578,
+          "text": "219.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AR"
+          ]
+        },
+        {
+          "label": "Haiti",
+          "value": 28.6427976686095,
+          "text": "28.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:HT"
+          ]
+        },
+        {
+          "label": "Bolivia",
+          "value": 19.5171208047329,
+          "text": "19.5%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BO"
+          ]
+        },
+        {
+          "label": "Suriname",
+          "value": 9.2054681878919,
+          "text": "9.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SR"
+          ]
+        },
+        {
+          "label": "Colombia",
+          "value": 5.14222911946201,
+          "text": "5.1%",
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:CO"
+          ]
+        },
+        {
+          "label": "Brazil",
+          "value": 5.01675279604836,
+          "text": "5.0%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BR"
+          ]
+        },
+        {
+          "label": "Uruguay",
+          "value": 4.65032720433323,
+          "text": "4.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UY"
+          ]
+        },
+        {
+          "label": "Honduras",
+          "value": 4.59657982325258,
+          "text": "4.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:HN"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.84134859042761,
+        "label": "median 3.8%"
+      },
+      "t": "2026-12-15T00:00:36Z",
+      "until": "2026-12-15T00:00:49Z"
+    },
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "9 December",
+          "text": "One person is killed and another injured in an attempted drone attack on the helicopter…",
+          "cites": [
+            "wiki:2026-12-09:3"
+          ]
+        },
+        {
+          "label": "13 December",
+          "text": "A drone attack kills six soldiers and injures four others in Ábrego…",
+          "cites": [
+            "wiki:2026-12-13:1"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:00:50Z",
+      "until": "2026-12-15T00:01:05Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+          "cites": [
+            "news:aljazeera:618419dfc010"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434",
+          "cites": [
+            "news:dw:0f53cc30bb9e"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:01:17Z",
+      "until": "2026-12-15T00:01:32Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389890713:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Colombia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q739:P571"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December 9",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_9&oldid=1390572386",
+          "cites": [
+            "wiki:2026-12-09:3"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_13&oldid=1391398899",
+          "cites": [
+            "wiki:2026-12-13:1"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:latin-america-caribbean"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:01:33Z",
+      "until": "2026-12-15T00:01:39Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-16T05:08:23Z"
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "id": "story-2026-12-15-2026-huining-earthquake",
+  "title": "2026 Huining earthquake",
+  "subtitle": "Disaster · 15 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-15T00:00:00Z",
+    "end": "2026-12-15T00:01:24Z"
+  },
+  "focus": "2026-12-15T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 92,
+    "south": 30,
+    "east": 112,
+    "north": 46
+  },
+  "imagery": {
+    "day": "2026-12-15",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-epicentre.json",
+      "name": "epicentre",
+      "from": "2026-12-15T00:00:17Z"
+    },
+    {
+      "kind": "lines",
+      "file": "data/lines-shaking.json",
+      "name": "shaking",
+      "from": "2026-12-15T00:00:29Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-towns.json",
+      "name": "towns",
+      "from": "2026-12-15T00:00:29Z",
+      "until": "2026-12-15T00:00:45Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "lon": 140,
+      "lat": 22.3875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T00:00:04Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:10Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:16Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:20Z",
+      "lon": 105.3684,
+      "lat": 35.244299999999996,
+      "range": 260000,
+      "heading": 18,
+      "pitch": -28,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:24Z",
+      "lon": 105.3684,
+      "lat": 35.244299999999996,
+      "range": 235440.01359157282,
+      "heading": 5.899999999999999,
+      "pitch": -25.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:28Z",
+      "lon": 105.3684,
+      "lat": 35.244299999999996,
+      "range": 213200,
+      "heading": -6.200000000000003,
+      "pitch": -23,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:31Z",
+      "lon": 105.3684,
+      "lat": 34.244299999999996,
+      "range": 650000,
+      "heading": -12,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:38Z",
+      "lon": 105.3684,
+      "lat": 34.244299999999996,
+      "range": 588600.0339789321,
+      "heading": 2,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:44Z",
+      "lon": 105.3684,
+      "lat": 34.244299999999996,
+      "range": 533000,
+      "heading": 16,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:47Z",
+      "lon": 105.3684,
+      "lat": 32.8443,
+      "range": 1500000,
+      "heading": 6,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:58Z",
+      "lon": 105.3684,
+      "lat": 32.8443,
+      "range": 1358307.7707206125,
+      "heading": -8,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:08Z",
+      "lon": 105.3684,
+      "lat": 32.8443,
+      "range": 1230000,
+      "heading": -22,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:12Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:01:14Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:16Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:19Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:20Z",
+      "lon": 102,
+      "lat": 37.3125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:24Z",
+      "lon": 77,
+      "lat": 37.3125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "text": "The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+      "cites": [
+        "wiki:2026-12-15:5"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:09Z",
+      "text": "On 14 December 2026 at 05:13 local time, a earthquake struck Huining County in Gansu, China.",
+      "cites": [
+        "wiki:rev:1391819074:0"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:17Z",
+      "text": "A magnitude 5.4 earthquake struck 73 km ENE of Dingxi, China, at 21:13 UTC on 13 December, 10 km deep, according to the USGS.",
+      "cites": [
+        "usgs:us7000u61t:event"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:29Z",
+      "text": "USGS ShakeMap estimates shaking up to intensity VI (strong) near the epicentre, fading outward.",
+      "cites": [
+        "usgs:us7000u61t:shakemap"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:37Z",
+      "text": "Among nearby towns, the strongest estimate is for Pingtouchuanxiang: intensity VI (strong).",
+      "cites": [
+        "usgs:us7000u61t:city:pingtouchuanxiang"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:45Z",
+      "text": "USGS PAGER estimates about 43,857 people were exposed to strong shaking or worse (intensity VI and above).",
+      "cites": [
+        "usgs:us7000u61t:exposure:6"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:53Z",
+      "text": "PAGER issued a yellow alert, its estimate of likely losses.",
+      "cites": [
+        "usgs:us7000u61t:alert"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:01Z",
+      "text": "8 people reported to USGS that they felt it.",
+      "cites": [
+        "usgs:us7000u61t:dyfi"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:09Z",
+      "text": "Reported by AFP via Hong Kong Free Press and Reuters.",
+      "cites": [
+        "wiki:2026-12-15:5"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:17Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews, Wikidata and USGS Earthquake Hazards Program (FDSN event service). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-15:5",
+        "wiki:rev:1391819074:0",
+        "views:en:2026_Huining_earthquake:30d",
+        "wd:Q142564030:P31",
+        "usgs:us7000u61t:event"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CN",
+    "lon": 102,
+    "lat": 38,
+    "label": "Gansu"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-15T00:00:17Z",
+      "title": "The earthquake"
+    },
+    {
+      "t": "2026-12-15T00:00:29Z",
+      "title": "The shaking"
+    },
+    {
+      "t": "2026-12-15T00:00:45Z",
+      "title": "Who felt it"
+    },
+    {
+      "t": "2026-12-15T00:01:09Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-15T00:01:17Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "exposure",
+      "kind": "bars",
+      "title": "People exposed, by intensity",
+      "unit": "people",
+      "note": "USGS PAGER estimates, not counts.",
+      "items": [
+        {
+          "label": "VI strong",
+          "value": 43857,
+          "text": "43,857",
+          "color": "#ffff00",
+          "cites": [
+            "usgs:us7000u61t:exposure:6"
+          ]
+        },
+        {
+          "label": "V moderate",
+          "value": 135776,
+          "text": "135,776",
+          "color": "#7aff93",
+          "cites": [
+            "usgs:us7000u61t:exposure:5"
+          ]
+        },
+        {
+          "label": "IV light",
+          "value": 2938343,
+          "text": "2,938,343",
+          "color": "#80ffff",
+          "cites": [
+            "usgs:us7000u61t:exposure:4"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:00:46Z",
+      "until": "2026-12-15T00:01:09Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP via Hong Kong Free Press",
+          "text": "Open",
+          "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/",
+          "cites": [
+            "wiki:2026-12-15:5"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/",
+          "cites": [
+            "wiki:2026-12-15:5"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:01:10Z",
+      "until": "2026-12-15T00:01:17Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-15:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391819074:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Huining_earthquake:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142564030:P31"
+          ]
+        },
+        {
+          "label": "USGS Earthquake Hazards Program (FDSN event se…",
+          "text": "Public domain",
+          "url": "https://earthquake.usgs.gov/",
+          "cites": [
+            "usgs:us7000u61t:event"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:01:18Z",
+      "until": "2026-12-15T00:01:24Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-16T05:08:23Z"
+  }
+}

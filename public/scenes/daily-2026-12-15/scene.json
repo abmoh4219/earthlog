@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-15",
+  "title": "The world on 15 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-15T00:00:00Z",
+    "end": "2026-12-16T00:00:00Z"
+  },
+  "focus": "2026-12-15T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-15",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "lon": 67.6,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T00:46:56Z",
+      "lon": 67.6,
+      "lat": -20.099999999999998,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T01:25:20Z",
+      "lon": -165.8,
+      "lat": -12.299999999999999,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T02:12:16Z",
+      "lon": -165.8,
+      "lat": -12.299999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T02:50:40Z",
+      "lon": 30.98416667,
+      "lat": 51.80527778,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T03:37:36Z",
+      "lon": 30.98416667,
+      "lat": 51.80527778,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T04:16:00Z",
+      "lon": 102,
+      "lat": 37.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T05:02:56Z",
+      "lon": 102,
+      "lat": 37.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T05:41:20Z",
+      "lon": 102,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T07:06:40Z",
+      "lon": 122.28,
+      "lat": 11.91,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T07:53:36Z",
+      "lon": 122.28,
+      "lat": 11.91,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T08:32:00Z",
+      "lon": 163.9549,
+      "lat": 58.5004,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T09:18:56Z",
+      "lon": 163.9549,
+      "lat": 58.5004,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T09:57:20Z",
+      "lon": 163.9549,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T11:22:40Z",
+      "lon": 24.88333333,
+      "lat": 11.41,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T12:22:48Z",
+      "lon": 24.88333333,
+      "lat": 11.41,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T13:12:00Z",
+      "lon": 36.47027778,
+      "lat": -19.21055556,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T14:31:12Z",
+      "lon": 36.47027778,
+      "lat": -19.21055556,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T15:36:00Z",
+      "lon": 90.46666667,
+      "lat": 23.56,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T16:22:56Z",
+      "lon": 90.46666667,
+      "lat": 23.56,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T17:01:20Z",
+      "lon": 90.46666667,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T18:26:40Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T19:31:12Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T20:24:00Z",
+      "lon": 88.45833333,
+      "lat": 25.66833333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T21:43:12Z",
+      "lon": 88.45833333,
+      "lat": 25.66833333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-15T22:48:00Z",
+      "lon": 35.22555556,
+      "lat": 31.13888889,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-15T23:27:36Z",
+      "lon": 35.22555556,
+      "lat": 31.13888889,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "lon": 35.22555556,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "speed": 640
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 18.9°S, 67.6°E, sustained winds of 90 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-15T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-15T01:25:20Z",
+      "text": "00:00 UTC. Tropical Cyclone Yani at 11.1°S, 165.8°W, sustained winds of 75 knots.",
+      "cites": [
+        "eonet:EONET_27088:2026-12-15T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-15T02:50:40Z",
+      "text": "Conflict: Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus…",
+      "cites": [
+        "wiki:2026-12-15:1"
+      ]
+    },
+    {
+      "t": "2026-12-15T04:16:00Z",
+      "text": "Disaster: The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+      "cites": [
+        "wiki:2026-12-15:5"
+      ]
+    },
+    {
+      "t": "2026-12-15T05:41:20Z",
+      "text": "04:00 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-15T04:00Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-15T07:06:40Z",
+      "text": "Health & environment: The number of dead sea turtles recovered across Romblon, Philippines, rises to 143. Moreover…",
+      "cites": [
+        "wiki:2026-12-15:9"
+      ]
+    },
+    {
+      "t": "2026-12-15T08:32:00Z",
+      "text": "06:21 UTC. The day's strongest earthquake: magnitude 5.3, 10 km deep, 52 km ENE of Ossora, Russia.",
+      "cites": [
+        "usgs:us7000u6a3"
+      ]
+    },
+    {
+      "t": "2026-12-15T09:57:20Z",
+      "text": "Law & crime: The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees…",
+      "cites": [
+        "wiki:2026-12-15:10"
+      ]
+    },
+    {
+      "t": "2026-12-15T11:22:40Z",
+      "text": "Conflict: Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur…",
+      "cites": [
+        "wiki:2026-12-15:2"
+      ]
+    },
+    {
+      "t": "2026-12-15T13:12:00Z",
+      "text": "Disaster: Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia…",
+      "cites": [
+        "wiki:2026-12-15:6"
+      ]
+    },
+    {
+      "t": "2026-12-15T15:36:00Z",
+      "text": "Conflict: Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila…",
+      "cites": [
+        "wiki:2026-12-15:3"
+      ]
+    },
+    {
+      "t": "2026-12-15T17:01:20Z",
+      "text": "16:40 UTC. Internet outage signal in Nauru: responsive address blocks down to 69% of normal.",
+      "cites": [
+        "ioda:NR:ping:2026-12-15T16:40Z",
+        "ioda:NR:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-15T18:26:40Z",
+      "text": "Disaster: Seven bodies are recovered from a coal mine in Asansol, West Bengal, India…",
+      "cites": [
+        "wiki:2026-12-15:7"
+      ]
+    },
+    {
+      "t": "2026-12-15T20:24:00Z",
+      "text": "Conflict: The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari Upazila…",
+      "cites": [
+        "wiki:2026-12-15:4"
+      ]
+    },
+    {
+      "t": "2026-12-15T22:48:00Z",
+      "text": "Disaster: Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel.",
+      "cites": [
+        "wiki:2026-12-15:8"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-16T05:09:30Z"
+  }
+}

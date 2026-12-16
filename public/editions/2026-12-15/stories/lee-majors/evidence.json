@@ -1,0 +1,314 @@
+[
+  {
+    "id": "views:en:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "English Wikipedia: 121,015 readers of \"Lee Majors\" on 15 Dec 2026",
+    "value": 121015,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Lee_Majors:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "\"Lee Majors\": normally a median of 2,214 readers a day (8 to 60 days before)",
+    "value": 2214,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Lee_Majors",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Dick_Van_Dyke:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "English Wikipedia: 51,029 readers of \"Dick Van Dyke\" on 15 Dec 2026",
+    "value": 51029,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Dick_Van_Dyke:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "\"Dick Van Dyke\": normally a median of 7,570 readers a day (8 to 60 days before)",
+    "value": 7570,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q454088:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "label": "Wikidata: \"Q454088\" is an instance of human",
+    "url": "https://www.wikidata.org/wiki/Q454088",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1391783258:77",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Lee Majors\" (revision of 2026-12-16 00:33 UTC)",
+    "quote": "He died on December 12, 2026, in Houston, at the age of 87.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lee_Majors&oldid=1391783258"
+  },
+  {
+    "id": "wiki:rev:1391783258:3",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Lee Majors\" (revision of 2026-12-16 00:33 UTC)",
+    "quote": "His father died five months prior to his birth, and his mother was killed by a drunk driver while waiting for a bus when he was sixteen months old.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lee_Majors&oldid=1391783258"
+  },
+  {
+    "id": "wiki:rev:1391783258:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Lee Majors\" (revision of 2026-12-16 00:33 UTC)",
+    "quote": "Harvey Lee Yeary (April 23, 1939 – December 12, 2026), known professionally as Lee Majors, was an American actor.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lee_Majors&oldid=1391783258"
+  },
+  {
+    "id": "views:en:Lee_Majors:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Lee Majors\", 16 November 2026 to 15 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Lee_Majors&range=latest-30"
+  },
+  {
+    "id": "views:en:Dick_Van_Dyke:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Dick Van Dyke\", 16 November 2026 to 15 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Dick_Van_Dyke&range=latest-30"
+  },
+  {
+    "id": "views:de:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "German Wikipedia: 14,626 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 14626,
+    "unit": "readers",
+    "url": "https://de.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:fr:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "French Wikipedia: 9,431 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 9431,
+    "unit": "readers",
+    "url": "https://fr.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:es:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Spanish Wikipedia: 6,390 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 6390,
+    "unit": "readers",
+    "url": "https://es.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:it:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Italian Wikipedia: 2,113 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 2113,
+    "unit": "readers",
+    "url": "https://it.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:pt:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Portuguese Wikipedia: 1,915 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 1915,
+    "unit": "readers",
+    "url": "https://pt.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:ru:Мэйджорс,_Ли:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Russian Wikipedia: 818 readers of \"Мэйджорс, Ли\" on 15 December 2026",
+    "value": 818,
+    "unit": "readers",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8D%D0%B9%D0%B4%D0%B6%D0%BE%D1%80%D1%81%2C_%D0%9B%D0%B8"
+  },
+  {
+    "id": "views:ja:リー・メジャース:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Japanese Wikipedia: 415 readers of \"リー・メジャース\" on 15 December 2026",
+    "value": 415,
+    "unit": "readers",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B9"
+  },
+  {
+    "id": "views:pl:Lee_Majors:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Polish Wikipedia: 320 readers of \"Lee Majors\" on 15 December 2026",
+    "value": 320,
+    "unit": "readers",
+    "url": "https://pl.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "id": "views:zh:李·梅傑斯:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Chinese Wikipedia: 283 readers of \"李·梅傑斯\" on 15 December 2026",
+    "value": 283,
+    "unit": "readers",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%C2%B7%E6%A2%85%E5%82%91%E6%96%AF"
+  },
+  {
+    "id": "views:ar:لي_ماجورز:2026-12-15",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Arabic Wikipedia: 199 readers of \"لي ماجورز\" on 15 December 2026",
+    "value": 199,
+    "unit": "readers",
+    "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A_%D9%85%D8%A7%D8%AC%D9%88%D8%B1%D8%B2"
+  },
+  {
+    "id": "wd:Q454088:P569",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": born 23 April 1939",
+    "url": "https://www.wikidata.org/wiki/Q454088#P569"
+  },
+  {
+    "id": "wd:Q454088:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": birthplace Wyandotte",
+    "url": "https://www.wikidata.org/wiki/Q454088#P19"
+  },
+  {
+    "id": "wd:Q454088:P570",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": died 12 December 2026",
+    "url": "https://www.wikidata.org/wiki/Q454088#P570"
+  },
+  {
+    "id": "wd:Q454088:P20",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": place of death Houston",
+    "url": "https://www.wikidata.org/wiki/Q454088#P20"
+  },
+  {
+    "id": "wd:Q454088:P106",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": occupation actor, singer",
+    "url": "https://www.wikidata.org/wiki/Q454088#P106"
+  },
+  {
+    "id": "wd:Q454088:P27",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q454088\": citizenship United States",
+    "url": "https://www.wikidata.org/wiki/Q454088#P27"
+  },
+  {
+    "id": "wd:Q454088:P69:Q1278206",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lee Majors\": educated at Eastern Kentucky University (1962)",
+    "url": "https://www.wikidata.org/wiki/Q454088#P69"
+  },
+  {
+    "id": "wd:Q454088:P69:Q6608367",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lee Majors\": educated at Indiana University (1959)",
+    "url": "https://www.wikidata.org/wiki/Q454088#P69"
+  },
+  {
+    "id": "wd:Q454088:P69:Q6841836",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lee Majors\": educated at Middlesboro High School (1957)",
+    "url": "https://www.wikidata.org/wiki/Q454088#P69"
+  },
+  {
+    "id": "wd:Q454088:P69:Q1079140",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lee Majors\": educated at Indiana University Bloomington",
+    "url": "https://www.wikidata.org/wiki/Q454088#P69"
+  },
+  {
+    "id": "wd:Q454088:P166:Q17985761",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-15T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lee Majors\": award received: star on Hollywood Walk of Fame",
+    "url": "https://www.wikidata.org/wiki/Q454088#P166"
+  }
+]

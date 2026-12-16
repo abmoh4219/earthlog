@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "id": "story-2026-12-15-killing-of-alex-pretti",
+  "title": "Killing of Alex Pretti",
+  "subtitle": "Conflict · 15 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-15T00:00:00Z",
+    "end": "2026-12-15T00:01:14Z"
+  },
+  "focus": "2026-12-15T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -103.27797222222222,
+    "south": 36.955,
+    "east": -83.27797222222222,
+    "north": 52.955
+  },
+  "imagery": {
+    "day": "2026-12-15",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-15T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-15T00:00:24Z",
+      "until": "2026-12-15T00:00:43Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-15T00:00:43Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-15T00:00:43Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "lon": -55.27797222222222,
+      "lat": 26.560499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-15T00:00:04Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:14Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:23Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:26Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:29Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:31Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:34Z",
+      "lon": -93.27797222222222,
+      "lat": 42.955,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:38Z",
+      "lon": -93.27797222222222,
+      "lat": 42.955,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:42Z",
+      "lon": -93.27797222222222,
+      "lat": 42.955,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:00:47Z",
+      "lon": 23.84825644605239,
+      "lat": 44.58929729603309,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:00:57Z",
+      "lon": 23.84825644605239,
+      "lat": 44.58929729603309,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:06Z",
+      "lon": 23.84825644605239,
+      "lat": 44.58929729603309,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:10Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-15T00:01:11Z",
+      "lon": -93.27797222222222,
+      "lat": 44.2675,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-15T00:01:14Z",
+      "lon": -118.27797222222222,
+      "lat": 44.2675,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "text": "On December 15, 2026, Hennepin County attorney Mary Moriarty filed charges against Jesus Ochoa, accusing him of intentional second-degree murder and unintentional second-degree murder while committing a felony.",
+      "cites": [
+        "wiki:rev:1391822773:143"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:08Z",
+      "text": "In December 2026, Hennepin County charged Ochoa with two counts of second-degree murder in Pretti's killing.",
+      "cites": [
+        "wiki:rev:1391822773:8"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:16Z",
+      "text": "On January 24, 2026, Alex Jeffrey Pretti, a 37-year-old American intensive care nurse for the United States Department of Veterans Affairs, was shot multiple times and killed by two United States Customs…",
+      "cites": [
+        "wiki:rev:1391822773:0"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:32Z",
+      "text": "Casualties, as Wikipedia records them from its sources: 1 (Pretti).",
+      "cites": [
+        "wiki:box:1391822773:casualties"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:43Z",
+      "text": "49,919 people read about it on 15 December 2026: about 27× the usual.",
+      "cites": [
+        "views:en:Killing_of_Alex_Pretti:2026-12-15",
+        "views:en:Killing_of_Alex_Pretti:prior"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:51Z",
+      "text": "Read in 11 languages; after English, most in German (422).",
+      "cites": [
+        "views:en:Killing_of_Alex_Pretti:2026-12-15",
+        "views:de:Tötung_von_Alex_Pretti:2026-12-15"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:00:59Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Tötung_von_Alex_Pretti:2026-12-15",
+        "views:es:Homicidio_de_Alex_Pretti:2026-12-15",
+        "views:fr:Mort_d'Alex_Pretti:2026-12-15",
+        "views:nl:Dood_van_Alex_Pretti:2026-12-15",
+        "views:it:Uccisione_di_Alex_Pretti:2026-12-15",
+        "views:pt:Morte_de_Alex_Pretti:2026-12-15"
+      ]
+    },
+    {
+      "t": "2026-12-15T00:01:07Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391822773:143",
+        "views:en:Killing_of_Alex_Pretti:2026-12-15",
+        "wd:Q137880720:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -93.27797222222222,
+    "lat": 44.955,
+    "label": "Hennepin County"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-15T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-15T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-15T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-15T00:00:43Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-15T00:01:07Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties",
+          "text": "1 (Pretti)",
+          "cites": [
+            "wiki:box:1391822773:casualties"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:00:33Z",
+      "until": "2026-12-15T00:00:43Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Killing of Alex Pretti",
+          "color": "#ec5a52",
+          "points": [
+            {
+              "x": "11-16",
+              "y": 2051
+            },
+            {
+              "x": "11-17",
+              "y": 2300
+            },
+            {
+              "x": "11-18",
+              "y": 1881
+            },
+            {
+              "x": "11-19",
+              "y": 1877
+            },
+            {
+              "x": "11-20",
+              "y": 1625
+            },
+            {
+              "x": "11-21",
+              "y": 1374
+            },
+            {
+              "x": "11-22",
+              "y": 1411
+            },
+            {
+              "x": "11-23",
+              "y": 1366
+            },
+            {
+              "x": "11-24",
+              "y": 2609
+            },
+            {
+              "x": "11-25",
+              "y": 2637
+            },
+            {
+              "x": "11-26",
+              "y": 2053
+            },
+            {
+              "x": "11-27",
+              "y": 1579
+            },
+            {
+              "x": "11-28",
+              "y": 1319
+            },
+            {
+              "x": "11-29",
+              "y": 1143
+            },
+            {
+              "x": "11-30",
+              "y": 1233
+            },
+            {
+              "x": "12-01",
+              "y": 1285
+            },
+            {
+              "x": "12-02",
+              "y": 1292
+            },
+            {
+              "x": "12-03",
+              "y": 1217
+            },
+            {
+              "x": "12-04",
+              "y": 1190
+            },
+            {
+              "x": "12-05",
+              "y": 1225
+            },
+            {
+              "x": "12-06",
+              "y": 1283
+            },
+            {
+              "x": "12-07",
+              "y": 1509
+            },
+            {
+              "x": "12-08",
+              "y": 1847
+            },
+            {
+              "x": "12-09",
+              "y": 1588
+            },
+            {
+              "x": "12-10",
+              "y": 1330
+            },
+            {
+              "x": "12-11",
+              "y": 1408
+            },
+            {
+              "x": "12-12",
+              "y": 1325
+            },
+            {
+              "x": "12-13",
+              "y": 1227
+            },
+            {
+              "x": "12-14",
+              "y": 1190
+            },
+            {
+              "x": "12-15",
+              "y": 49919
+            }
+          ],
+          "cites": [
+            "views:en:Killing_of_Alex_Pretti:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-15T00:00:44Z",
+      "until": "2026-12-15T00:01:07Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 49919,
+          "text": "49,919",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:Killing_of_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 422,
+          "text": "422",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Tötung_von_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 244,
+          "text": "244",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Homicidio_de_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 165,
+          "text": "165",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Mort_d'Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "value": 101,
+          "text": "101",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:Dood_van_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 90,
+          "text": "90",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Uccisione_di_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 51,
+          "text": "51",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Morte_de_Alex_Pretti:2026-12-15"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:00:44Z",
+      "until": "2026-12-15T00:01:07Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391822773:143"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Killing_of_Alex_Pretti:2026-12-15"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q137880720:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-15T00:01:08Z",
+      "until": "2026-12-15T00:01:14Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-16T05:08:23Z"
+  }
+}
