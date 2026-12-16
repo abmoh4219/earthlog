@@ -27,24 +27,24 @@
     "precision": "day"
   },
   {
-    "id": "wiki:rev:1391376526:1",
+    "id": "wiki:rev:1391810288:10",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-13T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-13 23:34 UTC)",
-    "quote": "Incumbent president Vadim Krasnoselsky was term-limited and could not seek re-election.",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391376526"
+    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-16 03:07 UTC)",
+    "quote": "Transnistria's electoral commission announced on 14 December that Neagu received 141,014 votes, winning 72.77% of the vote.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391810288"
   },
   {
-    "id": "wiki:rev:1391376526:0",
+    "id": "wiki:rev:1391810288:0",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-13T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-13 23:34 UTC)",
+    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-16 03:07 UTC)",
     "quote": "Presidential elections were held in Moldova's unrecognized breakaway region of Transnistria on 13 December 2026.",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391376526"
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391810288"
   },
   {
     "id": "views:en:2026_Transnistrian_presidential_election:30d",
@@ -55,5 +55,32 @@
     "label": "English Wikipedia daily readers of \"2026 Transnistrian presidential election\", 14 November 2026 to 13 December 2026",
     "unit": "readers",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Transnistrian_presidential_election&range=latest-30"
+  },
+  {
+    "id": "elex:2026-transnistrian-presidential-election:party1",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-13T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-16 03:07 UTC): Independent: 76.56% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391810288"
+  },
+  {
+    "id": "elex:2026-transnistrian-presidential-election:party2",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-13T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-16 03:07 UTC): Independent: 23.44% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391810288"
+  },
+  {
+    "id": "elex:2026-transnistrian-presidential-election:summary",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-13T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Transnistrian presidential election\" (revision of 2026-12-16 03:07 UTC): turnout 50.21%",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Transnistrian_presidential_election&oldid=1391810288"
   }
 ]

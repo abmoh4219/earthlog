@@ -6,7 +6,7 @@
   "category": "daily",
   "window": {
     "start": "2026-12-13T00:00:00Z",
-    "end": "2026-12-13T00:00:39Z"
+    "end": "2026-12-13T00:00:53Z"
   },
   "focus": "2026-12-13T00:00:00Z",
   "timezone": "UTC",
@@ -20,7 +20,14 @@
     "day": "2026-12-13",
     "nights": []
   },
-  "layers": [],
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-12-13T00:00:24Z"
+    }
+  ],
   "camera": [
     {
       "t": "2026-12-13T00:00:00Z",
@@ -60,6 +67,33 @@
     {
       "t": "2026-12-13T00:00:26Z",
       "lon": 28.49,
+      "lat": 43.305,
+      "range": 3400000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:32Z",
+      "lon": 28.49,
+      "lat": 43.305,
+      "range": 3078830.9469667217,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:37Z",
+      "lon": 28.49,
+      "lat": 43.305,
+      "range": 2788000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-13T00:00:40Z",
+      "lon": 28.49,
       "lat": 45.305,
       "range": 4420000,
       "heading": -10,
@@ -67,25 +101,25 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:29Z",
+      "t": "2026-12-13T00:00:43Z",
       "lon": 28.49,
       "lat": 45.305,
       "range": 4002480.231056738,
-      "heading": -18.9,
+      "heading": -1.0999999999999996,
       "pitch": -39.5,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:31Z",
+      "t": "2026-12-13T00:00:45Z",
       "lon": 28.49,
       "lat": 45.305,
       "range": 3624400,
-      "heading": -27.8,
+      "heading": 7.800000000000001,
       "pitch": -37,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:34Z",
+      "t": "2026-12-13T00:00:48Z",
       "lon": 28.49,
       "lat": 45.305,
       "range": 8840000,
@@ -94,20 +128,20 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:35Z",
+      "t": "2026-12-13T00:00:49Z",
       "lon": 28.49,
       "lat": 45.305,
       "range": 7248800,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -65,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:39Z",
+      "t": "2026-12-13T00:00:53Z",
       "lon": 3.490000000000009,
       "lat": 45.305,
       "range": 21746400,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -88,
       "move": "flight"
     }
@@ -128,31 +162,45 @@
     },
     {
       "t": "2026-12-13T00:00:08Z",
-      "text": "Incumbent president Vadim Krasnoselsky was term-limited and could not seek re-election.",
+      "text": "Transnistria's electoral commission announced on 14 December that Neagu received 141,014 votes, winning 72.77% of the vote.",
       "cites": [
-        "wiki:rev:1391376526:1"
+        "wiki:rev:1391810288:10"
       ]
     },
     {
       "t": "2026-12-13T00:00:16Z",
       "text": "Presidential elections were held in Moldova's unrecognized breakaway region of Transnistria on 13 December 2026.",
       "cites": [
-        "wiki:rev:1391376526:0"
+        "wiki:rev:1391810288:0"
       ]
     },
     {
       "t": "2026-12-13T00:00:24Z",
+      "text": "Independent led with 76.56% of the vote.",
+      "cites": [
+        "elex:2026-transnistrian-presidential-election:party1"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:31Z",
+      "text": "Turnout: 50.21%.",
+      "cites": [
+        "elex:2026-transnistrian-presidential-election:summary"
+      ]
+    },
+    {
+      "t": "2026-12-13T00:00:38Z",
       "text": "Reported by Reuters.",
       "cites": [
         "wiki:2026-12-13:6"
       ]
     },
     {
-      "t": "2026-12-13T00:00:32Z",
+      "t": "2026-12-13T00:00:46Z",
       "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
       "cites": [
         "wiki:2026-12-13:6",
-        "wiki:rev:1391376526:1",
+        "wiki:rev:1391810288:10",
         "views:en:2026_Transnistrian_presidential_election:30d",
         "wd:Q141601052:P31"
       ]
@@ -172,14 +220,46 @@
     },
     {
       "t": "2026-12-13T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-13T00:00:38Z",
       "title": "Reported by"
     },
     {
-      "t": "2026-12-13T00:00:32Z",
+      "t": "2026-12-13T00:00:46Z",
       "title": "Sources"
     }
   ],
   "panels": [
+    {
+      "id": "votes",
+      "kind": "bars",
+      "title": "Share of the vote",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Independent",
+          "value": 76.56,
+          "text": "76.56%",
+          "color": "#ec5a52",
+          "cites": [
+            "elex:2026-transnistrian-presidential-election:party1"
+          ]
+        },
+        {
+          "label": "Independent",
+          "value": 23.44,
+          "text": "23.44%",
+          "color": "#ec5a52",
+          "cites": [
+            "elex:2026-transnistrian-presidential-election:party2"
+          ]
+        }
+      ],
+      "t": "2026-12-13T00:00:25Z",
+      "until": "2026-12-13T00:00:38Z"
+    },
     {
       "id": "sources",
       "kind": "facts",
@@ -195,8 +275,8 @@
           ]
         }
       ],
-      "t": "2026-12-13T00:00:25Z",
-      "until": "2026-12-13T00:00:32Z"
+      "t": "2026-12-13T00:00:39Z",
+      "until": "2026-12-13T00:00:46Z"
     },
     {
       "id": "film-sources",
@@ -217,7 +297,7 @@
           "text": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/",
           "cites": [
-            "wiki:rev:1391376526:1"
+            "wiki:rev:1391810288:10"
           ]
         },
         {
@@ -237,12 +317,12 @@
           ]
         }
       ],
-      "t": "2026-12-13T00:00:33Z",
-      "until": "2026-12-13T00:00:39Z"
+      "t": "2026-12-13T00:00:47Z",
+      "until": "2026-12-13T00:00:53Z"
     }
   ],
   "generatedBy": {
     "method": "template",
-    "at": "2026-12-14T07:10:03Z"
+    "at": "2026-12-16T11:56:56Z"
   }
 }
