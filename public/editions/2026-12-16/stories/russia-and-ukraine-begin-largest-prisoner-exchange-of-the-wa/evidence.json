@@ -1,0 +1,51 @@
+[
+  {
+    "id": "news:npr:06fcf04ca7e7",
+    "kind": "report",
+    "source": "outlet:npr",
+    "t": "2026-12-16T00:00:00Z",
+    "label": "NPR: Russia and Ukraine say they've exchanged 500 prisoners from each side (06:48 UTC)",
+    "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "quote": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:08059fd766f8",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-16T00:00:00Z",
+    "label": "France 24: Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway (10:02 UTC)",
+    "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+    "quote": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1390507458:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-16T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Russians in Ukraine\" (revision of 2026-12-09 17:59 UTC)",
+    "quote": "Russians constitute the country's largest ethnic minority in Ukraine.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Russians_in_Ukraine&oldid=1390507458"
+  },
+  {
+    "id": "views:en:Russians_in_Ukraine:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-16T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Russians in Ukraine\", 17 November 2026 to 16 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Russians_in_Ukraine&range=latest-30"
+  },
+  {
+    "id": "wd:Q311762:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-16T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Russians in Ukraine\": country Ukraine",
+    "url": "https://www.wikidata.org/wiki/Q311762#P17"
+  }
+]

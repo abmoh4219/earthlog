@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "id": "story-2026-12-16-woolworths-says-online-shopping-won-t-return-until-2027-as-c",
+  "title": "Woolworths (Australia)",
+  "subtitle": "News · 16 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-16T00:00:00Z",
+    "end": "2026-12-16T00:01:14Z"
+  },
+  "focus": "2026-12-16T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 124.05000000000001,
+    "south": -32.129999999999995,
+    "east": 144.05,
+    "north": -16.13
+  },
+  "imagery": {
+    "day": "2026-12-16",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-16T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-16T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-16T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "lon": 172.04999999999995,
+      "lat": -15.752999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T00:00:04Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:14Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:23Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:26Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:29Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:31Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:34Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 3400000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:38Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 3078830.9469667217,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:41Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 2788000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:45Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 4689675.822825553,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:48Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 4246682.074869687,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:50Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 3845534.174716953,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:53Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 4689675.822825553,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:00Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 4498179.029044861,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:06Z",
+      "lon": 142.1066228334833,
+      "lat": -30.138904915540557,
+      "range": 4314501.7569995085,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:10Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:01:11Z",
+      "lon": 134.05,
+      "lat": -26.255,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:14Z",
+      "lon": 109.04999999999995,
+      "lat": -26.255,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "text": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’, The Guardian reports.",
+      "cites": [
+        "news:guardian:4f2db08f3fdf"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:08Z",
+      "text": "Everyday Rewards went back up on 12 December (although customers will have to wait for the network to come back on to redeem points earned during the outage),…",
+      "cites": [
+        "wiki:rev:1391938476:104"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:16Z",
+      "text": "Woolworths is an Australian supermarket chain based in the Sydney suburb of Bella Vista.",
+      "cites": [
+        "wiki:rev:1391938476:0"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:32Z",
+      "text": "Founded: 1924. Headquarters: Bella Vista.",
+      "cites": [
+        "wd:Q3249145:P571",
+        "wd:Q3249145:P159"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:51Z",
+      "text": "France 24 headlined it: “Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027”",
+      "cites": [
+        "news:france24:ae09bf97ec4c"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:59Z",
+      "text": "The Guardian headlined it: “Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’”",
+      "cites": [
+        "news:guardian:4f2db08f3fdf"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:01:07Z",
+      "text": "Sources: France 24 and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391938476:104",
+        "views:en:Woolworths_(Australia):30d",
+        "wd:Q3249145:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AU",
+    "lon": 134.05,
+    "lat": -24.13,
+    "label": "Australia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-16T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-16T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-16T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-16T00:00:51Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-16T00:01:07Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Woolworths Supermarkets",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "1924",
+          "cites": [
+            "wd:Q3249145:P571"
+          ]
+        },
+        {
+          "label": "Headquarters",
+          "text": "Bella Vista",
+          "cites": [
+            "wd:Q3249145:P159"
+          ]
+        },
+        {
+          "label": "Industry",
+          "text": "retail",
+          "cites": [
+            "wd:Q3249145:P452"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Australia",
+          "cites": [
+            "wd:Q3249145:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:33Z",
+      "until": "2026-12-16T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+          "cites": [
+            "news:france24:ae09bf97ec4c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+          "cites": [
+            "news:guardian:4f2db08f3fdf"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:52Z",
+      "until": "2026-12-16T00:01:07Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391938476:104"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Woolworths_(Australia):30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q3249145:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:01:08Z",
+      "until": "2026-12-16T00:01:14Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-17T06:34:50Z"
+  }
+}

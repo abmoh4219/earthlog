@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "story-2026-12-16-rescuers-locate-ten-bodies-inside-the-chinakuri-coal-mine-in",
+  "title": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol",
+  "subtitle": "Accident · 16 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-16T00:00:00Z",
+    "end": "2026-12-16T00:00:58Z"
+  },
+  "focus": "2026-12-16T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 76.99,
+    "south": 15.68,
+    "east": 96.99,
+    "north": 31.68
+  },
+  "imagery": {
+    "day": "2026-12-16",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-16T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-16T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-16T00:00:18Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "lon": 124.99000000000001,
+      "lat": 13.795499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T00:00:04Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:07Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:09Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:12Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:15Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:17Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:20Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:23Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:26Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:29Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:32Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:34Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:37Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:44Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:50Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:53Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:54Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:58Z",
+      "lon": 61.99000000000001,
+      "lat": 22.9925,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "text": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:10Z",
+      "text": "On the map: Asansol, India, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:18Z",
+      "text": "Also named in the reports: West Bengal.",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:27Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:35Z",
+      "text": "DW headlined it: “India: Death toll in Asansol coal mine blast at 18, many still trapped”",
+      "cites": [
+        "news:dw:574580d6ae81"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:43Z",
+      "text": "Al Jazeera headlined it: “India coal mine blast death toll rises to 18”",
+      "cites": [
+        "news:aljazeera:6a8bf49a5e4d"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:51Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 86.99,
+    "lat": 23.68,
+    "label": "Asansol"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-16T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-16T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-16T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-16T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-16T00:00:51Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+          "cites": [
+            "wiki:2026-12-16:8"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:28Z",
+      "until": "2026-12-16T00:00:35Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556",
+          "cites": [
+            "news:dw:574580d6ae81"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+          "cites": [
+            "news:aljazeera:6a8bf49a5e4d"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:36Z",
+      "until": "2026-12-16T00:00:51Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-16:8"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:52Z",
+      "until": "2026-12-16T00:00:58Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-17T06:34:50Z"
+  }
+}

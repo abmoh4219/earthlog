@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-16",
+  "title": "The world on 16 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-16T00:00:00Z",
+    "end": "2026-12-17T00:00:00Z"
+  },
+  "focus": "2026-12-16T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-16",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "lon": 67.9,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T00:46:56Z",
+      "lon": 67.9,
+      "lat": -22.4,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T01:25:20Z",
+      "lon": -165.3,
+      "lat": -12.799999999999999,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T02:12:16Z",
+      "lon": -165.3,
+      "lat": -12.799999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T02:50:40Z",
+      "lon": 138.92,
+      "lat": 26.5359,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T03:37:36Z",
+      "lon": 138.92,
+      "lat": 26.5359,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T04:16:00Z",
+      "lon": -61.33333333,
+      "lat": 14.77666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T05:02:56Z",
+      "lon": -61.33333333,
+      "lat": 14.77666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T05:41:20Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T06:28:16Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T07:06:40Z",
+      "lon": 56.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T08:32:00Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T09:18:56Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T09:57:20Z",
+      "lon": 51.342273,
+      "lat": 24.68964,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T10:44:16Z",
+      "lon": 51.342273,
+      "lat": 24.68964,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T11:22:40Z",
+      "lon": 4.3525,
+      "lat": 50.20666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T12:09:36Z",
+      "lon": 4.3525,
+      "lat": 50.20666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T12:48:00Z",
+      "lon": 4.3525,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T14:13:20Z",
+      "lon": 37.91,
+      "lat": -0.73,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T15:00:16Z",
+      "lon": 37.91,
+      "lat": -0.73,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T15:38:40Z",
+      "lon": 17.31666667,
+      "lat": 44.11,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T16:56:24Z",
+      "lon": 17.31666667,
+      "lat": 44.11,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T18:00:00Z",
+      "lon": -61.33333333,
+      "lat": 14.77666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T19:19:12Z",
+      "lon": -61.33333333,
+      "lat": 14.77666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T20:24:00Z",
+      "lon": 32.68333333,
+      "lat": -19.52333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-16T21:43:12Z",
+      "lon": 32.68333333,
+      "lat": -19.52333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-16T22:48:00Z",
+      "lon": 32.68333333,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": 32.68333333,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "speed": 640
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone Bertrand at 21.2°S, 67.9°E, sustained winds of 60 knots.",
+      "cites": [
+        "eonet:EONET_26869:2026-12-16T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-16T01:25:20Z",
+      "text": "00:00 UTC. Tropical Cyclone Yani at 11.6°S, 165.3°W, sustained winds of 60 knots.",
+      "cites": [
+        "eonet:EONET_27088:2026-12-16T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-16T02:50:40Z",
+      "text": "01:00 UTC. The day's strongest earthquake: magnitude 5.7, 567 km deep, Bonin Islands, Japan region.",
+      "cites": [
+        "usgs:us7000u6fx"
+      ]
+    },
+    {
+      "t": "2026-12-16T04:16:00Z",
+      "text": "Politics: Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office…",
+      "cites": [
+        "wiki:2026-12-16:11"
+      ]
+    },
+    {
+      "t": "2026-12-16T05:41:20Z",
+      "text": "Conflict: Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval…",
+      "cites": [
+        "wiki:2026-12-16:1"
+      ]
+    },
+    {
+      "t": "2026-12-16T07:06:40Z",
+      "text": "05:00 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-16T05:00Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-16T08:32:00Z",
+      "text": "Disaster: Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India…",
+      "cites": [
+        "wiki:2026-12-16:8"
+      ]
+    },
+    {
+      "t": "2026-12-16T09:57:20Z",
+      "text": "Sports: In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South…",
+      "cites": [
+        "wiki:2026-12-16:13"
+      ]
+    },
+    {
+      "t": "2026-12-16T11:22:40Z",
+      "text": "Business: India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
+      "cites": [
+        "wiki:2026-12-16:6"
+      ]
+    },
+    {
+      "t": "2026-12-16T12:48:00Z",
+      "text": "11:40 UTC. Internet outage signal in Georgia: responsive address blocks down to 81% of normal.",
+      "cites": [
+        "ioda:GE:ping:2026-12-16T11:40Z",
+        "ioda:GE:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-16T14:13:20Z",
+      "text": "Health & environment: Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming…",
+      "cites": [
+        "wiki:2026-12-16:10"
+      ]
+    },
+    {
+      "t": "2026-12-16T15:38:40Z",
+      "text": "Politics: The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina…",
+      "cites": [
+        "wiki:2026-12-16:12"
+      ]
+    },
+    {
+      "t": "2026-12-16T18:00:00Z",
+      "text": "Conflict: Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab…",
+      "cites": [
+        "wiki:2026-12-16:2"
+      ]
+    },
+    {
+      "t": "2026-12-16T20:24:00Z",
+      "text": "Disaster: The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
+      "cites": [
+        "wiki:2026-12-16:9"
+      ]
+    },
+    {
+      "t": "2026-12-16T22:48:00Z",
+      "text": "Business: The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households…",
+      "cites": [
+        "wiki:2026-12-16:7"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-17T06:35:31Z"
+  }
+}

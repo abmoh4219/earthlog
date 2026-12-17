@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "id": "story-2026-12-16-israeli-forces-kill-palestinian-man-during-raid-in-the-occup",
+  "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+  "subtitle": "Business · 16 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-16T00:00:00Z",
+    "end": "2026-12-16T00:01:34Z"
+  },
+  "focus": "2026-12-16T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.450000000000003,
+    "south": 23.5,
+    "east": 44.45,
+    "north": 39.5
+  },
+  "imagery": {
+    "day": "2026-12-16",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-16T00:00:33Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-16T00:01:02Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-16T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "lon": 72.45000000000005,
+      "lat": 18.4875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-16T00:00:04Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:10Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:16Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:19Z",
+      "lon": 34.45000000000001,
+      "lat": 31.2,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:26Z",
+      "lon": 34.45000000000001,
+      "lat": 31.2,
+      "range": 1358307.7707206125,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:32Z",
+      "lon": 34.45000000000001,
+      "lat": 31.2,
+      "range": 1230000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:35Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:38Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 996092.3651951158,
+      "heading": 20.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:40Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 902000,
+      "heading": 29.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:43Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 3300000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:47Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2988277.095585347,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:51Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2706000,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:00:54Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-16T00:00:57Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:01Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:04Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:07Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:10Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:13Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:20Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:26Z",
+      "lon": 34.72572813581711,
+      "lat": 30.950292692413335,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:29Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:30Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-16T00:01:34Z",
+      "lon": 9.450000000000045,
+      "lat": 30.8125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "text": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:5f5a04baea7d"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:09Z",
+      "text": "Also reported by The Guardian.",
+      "cites": [
+        "news:guardian:ae612bb68b89"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:17Z",
+      "text": "11 December: Israeli attacks kill eight people and injure 18 others in Gaza.",
+      "cites": [
+        "wiki:2026-12-11:1"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:25Z",
+      "text": "12 December: Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+      "cites": [
+        "wiki:2026-12-12:2"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:41Z",
+      "text": "The Gaza Strip, also known simply as Gaza, is the smaller of the two Palestinian territories (the other being the West Bank) that make up the State of Palestine in the Southern Levant region of West Asia.",
+      "cites": [
+        "wiki:rev:1391432971:0"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:00:52Z",
+      "text": "Location: Southern Levant. Founded: 1949.",
+      "cites": [
+        "wd:Q39760:P276",
+        "wd:Q39760:P571"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:01:11Z",
+      "text": "Al Jazeera headlined it: “Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’”",
+      "cites": [
+        "news:aljazeera:5f5a04baea7d"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:01:19Z",
+      "text": "The Guardian headlined it: “Israel approves new settlement expansion in occupied West Bank”",
+      "cites": [
+        "news:guardian:ae612bb68b89"
+      ]
+    },
+    {
+      "t": "2026-12-16T00:01:27Z",
+      "text": "Sources: 2 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, Wikipedia, Portal:Current events/2026 December 11 and Wikipedia, Portal:Current events/2026 December 12. Every caption links to the evidence it rests",
+      "cites": [
+        "wiki:rev:1391432971:0",
+        "views:en:Gaza_Strip:30d",
+        "wd:Q39760:P276",
+        "wiki:2026-12-11:1",
+        "wiki:2026-12-12:2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza Strip"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-16T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-16T00:00:17Z",
+      "title": "The week in Gaza Strip"
+    },
+    {
+      "t": "2026-12-16T00:00:33Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-16T00:00:41Z",
+      "title": "About Gaza Strip"
+    },
+    {
+      "t": "2026-12-16T00:00:52Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-16T00:01:02Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-16T00:01:11Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-16T00:01:27Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "11 December",
+          "text": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+          "cites": [
+            "wiki:2026-12-11:1"
+          ]
+        },
+        {
+          "label": "12 December",
+          "text": "Israeli attacks across the Gaza Strip kill at least six Palestinians…",
+          "cites": [
+            "wiki:2026-12-12:2"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:18Z",
+      "until": "2026-12-16T00:00:33Z"
+    },
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Gaza Strip",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Location",
+          "text": "Southern Levant",
+          "cites": [
+            "wd:Q39760:P276"
+          ]
+        },
+        {
+          "label": "Founded",
+          "text": "1949",
+          "cites": [
+            "wd:Q39760:P571"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Palestine, United Arab Republic",
+          "cites": [
+            "wd:Q39760:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:00:53Z",
+      "until": "2026-12-16T00:01:02Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line",
+          "cites": [
+            "news:aljazeera:5f5a04baea7d"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+          "cites": [
+            "news:guardian:ae612bb68b89"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:01:12Z",
+      "until": "2026-12-16T00:01:27Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391432971:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Gaza_Strip:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q39760:P276"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_11&oldid=1391053793",
+          "cites": [
+            "wiki:2026-12-11:1"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_12&oldid=1391211917",
+          "cites": [
+            "wiki:2026-12-12:2"
+          ]
+        }
+      ],
+      "t": "2026-12-16T00:01:28Z",
+      "until": "2026-12-16T00:01:34Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-17T06:34:50Z"
+  }
+}
