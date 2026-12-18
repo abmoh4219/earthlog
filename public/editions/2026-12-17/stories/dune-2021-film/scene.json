@@ -1,0 +1,996 @@
+{
+  "version": 1,
+  "id": "story-2026-12-17-dune-2021-film",
+  "title": "Dune (2021 film)",
+  "subtitle": "Culture · 17 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-17T00:00:00Z",
+    "end": "2026-12-17T00:02:04Z"
+  },
+  "focus": "2026-12-17T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-17",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:01:33Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:01:33Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-17T00:00:24Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-filming.json",
+      "name": "filming",
+      "from": "2026-12-17T00:00:42Z",
+      "until": "2026-12-17T00:01:06Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-filming.json",
+      "name": "filming",
+      "from": "2026-12-17T00:00:42Z",
+      "until": "2026-12-17T00:01:06Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-17T00:01:06Z",
+      "until": "2026-12-17T00:01:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-17T00:01:06Z",
+      "until": "2026-12-17T00:01:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:27Z",
+      "lon": -118.32833333333,
+      "lat": 31.980277777778003,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:34Z",
+      "lon": -118.32833333333,
+      "lat": 31.980277777778003,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:41Z",
+      "lon": -118.32833333333,
+      "lat": 31.980277777778003,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:46Z",
+      "lon": 39.72082110520966,
+      "lat": 31.004577903822057,
+      "range": 18592293.061315477,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:56Z",
+      "lon": 39.72082110520966,
+      "lat": 31.004577903822057,
+      "range": 16836037.427133158,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:06Z",
+      "lon": 39.72082110520966,
+      "lat": 31.004577903822057,
+      "range": 15245680.31027869,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:10Z",
+      "lon": -72.66159019105099,
+      "lat": 55.65722253500197,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:17Z",
+      "lon": -72.66159019105099,
+      "lat": 55.65722253500197,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:24Z",
+      "lon": -72.66159019105099,
+      "lat": 55.65722253500197,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:28Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:30Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:33Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:37Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608803,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:47Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608803,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:57Z",
+      "lon": 26.17305788741955,
+      "lat": 46.99474461608803,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:02:00Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:02:01Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:02:02Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:02:04Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "text": "A third film, Dune: Part Three, based on Herbert's 1969 novel Dune Messiah, is to be released on December 18, 2026.",
+      "cites": [
+        "wiki:rev:1391808439:13"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:08Z",
+      "text": "Dune: Part Three is scheduled for theatrical release in the United States on December 18, 2026.",
+      "cites": [
+        "wiki:rev:1391808439:347"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:16Z",
+      "text": "Dune (titled onscreen as Dune: Part One) is a 2021 American epic space opera film co-produced and directed by Denis Villeneuve, who co-wrote the screenplay with Jon Spaihts and Eric Roth.",
+      "cites": [
+        "wiki:rev:1391808439:0"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "text": "Dune (2021 film) stars Timothée Chalamet, Rebecca Ferguson, Oscar Isaac and Josh Brolin among others; with music by Hans Zimmer.",
+      "cites": [
+        "wiki:box:1391808439:starring",
+        "wiki:box:1391808439:music"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:33Z",
+      "text": "Released: 3 September 2021 (Venice), 22 October 2021 (United States). Box office, as Wikipedia records it: $411 million.",
+      "cites": [
+        "wiki:box:1391808439:released",
+        "wiki:box:1391808439:box-office"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "text": "Principal photography began on March 18, 2019, at Origo Film Studios in Budapest, Hungary, with Greig Fraser serving as cinematographer.",
+      "cites": [
+        "wiki:film:1391808439:1"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:54Z",
+      "text": "The article places the filming in Jordan, Budapest, Wadi Rum, Liwa Oasis, United Arab Emirates, Rub' al Khali and 1 more places.",
+      "cites": [
+        "wiki:film:1391808439:0",
+        "wiki:film:1391808439:1",
+        "wiki:film:1391808439:5",
+        "wiki:film:1391808439:6",
+        "wiki:film:1391808439:8"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:07Z",
+      "text": "15 of the people credited have a birthplace on record; 6 were born in the United States.",
+      "cites": [
+        "wd:Q134895:P19",
+        "wd:Q189489:P19",
+        "wd:Q19877770:P19",
+        "wd:Q208667:P19",
+        "wd:Q2267853:P19",
+        "wd:Q234679:P19",
+        "wd:Q315271:P19",
+        "wd:Q336788:P19",
+        "wd:Q41396:P19",
+        "wd:Q44158:P19",
+        "wd:Q4947838:P19",
+        "wd:Q548823:P19",
+        "wd:Q717432:P19",
+        "wd:Q7490038:P19",
+        "wd:Q76364:P19"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:16Z",
+      "text": "Born further afield: Javier Bardem in Las Palmas, Stellan Skarsgård in Göteborgs Kristine församling, Sweden and Charlotte Rampling in Sturmer, United Kingdom.",
+      "cites": [
+        "wd:Q134895:P19",
+        "wd:Q208667:P19",
+        "wd:Q234679:P19"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "text": "Readers also turned to Dune: Part Two (48,286).",
+      "cites": [
+        "views:en:Dune:_Part_Two:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:34Z",
+      "text": "56,614 people read about it on 17 December 2026: about 6× the usual.",
+      "cites": [
+        "views:en:Dune_(2021_film):2026-12-17",
+        "views:en:Dune_(2021_film):prior"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:42Z",
+      "text": "Read in 11 languages; after English, most in German (7,440).",
+      "cites": [
+        "views:en:Dune_(2021_film):2026-12-17",
+        "views:de:Dune_(2021):2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:50Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Dune_(2021):2026-12-17",
+        "views:fr:Dune_(film,_2021):2026-12-17",
+        "views:it:Dune_(film_2021):2026-12-17",
+        "views:ru:Дюна_(фильм,_2021):2026-12-17",
+        "views:ja:DUNE/デューン_砂の惑星:2026-12-17",
+        "views:zh:沙丘_(2021年電影):2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:58Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1391808439:13",
+        "views:en:Dune_(2021_film):2026-12-17",
+        "wd:Q60834962:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "title": "Where it was filmed"
+    },
+    {
+      "t": "2026-12-17T00:01:06Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-17T00:01:24Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-17T00:01:33Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-17T00:01:57Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-16).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Denis Villeneuve",
+          "cites": [
+            "wiki:box:1391808439:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Josh Brolin and 9 more",
+          "cites": [
+            "wiki:box:1391808439:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Hans Zimmer",
+          "cites": [
+            "wiki:box:1391808439:music"
+          ]
+        },
+        {
+          "label": "Based on",
+          "text": "Dune by Frank Herbert",
+          "cites": [
+            "wiki:box:1391808439:based-on"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Legendary Pictures",
+          "cites": [
+            "wiki:box:1391808439:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "3 September 2021 (Venice), 22 October 2021 (United States)",
+          "cites": [
+            "wiki:box:1391808439:released"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "155 minutes",
+          "cites": [
+            "wiki:box:1391808439:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1391808439:language"
+          ]
+        },
+        {
+          "label": "Budget",
+          "text": "$165 million",
+          "cites": [
+            "wiki:box:1391808439:budget"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:25Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United States",
+          "value": 6,
+          "text": "6",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q189489:P19",
+            "wd:Q19877770:P19",
+            "wd:Q2267853:P19",
+            "wd:Q315271:P19",
+            "wd:Q41396:P19",
+            "wd:Q44158:P19"
+          ]
+        },
+        {
+          "label": "Sweden",
+          "value": 2,
+          "text": "2",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q208667:P19",
+            "wd:Q4947838:P19"
+          ]
+        },
+        {
+          "label": "United Kingdom",
+          "value": 2,
+          "text": "2",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q234679:P19",
+            "wd:Q7490038:P19"
+          ]
+        },
+        {
+          "label": "Guatemala",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q336788:P19"
+          ]
+        },
+        {
+          "label": "Canada",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q548823:P19"
+          ]
+        },
+        {
+          "label": "Taiwan",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q717432:P19"
+          ]
+        },
+        {
+          "label": "Germany",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q76364:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:07Z",
+      "until": "2026-12-17T00:01:24Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Dune (2021 film)",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-18",
+              "y": 11703
+            },
+            {
+              "x": "11-19",
+              "y": 9014
+            },
+            {
+              "x": "11-20",
+              "y": 9101
+            },
+            {
+              "x": "11-21",
+              "y": 11163
+            },
+            {
+              "x": "11-22",
+              "y": 13935
+            },
+            {
+              "x": "11-23",
+              "y": 10880
+            },
+            {
+              "x": "11-24",
+              "y": 9829
+            },
+            {
+              "x": "11-25",
+              "y": 10906
+            },
+            {
+              "x": "11-26",
+              "y": 11406
+            },
+            {
+              "x": "11-27",
+              "y": 12543
+            },
+            {
+              "x": "11-28",
+              "y": 16734
+            },
+            {
+              "x": "11-29",
+              "y": 16419
+            },
+            {
+              "x": "11-30",
+              "y": 13370
+            },
+            {
+              "x": "12-01",
+              "y": 13142
+            },
+            {
+              "x": "12-02",
+              "y": 12465
+            },
+            {
+              "x": "12-03",
+              "y": 18814
+            },
+            {
+              "x": "12-04",
+              "y": 22181
+            },
+            {
+              "x": "12-05",
+              "y": 24490
+            },
+            {
+              "x": "12-06",
+              "y": 27739
+            },
+            {
+              "x": "12-07",
+              "y": 22090
+            },
+            {
+              "x": "12-08",
+              "y": 20640
+            },
+            {
+              "x": "12-09",
+              "y": 21115
+            },
+            {
+              "x": "12-10",
+              "y": 30435
+            },
+            {
+              "x": "12-11",
+              "y": 26910
+            },
+            {
+              "x": "12-12",
+              "y": 33067
+            },
+            {
+              "x": "12-13",
+              "y": 39164
+            },
+            {
+              "x": "12-14",
+              "y": 36216
+            },
+            {
+              "x": "12-15",
+              "y": 41492
+            },
+            {
+              "x": "12-16",
+              "y": 51344
+            },
+            {
+              "x": "12-17",
+              "y": 56614
+            }
+          ],
+          "cites": [
+            "views:en:Dune_(2021_film):30d"
+          ]
+        },
+        {
+          "label": "Dune: Part Two",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-18",
+              "y": 9732
+            },
+            {
+              "x": "11-19",
+              "y": 7370
+            },
+            {
+              "x": "11-20",
+              "y": 6835
+            },
+            {
+              "x": "11-21",
+              "y": 7984
+            },
+            {
+              "x": "11-22",
+              "y": 10251
+            },
+            {
+              "x": "11-23",
+              "y": 8292
+            },
+            {
+              "x": "11-24",
+              "y": 7703
+            },
+            {
+              "x": "11-25",
+              "y": 8020
+            },
+            {
+              "x": "11-26",
+              "y": 8614
+            },
+            {
+              "x": "11-27",
+              "y": 9641
+            },
+            {
+              "x": "11-28",
+              "y": 12183
+            },
+            {
+              "x": "11-29",
+              "y": 12374
+            },
+            {
+              "x": "11-30",
+              "y": 10542
+            },
+            {
+              "x": "12-01",
+              "y": 10078
+            },
+            {
+              "x": "12-02",
+              "y": 9442
+            },
+            {
+              "x": "12-03",
+              "y": 14969
+            },
+            {
+              "x": "12-04",
+              "y": 16882
+            },
+            {
+              "x": "12-05",
+              "y": 16635
+            },
+            {
+              "x": "12-06",
+              "y": 19376
+            },
+            {
+              "x": "12-07",
+              "y": 16731
+            },
+            {
+              "x": "12-08",
+              "y": 15605
+            },
+            {
+              "x": "12-09",
+              "y": 16575
+            },
+            {
+              "x": "12-10",
+              "y": 25876
+            },
+            {
+              "x": "12-11",
+              "y": 20089
+            },
+            {
+              "x": "12-12",
+              "y": 24628
+            },
+            {
+              "x": "12-13",
+              "y": 30911
+            },
+            {
+              "x": "12-14",
+              "y": 30142
+            },
+            {
+              "x": "12-15",
+              "y": 36956
+            },
+            {
+              "x": "12-16",
+              "y": 44001
+            },
+            {
+              "x": "12-17",
+              "y": 48286
+            }
+          ],
+          "cites": [
+            "views:en:Dune:_Part_Two:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-17T00:01:34Z",
+      "until": "2026-12-17T00:01:57Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 56614,
+          "text": "56,614",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Dune_(2021_film):2026-12-17"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 7440,
+          "text": "7,440",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Dune_(2021):2026-12-17"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 5355,
+          "text": "5,355",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Dune_(film,_2021):2026-12-17"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 4233,
+          "text": "4,233",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Dune_(film_2021):2026-12-17"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 3173,
+          "text": "3,173",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Дюна_(фильм,_2021):2026-12-17"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 3108,
+          "text": "3,108",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:DUNE/デューン_砂の惑星:2026-12-17"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 3043,
+          "text": "3,043",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:沙丘_(2021年電影):2026-12-17"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:34Z",
+      "until": "2026-12-17T00:01:57Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391808439:13"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Dune_(2021_film):2026-12-17"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q60834962:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:58Z",
+      "until": "2026-12-17T00:02:04Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-18T05:54:24Z"
+  }
+}

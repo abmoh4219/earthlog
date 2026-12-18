@@ -1,0 +1,994 @@
+{
+  "version": 1,
+  "id": "story-2026-12-17-sara-duterte",
+  "title": "Sara Duterte",
+  "subtitle": "People · 17 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-17T00:00:00Z",
+    "end": "2026-12-17T00:02:01Z"
+  },
+  "focus": "2026-12-17T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 112.47,
+    "south": 3.1999999999999993,
+    "east": 132.47,
+    "north": 19.2
+  },
+  "imagery": {
+    "day": "2026-12-17",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-17T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-17T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": 160.47000000000003,
+      "lat": 5.444999999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T00:00:04Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:14Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:23Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:27Z",
+      "lon": 125.60944166666667,
+      "lat": 6.166233333333333,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:29Z",
+      "lon": 125.60944166666667,
+      "lat": 6.166233333333333,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:31Z",
+      "lon": 125.60944166666667,
+      "lat": 6.166233333333333,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:34Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 3123471.3763519074,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:38Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 2828423.6280814684,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:41Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 2561246.528608564,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:44Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 3123471.3763519074,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:48Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 2828423.6280814684,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:51Z",
+      "lon": 124.09764304789555,
+      "lat": 8.96196106850078,
+      "range": 2561246.528608564,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:54Z",
+      "lon": 124.04883064885149,
+      "lat": 8.836487395867952,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:57Z",
+      "lon": 124.04883064885149,
+      "lat": 8.836487395867952,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:00Z",
+      "lon": 124.04883064885149,
+      "lat": 8.836487395867952,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:05Z",
+      "lon": 26.173057887419535,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:15Z",
+      "lon": 26.173057887419535,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:24Z",
+      "lon": 26.173057887419535,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:28Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:30Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:32Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:35Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:44Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:53Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:56Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:57Z",
+      "lon": 122.47,
+      "lat": 9.075,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:02:01Z",
+      "lon": 97.47000000000003,
+      "lat": 9.075,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "text": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position,…",
+      "cites": [
+        "wiki:2026-12-17:16"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:08Z",
+      "text": "Prior to casting final votes on December 17, 2026, the impeachment court determined that only 20 of the 24 senators were legally and factually capable of voting—excluding four senators due to detention, absence…",
+      "cites": [
+        "wiki:rev:1392196494:236"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:16Z",
+      "text": "Sara Zimmerman Duterte-Carpio (born May 31, 1978), commonly known as Inday Sara, is a Filipino lawyer and former politician…",
+      "cites": [
+        "wiki:rev:1392196494:0"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "text": "Sara Duterte was born on 31 May 1978 in Davao City.",
+      "cites": [
+        "wd:Q1491004:P569",
+        "wd:Q1491004:P19"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "text": "Educated at San Pedro College and San Sebastian College – Recoletos de Manila.",
+      "cites": [
+        "wd:Q1491004:P69:Q7415103",
+        "wd:Q1491004:P69:Q3299572"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "text": "One award on record: Asia's Most Influential Philippines (2022).",
+      "cites": [
+        "wd:Q1491004:P166:Q115088774"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:52Z",
+      "text": "Readers also turned to Impeachment trial of Sara Duterte (57,299).",
+      "cites": [
+        "views:en:Impeachment_trial_of_Sara_Duterte:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:01Z",
+      "text": "86,664 people read about it on 17 December 2026: about 108× the usual.",
+      "cites": [
+        "views:en:Sara_Duterte:2026-12-17",
+        "views:en:Sara_Duterte:prior"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:09Z",
+      "text": "Read in 11 languages; after English, most in German (1,973).",
+      "cites": [
+        "views:en:Sara_Duterte:2026-12-17",
+        "views:de:Sara_Duterte:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:17Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Sara_Duterte:2026-12-17",
+        "views:zh:莎拉·杜特尔特:2026-12-17",
+        "views:es:Sara_Duterte:2026-12-17",
+        "views:ja:サラ・ドゥテルテ:2026-12-17",
+        "views:fr:Sara_Duterte:2026-12-17",
+        "views:it:Sara_Duterte:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "text": "Reported by AFP and Rappler.",
+      "cites": [
+        "wiki:2026-12-17:16"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:33Z",
+      "text": "Al Jazeera headlined it: “Philippine Senate votes to impeach VP Sarah Duterte”",
+      "cites": [
+        "news:aljazeera:b6f776bd110f"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:40Z",
+      "text": "DW headlined it: “Philippine VP Sara Duterte impeached by Senate, ousted from office”",
+      "cites": [
+        "news:dw:78b8b4bac547"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:47Z",
+      "text": "Sky News headlined it: “Philippines' vice president removed from post”",
+      "cites": [
+        "news:sky:6edd018b1fcf"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:54Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-17:16",
+        "wiki:rev:1392196494:236",
+        "views:en:Sara_Duterte:2026-12-17",
+        "wd:Q1491004:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PH",
+    "lon": 122.47,
+    "lat": 11.2,
+    "label": "Philippines"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-17T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-17T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-17T00:01:33Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-17T00:01:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1978 born",
+          "text": "Davao City",
+          "cites": [
+            "wd:Q1491004:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "San Pedro College",
+          "cites": [
+            "wd:Q1491004:P69:Q7415103"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "San Sebastian College – Recoletos de Manila",
+          "cites": [
+            "wd:Q1491004:P69:Q3299572"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:33Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2022",
+          "text": "Asia's Most Influential Philippines",
+          "cites": [
+            "wd:Q1491004:P166:Q115088774"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:43Z",
+      "until": "2026-12-17T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Sara Duterte",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-18",
+              "y": 2584
+            },
+            {
+              "x": "11-19",
+              "y": 1424
+            },
+            {
+              "x": "11-20",
+              "y": 884
+            },
+            {
+              "x": "11-21",
+              "y": 735
+            },
+            {
+              "x": "11-22",
+              "y": 685
+            },
+            {
+              "x": "11-23",
+              "y": 688
+            },
+            {
+              "x": "11-24",
+              "y": 593
+            },
+            {
+              "x": "11-25",
+              "y": 588
+            },
+            {
+              "x": "11-26",
+              "y": 605
+            },
+            {
+              "x": "11-27",
+              "y": 804
+            },
+            {
+              "x": "11-28",
+              "y": 815
+            },
+            {
+              "x": "11-29",
+              "y": 1643
+            },
+            {
+              "x": "11-30",
+              "y": 4125
+            },
+            {
+              "x": "12-01",
+              "y": 2226
+            },
+            {
+              "x": "12-02",
+              "y": 1358
+            },
+            {
+              "x": "12-03",
+              "y": 1007
+            },
+            {
+              "x": "12-04",
+              "y": 5957
+            },
+            {
+              "x": "12-05",
+              "y": 2940
+            },
+            {
+              "x": "12-06",
+              "y": 1743
+            },
+            {
+              "x": "12-07",
+              "y": 1437
+            },
+            {
+              "x": "12-08",
+              "y": 1156
+            },
+            {
+              "x": "12-09",
+              "y": 1075
+            },
+            {
+              "x": "12-10",
+              "y": 989
+            },
+            {
+              "x": "12-11",
+              "y": 892
+            },
+            {
+              "x": "12-12",
+              "y": 750
+            },
+            {
+              "x": "12-13",
+              "y": 898
+            },
+            {
+              "x": "12-14",
+              "y": 958
+            },
+            {
+              "x": "12-15",
+              "y": 932
+            },
+            {
+              "x": "12-16",
+              "y": 1581
+            },
+            {
+              "x": "12-17",
+              "y": 86664
+            }
+          ],
+          "cites": [
+            "views:en:Sara_Duterte:30d"
+          ]
+        },
+        {
+          "label": "Impeachment trial of Sara Duterte",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-18",
+              "y": 136
+            },
+            {
+              "x": "11-19",
+              "y": 206
+            },
+            {
+              "x": "11-20",
+              "y": 147
+            },
+            {
+              "x": "11-21",
+              "y": 129
+            },
+            {
+              "x": "11-22",
+              "y": 130
+            },
+            {
+              "x": "11-23",
+              "y": 171
+            },
+            {
+              "x": "11-24",
+              "y": 172
+            },
+            {
+              "x": "11-25",
+              "y": 149
+            },
+            {
+              "x": "11-26",
+              "y": 95
+            },
+            {
+              "x": "11-27",
+              "y": 118
+            },
+            {
+              "x": "11-28",
+              "y": 97
+            },
+            {
+              "x": "11-29",
+              "y": 108
+            },
+            {
+              "x": "11-30",
+              "y": 205
+            },
+            {
+              "x": "12-01",
+              "y": 222
+            },
+            {
+              "x": "12-02",
+              "y": 210
+            },
+            {
+              "x": "12-03",
+              "y": 194
+            },
+            {
+              "x": "12-04",
+              "y": 596
+            },
+            {
+              "x": "12-05",
+              "y": 335
+            },
+            {
+              "x": "12-06",
+              "y": 323
+            },
+            {
+              "x": "12-07",
+              "y": 347
+            },
+            {
+              "x": "12-08",
+              "y": 280
+            },
+            {
+              "x": "12-09",
+              "y": 316
+            },
+            {
+              "x": "12-10",
+              "y": 319
+            },
+            {
+              "x": "12-11",
+              "y": 297
+            },
+            {
+              "x": "12-12",
+              "y": 285
+            },
+            {
+              "x": "12-13",
+              "y": 287
+            },
+            {
+              "x": "12-14",
+              "y": 397
+            },
+            {
+              "x": "12-15",
+              "y": 740
+            },
+            {
+              "x": "12-16",
+              "y": 1981
+            },
+            {
+              "x": "12-17",
+              "y": 57299
+            }
+          ],
+          "cites": [
+            "views:en:Impeachment_trial_of_Sara_Duterte:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-17T00:01:02Z",
+      "until": "2026-12-17T00:01:25Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 86664,
+          "text": "86,664",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Sara_Duterte:2026-12-17"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 1973,
+          "text": "1,973",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Sara_Duterte:2026-12-17"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 1403,
+          "text": "1,403",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:莎拉·杜特尔特:2026-12-17"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 596,
+          "text": "596",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Sara_Duterte:2026-12-17"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 574,
+          "text": "574",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:サラ・ドゥテルテ:2026-12-17"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 426,
+          "text": "426",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Sara_Duterte:2026-12-17"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 403,
+          "text": "403",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Sara_Duterte:2026-12-17"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:02Z",
+      "until": "2026-12-17T00:01:25Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office",
+          "cites": [
+            "wiki:2026-12-17:16"
+          ]
+        },
+        {
+          "label": "Rappler",
+          "text": "Open",
+          "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
+          "cites": [
+            "wiki:2026-12-17:16"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:26Z",
+      "until": "2026-12-17T00:01:33Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
+          "cites": [
+            "news:aljazeera:b6f776bd110f"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305",
+          "cites": [
+            "news:dw:78b8b4bac547"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
+          "cites": [
+            "news:sky:6edd018b1fcf"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "cites": [
+            "news:bbc:7c629c1e2c6a"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "cites": [
+            "news:npr:8b9b61dacaee"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "cites": [
+            "news:guardian:c80e1d0b7b66"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:34Z",
+      "until": "2026-12-17T00:01:54Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-17:16"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392196494:236"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Sara_Duterte:2026-12-17"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q1491004:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:55Z",
+      "until": "2026-12-17T00:02:01Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-18T05:54:24Z"
+  }
+}

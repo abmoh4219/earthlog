@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "id": "story-2026-12-17-house-of-lords",
+  "title": "House of Lords",
+  "subtitle": "News · 17 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-17T00:00:00Z",
+    "end": "2026-12-17T00:01:42Z"
+  },
+  "focus": "2026-12-17T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -10.12486111,
+    "south": 43.49880556,
+    "east": 9.87513889,
+    "north": 59.49880556
+  },
+  "imagery": {
+    "day": "2026-12-17",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-17T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-17T00:00:24Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:00:42Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-17T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": 37.87513889000002,
+      "lat": 30.486783336,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T00:00:04Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:14Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:23Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:26Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:29Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:31Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:34Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:38Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:41Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:45Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:55Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:05Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:09Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:11Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:13Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:16Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:34Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:37Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:38Z",
+      "lon": -0.12486111,
+      "lat": 50.81130556,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:42Z",
+      "lon": -25.124861109999983,
+      "lat": 50.81130556,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "text": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+      "cites": [
+        "wiki:2026-12-17:15"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:08Z",
+      "text": "On 17 December 2026, Prime Minister Andy Burnham announced plans to legislate before 2029 to replace the House of Lords with a Senate.",
+      "cites": [
+        "wiki:rev:1392186896:23"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:16Z",
+      "text": "The House of Lords is the upper house of the Parliament of the United Kingdom.",
+      "cites": [
+        "wiki:rev:1392186896:0"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "text": "On the map: House of Lords, United Kingdom, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-17:15"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "text": "Founded: 1 January 1801. Headquarters: Palace of Westminster.",
+      "cites": [
+        "wd:Q11007:P571",
+        "wd:Q11007:P159"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "text": "58,481 people read about it on 17 December 2026: about 32× the usual.",
+      "cites": [
+        "views:en:House_of_Lords:2026-12-17",
+        "views:en:House_of_Lords:prior"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:50Z",
+      "text": "Read in 11 languages; after English, most in German (6,849).",
+      "cites": [
+        "views:en:House_of_Lords:2026-12-17",
+        "views:de:House_of_Lords:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:58Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:House_of_Lords:2026-12-17",
+        "views:es:Cámara_de_los_Lores:2026-12-17",
+        "views:ja:貴族院_(イギリス):2026-12-17",
+        "views:it:Camera_dei_lord:2026-12-17",
+        "views:fr:Chambre_des_lords:2026-12-17",
+        "views:ru:Палата_лордов:2026-12-17"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:06Z",
+      "text": "Reported by BBC News and CNN.",
+      "cites": [
+        "wiki:2026-12-17:15"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:14Z",
+      "text": "DW headlined it: “UK PM Andy Burnham vows to abolish the House of Lords”",
+      "cites": [
+        "news:dw:4b93262b5143"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:21Z",
+      "text": "Al Jazeera headlined it: “UK’s Burnham announces plan to replace House of Lords with elected senate”",
+      "cites": [
+        "news:aljazeera:aa6a95f57ca9"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:28Z",
+      "text": "France 24 headlined it: “UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means”",
+      "cites": [
+        "news:france24:acc21db59bb4"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:35Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-17:15",
+        "wiki:rev:1392186896:23",
+        "views:en:House_of_Lords:2026-12-17",
+        "wd:Q11007:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -0.12486111,
+    "lat": 51.49880556,
+    "label": "House of Lords"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-17T00:01:06Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-17T00:01:14Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-17T00:01:35Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: House of Lords",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "1 January 1801",
+          "cites": [
+            "wd:Q11007:P571"
+          ]
+        },
+        {
+          "label": "Headquarters",
+          "text": "Palace of Westminster",
+          "cites": [
+            "wd:Q11007:P159"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "United Kingdom, United Kingdom of Great Britain and Ireland",
+          "cites": [
+            "wd:Q11007:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:33Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "House of Lords",
+          "color": "#9ab8cc",
+          "points": [
+            {
+              "x": "11-18",
+              "y": 1844
+            },
+            {
+              "x": "11-19",
+              "y": 1647
+            },
+            {
+              "x": "11-20",
+              "y": 1544
+            },
+            {
+              "x": "11-21",
+              "y": 1520
+            },
+            {
+              "x": "11-22",
+              "y": 1636
+            },
+            {
+              "x": "11-23",
+              "y": 1721
+            },
+            {
+              "x": "11-24",
+              "y": 1822
+            },
+            {
+              "x": "11-25",
+              "y": 1638
+            },
+            {
+              "x": "11-26",
+              "y": 1593
+            },
+            {
+              "x": "11-27",
+              "y": 1559
+            },
+            {
+              "x": "11-28",
+              "y": 1546
+            },
+            {
+              "x": "11-29",
+              "y": 1736
+            },
+            {
+              "x": "11-30",
+              "y": 1765
+            },
+            {
+              "x": "12-01",
+              "y": 1794
+            },
+            {
+              "x": "12-02",
+              "y": 1782
+            },
+            {
+              "x": "12-03",
+              "y": 1639
+            },
+            {
+              "x": "12-04",
+              "y": 1541
+            },
+            {
+              "x": "12-05",
+              "y": 1417
+            },
+            {
+              "x": "12-06",
+              "y": 1474
+            },
+            {
+              "x": "12-07",
+              "y": 1635
+            },
+            {
+              "x": "12-08",
+              "y": 1638
+            },
+            {
+              "x": "12-09",
+              "y": 1694
+            },
+            {
+              "x": "12-10",
+              "y": 1787
+            },
+            {
+              "x": "12-11",
+              "y": 1736
+            },
+            {
+              "x": "12-12",
+              "y": 1491
+            },
+            {
+              "x": "12-13",
+              "y": 1581
+            },
+            {
+              "x": "12-14",
+              "y": 1644
+            },
+            {
+              "x": "12-15",
+              "y": 1684
+            },
+            {
+              "x": "12-16",
+              "y": 1572
+            },
+            {
+              "x": "12-17",
+              "y": 58481
+            }
+          ],
+          "cites": [
+            "views:en:House_of_Lords:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-17T00:00:43Z",
+      "until": "2026-12-17T00:01:06Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 58481,
+          "text": "58,481",
+          "color": "#9ab8cc",
+          "cites": [
+            "views:en:House_of_Lords:2026-12-17"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 6849,
+          "text": "6,849",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:House_of_Lords:2026-12-17"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 3000,
+          "text": "3,000",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Cámara_de_los_Lores:2026-12-17"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 1598,
+          "text": "1,598",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:貴族院_(イギリス):2026-12-17"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 1433,
+          "text": "1,433",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Camera_dei_lord:2026-12-17"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 1312,
+          "text": "1,312",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Chambre_des_lords:2026-12-17"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 1237,
+          "text": "1,237",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Палата_лордов:2026-12-17"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:43Z",
+      "until": "2026-12-17T00:01:06Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o",
+          "cites": [
+            "wiki:2026-12-17:15"
+          ]
+        },
+        {
+          "label": "CNN",
+          "text": "Open",
+          "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+          "cites": [
+            "wiki:2026-12-17:15"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:07Z",
+      "until": "2026-12-17T00:01:14Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438",
+          "cites": [
+            "news:dw:4b93262b5143"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+          "cites": [
+            "news:aljazeera:aa6a95f57ca9"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+          "cites": [
+            "news:france24:acc21db59bb4"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+          "cites": [
+            "news:guardian:f82213171c15"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:15Z",
+      "until": "2026-12-17T00:01:35Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-17:15"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392186896:23"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:House_of_Lords:2026-12-17"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q11007:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:36Z",
+      "until": "2026-12-17T00:01:42Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-18T05:54:24Z"
+  }
+}

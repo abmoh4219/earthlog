@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "id": "story-2026-12-17-california-police-recover-200m-in-stolen-nvidia-chips-in-fre",
+  "title": "Nvidia",
+  "subtitle": "Tech & business · 17 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-17T00:00:00Z",
+    "end": "2026-12-17T00:01:48Z"
+  },
+  "focus": "2026-12-17T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -130,
+    "south": 29,
+    "east": -110,
+    "north": 45
+  },
+  "imagery": {
+    "day": "2026-12-17",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-17T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-17T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-17T00:00:58Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": -82,
+      "lat": 21.787499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T00:00:04Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:14Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:23Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:26Z",
+      "lon": -121.96666666667,
+      "lat": 36.550000000000004,
+      "range": 800000,
+      "heading": 18,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:29Z",
+      "lon": -121.96666666667,
+      "lat": 36.550000000000004,
+      "range": 724430.8110509933,
+      "heading": 9.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:31Z",
+      "lon": -121.96666666667,
+      "lat": 36.550000000000004,
+      "range": 656000,
+      "heading": 0.1999999999999993,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:34Z",
+      "lon": -121.96666666667,
+      "lat": 35.35,
+      "range": 2600000,
+      "heading": -10,
+      "pitch": -46,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:00:38Z",
+      "lon": -121.96666666667,
+      "lat": 35.35,
+      "range": 2354400.1359157283,
+      "heading": 0.5,
+      "pitch": -43.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:41Z",
+      "lon": -121.96666666667,
+      "lat": 35.35,
+      "range": 2132000,
+      "heading": 11,
+      "pitch": -41,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:44Z",
+      "lon": -121.96666666667,
+      "lat": 34.35,
+      "range": 4000000,
+      "heading": 8,
+      "pitch": -52,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:51Z",
+      "lon": -121.96666666667,
+      "lat": 34.35,
+      "range": 3622154.0552549665,
+      "heading": -6,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:00:57Z",
+      "lon": -121.96666666667,
+      "lat": 34.35,
+      "range": 3280000,
+      "heading": -20,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:02Z",
+      "lon": -66.97354264634227,
+      "lat": 62.10908883020917,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:04Z",
+      "lon": -66.97354264634227,
+      "lat": 62.10908883020917,
+      "range": 19921847.303902317,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:06Z",
+      "lon": -66.97354264634227,
+      "lat": 62.10908883020917,
+      "range": 18040000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:11Z",
+      "lon": -121.96666666667,
+      "lat": 33.35,
+      "range": 5500000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:13Z",
+      "lon": -121.96666666667,
+      "lat": 33.35,
+      "range": 4980461.825975579,
+      "heading": -9.7,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:15Z",
+      "lon": -121.96666666667,
+      "lat": 33.35,
+      "range": 4510000,
+      "heading": -19.4,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:19Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-17T00:01:21Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:24Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:27Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:34Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:40Z",
+      "lon": -120.98105544700302,
+      "lat": 36.87906293725883,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:43Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:44Z",
+      "lon": -120,
+      "lat": 36.3125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-17T00:01:48Z",
+      "lon": -145,
+      "lat": 36.3125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "text": "California police recover $200m in stolen Nvidia chips in freeway chase, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:08640abb45c3"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:08Z",
+      "text": "In November 2026, Nvidia said that four companies (Crusoe, Highrise AI, Nebius and SDS AI) would deploy more than 200,000 of its GPUs at AI data centers in Israel in phases through 2030.",
+      "cites": [
+        "wiki:rev:1392150541:94"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:16Z",
+      "text": "Nvidia Corporation is an American multinational technology company headquartered in Santa Clara, California.",
+      "cites": [
+        "wiki:rev:1392150541:0"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "text": "Nvidia is headquartered in Santa Clara, United States.",
+      "cites": [
+        "wd:Q182477:P159"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "text": "Founded in 1993 by Jensen Huang, Chris Malachowsky and Curtis Priem, led by Jensen Huang.",
+      "cites": [
+        "wd:Q182477:P571",
+        "wd:Q182477:P112",
+        "wd:Q182477:P169"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "text": "Revenue on record: $4.1 billion in 2007, $215.9 billion in 2025.",
+      "cites": [
+        "wd:Q182477:P2139:series"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:50Z",
+      "text": "Staff grew from 11,528 in 2018 to 42,000 in 2026.",
+      "cites": [
+        "wd:Q182477:P1128:series"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:00:58Z",
+      "text": "Companies it owns on record include Nvidia Ltd., Icera and 3 others.",
+      "cites": [
+        "wd:Q182477:P355:Q29000344",
+        "wd:Q182477:P355:Q5985959",
+        "wd:Q182477:P355:Q6817432",
+        "wd:Q182477:P355:Q6813052",
+        "wd:Q182477:P1830:Q392357"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:07Z",
+      "text": "233 Hacker News stories mentioned Nvidia in the two weeks to 17 December 2026.",
+      "cites": [
+        "hn:2026-12-17:Q182477"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "text": "DW headlined it: “$200 million of Nvidia chips found in stolen trucks in California”",
+      "cites": [
+        "news:dw:4a02552ce6ec"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:33Z",
+      "text": "Al Jazeera headlined it: “California police recover $200m in stolen Nvidia chips in freeway chase”",
+      "cites": [
+        "news:aljazeera:08640abb45c3"
+      ]
+    },
+    {
+      "t": "2026-12-17T00:01:41Z",
+      "text": "Sources: DW and Al Jazeera, Wikipedia articles, Wikimedia pageviews, Wikidata and Hacker News (via the Algolia search API). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392150541:94",
+        "views:en:Nvidia:30d",
+        "wd:Q182477:P571",
+        "hn:2026-12-17:Q182477"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -120,
+    "lat": 37,
+    "label": "California"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-17T00:00:24Z",
+      "title": "Headquarters"
+    },
+    {
+      "t": "2026-12-17T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-17T00:00:42Z",
+      "title": "The numbers"
+    },
+    {
+      "t": "2026-12-17T00:00:58Z",
+      "title": "Footprint"
+    },
+    {
+      "t": "2026-12-17T00:01:07Z",
+      "title": "Tech talk"
+    },
+    {
+      "t": "2026-12-17T00:01:16Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-17T00:01:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-17T00:01:41Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Nvidia",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "5 April 1993",
+          "cites": [
+            "wd:Q182477:P571"
+          ]
+        },
+        {
+          "label": "Founded by",
+          "text": "Jensen Huang, Chris Malachowsky and Curtis Priem",
+          "cites": [
+            "wd:Q182477:P112"
+          ]
+        },
+        {
+          "label": "Chief executive",
+          "text": "Jensen Huang",
+          "cites": [
+            "wd:Q182477:P169"
+          ]
+        },
+        {
+          "label": "Industry",
+          "text": "semiconductor industry",
+          "cites": [
+            "wd:Q182477:P452"
+          ]
+        },
+        {
+          "label": "Owned by",
+          "text": "Jensen Huang",
+          "cites": [
+            "wd:Q182477:P127"
+          ]
+        },
+        {
+          "label": "Listed on",
+          "text": "Nasdaq",
+          "cites": [
+            "wd:Q182477:P414"
+          ]
+        },
+        {
+          "label": "Employees",
+          "text": "42,000 (2026)",
+          "cites": [
+            "wd:Q182477:P1128:latest"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "nvidia.com",
+          "url": "https://www.nvidia.com/",
+          "cites": [
+            "wd:Q182477:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:33Z",
+      "until": "2026-12-17T00:00:42Z"
+    },
+    {
+      "id": "revenue",
+      "kind": "line",
+      "title": "Revenue (USD)",
+      "unit": "per year",
+      "note": "As recorded in Wikidata.",
+      "series": [
+        {
+          "label": "Revenue",
+          "color": "#4cc9e8",
+          "points": [
+            {
+              "x": "2007",
+              "y": 4097860000
+            },
+            {
+              "x": "2008",
+              "y": 3424859000
+            },
+            {
+              "x": "2009",
+              "y": 3326445000
+            },
+            {
+              "x": "2010",
+              "y": 3543309000
+            },
+            {
+              "x": "2011",
+              "y": 3997930000
+            },
+            {
+              "x": "2012",
+              "y": 4280159000
+            },
+            {
+              "x": "2013",
+              "y": 4130000000
+            },
+            {
+              "x": "2014",
+              "y": 4682000000
+            },
+            {
+              "x": "2015",
+              "y": 5010000000
+            },
+            {
+              "x": "2016",
+              "y": 6910000000
+            },
+            {
+              "x": "2017",
+              "y": 9714000000
+            },
+            {
+              "x": "2018",
+              "y": 11716000000
+            },
+            {
+              "x": "2019",
+              "y": 10918000000
+            },
+            {
+              "x": "2020",
+              "y": 16675000000
+            },
+            {
+              "x": "2021",
+              "y": 26914000000
+            },
+            {
+              "x": "2022",
+              "y": 26974000000
+            },
+            {
+              "x": "2023",
+              "y": 60922000000
+            },
+            {
+              "x": "2024",
+              "y": 130497000000
+            },
+            {
+              "x": "2025",
+              "y": 215938000000
+            }
+          ],
+          "cites": [
+            "wd:Q182477:P2139:series"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:43Z",
+      "until": "2026-12-17T00:00:58Z"
+    },
+    {
+      "id": "staff",
+      "kind": "line",
+      "title": "Employees",
+      "unit": "people",
+      "note": "As recorded in Wikidata.",
+      "series": [
+        {
+          "label": "Employees",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2018",
+              "y": 11528
+            },
+            {
+              "x": "2020",
+              "y": 13775
+            },
+            {
+              "x": "2025",
+              "y": 36000
+            },
+            {
+              "x": "2026",
+              "y": 42000
+            }
+          ],
+          "cites": [
+            "wd:Q182477:P1128:series"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:00:43Z",
+      "until": "2026-12-17T00:00:58Z"
+    },
+    {
+      "id": "hn",
+      "kind": "line",
+      "title": "Hacker News stories a day",
+      "unit": "stories",
+      "note": "Stories with \"Nvidia\" in the title, over 14 days.",
+      "series": [
+        {
+          "label": "Nvidia",
+          "color": "#4cc9e8",
+          "points": [
+            {
+              "x": "12-04",
+              "y": 19
+            },
+            {
+              "x": "12-05",
+              "y": 12
+            },
+            {
+              "x": "12-06",
+              "y": 10
+            },
+            {
+              "x": "12-07",
+              "y": 23
+            },
+            {
+              "x": "12-08",
+              "y": 35
+            },
+            {
+              "x": "12-09",
+              "y": 21
+            },
+            {
+              "x": "12-10",
+              "y": 28
+            },
+            {
+              "x": "12-11",
+              "y": 18
+            },
+            {
+              "x": "12-12",
+              "y": 5
+            },
+            {
+              "x": "12-13",
+              "y": 5
+            },
+            {
+              "x": "12-14",
+              "y": 10
+            },
+            {
+              "x": "12-15",
+              "y": 19
+            },
+            {
+              "x": "12-16",
+              "y": 17
+            },
+            {
+              "x": "12-17",
+              "y": 11
+            }
+          ],
+          "cites": [
+            "hn:2026-12-17:Q182477"
+          ]
+        }
+      ],
+      "mark": 13,
+      "t": "2026-12-17T00:01:08Z",
+      "until": "2026-12-17T00:01:16Z"
+    },
+    {
+      "id": "hn-top",
+      "kind": "facts",
+      "title": "Most discussed",
+      "items": [
+        {
+          "label": "768 points",
+          "text": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "url": "https://news.ycombinator.com/item?id=50787332",
+          "cites": [
+            "hn:2026-12-17:Q182477"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:08Z",
+      "until": "2026-12-17T00:01:16Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488",
+          "cites": [
+            "news:dw:4a02552ce6ec"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase",
+          "cites": [
+            "news:aljazeera:08640abb45c3"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:26Z",
+      "until": "2026-12-17T00:01:41Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392150541:94"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Nvidia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q182477:P571"
+          ]
+        },
+        {
+          "label": "Hacker News (via the Algolia search API)",
+          "text": "No licence stated: story counts ",
+          "url": "https://news.ycombinator.com/",
+          "cites": [
+            "hn:2026-12-17:Q182477"
+          ]
+        }
+      ],
+      "t": "2026-12-17T00:01:42Z",
+      "until": "2026-12-17T00:01:48Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-18T05:54:24Z"
+  }
+}

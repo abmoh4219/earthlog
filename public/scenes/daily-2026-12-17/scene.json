@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-17",
+  "title": "The world on 17 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-17T00:00:00Z",
+    "end": "2026-12-18T00:00:00Z"
+  },
+  "focus": "2026-12-17T04:20:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-17",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "lon": 120.3596,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T04:20:00Z",
+      "lon": 120.3596,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-17T14:36:57Z",
+      "lon": 120.3596,
+      "lat": -8.7669,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-17T19:46:37Z",
+      "lon": 120.3596,
+      "lat": -8.7669,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": 120.3596,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-17T00:00:00Z",
+      "speed": 1800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-17T04:20:00Z",
+      "text": "04:20 UTC. Internet outage signal in Malaysia: responsive address blocks down to 77% of normal.",
+      "cites": [
+        "ioda:MY:ping:2026-12-17T04:20Z",
+        "ioda:MY:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-17T14:36:57Z",
+      "text": "14:36 UTC. The day's strongest earthquake: magnitude 5.1, 13 km deep, 80 km N of Ruteng, Indonesia.",
+      "cites": [
+        "usgs:us7000u6t1"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-18T05:55:20Z"
+  }
+}

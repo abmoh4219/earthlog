@@ -1,0 +1,79 @@
+[
+  {
+    "id": "news:aljazeera:17c0887f426b",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-17T00:00:00Z",
+    "label": "Al Jazeera: Another miserable night in Gaza (00:07 UTC)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza",
+    "quote": "Another miserable night in Gaza",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:a23da3bccc59",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-17T00:00:00Z",
+    "label": "BBC News: Israel's new government condemned for advancing plans for 3,000 settler homes (15:55 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+    "quote": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "precision": "day"
+  },
+  {
+    "id": "news:sky:65e5290313b0",
+    "kind": "report",
+    "source": "outlet:sky",
+    "t": "2026-12-17T00:00:00Z",
+    "label": "Sky News: Israel approves new West Bank settler plans - but orders illegal homes evacuation (21:20 UTC)",
+    "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+    "quote": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1392127964:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-17T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"West Bank\" (revision of 2026-12-17 21:37 UTC)",
+    "quote": "The West Bank is the larger of the two Palestinian territories (the other being the Gaza Strip) that make up Palestine.",
+    "url": "https://en.wikipedia.org/w/index.php?title=West_Bank&oldid=1392127964"
+  },
+  {
+    "id": "views:en:West_Bank:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-17T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"West Bank\", 18 November 2026 to 17 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=West_Bank&range=latest-30"
+  },
+  {
+    "id": "wd:Q36678:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-17T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"West Bank\": location Southern Levant",
+    "url": "https://www.wikidata.org/wiki/Q36678#P276"
+  },
+  {
+    "id": "wd:Q36678:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-17T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"West Bank\": founded 1949",
+    "url": "https://www.wikidata.org/wiki/Q36678#P571"
+  },
+  {
+    "id": "wd:Q36678:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-17T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"West Bank\": country Palestine, Israel",
+    "url": "https://www.wikidata.org/wiki/Q36678#P17"
+  }
+]
