@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "id": "story-2026-12-18-the-houthis-attack-a-power-station-in-jazan-province",
+  "title": "The Houthis attack a power station in Jazan Province",
+  "subtitle": "Conflict · 18 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-18T00:01:16Z"
+  },
+  "focus": "2026-12-18T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 32.5,
+    "south": 9.5,
+    "east": 52.5,
+    "north": 25.5
+  },
+  "imagery": {
+    "day": "2026-12-18",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-18T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-18T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-18T00:00:52Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": 80.5,
+      "lat": 10.0875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T00:00:04Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:14Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:23Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:26Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:27Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 996092.3651951158,
+      "heading": 5.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:28Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 902000,
+      "heading": -1,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:31Z",
+      "lon": 42.5,
+      "lat": 15.5,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:41Z",
+      "lon": 42.5,
+      "lat": 15.5,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:51Z",
+      "lon": 42.5,
+      "lat": 15.5,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:54Z",
+      "lon": 43.31612982038584,
+      "lat": 17.19750000390719,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:57Z",
+      "lon": 43.31612982038584,
+      "lat": 17.19750000390719,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:00Z",
+      "lon": 43.31612982038584,
+      "lat": 17.19750000390719,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:03Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:06Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:08Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:11Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:12Z",
+      "lon": 42.5,
+      "lat": 16.8125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:16Z",
+      "lon": 17.5,
+      "lat": 16.8125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "text": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+      "cites": [
+        "wiki:2026-12-18:1"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:08Z",
+      "text": "On 16 December, the coalition said in a statement that a hostile projectile fell in the industrial area of Ahad Al-Masarihah in Jazan Province.",
+      "cites": [
+        "wiki:rev:1391581799:144"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:16Z",
+      "text": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan,…",
+      "cites": [
+        "wiki:rev:1391581799:0"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:29Z",
+      "text": "The article lists two sides: (from 2026), (from 2021); Supreme Political Council (SPC).",
+      "cites": [
+        "wiki:box:1391581799:side-1",
+        "wiki:box:1391581799:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:41Z",
+      "text": "Casualties, as Wikipedia records them from its sources: Thousands of Yemeni civilians killed and wounded, 500+ Saudi civilians killed.",
+      "cites": [
+        "wiki:box:1391581799:casualties"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:52Z",
+      "text": "Also named in the reports: Najran Province.",
+      "cites": [
+        "wiki:2026-12-18:1"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:01Z",
+      "text": "Reported by Al Arabiya.",
+      "cites": [
+        "wiki:2026-12-18:1"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:09Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-18:1",
+        "wiki:rev:1391581799:144",
+        "views:en:Houthi–Saudi_conflict:30d",
+        "wd:Q20896823:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SA",
+    "lon": 42.5,
+    "lat": 17.5,
+    "label": "Jazan Province"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-18T00:00:29Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-18T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-18T00:01:01Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-18T00:01:09Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "(from 2026), (from 2021)",
+          "cites": [
+            "wiki:box:1391581799:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Supreme Political Council (SPC)",
+          "cites": [
+            "wiki:box:1391581799:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "Ongoing; Ceasefire declared on March 30, 2022; Escalation during the 2026 Iran War",
+          "cites": [
+            "wiki:box:1391581799:status"
+          ]
+        },
+        {
+          "label": "Casualties",
+          "text": "Thousands of Yemeni civilians killed and wounded, 500+ Saudi civilians killed",
+          "cites": [
+            "wiki:box:1391581799:casualties"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:30Z",
+      "until": "2026-12-18T00:00:52Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Arabiya",
+          "text": "Open",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says",
+          "cites": [
+            "wiki:2026-12-18:1"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:02Z",
+      "until": "2026-12-18T00:01:09Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-18:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391581799:144"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Houthi–Saudi_conflict:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q20896823:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:10Z",
+      "until": "2026-12-18T00:01:16Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-19T05:43:28Z"
+  }
+}

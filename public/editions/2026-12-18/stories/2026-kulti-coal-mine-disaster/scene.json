@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "id": "story-2026-12-18-2026-kulti-coal-mine-disaster",
+  "title": "2026 Kulti coal mine disaster",
+  "subtitle": "Accident · 18 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-18T00:01:18Z"
+  },
+  "focus": "2026-12-18T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 76.99,
+    "south": 15.68,
+    "east": 96.99,
+    "north": 31.68
+  },
+  "imagery": {
+    "day": "2026-12-18",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-site.json",
+      "name": "site",
+      "from": "2026-12-18T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": 124.99000000000001,
+      "lat": 13.795499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T00:00:04Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:14Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:23Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:26Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 140000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:29Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 126775.39193392382,
+      "heading": 14.3,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:32Z",
+      "lon": 86.99,
+      "lat": 23.68,
+      "range": 114800,
+      "heading": 4.600000000000001,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:35Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:38Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:41Z",
+      "lon": 87.68285453082751,
+      "lat": 22.826500671320673,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:44Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:47Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:49Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:52Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:01Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:10Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:13Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:14Z",
+      "lon": 86.99,
+      "lat": 22.9925,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:18Z",
+      "lon": 61.99000000000001,
+      "lat": 22.9925,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "text": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
+      "cites": [
+        "wiki:2026-12-18:3"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:08Z",
+      "text": "He also made an urgent mentioning before the three-member Bench of the NGT on 17 December, seeking the Tribunal's intervention.",
+      "cites": [
+        "wiki:rev:1392313329:20"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:16Z",
+      "text": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine.",
+      "cites": [
+        "wiki:rev:1392313329:0"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:33Z",
+      "text": "Also named in the reports: West Bengal.",
+      "cites": [
+        "wiki:2026-12-18:3"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:42Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-18:3"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:50Z",
+      "text": "DW headlined it: “India news: West Bengal coal mine blast toll rises to 42”",
+      "cites": [
+        "news:dw:17e86af0bb27"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:57Z",
+      "text": "Sky News headlined it: “India mine explosion deaths rise as hopes fade of finding survivors”",
+      "cites": [
+        "news:sky:cf0705e82120"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:04Z",
+      "text": "France 24 headlined it: “Dozens dead in India coal mine explosion, rescuers still searching for survivors”",
+      "cites": [
+        "news:france24:ef739982a15e"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:11Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-18:3",
+        "wiki:rev:1392313329:20",
+        "views:en:2026_Kulti_coal_mine_disaster:30d",
+        "wd:Q142645458:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 86.99,
+    "lat": 23.68,
+    "label": "Asansol"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "title": "The site"
+    },
+    {
+      "t": "2026-12-18T00:00:33Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-18T00:00:42Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-18T00:00:50Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-18T00:01:11Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
+          "cites": [
+            "wiki:2026-12-18:3"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:43Z",
+      "until": "2026-12-18T00:00:50Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614",
+          "cites": [
+            "news:dw:17e86af0bb27"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+          "cites": [
+            "news:sky:cf0705e82120"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+          "cites": [
+            "news:france24:ef739982a15e"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs",
+          "cites": [
+            "news:aljazeera:cddfdf67478e"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:51Z",
+      "until": "2026-12-18T00:01:11Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-18:3"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392313329:20"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Kulti_coal_mine_disaster:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142645458:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:12Z",
+      "until": "2026-12-18T00:01:18Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-19T05:43:28Z"
+  }
+}

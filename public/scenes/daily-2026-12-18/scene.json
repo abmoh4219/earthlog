@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-18",
+  "title": "The world on 18 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-19T00:00:00Z"
+  },
+  "focus": "2026-12-18T00:50:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-18",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": 42.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T00:50:00Z",
+      "lon": 42.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T03:12:16Z",
+      "lon": 42.5,
+      "lat": 16.86,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T04:30:30Z",
+      "lon": 42.5,
+      "lat": 16.86,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T05:34:32Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T07:13:23Z",
+      "lon": 86.99,
+      "lat": 23.04,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T08:34:17Z",
+      "lon": -76,
+      "lat": 42.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T10:27:25Z",
+      "lon": -76,
+      "lat": 42.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T12:00:00Z",
+      "lon": 35.38333333,
+      "lat": 32.52666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T13:18:14Z",
+      "lon": 35.38333333,
+      "lat": 32.52666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T14:22:16Z",
+      "lon": 147.6085,
+      "lat": 43.1464,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T15:40:30Z",
+      "lon": 147.6085,
+      "lat": 43.1464,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T16:44:32Z",
+      "lon": 12.58,
+      "lat": 34.875,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T18:02:46Z",
+      "lon": 12.58,
+      "lat": 34.875,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T19:06:48Z",
+      "lon": -77.04833333,
+      "lat": 38.25416667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T20:51:29Z",
+      "lon": -77.04833333,
+      "lat": 38.25416667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-18T22:17:08Z",
+      "lon": 60.16666667,
+      "lat": 32.89333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-18T23:13:42Z",
+      "lon": 60.16666667,
+      "lat": 32.89333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "lon": 60.16666667,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "speed": 1067
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-18T00:50:00Z",
+      "text": "00:50 UTC. Internet outage signal in Angola: responsive address blocks down to 71% of normal.",
+      "cites": [
+        "ioda:AO:ping:2026-12-18T00:50Z",
+        "ioda:AO:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-18T03:12:16Z",
+      "text": "Conflict: The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+      "cites": [
+        "wiki:2026-12-18:1"
+      ]
+    },
+    {
+      "t": "2026-12-18T05:34:32Z",
+      "text": "Disaster: Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
+      "cites": [
+        "wiki:2026-12-18:3"
+      ]
+    },
+    {
+      "t": "2026-12-18T08:34:17Z",
+      "text": "Law & crime: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian…",
+      "cites": [
+        "wiki:2026-12-18:5"
+      ]
+    },
+    {
+      "t": "2026-12-18T12:00:00Z",
+      "text": "Conflict: The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027…",
+      "cites": [
+        "wiki:2026-12-18:2"
+      ]
+    },
+    {
+      "t": "2026-12-18T14:22:16Z",
+      "text": "12:54 UTC. The day's strongest earthquake: magnitude 7.1, 80 km deep, East of Hokkaido, Japan.",
+      "cites": [
+        "usgs:us7000u727"
+      ]
+    },
+    {
+      "t": "2026-12-18T16:44:32Z",
+      "text": "Disaster: A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people…",
+      "cites": [
+        "wiki:2026-12-18:4"
+      ]
+    },
+    {
+      "t": "2026-12-18T19:06:48Z",
+      "text": "Law & crime: The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+      "cites": [
+        "wiki:2026-12-18:6"
+      ]
+    },
+    {
+      "t": "2026-12-18T22:17:08Z",
+      "text": "Law & crime: Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
+      "cites": [
+        "wiki:2026-12-18:7"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-19T05:44:26Z"
+  }
+}

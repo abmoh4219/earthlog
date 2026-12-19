@@ -1,0 +1,150 @@
+[
+  {
+    "id": "views:en:Harvest_now,_decrypt_later:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "label": "English Wikipedia: 126,206 readers of \"Harvest now, decrypt later\" on 18 Dec 2026",
+    "value": 126206,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Harvest_now,_decrypt_later:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "label": "\"Harvest now, decrypt later\": normally a median of 133 readers a day (8 to 60 days before)",
+    "value": 133,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q117476494:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-18T00:00:00Z",
+    "label": "Wikidata: \"harvest now, decrypt later\" is an instance of strategy, type of cryptographic attack",
+    "url": "https://www.wikidata.org/wiki/Q117476494",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1392156226:2",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Harvest now, decrypt later\" (revision of 2026-12-18 01:21 UTC)",
+    "quote": "In November 2026, the United States–China Economic and Security Review Commission warned that Chinese hacking groups were harvesting vast numbers of encrypted Western files for possible later decryption.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Harvest_now%2C_decrypt_later&oldid=1392156226"
+  },
+  {
+    "id": "wiki:rev:1392156226:1",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Harvest now, decrypt later\" (revision of 2026-12-18 01:21 UTC)",
+    "quote": "A cited historical precedent for HNDL is the Venona project, a U.S. counterintelligence program initiated during World War II that collected encrypted Soviet messages beginning in 1943 but only saw decryption begin in 1946.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Harvest_now%2C_decrypt_later&oldid=1392156226"
+  },
+  {
+    "id": "wiki:rev:1392156226:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Harvest now, decrypt later\" (revision of 2026-12-18 01:21 UTC)",
+    "quote": "In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption technology that would render it readable in the future.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Harvest_now%2C_decrypt_later&oldid=1392156226"
+  },
+  {
+    "id": "views:en:Harvest_now,_decrypt_later:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Harvest now, decrypt later\", 19 November 2026 to 18 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Harvest_now%2C_decrypt_later&range=latest-30"
+  },
+  {
+    "id": "views:pt:Recolher_agora,_decriptar_depois:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Portuguese Wikipedia: 60 readers of \"Recolher agora, decriptar depois\" on 18 December 2026",
+    "value": 60,
+    "unit": "readers",
+    "url": "https://pt.wikipedia.org/wiki/Recolher_agora%2C_decriptar_depois"
+  },
+  {
+    "id": "views:fr:Récolter_maintenant,_déchiffrer_plus_tard:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "French Wikipedia: 51 readers of \"Récolter maintenant, déchiffrer plus tard\" on 18 December 2026",
+    "value": 51,
+    "unit": "readers",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9colter_maintenant%2C_d%C3%A9chiffrer_plus_tard"
+  },
+  {
+    "id": "views:ja:ハーヴェスト・ナウ、ディクリプト・レイター:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Japanese Wikipedia: 48 readers of \"ハーヴェスト・ナウ、ディクリプト・レイター\" on 18 December 2026",
+    "value": 48,
+    "unit": "readers",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%B4%E3%82%A7%E3%82%B9%E3%83%88%E3%83%BB%E3%83%8A%E3%82%A6%E3%80%81%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%BB%E3%83%AC%E3%82%A4%E3%82%BF%E3%83%BC"
+  },
+  {
+    "id": "views:zh:先竊取，後解密:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Chinese Wikipedia: 34 readers of \"先竊取，後解密\" on 18 December 2026",
+    "value": 34,
+    "unit": "readers",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%88%E7%AB%8A%E5%8F%96%EF%BC%8C%E5%BE%8C%E8%A7%A3%E5%AF%86"
+  },
+  {
+    "id": "views:fa:اکنون_گردآوری،_بعداً_رمزگشایی:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Persian Wikipedia: 1 readers of \"اکنون گردآوری، بعداً رمزگشایی\" on 18 December 2026",
+    "value": 1,
+    "unit": "readers",
+    "url": "https://fa.wikipedia.org/wiki/%D8%A7%DA%A9%D9%86%D9%88%D9%86_%DA%AF%D8%B1%D8%AF%D8%A2%D9%88%D8%B1%DB%8C%D8%8C_%D8%A8%D8%B9%D8%AF%D8%A7%D9%8B_%D8%B1%D9%85%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C"
+  },
+  {
+    "id": "views:ko:수확_후_해독:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Korean Wikipedia: 1 readers of \"수확 후 해독\" on 18 December 2026",
+    "value": 1,
+    "unit": "readers",
+    "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%99%95_%ED%9B%84_%ED%95%B4%EB%8F%85"
+  },
+  {
+    "id": "views:cs:Harvest_now,_decrypt_later:2026-12-18",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-18T00:00:00Z",
+    "precision": "day",
+    "label": "Czech Wikipedia: 1 readers of \"Harvest now, decrypt later\" on 18 December 2026",
+    "value": 1,
+    "unit": "readers",
+    "url": "https://cs.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+  }
+]

@@ -1,0 +1,816 @@
+{
+  "version": 1,
+  "id": "story-2026-12-18-luigi-mangione",
+  "title": "Luigi Mangione",
+  "subtitle": "People · 18 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-18T00:01:51Z"
+  },
+  "focus": "2026-12-18T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -86,
+    "south": 35,
+    "east": -66,
+    "north": 51
+  },
+  "imagery": {
+    "day": "2026-12-18",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-18T00:00:51Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-18T00:00:51Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-18T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-18T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": -38,
+      "lat": 25.3875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T00:00:04Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:14Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:23Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:27Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:29Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:31Z",
+      "lon": -76.609444444444,
+      "lat": 38.493055555556005,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:35Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 14686401.312309368,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:38Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 13299102.01762081,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:41Z",
+      "lon": -84.55232782751789,
+      "lat": 36.89470489959895,
+      "range": 12042849.076093681,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:45Z",
+      "lon": -76.31312085751453,
+      "lat": 40.89692906850739,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:48Z",
+      "lon": -76.31312085751453,
+      "lat": 40.89692906850739,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:50Z",
+      "lon": -76.31312085751453,
+      "lat": 40.89692906850739,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:55Z",
+      "lon": 22.381671677665015,
+      "lat": 41.89025009530979,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:01:05Z",
+      "lon": 22.381671677665015,
+      "lat": 41.89025009530979,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:14Z",
+      "lon": 22.381671677665015,
+      "lat": 41.89025009530979,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:18Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:01:20Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:22Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:25Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:34Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:43Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:46Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:47Z",
+      "lon": -76,
+      "lat": 42.3125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:01:51Z",
+      "lon": -101,
+      "lat": 42.3125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "text": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
+      "cites": [
+        "wiki:2026-12-18:5"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:08Z",
+      "text": "On December 18, 2026, he was sentenced to more than 35 years in federal prison.",
+      "cites": [
+        "wiki:rev:1392343559:7"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:16Z",
+      "text": "Luigi Nicholas Mangione (born May 6, 1998) is an American convicted murderer who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024.",
+      "cites": [
+        "wiki:rev:1392343559:0"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "text": "Luigi Mangione was born on 6 May 1998 in Towson.",
+      "cites": [
+        "wd:Q131411648:P569",
+        "wd:Q131411648:P19"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:32Z",
+      "text": "Educated at Gilman School and University of Pennsylvania.",
+      "cites": [
+        "wd:Q131411648:P69:Q5562478",
+        "wd:Q131411648:P69:Q49117",
+        "wd:Q131411648:P69:Q49117"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:37Z",
+      "text": "Worked for TrueCar.",
+      "cites": [
+        "wd:Q131411648:P108:Q7847309"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:42Z",
+      "text": "Also named in the reports: Towson.",
+      "cites": [
+        "wiki:2026-12-18:5"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:51Z",
+      "text": "115,920 people read about it on 18 December 2026: about 30× the usual.",
+      "cites": [
+        "views:en:Luigi_Mangione:2026-12-18",
+        "views:en:Luigi_Mangione:prior"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:59Z",
+      "text": "Read in 11 languages; after English, most in Spanish (5,003).",
+      "cites": [
+        "views:en:Luigi_Mangione:2026-12-18",
+        "views:es:Luigi_Mangione:2026-12-18"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:07Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:es:Luigi_Mangione:2026-12-18",
+        "views:de:Luigi_Mangione:2026-12-18",
+        "views:pt:Luigi_Mangione:2026-12-18",
+        "views:nl:Luigi_Mangione:2026-12-18",
+        "views:ru:Манджоне,_Луиджи:2026-12-18",
+        "views:pl:Luigi_Mangione:2026-12-18"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:15Z",
+      "text": "Reported by Reuters.",
+      "cites": [
+        "wiki:2026-12-18:5"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:23Z",
+      "text": "DW headlined it: “Luigi Mangione gets 35 years in prison over healthcare CEO killing”",
+      "cites": [
+        "news:dw:cc2c663e4ed8"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:30Z",
+      "text": "France 24 headlined it: “Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing”",
+      "cites": [
+        "news:france24:d1395ee1e71c"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:37Z",
+      "text": "The Guardian headlined it: “Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO”",
+      "cites": [
+        "news:guardian:58b8ca80cd27"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:01:44Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-18:5",
+        "wiki:rev:1392343559:7",
+        "views:en:Luigi_Mangione:2026-12-18",
+        "wd:Q131411648:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -76,
+    "lat": 43,
+    "label": "New York"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-18T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-18T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-18T00:00:51Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-18T00:01:15Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-18T00:01:23Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-18T00:01:44Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1998 born",
+          "text": "Towson",
+          "cites": [
+            "wd:Q131411648:P19"
+          ]
+        },
+        {
+          "label": "2012–16",
+          "text": "Gilman School",
+          "cites": [
+            "wd:Q131411648:P69:Q5562478"
+          ]
+        },
+        {
+          "label": "2016–20",
+          "text": "University of Pennsylvania",
+          "cites": [
+            "wd:Q131411648:P69:Q49117"
+          ]
+        },
+        {
+          "label": "2019–20",
+          "text": "University of Pennsylvania",
+          "cites": [
+            "wd:Q131411648:P69:Q49117"
+          ]
+        },
+        {
+          "label": "2020–23",
+          "text": "TrueCar",
+          "cites": [
+            "wd:Q131411648:P108:Q7847309"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:33Z",
+      "until": "2026-12-18T00:00:42Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Luigi Mangione",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-19",
+              "y": 3139
+            },
+            {
+              "x": "11-20",
+              "y": 2622
+            },
+            {
+              "x": "11-21",
+              "y": 3159
+            },
+            {
+              "x": "11-22",
+              "y": 3432
+            },
+            {
+              "x": "11-23",
+              "y": 3402
+            },
+            {
+              "x": "11-24",
+              "y": 3142
+            },
+            {
+              "x": "11-25",
+              "y": 2845
+            },
+            {
+              "x": "11-26",
+              "y": 2701
+            },
+            {
+              "x": "11-27",
+              "y": 3701
+            },
+            {
+              "x": "11-28",
+              "y": 3419
+            },
+            {
+              "x": "11-29",
+              "y": 3135
+            },
+            {
+              "x": "11-30",
+              "y": 3546
+            },
+            {
+              "x": "12-01",
+              "y": 3402
+            },
+            {
+              "x": "12-02",
+              "y": 3365
+            },
+            {
+              "x": "12-03",
+              "y": 3445
+            },
+            {
+              "x": "12-04",
+              "y": 4462
+            },
+            {
+              "x": "12-05",
+              "y": 12323
+            },
+            {
+              "x": "12-06",
+              "y": 19367
+            },
+            {
+              "x": "12-07",
+              "y": 15572
+            },
+            {
+              "x": "12-08",
+              "y": 11274
+            },
+            {
+              "x": "12-09",
+              "y": 7603
+            },
+            {
+              "x": "12-10",
+              "y": 21207
+            },
+            {
+              "x": "12-11",
+              "y": 14024
+            },
+            {
+              "x": "12-12",
+              "y": 7064
+            },
+            {
+              "x": "12-13",
+              "y": 7908
+            },
+            {
+              "x": "12-14",
+              "y": 9672
+            },
+            {
+              "x": "12-15",
+              "y": 6247
+            },
+            {
+              "x": "12-16",
+              "y": 4661
+            },
+            {
+              "x": "12-17",
+              "y": 5051
+            },
+            {
+              "x": "12-18",
+              "y": 115920
+            }
+          ],
+          "cites": [
+            "views:en:Luigi_Mangione:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-18T00:00:52Z",
+      "until": "2026-12-18T00:01:15Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 115920,
+          "text": "115,920",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 5003,
+          "text": "5,003",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 4470,
+          "text": "4,470",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 1390,
+          "text": "1,390",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "value": 871,
+          "text": "871",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 818,
+          "text": "818",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Манджоне,_Луиджи:2026-12-18"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 426,
+          "text": "426",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:Luigi_Mangione:2026-12-18"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:52Z",
+      "until": "2026-12-18T00:01:15Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+          "cites": [
+            "wiki:2026-12-18:5"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:16Z",
+      "until": "2026-12-18T00:01:23Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160",
+          "cites": [
+            "news:dw:cc2c663e4ed8"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "cites": [
+            "news:france24:d1395ee1e71c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+          "cites": [
+            "news:guardian:58b8ca80cd27"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+          "cites": [
+            "news:bbc:5ed5bc84d5fa"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect",
+          "cites": [
+            "news:aljazeera:c3c61239fd2c"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:24Z",
+      "until": "2026-12-18T00:01:44Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-18:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392343559:7"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Luigi_Mangione:2026-12-18"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q131411648:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:01:45Z",
+      "until": "2026-12-18T00:01:51Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-19T05:43:28Z"
+  }
+}

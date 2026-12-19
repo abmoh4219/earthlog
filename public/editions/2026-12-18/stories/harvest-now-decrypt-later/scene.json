@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "id": "story-2026-12-18-harvest-now-decrypt-later",
+  "title": "Harvest now, decrypt later",
+  "subtitle": "Conflict · 18 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-18T00:00:43Z"
+  },
+  "focus": "2026-12-18T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-18",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-18T00:00:24Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-18T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "lon": 38,
+      "lat": 12,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-18T00:00:04Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:14Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 31874955.686243705,
+      "heading": 14,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:23Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 28864000,
+      "heading": 28,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:28Z",
+      "lon": 62.91649469195227,
+      "lat": 51.53498177951878,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:32Z",
+      "lon": 62.91649469195227,
+      "lat": 51.53498177951878,
+      "range": 19921847.303902317,
+      "heading": -12.100000000000001,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:35Z",
+      "lon": 62.91649469195227,
+      "lat": 51.53498177951878,
+      "range": 18040000,
+      "heading": -24.200000000000003,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:39Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 41600000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-18T00:00:40Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 34112000,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-18T00:00:43Z",
+      "lon": -25,
+      "lat": 20,
+      "range": 102336000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "text": "In November 2026, the United States–China Economic and Security Review Commission warned that Chinese hacking groups were harvesting vast numbers of encrypted Western files for possible later decryption.",
+      "cites": [
+        "wiki:rev:1392156226:2"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:08Z",
+      "text": "A cited historical precedent for HNDL is the Venona project, a U.S. counterintelligence program initiated during World War II that collected encrypted Soviet messages beginning in 1943…",
+      "cites": [
+        "wiki:rev:1392156226:1"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:16Z",
+      "text": "In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption…",
+      "cites": [
+        "wiki:rev:1392156226:0"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "text": "126,206 people read about it on 18 December 2026: about 949× the usual.",
+      "cites": [
+        "views:en:Harvest_now,_decrypt_later:2026-12-18",
+        "views:en:Harvest_now,_decrypt_later:prior"
+      ]
+    },
+    {
+      "t": "2026-12-18T00:00:36Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392156226:2",
+        "views:en:Harvest_now,_decrypt_later:2026-12-18",
+        "wd:Q117476494:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-18T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-18T00:00:24Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-18T00:00:36Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Harvest now, decrypt later",
+          "color": "#ec5a52",
+          "points": [
+            {
+              "x": "11-19",
+              "y": 130
+            },
+            {
+              "x": "11-20",
+              "y": 119
+            },
+            {
+              "x": "11-21",
+              "y": 94
+            },
+            {
+              "x": "11-22",
+              "y": 113
+            },
+            {
+              "x": "11-23",
+              "y": 142
+            },
+            {
+              "x": "11-24",
+              "y": 142
+            },
+            {
+              "x": "11-25",
+              "y": 220
+            },
+            {
+              "x": "11-26",
+              "y": 283
+            },
+            {
+              "x": "11-27",
+              "y": 155
+            },
+            {
+              "x": "11-28",
+              "y": 200
+            },
+            {
+              "x": "11-29",
+              "y": 179
+            },
+            {
+              "x": "11-30",
+              "y": 538
+            },
+            {
+              "x": "12-01",
+              "y": 423
+            },
+            {
+              "x": "12-02",
+              "y": 405
+            },
+            {
+              "x": "12-03",
+              "y": 8108
+            },
+            {
+              "x": "12-04",
+              "y": 3189
+            },
+            {
+              "x": "12-05",
+              "y": 1465
+            },
+            {
+              "x": "12-06",
+              "y": 764
+            },
+            {
+              "x": "12-07",
+              "y": 1059
+            },
+            {
+              "x": "12-08",
+              "y": 809
+            },
+            {
+              "x": "12-09",
+              "y": 646
+            },
+            {
+              "x": "12-10",
+              "y": 549
+            },
+            {
+              "x": "12-11",
+              "y": 417
+            },
+            {
+              "x": "12-12",
+              "y": 268
+            },
+            {
+              "x": "12-13",
+              "y": 322
+            },
+            {
+              "x": "12-14",
+              "y": 399
+            },
+            {
+              "x": "12-15",
+              "y": 335
+            },
+            {
+              "x": "12-16",
+              "y": 404
+            },
+            {
+              "x": "12-17",
+              "y": 110187
+            },
+            {
+              "x": "12-18",
+              "y": 126206
+            }
+          ],
+          "cites": [
+            "views:en:Harvest_now,_decrypt_later:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-18T00:00:25Z",
+      "until": "2026-12-18T00:00:36Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 126206,
+          "text": "126,206",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:Harvest_now,_decrypt_later:2026-12-18"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 60,
+          "text": "60",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Recolher_agora,_decriptar_depois:2026-12-18"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 51,
+          "text": "51",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Récolter_maintenant,_déchiffrer_plus_tard:2026-12-18"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 48,
+          "text": "48",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:ハーヴェスト・ナウ、ディクリプト・レイター:2026-12-18"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 34,
+          "text": "34",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:先竊取，後解密:2026-12-18"
+          ]
+        },
+        {
+          "label": "Persian",
+          "value": 1,
+          "text": "1",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fa:اکنون_گردآوری،_بعداً_رمزگشایی:2026-12-18"
+          ]
+        },
+        {
+          "label": "Korean",
+          "value": 1,
+          "text": "1",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ko:수확_후_해독:2026-12-18"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:25Z",
+      "until": "2026-12-18T00:00:36Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392156226:2"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Harvest_now,_decrypt_later:2026-12-18"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q117476494:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-18T00:00:37Z",
+      "until": "2026-12-18T00:00:43Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-19T05:43:28Z"
+  }
+}
