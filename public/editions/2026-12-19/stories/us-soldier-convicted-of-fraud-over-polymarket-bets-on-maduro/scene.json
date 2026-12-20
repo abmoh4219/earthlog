@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "id": "story-2026-12-19-us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro",
+  "title": "Nicolás Maduro",
+  "subtitle": "People · 19 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-19T00:00:00Z",
+    "end": "2026-12-19T00:01:22Z"
+  },
+  "focus": "2026-12-19T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-19",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-19T00:00:17Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-19T00:00:25Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-19T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:10Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:16Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:20Z",
+      "lon": -66.91444444444444,
+      "lat": 9.60611111111111,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:22Z",
+      "lon": -66.91444444444444,
+      "lat": 9.60611111111111,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:24Z",
+      "lon": -66.91444444444444,
+      "lat": 9.60611111111111,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:28Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 10999086.408457724,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:31Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 9960096.359623732,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:34Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 9019250.854935333,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:37Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 10999086.408457724,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:41Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 9960096.359623732,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:44Z",
+      "lon": -68.888272935843,
+      "lat": 18.281669876264495,
+      "range": 9019250.854935333,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:48Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 10586289.866807021,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:51Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 9586293.192789903,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:53Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 8680757.690781757,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:56Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 10586289.866807021,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:05Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 10154012.531631825,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:14Z",
+      "lon": -80.30559801698126,
+      "lat": 23.693316932718584,
+      "range": 9739386.67746246,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:18Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:01:19Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:22Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "text": "US soldier convicted of fraud over Polymarket bets on Maduro's capture, DW reports.",
+      "cites": [
+        "news:dw:f4e57dd2688e"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:09Z",
+      "text": "Nicolás Maduro Moros (born 23 November 1962) is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug…",
+      "cites": [
+        "wiki:rev:1392063269:0"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:17Z",
+      "text": "Nicolás Maduro was born on 23 November 1962 in Caracas.",
+      "cites": [
+        "wd:Q58132:P569",
+        "wd:Q58132:P19"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:25Z",
+      "text": "2 places on record across a life.",
+      "cites": [
+        "wd:Q58132:P551:Q607224",
+        "wd:Q58132:P551:Q1925852"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:35Z",
+      "text": "10 awards on record, among them Order of José Martí (2013) and Person of the Year in Organized Crime and Corruption (Ironic denominación, not a real award) (2016).",
+      "cites": [
+        "wd:Q58132:P166:Q1991972",
+        "wd:Q58132:P166:Q104595803"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:54Z",
+      "text": "BBC News headlined it: “US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal”",
+      "cites": [
+        "news:bbc:f3ff40ae8bd4"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:01Z",
+      "text": "Sky News headlined it: “US soldier who bet over $400k on Maduro's capture found guilty of wire fraud”",
+      "cites": [
+        "news:sky:e0d5ec8f31b0"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:08Z",
+      "text": "DW headlined it: “US soldier convicted of fraud over Polymarket bets on Maduro's capture”",
+      "cites": [
+        "news:dw:f4e57dd2688e"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:15Z",
+      "text": "Sources: BBC News, Sky News, DW, France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392063269:0",
+        "views:en:Nicolás_Maduro:30d",
+        "wd:Q58132:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-19T00:00:17Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-19T00:00:25Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-19T00:00:35Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-19T00:00:45Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-19T00:00:54Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-19T00:01:15Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1962 born",
+          "text": "Caracas",
+          "cites": [
+            "wd:Q58132:P19"
+          ]
+        },
+        {
+          "label": "2013–26",
+          "text": "Miraflores Palace",
+          "cites": [
+            "wd:Q58132:P551:Q607224"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Metropolitan Detention Center, Brooklyn",
+          "cites": [
+            "wd:Q58132:P551:Q1925852"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:00:26Z",
+      "until": "2026-12-19T00:00:35Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2013",
+          "text": "Order of José Martí",
+          "cites": [
+            "wd:Q58132:P166:Q1991972"
+          ]
+        },
+        {
+          "label": "2016",
+          "text": "Person of the Year in Organized Crime and Corruption (Ironic denominación, not a real award)",
+          "cites": [
+            "wd:Q58132:P166:Q104595803"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Grand Collar of the Order of the Andes' Condor",
+          "cites": [
+            "wd:Q58132:P166:Q25708325"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of the Liberator",
+          "cites": [
+            "wd:Q58132:P166:Q2452975"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of the Liberator General San Martín",
+          "cites": [
+            "wd:Q58132:P166:Q1783970"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of Augusto César Sandino",
+          "cites": [
+            "wd:Q58132:P166:Q16141095"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:00:36Z",
+      "until": "2026-12-19T00:00:45Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+          "cites": [
+            "news:bbc:f3ff40ae8bd4"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+          "cites": [
+            "news:sky:e0d5ec8f31b0"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434",
+          "cites": [
+            "news:dw:f4e57dd2688e"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+          "cites": [
+            "news:france24:b5e9d18d7ec1"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others",
+          "cites": [
+            "news:aljazeera:0fb9fd63892c"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:00:55Z",
+      "until": "2026-12-19T00:01:15Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392063269:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Nicolás_Maduro:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q58132:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:01:16Z",
+      "until": "2026-12-19T00:01:22Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-20T05:38:41Z"
+  }
+}

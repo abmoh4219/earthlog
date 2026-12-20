@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "id": "story-2026-12-19-ray-gunn",
+  "title": "Ray Gunn",
+  "subtitle": "Culture · 19 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-19T00:00:00Z",
+    "end": "2026-12-19T00:01:31Z"
+  },
+  "focus": "2026-12-19T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-19",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-19T00:01:00Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-19T00:01:00Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-19T00:00:24Z",
+      "until": "2026-12-19T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-19T00:00:42Z",
+      "until": "2026-12-19T00:01:00Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-19T00:00:42Z",
+      "until": "2026-12-19T00:01:00Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-19T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:27Z",
+      "lon": -118.48138888889,
+      "lat": 31.821944444444004,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:34Z",
+      "lon": -118.48138888889,
+      "lat": 31.821944444444004,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:41Z",
+      "lon": -118.48138888889,
+      "lat": 31.821944444444004,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:45Z",
+      "lon": -95.36001928472675,
+      "lat": 38.76817723818455,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:00:52Z",
+      "lon": -95.36001928472675,
+      "lat": 38.76817723818455,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:00:59Z",
+      "lon": -95.36001928472675,
+      "lat": 38.76817723818455,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:04Z",
+      "lon": 37.33252657721163,
+      "lat": 43.53735262365305,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:01:14Z",
+      "lon": 37.33252657721163,
+      "lat": 43.53735262365305,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:23Z",
+      "lon": 37.33252657721163,
+      "lat": 43.53735262365305,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:27Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-19T00:01:28Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-19T00:01:31Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "text": "Ray Gunn premiered at the BFI London Film Festival on October 10, 2026, was released in select theaters on December 4, and was released on Netflix worldwide on December 18.",
+      "cites": [
+        "wiki:rev:1392416075:3"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:12Z",
+      "text": "Ray Gunn is a 2026 American animated mystery science fiction film directed by Brad Bird and written by Bird and Matthew Robbins.",
+      "cites": [
+        "wiki:rev:1392416075:0"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:24Z",
+      "text": "Ray Gunn stars Sam Rockwell, Scarlett Johansson, Tom Waits and Bobby Cannavale among others; with music by Michael Giacchino.",
+      "cites": [
+        "wiki:box:1392416075:starring",
+        "wiki:box:1392416075:music"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:33Z",
+      "text": "Released: 10 October 2026 (BFI), 4 December 2026 (United States), 18 December 2026 (Netflix).",
+      "cites": [
+        "wiki:box:1392416075:released"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:42Z",
+      "text": "9 of the people credited have a birthplace on record; 8 were born in the United States.",
+      "cites": [
+        "wd:Q1190397:P19",
+        "wd:Q155124:P19",
+        "wd:Q184219:P19",
+        "wd:Q184805:P19",
+        "wd:Q310960:P19",
+        "wd:Q316446:P19",
+        "wd:Q34436:P19",
+        "wd:Q349350:P19",
+        "wd:Q428819:P19"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:00:51Z",
+      "text": "Born further afield: Matt Berry in Bromham, United Kingdom.",
+      "cites": [
+        "wd:Q1190397:P19"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:00Z",
+      "text": "91,332 people read about it on 19 December 2026: about 23× the usual.",
+      "cites": [
+        "views:en:Ray_Gunn:2026-12-19",
+        "views:en:Ray_Gunn:prior"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:08Z",
+      "text": "Read in 11 languages; after English, most in French (3,649).",
+      "cites": [
+        "views:en:Ray_Gunn:2026-12-19",
+        "views:fr:Ray_Gunn:2026-12-19"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:16Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:fr:Ray_Gunn:2026-12-19",
+        "views:ru:Рэй_Ганн:2026-12-19",
+        "views:es:Ray_Gunn:2026-12-19",
+        "views:zh:雷岡恩：黑暗星城:2026-12-19",
+        "views:fa:ری_گان:2026-12-19",
+        "views:pt:Ray_Gunn:2026-12-19"
+      ]
+    },
+    {
+      "t": "2026-12-19T00:01:24Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392416075:3",
+        "views:en:Ray_Gunn:2026-12-19",
+        "wd:Q126722991:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-19T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-19T00:00:42Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-19T00:01:00Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-19T00:01:24Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-19).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Brad Bird",
+          "cites": [
+            "wiki:box:1392416075:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale and 3 more",
+          "cites": [
+            "wiki:box:1392416075:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Michael Giacchino",
+          "cites": [
+            "wiki:box:1392416075:music"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Skydance Animation, A113 Productions",
+          "cites": [
+            "wiki:box:1392416075:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "10 October 2026 (BFI), 4 December 2026 (United States), 18 December 2026 (Netflix)",
+          "cites": [
+            "wiki:box:1392416075:released"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "120 minutes",
+          "cites": [
+            "wiki:box:1392416075:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1392416075:language"
+          ]
+        },
+        {
+          "label": "Budget",
+          "text": "$150 million+",
+          "cites": [
+            "wiki:box:1392416075:budget"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:00:25Z",
+      "until": "2026-12-19T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United States",
+          "value": 8,
+          "text": "8",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q155124:P19",
+            "wd:Q184219:P19",
+            "wd:Q184805:P19",
+            "wd:Q310960:P19",
+            "wd:Q316446:P19",
+            "wd:Q34436:P19",
+            "wd:Q349350:P19",
+            "wd:Q428819:P19"
+          ]
+        },
+        {
+          "label": "United Kingdom",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q1190397:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:00:43Z",
+      "until": "2026-12-19T00:01:00Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Ray Gunn",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-20",
+              "y": 3587
+            },
+            {
+              "x": "11-21",
+              "y": 3668
+            },
+            {
+              "x": "11-22",
+              "y": 3908
+            },
+            {
+              "x": "11-23",
+              "y": 3504
+            },
+            {
+              "x": "11-24",
+              "y": 3605
+            },
+            {
+              "x": "11-25",
+              "y": 3613
+            },
+            {
+              "x": "11-26",
+              "y": 3729
+            },
+            {
+              "x": "11-27",
+              "y": 4425
+            },
+            {
+              "x": "11-28",
+              "y": 6199
+            },
+            {
+              "x": "11-29",
+              "y": 6110
+            },
+            {
+              "x": "11-30",
+              "y": 6329
+            },
+            {
+              "x": "12-01",
+              "y": 9763
+            },
+            {
+              "x": "12-02",
+              "y": 9232
+            },
+            {
+              "x": "12-03",
+              "y": 10123
+            },
+            {
+              "x": "12-04",
+              "y": 18325
+            },
+            {
+              "x": "12-05",
+              "y": 20175
+            },
+            {
+              "x": "12-06",
+              "y": 16108
+            },
+            {
+              "x": "12-07",
+              "y": 16906
+            },
+            {
+              "x": "12-08",
+              "y": 11668
+            },
+            {
+              "x": "12-09",
+              "y": 9654
+            },
+            {
+              "x": "12-10",
+              "y": 9053
+            },
+            {
+              "x": "12-11",
+              "y": 8748
+            },
+            {
+              "x": "12-12",
+              "y": 8790
+            },
+            {
+              "x": "12-13",
+              "y": 9631
+            },
+            {
+              "x": "12-14",
+              "y": 8952
+            },
+            {
+              "x": "12-15",
+              "y": 8120
+            },
+            {
+              "x": "12-16",
+              "y": 8034
+            },
+            {
+              "x": "12-17",
+              "y": 10063
+            },
+            {
+              "x": "12-18",
+              "y": 51096
+            },
+            {
+              "x": "12-19",
+              "y": 91332
+            }
+          ],
+          "cites": [
+            "views:en:Ray_Gunn:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-19T00:01:01Z",
+      "until": "2026-12-19T00:01:24Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 91332,
+          "text": "91,332",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Ray_Gunn:2026-12-19"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 3649,
+          "text": "3,649",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Ray_Gunn:2026-12-19"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 2538,
+          "text": "2,538",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Рэй_Ганн:2026-12-19"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 1543,
+          "text": "1,543",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Ray_Gunn:2026-12-19"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 386,
+          "text": "386",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:雷岡恩：黑暗星城:2026-12-19"
+          ]
+        },
+        {
+          "label": "Persian",
+          "value": 325,
+          "text": "325",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fa:ری_گان:2026-12-19"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 251,
+          "text": "251",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Ray_Gunn:2026-12-19"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:01:01Z",
+      "until": "2026-12-19T00:01:24Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392416075:3"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Ray_Gunn:2026-12-19"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q126722991:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-19T00:01:25Z",
+      "until": "2026-12-19T00:01:31Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-20T05:38:41Z"
+  }
+}

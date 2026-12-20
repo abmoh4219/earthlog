@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-19",
+  "title": "The world on 19 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-19T00:00:00Z",
+    "end": "2026-12-20T00:00:00Z"
+  },
+  "focus": "2026-12-19T01:30:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-19",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "lon": 34.30305556,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-19T01:30:00Z",
+      "lon": 34.30305556,
+      "lat": 30.70444444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T03:09:00Z",
+      "lon": 34.30305556,
+      "lat": 30.70444444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T04:30:00Z",
+      "lon": 2.3522,
+      "lat": 48.216699999999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T06:09:00Z",
+      "lon": 2.3522,
+      "lat": 48.216699999999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T07:30:00Z",
+      "lon": 42.5,
+      "lat": 16.86,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T08:48:14Z",
+      "lon": 42.5,
+      "lat": 16.86,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T09:52:16Z",
+      "lon": 42.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-19T12:14:32Z",
+      "lon": 44.20638889,
+      "lat": 14.70833333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T13:32:46Z",
+      "lon": 44.20638889,
+      "lat": 14.70833333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T14:36:48Z",
+      "lon": 44.7,
+      "lat": 22.529999999999998,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T15:55:02Z",
+      "lon": 44.7,
+      "lat": 22.529999999999998,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T16:59:04Z",
+      "lon": 39.734277,
+      "lat": 46.616165,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T18:22:04Z",
+      "lon": 39.734277,
+      "lat": 46.616165,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T19:30:00Z",
+      "lon": 89.86666667,
+      "lat": 22.67666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T20:48:14Z",
+      "lon": 89.86666667,
+      "lat": 22.67666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-19T21:52:16Z",
+      "lon": 43.7259,
+      "lat": 38.029999999999994,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-19T23:02:31Z",
+      "lon": 43.7259,
+      "lat": 38.029999999999994,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "lon": 43.7259,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-19T00:00:00Z",
+      "speed": 1067
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-19T01:30:00Z",
+      "text": "Conflict: Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night…",
+      "cites": [
+        "wiki:2026-12-19:1"
+      ]
+    },
+    {
+      "t": "2026-12-19T04:30:00Z",
+      "text": "Law & crime: French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living…",
+      "cites": [
+        "wiki:2026-12-19:8"
+      ]
+    },
+    {
+      "t": "2026-12-19T07:30:00Z",
+      "text": "Conflict: The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
+      "cites": [
+        "wiki:2026-12-19:2"
+      ]
+    },
+    {
+      "t": "2026-12-19T09:52:16Z",
+      "text": "08:30 UTC. Internet outage signal in Sierra Leone: responsive address blocks down to 37% of normal.",
+      "cites": [
+        "ioda:SL:ping:2026-12-19T08:30Z",
+        "ioda:SL:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-19T12:14:32Z",
+      "text": "Conflict: Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+      "cites": [
+        "wiki:2026-12-19:3"
+      ]
+    },
+    {
+      "t": "2026-12-19T14:36:48Z",
+      "text": "Conflict: Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
+      "cites": [
+        "wiki:2026-12-19:4"
+      ]
+    },
+    {
+      "t": "2026-12-19T16:59:04Z",
+      "text": "Conflict: Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
+      "cites": [
+        "wiki:2026-12-19:5"
+      ]
+    },
+    {
+      "t": "2026-12-19T19:30:00Z",
+      "text": "Conflict: At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in…",
+      "cites": [
+        "wiki:2026-12-19:6"
+      ]
+    },
+    {
+      "t": "2026-12-19T21:52:16Z",
+      "text": "21:36 UTC. The day's strongest earthquake: magnitude 5.8, 10 km deep, 34 km ESE of Erciş, Turkey.",
+      "cites": [
+        "usgs:us7000u7bn"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-20T05:39:24Z"
+  }
+}
