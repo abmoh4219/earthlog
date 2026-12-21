@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "id": "story-2026-12-20-jd-vance-booed-and-heckled-at-conservative-conference-in-ari",
+  "title": "Turning Point",
+  "subtitle": "News · 20 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-20T00:00:00Z",
+    "end": "2026-12-20T00:00:53Z"
+  },
+  "focus": "2026-12-20T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -122,
+    "south": 27,
+    "east": -102,
+    "north": 43
+  },
+  "imagery": {
+    "day": "2026-12-20",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-20T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-20T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "lon": -74,
+      "lat": 20.5875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-20T00:00:04Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:10Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:16Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:19Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:22Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:27Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:36Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:45Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:48Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:49Z",
+      "lon": -112,
+      "lat": 34.3125,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:53Z",
+      "lon": -137,
+      "lat": 34.3125,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "text": "US Vice President JD Vance jeered at conservative convention, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:eebd8e591970"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:09Z",
+      "text": "A turning point, or climax, is the point of highest tension in a narrative work.",
+      "cites": [
+        "wiki:rev:1383942991:0"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:25Z",
+      "text": "Al Jazeera headlined it: “US Vice President JD Vance jeered at conservative convention”",
+      "cites": [
+        "news:aljazeera:eebd8e591970"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:32Z",
+      "text": "DW headlined it: “JD Vance booed by young conservatives at Turning Point event”",
+      "cites": [
+        "news:dw:829e9998e048"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:39Z",
+      "text": "France 24 headlined it: “US Vice President JD Vance booed and heckled during his speech”",
+      "cites": [
+        "news:france24:3910fd26ee2a"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:46Z",
+      "text": "Sources: Al Jazeera, DW, France 24 and BBC News, Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1383942991:0",
+        "views:en:Turning_Point:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -112,
+    "lat": 35,
+    "label": "Arizona"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-20T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-20T00:00:25Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-20T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+          "cites": [
+            "news:aljazeera:eebd8e591970"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729",
+          "cites": [
+            "news:dw:829e9998e048"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+          "cites": [
+            "news:france24:3910fd26ee2a"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "cites": [
+            "news:bbc:44705d057dd9"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:26Z",
+      "until": "2026-12-20T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1383942991:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Turning_Point:30d"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:47Z",
+      "until": "2026-12-20T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-21T06:17:14Z"
+  }
+}

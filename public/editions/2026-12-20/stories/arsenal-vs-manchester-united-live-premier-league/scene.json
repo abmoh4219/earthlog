@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "id": "story-2026-12-20-arsenal-vs-manchester-united-live-premier-league",
+  "title": "Premier League",
+  "subtitle": "Sports · 20 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-20T00:00:00Z",
+    "end": "2026-12-20T00:00:59Z"
+  },
+  "focus": "2026-12-20T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -12.92,
+    "south": 45.42,
+    "east": 7.08,
+    "north": 61.42
+  },
+  "imagery": {
+    "day": "2026-12-20",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-20T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "lon": 35.07999999999993,
+      "lat": 31.639499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-20T00:00:04Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:10Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:16Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:19Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 550000,
+      "heading": 20,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:22Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 498046.1825975579,
+      "heading": 11.1,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "lon": -2.92,
+      "lat": 52.92,
+      "range": 451000,
+      "heading": 2.1999999999999993,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:27Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1300000,
+      "heading": -14,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:31Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1177200.0679578641,
+      "heading": -2.6999999999999993,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:35Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1066000,
+      "heading": 8.600000000000001,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:38Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1300000,
+      "heading": -26,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:45Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1246916.196061307,
+      "heading": -24,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:51Z",
+      "lon": -2.92,
+      "lat": 52.22,
+      "range": 1196000,
+      "heading": -22,
+      "pitch": -40,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:54Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:55Z",
+      "lon": -2.92,
+      "lat": 52.7325,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:59Z",
+      "lon": -27.920000000000073,
+      "lat": 52.7325,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "text": "Arsenal vs Manchester United LIVE: Premier League, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:0bf54d34b072"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:09Z",
+      "text": "The Premier League is a professional association football league in England and the highest level of the English football league system.",
+      "cites": [
+        "wiki:rev:1392563851:0"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:17Z",
+      "text": "Premier League took place at Liverpool.",
+      "cites": [
+        "wiki:box:1392563851:venue"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:25Z",
+      "text": "Arsenal (4th title) won.",
+      "cites": [
+        "wiki:box:1392563851:winner"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:36Z",
+      "text": "France 24 headlined it: “Cody Gakpo hits brace as Liverpool return to winning ways against Spurs”",
+      "cites": [
+        "news:france24:709d2cb4e075"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:44Z",
+      "text": "Al Jazeera headlined it: “Arsenal vs Manchester United LIVE: Premier League”",
+      "cites": [
+        "news:aljazeera:0bf54d34b072"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:52Z",
+      "text": "Sources: France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392563851:0",
+        "views:en:Premier_League:30d",
+        "wd:Q9448:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -2.92,
+    "lat": 53.42,
+    "label": "Liverpool"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-20T00:00:17Z",
+      "title": "The venue"
+    },
+    {
+      "t": "2026-12-20T00:00:25Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-20T00:00:36Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-20T00:00:52Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "result",
+      "kind": "facts",
+      "title": "The result",
+      "note": "From the event's Wikipedia infobox (revision of 2026-12-20).",
+      "items": [
+        {
+          "label": "Winner",
+          "text": "Arsenal (4th title)",
+          "cites": [
+            "wiki:box:1392563851:winner"
+          ]
+        },
+        {
+          "label": "Teams",
+          "text": "20 (since 1995–96)",
+          "cites": [
+            "wiki:box:1392563851:teams"
+          ]
+        },
+        {
+          "label": "Host country",
+          "text": "England",
+          "cites": [
+            "wiki:box:1392563851:host-country"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:26Z",
+      "until": "2026-12-20T00:00:36Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261220-cody-gakpo-hits-brace-as-liverpool-return-to-winning-ways-against-spurs",
+          "cites": [
+            "news:france24:709d2cb4e075"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league",
+          "cites": [
+            "news:aljazeera:0bf54d34b072"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:37Z",
+      "until": "2026-12-20T00:00:52Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392563851:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Premier_League:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q9448:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:53Z",
+      "until": "2026-12-20T00:00:59Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-21T06:17:14Z"
+  }
+}

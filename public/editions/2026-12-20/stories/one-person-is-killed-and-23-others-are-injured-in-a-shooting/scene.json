@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "id": "story-2026-12-20-one-person-is-killed-and-23-others-are-injured-in-a-shooting",
+  "title": "One person is killed and 23 others are injured in a shooting shortly after a…",
+  "subtitle": "Conflict · 20 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-20T00:00:00Z",
+    "end": "2026-12-20T00:01:40Z"
+  },
+  "focus": "2026-12-20T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 25.50583333,
+    "south": 25.898055560000003,
+    "east": 45.50583333,
+    "north": 41.89805556
+  },
+  "imagery": {
+    "day": "2026-12-20",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-20T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-20T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-20T00:00:55Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "lon": 73.50583332999997,
+      "lat": 19.926333336000003,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-20T00:00:04Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:14Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:23Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:26Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:29Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:31Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:34Z",
+      "lon": 35.50583333,
+      "lat": 31.898055560000003,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:44Z",
+      "lon": 35.50583333,
+      "lat": 31.898055560000003,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:54Z",
+      "lon": 35.50583333,
+      "lat": 31.898055560000003,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:57Z",
+      "lon": 35.41905558628768,
+      "lat": 33.06572426447797,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:00Z",
+      "lon": 35.41905558628768,
+      "lat": 33.06572426447797,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:03Z",
+      "lon": 35.41905558628768,
+      "lat": 33.06572426447797,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:06Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:09Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:11Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:14Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:23Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:32Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:35Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:36Z",
+      "lon": 35.50583333,
+      "lat": 33.21055556,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:40Z",
+      "lon": 10.505833329999973,
+      "lat": 33.21055556,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "text": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon.",
+      "cites": [
+        "wiki:2026-12-20:1"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:08Z",
+      "text": "On the same day, Syria reported early in the morning that artillery shells fired from Lebanon landed near a town 20 mi west of Damascus.",
+      "cites": [
+        "wiki:rev:1392565513:97"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:16Z",
+      "text": "Since 2 March 2026, there has been an ongoing war in Lebanon between Israel and the militant group Hezbollah, with Israel invading parts of Lebanon.",
+      "cites": [
+        "wiki:rev:1392565513:0"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "text": "On the map: Beirut, Lebanon, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-20:1"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:32Z",
+      "text": "The article lists two sides: Amal Movement, PFLP, SSNP-L volunteers; UNIFILAttacked by Hezbollah and Israel:.",
+      "cites": [
+        "wiki:box:1392565513:side-1",
+        "wiki:box:1392565513:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:44Z",
+      "text": "Casualties, as Wikipedia records them from its sources: 41 soldiers and 1 demolition worker killed; 1,468 soldiers wounded.",
+      "cites": [
+        "wiki:box:1392565513:casualties-side-2-"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:55Z",
+      "text": "Also named in the reports: Northern District.",
+      "cites": [
+        "wiki:2026-12-20:1"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:04Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-20:1"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:12Z",
+      "text": "NPR headlined it: “Hezbollah supporters stream into Beirut for anti-government protest”",
+      "cites": [
+        "news:npr:96fc6ea961e2"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:19Z",
+      "text": "DW headlined it: “Lebanon: Hezbollah stages large anti-government protest in Beirut”",
+      "cites": [
+        "news:dw:99b4802bc8d2"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:26Z",
+      "text": "BBC News headlined it: “Hezbollah supporters protest in Beirut amid stand-off with Lebanese government”",
+      "cites": [
+        "news:bbc:7616b04322d2"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:33Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-20:1",
+        "wiki:rev:1392565513:97",
+        "views:en:2026_Lebanon_war:30d",
+        "wd:Q138521081:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LB",
+    "lon": 35.50583333,
+    "lat": 33.89805556,
+    "label": "Beirut"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-20T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-20T00:00:55Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-20T00:01:04Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-20T00:01:12Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-20T00:01:33Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Amal Movement, PFLP, SSNP-L volunteers",
+          "cites": [
+            "wiki:box:1392565513:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "UNIFILAttacked by Hezbollah and Israel:",
+          "cites": [
+            "wiki:box:1392565513:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "De jure temporary ceasefire since 16 April 2026 with continued Israeli airstrikes",
+          "cites": [
+            "wiki:box:1392565513:status"
+          ]
+        },
+        {
+          "label": "Casualties (side 2)",
+          "text": "41 soldiers and 1 demolition worker killed; 1,468 soldiers wounded",
+          "cites": [
+            "wiki:box:1392565513:casualties-side-2-"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:33Z",
+      "until": "2026-12-20T00:00:55Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+          "cites": [
+            "wiki:2026-12-20:1"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:01:05Z",
+      "until": "2026-12-20T00:01:12Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "cites": [
+            "news:npr:96fc6ea961e2"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112",
+          "cites": [
+            "news:dw:99b4802bc8d2"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "cites": [
+            "news:bbc:7616b04322d2"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally",
+          "cites": [
+            "news:aljazeera:01cdd93ee981"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+          "cites": [
+            "news:france24:36e747ec91e7"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+          "cites": [
+            "news:sky:2bd8bb7219d0"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:01:13Z",
+      "until": "2026-12-20T00:01:33Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-20:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392565513:97"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Lebanon_war:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q138521081:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:01:34Z",
+      "until": "2026-12-20T00:01:40Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-21T06:17:14Z"
+  }
+}

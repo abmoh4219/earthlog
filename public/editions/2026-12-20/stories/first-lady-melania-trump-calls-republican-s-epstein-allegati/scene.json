@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "id": "story-2026-12-20-first-lady-melania-trump-calls-republican-s-epstein-allegati",
+  "title": "Melania Trump",
+  "subtitle": "People · 20 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-20T00:00:00Z",
+    "end": "2026-12-20T00:01:16Z"
+  },
+  "focus": "2026-12-20T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-20",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-20T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-20T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "lon": 53.16277777777805,
+      "lat": 27.0663333333336,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-20T00:00:04Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:14Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:23Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:26Z",
+      "lon": 15.162777777778,
+      "lat": 44.898055555556,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:29Z",
+      "lon": 15.162777777778,
+      "lat": 44.898055555556,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:31Z",
+      "lon": 15.162777777778,
+      "lat": 44.898055555556,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:35Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:00:39Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 19921847.303902317,
+      "heading": 11.700000000000001,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:43Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 18040000,
+      "heading": 23.400000000000002,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:45Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:49Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:53Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:00:55Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:02Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:09Z",
+      "lon": -7.6180105205521516,
+      "lat": 47.096866098160234,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:12Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-20T00:01:13Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 2589840.149507301,
+      "heading": -8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:14Z",
+      "lon": 15.162777777778,
+      "lat": 45.110555555556,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-20T00:01:16Z",
+      "lon": -9.837222222221953,
+      "lat": 45.110555555556,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "text": "First Lady Melania Trump calls Republican's Epstein allegations 'lies', BBC News reports.",
+      "cites": [
+        "news:bbc:ca1bb0eb06ce"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:08Z",
+      "text": "In November 2026, she received the Order of Princess Olga from President Zelenskyy for her significant personal contribution to humanitarian relief efforts in Ukraine.",
+      "cites": [
+        "wiki:rev:1392558838:399"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:16Z",
+      "text": "Melania Knauss Trump (born Melanija Knavs; April 26, 1970) is a Slovenian and American former model serving as the first lady of the United States since 2025…",
+      "cites": [
+        "wiki:rev:1392558838:0"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "text": "Melania Trump was born on 26 April 1970 in Novo Mesto.",
+      "cites": [
+        "wd:Q432473:P569",
+        "wd:Q432473:P19"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:32Z",
+      "text": "Educated at Secondary School for Design and Photography, Ljubljana.",
+      "cites": [
+        "wd:Q432473:P69:Q48693509"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:38Z",
+      "text": "Worked in New York City, Milan and Paris.",
+      "cites": [
+        "wd:Q432473:P937:Q60",
+        "wd:Q432473:P937:Q490",
+        "wd:Q432473:P937:Q90"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:44Z",
+      "text": "One award on record: Order of Princess Olga, 1st class (2026).",
+      "cites": [
+        "wd:Q432473:P166:Q29561484"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:00:54Z",
+      "text": "DW headlined it: “Melania Trump accuses lawmaker of 'lies' about Epstein files”",
+      "cites": [
+        "news:dw:f2bbf1fa408f"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:02Z",
+      "text": "BBC News headlined it: “First Lady Melania Trump calls Republican's Epstein allegations 'lies'”",
+      "cites": [
+        "news:bbc:ca1bb0eb06ce"
+      ]
+    },
+    {
+      "t": "2026-12-20T00:01:10Z",
+      "text": "Sources: DW and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392558838:399",
+        "views:en:Melania_Trump:30d",
+        "wd:Q432473:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-20T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-20T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-20T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-20T00:00:43Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-20T00:00:53Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-20T00:01:09Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1970 born",
+          "text": "Novo Mesto",
+          "cites": [
+            "wd:Q432473:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Secondary School for Design and Photography, Ljubljana",
+          "cites": [
+            "wd:Q432473:P69:Q48693509"
+          ]
+        },
+        {
+          "label": "1996–",
+          "text": "New York City",
+          "cites": [
+            "wd:Q432473:P551:Q60"
+          ]
+        },
+        {
+          "label": "1996–",
+          "text": "New York City",
+          "cites": [
+            "wd:Q432473:P937:Q60"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Sevnica",
+          "cites": [
+            "wd:Q432473:P551:Q15915"
+          ]
+        },
+        {
+          "label": "lived in",
+          "text": "Sevnica",
+          "cites": [
+            "wd:Q432473:P551:Q15915"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Milan",
+          "cites": [
+            "wd:Q432473:P937:Q490"
+          ]
+        },
+        {
+          "label": "worked in",
+          "text": "Paris",
+          "cites": [
+            "wd:Q432473:P937:Q90"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:33Z",
+      "until": "2026-12-20T00:00:43Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2026",
+          "text": "Order of Princess Olga, 1st class",
+          "cites": [
+            "wd:Q432473:P166:Q29561484"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:44Z",
+      "until": "2026-12-20T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201",
+          "cites": [
+            "news:dw:f2bbf1fa408f"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "cites": [
+            "news:bbc:ca1bb0eb06ce"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:00:54Z",
+      "until": "2026-12-20T00:01:09Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392558838:399"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Melania_Trump:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q432473:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-20T00:01:10Z",
+      "until": "2026-12-20T00:01:16Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-21T06:17:14Z"
+  }
+}
