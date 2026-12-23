@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "id": "story-2026-12-21-two-polar-bears-are-shot-dead-in-iceland-following-an-hours",
+  "title": "Two polar bears are shot dead in Iceland following an hours-long search by…",
+  "subtitle": "News · 21 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T00:00:49Z"
+  },
+  "focus": "2026-12-21T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -28.67,
+    "south": 56.78,
+    "east": -8.670000000000002,
+    "north": 72.78
+  },
+  "imagery": {
+    "day": "2026-12-21",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-21T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-21T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "lon": 19.329999999999927,
+      "lat": 37.592999999999996,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-21T00:00:04Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:07Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 6773428.083326788,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:09Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 6133600,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:12Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:15Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:20Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:23Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:25Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:28Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:41Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:44Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:45Z",
+      "lon": -18.67,
+      "lat": 62.655,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "lon": -43.670000000000016,
+      "lat": 62.655,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "text": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard. The bears, which are not native to Iceland, were first spotted on the Skagi peninsula…",
+      "cites": [
+        "wiki:2026-12-21:14"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "text": "On the map: Iceland, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-21:14"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:18Z",
+      "text": "Reported by BBC News.",
+      "cites": [
+        "wiki:2026-12-21:14"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "text": "BBC News headlined it: “Two polar bears killed in Iceland after rare sighting in country”",
+      "cites": [
+        "news:bbc:84ac32bd9aa3"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:34Z",
+      "text": "DW headlined it: “Iceland kills two stray polar bears over public safety concerns”",
+      "cites": [
+        "news:dw:240d7d87aefa"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:42Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-21:14"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IS",
+    "lon": -18.67,
+    "lat": 64.78,
+    "label": "Iceland"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-21T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-21T00:00:42Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+          "cites": [
+            "wiki:2026-12-21:14"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:19Z",
+      "until": "2026-12-21T00:00:26Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+          "cites": [
+            "news:bbc:84ac32bd9aa3"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275",
+          "cites": [
+            "news:dw:240d7d87aefa"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:27Z",
+      "until": "2026-12-21T00:00:42Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-21:14"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:43Z",
+      "until": "2026-12-21T00:00:49Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:32:14Z"
+  }
+}

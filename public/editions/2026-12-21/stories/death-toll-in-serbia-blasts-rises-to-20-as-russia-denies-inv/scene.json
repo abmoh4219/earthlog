@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "id": "story-2026-12-21-death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-inv",
+  "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+  "subtitle": "Disasters · 21 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T00:01:28Z"
+  },
+  "focus": "2026-12-21T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 10.79,
+    "south": 36.19,
+    "east": 30.79,
+    "north": 52.19
+  },
+  "imagery": {
+    "day": "2026-12-21",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-21T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-21T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "lon": 58.789999999999964,
+      "lat": 25.238999999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-21T00:00:04Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:16Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:20Z",
+      "lon": 20.79,
+      "lat": 36.19,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:27Z",
+      "lon": 20.79,
+      "lat": 36.19,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:34Z",
+      "lon": 20.79,
+      "lat": 36.19,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:38Z",
+      "lon": 20.6404,
+      "lat": 44.827999999999996,
+      "range": 3500000,
+      "heading": -9.543974653045085,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:43Z",
+      "lon": 20.6404,
+      "lat": 44.827999999999996,
+      "range": 3169384.7983480957,
+      "heading": 4.156025346954916,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:48Z",
+      "lon": 20.6404,
+      "lat": 44.827999999999996,
+      "range": 2870000,
+      "heading": 17.856025346954915,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:51Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:55Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:59Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:02Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:11Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:20Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:23Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:24Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:28Z",
+      "lon": -4.210000000000036,
+      "lat": 42.065,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "text": "Ecuador's El Niño-related flood death toll more than doubles to 19, France 24 reports.",
+      "cites": [
+        "news:france24:e1f405d47c12"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:09Z",
+      "text": "Also reported by Al Jazeera, DW and The Guardian.",
+      "cites": [
+        "news:aljazeera:5a18c8551d18",
+        "news:dw:a81d1df4b01c",
+        "news:guardian:902a14027f43"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "text": "Inflation in Serbia was 3.9% in 2025, down from 12.4% in 2023.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:RS"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "text": "The economy grew 2.0% in 2025; unemployment stood at 7.1%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:RS",
+        "wb:SL.UEM.TOTL.ZS:RS"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "text": "Across Europe & Central Asia, Serbia's 3.9% compares with a median of 3.8%; the highest is Turkey at 34.9%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "text": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe.",
+      "cites": [
+        "wiki:rev:1392946173:0"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "text": "France 24 headlined it: “Ecuador's El Niño-related flood death toll more than doubles to 19”",
+      "cites": [
+        "news:france24:e1f405d47c12"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:07Z",
+      "text": "Al Jazeera headlined it: “Death toll rises to 19 in Ecuador floods linked to El Nino”",
+      "cites": [
+        "news:aljazeera:5a18c8551d18"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:14Z",
+      "text": "DW headlined it: “EU investigators visit Serbia to review blasts at explosives factory”",
+      "cites": [
+        "news:dw:a81d1df4b01c"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:21Z",
+      "text": "Sources: France 24, Al Jazeera, DW and The Guardian, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392946173:0",
+        "views:en:Serbia:30d",
+        "wd:Q403:P571",
+        "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "RS",
+    "lon": 20.79,
+    "lat": 44.19,
+    "label": "Serbia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "title": "Serbia in numbers"
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "title": "About Serbia"
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-21T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Serbia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Serbia",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.14255360247248
+            },
+            {
+              "x": "2011",
+              "y": 11.1373976342129
+            },
+            {
+              "x": "2012",
+              "y": 7.33038589596645
+            },
+            {
+              "x": "2013",
+              "y": 7.69426362896655
+            },
+            {
+              "x": "2014",
+              "y": 2.08244793880153
+            },
+            {
+              "x": "2015",
+              "y": 1.39235822000186
+            },
+            {
+              "x": "2016",
+              "y": 1.12231397417769
+            },
+            {
+              "x": "2017",
+              "y": 3.13106248590115
+            },
+            {
+              "x": "2018",
+              "y": 1.959840762938
+            },
+            {
+              "x": "2019",
+              "y": 1.84922984511086
+            },
+            {
+              "x": "2020",
+              "y": 1.57553290083414
+            },
+            {
+              "x": "2021",
+              "y": 4.08510285335102
+            },
+            {
+              "x": "2022",
+              "y": 11.9815117344702
+            },
+            {
+              "x": "2023",
+              "y": 12.3719043552519
+            },
+            {
+              "x": "2024",
+              "y": 4.6705297488997
+            },
+            {
+              "x": "2025",
+              "y": 3.89036786060009
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RS"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Serbia",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Serbia",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 1.61097281449412
+            },
+            {
+              "x": "2011",
+              "y": 0.0542724836581954
+            },
+            {
+              "x": "2012",
+              "y": -0.443956070983248
+            },
+            {
+              "x": "2013",
+              "y": 0.451578805330726
+            },
+            {
+              "x": "2014",
+              "y": -1.80427041681132
+            },
+            {
+              "x": "2015",
+              "y": 1.2957386351958
+            },
+            {
+              "x": "2016",
+              "y": 2.97519807160826
+            },
+            {
+              "x": "2017",
+              "y": 2.3634031250553
+            },
+            {
+              "x": "2018",
+              "y": 4.64935035491007
+            },
+            {
+              "x": "2019",
+              "y": 4.75020793899014
+            },
+            {
+              "x": "2020",
+              "y": -0.950023991851594
+            },
+            {
+              "x": "2021",
+              "y": 7.94905650472278
+            },
+            {
+              "x": "2022",
+              "y": 2.70347705543654
+            },
+            {
+              "x": "2023",
+              "y": 3.74793303561771
+            },
+            {
+              "x": "2024",
+              "y": 3.94992622592932
+            },
+            {
+              "x": "2025",
+              "y": 2.03039196235113
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:RS"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Serbia",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Serbia",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 19.204
+            },
+            {
+              "x": "2011",
+              "y": 22.959
+            },
+            {
+              "x": "2012",
+              "y": 24
+            },
+            {
+              "x": "2013",
+              "y": 22.154
+            },
+            {
+              "x": "2014",
+              "y": 19.223
+            },
+            {
+              "x": "2015",
+              "y": 17.66
+            },
+            {
+              "x": "2016",
+              "y": 15.257
+            },
+            {
+              "x": "2017",
+              "y": 13.477
+            },
+            {
+              "x": "2018",
+              "y": 12.733
+            },
+            {
+              "x": "2019",
+              "y": 10.395
+            },
+            {
+              "x": "2020",
+              "y": 9.011
+            },
+            {
+              "x": "2021",
+              "y": 9.843
+            },
+            {
+              "x": "2022",
+              "y": 8.439
+            },
+            {
+              "x": "2023",
+              "y": 8.268
+            },
+            {
+              "x": "2024",
+              "y": 7.24
+            },
+            {
+              "x": "2025",
+              "y": 7.123
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:RS"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Europe & Central Asia",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Turkey",
+          "value": 34.8811700293777,
+          "text": "34.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:TR"
+          ]
+        },
+        {
+          "label": "Ukraine",
+          "value": 12.7303341026902,
+          "text": "12.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UA"
+          ]
+        },
+        {
+          "label": "Kazakhstan",
+          "value": 11.3789456104214,
+          "text": "11.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KZ"
+          ]
+        },
+        {
+          "label": "Uzbekistan",
+          "value": 8.79630890491107,
+          "text": "8.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:UZ"
+          ]
+        },
+        {
+          "label": "Russia",
+          "value": 8.71986939402666,
+          "text": "8.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RU"
+          ]
+        },
+        {
+          "label": "Kyrgyzstan",
+          "value": 8.21496013406325,
+          "text": "8.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KG"
+          ]
+        },
+        {
+          "label": "Moldova",
+          "value": 7.75904124001158,
+          "text": "7.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MD"
+          ]
+        },
+        {
+          "label": "Romania",
+          "value": 7.18903362292063,
+          "text": "7.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:RO"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 3.768548461408595,
+        "label": "median 3.8%"
+      },
+      "t": "2026-12-21T00:00:36Z",
+      "until": "2026-12-21T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+          "cites": [
+            "news:france24:e1f405d47c12"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+          "cites": [
+            "news:aljazeera:5a18c8551d18"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452",
+          "cites": [
+            "news:dw:a81d1df4b01c"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+          "cites": [
+            "news:guardian:902a14027f43"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:01:01Z",
+      "until": "2026-12-21T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392946173:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Serbia:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q403:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:europe-central-asia"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:01:22Z",
+      "until": "2026-12-21T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:32:14Z"
+  }
+}

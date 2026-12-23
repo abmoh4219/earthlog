@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "id": "story-2026-12-22-the-gaza-health-ministry-announces-that-israeli-attacks-kill",
+  "title": "The Gaza Health Ministry announces that Israeli attacks killed nine…",
+  "subtitle": "Conflict · 22 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-22T00:00:54Z"
+  },
+  "focus": "2026-12-22T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.450000000000003,
+    "south": 23.5,
+    "east": 44.45,
+    "north": 39.5
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-22T00:00:10Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": 72.45000000000005,
+      "lat": 18.4875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T00:00:04Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:07Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:09Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:12Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:15Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:17Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:20Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:23Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:25Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:28Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:37Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:46Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:49Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:50Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:54Z",
+      "lon": 9.450000000000045,
+      "lat": 30.8125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "text": "The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours,…",
+      "cites": [
+        "wiki:2026-12-22:2"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:10Z",
+      "text": "On the map: Gaza Strip, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-22:2"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:18Z",
+      "text": "Reported by AA and Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-22:2"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "text": "Al Jazeera headlined it: “Israeli drone strike kills three in central Gaza”",
+      "cites": [
+        "news:aljazeera:d92a6b8a549f"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:33Z",
+      "text": "France 24 headlined it: “Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu”",
+      "cites": [
+        "news:france24:48720299bbc0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:40Z",
+      "text": "Sky News headlined it: “Israeli PM to discuss joint action with US during crucial first Trump meeting”",
+      "cites": [
+        "news:sky:c49fdba2db85"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:47Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-22:2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza Strip"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-22T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-22T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-22T00:00:47Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AA",
+          "text": "Open",
+          "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240",
+          "cites": [
+            "wiki:2026-12-22:2"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+          "cites": [
+            "wiki:2026-12-22:2"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:19Z",
+      "until": "2026-12-22T00:00:26Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+          "cites": [
+            "news:aljazeera:d92a6b8a549f"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+          "cites": [
+            "news:france24:48720299bbc0"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+          "cites": [
+            "news:sky:c49fdba2db85"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+          "cites": [
+            "news:guardian:69b56e7dec2f"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152",
+          "cites": [
+            "news:dw:3d5f039187e6"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "cites": [
+            "news:bbc:0a1681d17dc0"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:27Z",
+      "until": "2026-12-22T00:00:47Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-22:2"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:48Z",
+      "until": "2026-12-22T00:00:54Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:33:48Z"
+  }
+}

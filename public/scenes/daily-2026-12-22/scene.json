@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-22",
+  "title": "The world on 22 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-23T00:00:00Z"
+  },
+  "focus": "2026-12-22T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": 34.79015278,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T01:12:00Z",
+      "lon": 34.79015278,
+      "lat": 31.43526944,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T02:31:12Z",
+      "lon": 34.79015278,
+      "lat": 31.43526944,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T03:36:00Z",
+      "lon": 44.3,
+      "lat": 14.94333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T04:49:42Z",
+      "lon": 44.3,
+      "lat": 14.94333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T05:50:00Z",
+      "lon": 44.3,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T07:28:24Z",
+      "lon": 20.25944444,
+      "lat": 44.01222222,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T08:22:31Z",
+      "lon": 20.25944444,
+      "lat": 44.01222222,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T09:06:48Z",
+      "lon": -147,
+      "lat": -11.5,
+      "range": 3000000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T10:00:55Z",
+      "lon": -147,
+      "lat": -11.5,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T10:45:12Z",
+      "lon": -115.14055556,
+      "lat": 35.52916667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T11:39:19Z",
+      "lon": -115.14055556,
+      "lat": 35.52916667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T12:23:36Z",
+      "lon": -97.15166667,
+      "lat": 25.35694444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T13:17:43Z",
+      "lon": -97.15166667,
+      "lat": 25.35694444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T14:02:00Z",
+      "lon": -77.04416667,
+      "lat": 38.25888889,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T14:56:07Z",
+      "lon": -77.04416667,
+      "lat": 38.25888889,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T15:40:24Z",
+      "lon": 11.5,
+      "lat": 11.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T16:48:06Z",
+      "lon": 11.5,
+      "lat": 11.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T17:43:31Z",
+      "lon": -17.7905,
+      "lat": 63.73369999999999,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T18:37:38Z",
+      "lon": -17.7905,
+      "lat": 63.73369999999999,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T19:21:55Z",
+      "lon": 134.05,
+      "lat": -25.41,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T20:16:02Z",
+      "lon": 134.05,
+      "lat": -25.41,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T21:00:19Z",
+      "lon": 34.45,
+      "lat": 30.86,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T21:59:32Z",
+      "lon": 34.45,
+      "lat": 30.86,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-22T22:48:00Z",
+      "lon": -70.12,
+      "lat": -15.71,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-22T23:27:36Z",
+      "lon": -70.12,
+      "lat": -15.71,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "lon": -70.12,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 738
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T01:12:00Z",
+      "text": "Politics: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and…",
+      "cites": [
+        "wiki:2026-12-22:17"
+      ]
+    },
+    {
+      "t": "2026-12-22T03:36:00Z",
+      "text": "Conflict: At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa…",
+      "cites": [
+        "wiki:2026-12-22:1"
+      ]
+    },
+    {
+      "t": "2026-12-22T05:50:00Z",
+      "text": "05:50 UTC. Internet outage signal in North Korea: responsive address blocks down to 50% of normal.",
+      "cites": [
+        "ioda:KP:ping:2026-12-22T05:50Z",
+        "ioda:KP:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-22T07:28:24Z",
+      "text": "Disaster: The death toll from the explosions at an explosives manufacturing plant in Barič, Belgrade, Serbia…",
+      "cites": [
+        "wiki:2026-12-22:10"
+      ]
+    },
+    {
+      "t": "2026-12-22T09:06:48Z",
+      "text": "06:00 UTC. Tropical Cyclone 08P at 10.3°S, 147.0°W, sustained winds of 35 knots.",
+      "cites": [
+        "eonet:EONET_27376:2026-12-22T06Z"
+      ]
+    },
+    {
+      "t": "2026-12-22T10:45:12Z",
+      "text": "Sports: The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S.…",
+      "cites": [
+        "wiki:2026-12-22:19"
+      ]
+    },
+    {
+      "t": "2026-12-22T12:23:36Z",
+      "text": "Science & tech: SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch…",
+      "cites": [
+        "wiki:2026-12-22:18"
+      ]
+    },
+    {
+      "t": "2026-12-22T14:02:00Z",
+      "text": "Business: The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial…",
+      "cites": [
+        "wiki:2026-12-22:9"
+      ]
+    },
+    {
+      "t": "2026-12-22T15:40:24Z",
+      "text": "World: The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria…",
+      "cites": [
+        "wiki:2026-12-22:13"
+      ]
+    },
+    {
+      "t": "2026-12-22T17:43:31Z",
+      "text": "17:43 UTC. The day's strongest earthquake: magnitude 5.4, 10 km deep, 120 km S of Akureyri, Iceland.",
+      "cites": [
+        "usgs:us7000u7xj"
+      ]
+    },
+    {
+      "t": "2026-12-22T19:21:55Z",
+      "text": "Law & crime: The Australian Signals Directorate reports that most cyberattacks affecting Australian organizations in December 2026 were done by overseas…",
+      "cites": [
+        "wiki:2026-12-22:14"
+      ]
+    },
+    {
+      "t": "2026-12-22T21:00:19Z",
+      "text": "Conflict: The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24…",
+      "cites": [
+        "wiki:2026-12-22:2"
+      ]
+    },
+    {
+      "t": "2026-12-22T22:48:00Z",
+      "text": "Disaster: At least 23 people are killed and several others are still missing following a landslide in Puno Department…",
+      "cites": [
+        "wiki:2026-12-22:11"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:34:49Z"
+  }
+}

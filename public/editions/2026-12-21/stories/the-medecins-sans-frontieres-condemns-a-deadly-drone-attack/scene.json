@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "id": "story-2026-12-21-the-medecins-sans-frontieres-condemns-a-deadly-drone-attack",
+  "title": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala",
+  "subtitle": "Conflict · 21 December 2026 · Update, day 7",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T00:00:53Z"
+  },
+  "focus": "2026-12-21T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 14.88333333,
+    "south": 4.050000000000001,
+    "east": 34.88333333,
+    "north": 20.05
+  },
+  "imagery": {
+    "day": "2026-12-21",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-21T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-21T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-21T00:00:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "lon": 62.88333333000003,
+      "lat": 6.8175,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-21T00:00:04Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:07Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:09Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:12Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:15Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:20Z",
+      "lon": 24.95840614825818,
+      "lat": 11.483343147954644,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:23Z",
+      "lon": 24.95840614825818,
+      "lat": 11.483343147954644,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "lon": 24.95840614825818,
+      "lat": 11.483343147954644,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:29Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:32Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:34Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:37Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:41Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:45Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:48Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "lon": 24.88333333,
+      "lat": 11.3625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:53Z",
+      "lon": -0.11666666999997233,
+      "lat": 11.3625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "text": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+      "cites": [
+        "wiki:2026-12-21:5"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "text": "On the map: Nyala, Sudan, Sudan, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-21:5"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:18Z",
+      "text": "Also named in the reports: South Darfur.",
+      "cites": [
+        "wiki:2026-12-21:5"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:27Z",
+      "text": "Reported by Reuters and MEO.",
+      "cites": [
+        "wiki:2026-12-21:5"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "text": "Al Jazeera headlined it: “Sudan drone attack kills more than 40 civilians, says MSF”",
+      "cites": [
+        "news:aljazeera:835d139669ab"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:46Z",
+      "text": "Sources: Wikipedia, Current events, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-21:5",
+        "views:en:Darfur_campaign:30d",
+        "wd:Q132128135:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SD",
+    "lon": 24.88333333,
+    "lat": 12.05,
+    "label": "Nyala, Sudan"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-21T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-21T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-21T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/",
+          "cites": [
+            "wiki:2026-12-21:5"
+          ]
+        },
+        {
+          "label": "MEO",
+          "text": "Open",
+          "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43",
+          "cites": [
+            "wiki:2026-12-21:5"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:28Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
+          "cites": [
+            "news:aljazeera:835d139669ab"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:36Z",
+      "until": "2026-12-21T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-21:5"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Darfur_campaign:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q132128135:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:47Z",
+      "until": "2026-12-21T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:32:14Z"
+  }
+}

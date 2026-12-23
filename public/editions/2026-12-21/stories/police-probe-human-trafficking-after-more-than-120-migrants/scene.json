@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "id": "story-2026-12-21-police-probe-human-trafficking-after-more-than-120-migrants",
+  "title": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
+  "subtitle": "Law and crime · 21 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T00:01:28Z"
+  },
+  "focus": "2026-12-21T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 91.07,
+    "south": 7.460000000000001,
+    "east": 111.07,
+    "north": 23.46
+  },
+  "imagery": {
+    "day": "2026-12-21",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-21T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-21T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "lon": 139.06999999999994,
+      "lat": 8.001,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-21T00:00:04Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:16Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:20Z",
+      "lon": 101.07,
+      "lat": 7.460000000000001,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:27Z",
+      "lon": 101.07,
+      "lat": 7.460000000000001,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:34Z",
+      "lon": 101.07,
+      "lat": 7.460000000000001,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:38Z",
+      "lon": 105.77799999999999,
+      "lat": 13.0378,
+      "range": 3500000,
+      "heading": 118.0933265858426,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:43Z",
+      "lon": 105.77799999999999,
+      "lat": 13.0378,
+      "range": 3169384.7983480957,
+      "heading": 131.7933265858426,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:48Z",
+      "lon": 105.77799999999999,
+      "lat": 13.0378,
+      "range": 2870000,
+      "heading": 145.4933265858426,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:52Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:56Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:59Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:02Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:11Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:20Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:23Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:24Z",
+      "lon": 101.07,
+      "lat": 13.335,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:28Z",
+      "lon": 76.06999999999994,
+      "lat": 13.335,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "text": "Thai police launch trafficking probe as 240 foreigners found on islands, BBC News reports.",
+      "cites": [
+        "news:bbc:33e004ebbf1c"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:09Z",
+      "text": "Also reported by DW and France 24.",
+      "cites": [
+        "news:dw:ac039a739c49",
+        "news:france24:8de00880dab2"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "text": "Inflation in Thailand was -0.1% in 2025, down from 6.1% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:TH"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:26Z",
+      "text": "The economy grew 2.4% in 2025; unemployment stood at 0.8%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:TH",
+        "wb:SL.UEM.TOTL.ZS:TH"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "text": "Across East Asia & Pacific, Thailand's -0.1% compares with a median of 2.1%; the highest is Mongolia at 8.6%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "text": "Thailand, officially the Kingdom of Thailand, and formerly known as Siam, is a country located in Mainland Southeast Asia.",
+      "cites": [
+        "wiki:rev:1389651107:0"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "text": "BBC News headlined it: “Thai police launch trafficking probe as 240 foreigners found on islands”",
+      "cites": [
+        "news:bbc:33e004ebbf1c"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:07Z",
+      "text": "DW headlined it: “Over 120 migrants found on Thai island in human trafficking probe”",
+      "cites": [
+        "news:dw:ac039a739c49"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:14Z",
+      "text": "France 24 headlined it: “Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp”",
+      "cites": [
+        "news:france24:8de00880dab2"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:21Z",
+      "text": "Sources: BBC News, DW and France 24, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1389651107:0",
+        "views:en:Thailand:30d",
+        "wd:Q869:P571",
+        "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "TH",
+    "lon": 101.07,
+    "lat": 15.46,
+    "label": "Thailand"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "title": "Thailand in numbers"
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-21T00:00:49Z",
+      "title": "About Thailand"
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-21T00:01:21Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Thailand",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Thailand",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 3.24758842443725
+            },
+            {
+              "x": "2011",
+              "y": 3.81191694558332
+            },
+            {
+              "x": "2012",
+              "y": 3.00948610403357
+            },
+            {
+              "x": "2013",
+              "y": 2.18617704418966
+            },
+            {
+              "x": "2014",
+              "y": 1.89455652481545
+            },
+            {
+              "x": "2015",
+              "y": -0.898143410569433
+            },
+            {
+              "x": "2016",
+              "y": 0.186235191075453
+            },
+            {
+              "x": "2017",
+              "y": 0.664415139830892
+            },
+            {
+              "x": "2018",
+              "y": 1.06683487370757
+            },
+            {
+              "x": "2019",
+              "y": 0.705524801910316
+            },
+            {
+              "x": "2020",
+              "y": -0.846087518861798
+            },
+            {
+              "x": "2021",
+              "y": 1.23104516549814
+            },
+            {
+              "x": "2022",
+              "y": 6.07589952842432
+            },
+            {
+              "x": "2023",
+              "y": 1.22908986612448
+            },
+            {
+              "x": "2024",
+              "y": 0.398333333333422
+            },
+            {
+              "x": "2025",
+              "y": -0.133634356480206
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:TH"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Thailand",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Thailand",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.51339053261624
+            },
+            {
+              "x": "2011",
+              "y": 0.840132083053334
+            },
+            {
+              "x": "2012",
+              "y": 7.24279620249642
+            },
+            {
+              "x": "2013",
+              "y": 2.68749556320556
+            },
+            {
+              "x": "2014",
+              "y": 0.984468863619426
+            },
+            {
+              "x": "2015",
+              "y": 3.13404724911635
+            },
+            {
+              "x": "2016",
+              "y": 3.43515771692182
+            },
+            {
+              "x": "2017",
+              "y": 4.1776810321001
+            },
+            {
+              "x": "2018",
+              "y": 4.22287028746071
+            },
+            {
+              "x": "2019",
+              "y": 2.11455779628278
+            },
+            {
+              "x": "2020",
+              "y": -6.09306312966953
+            },
+            {
+              "x": "2021",
+              "y": 1.55858232076893
+            },
+            {
+              "x": "2022",
+              "y": 2.63784213566305
+            },
+            {
+              "x": "2023",
+              "y": 2.24883437970568
+            },
+            {
+              "x": "2024",
+              "y": 2.94859986593323
+            },
+            {
+              "x": "2025",
+              "y": 2.44247444990198
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:TH"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Thailand",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Thailand",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 0.622
+            },
+            {
+              "x": "2011",
+              "y": 0.66
+            },
+            {
+              "x": "2012",
+              "y": 0.58
+            },
+            {
+              "x": "2013",
+              "y": 0.249
+            },
+            {
+              "x": "2014",
+              "y": 0.576
+            },
+            {
+              "x": "2015",
+              "y": 0.597
+            },
+            {
+              "x": "2016",
+              "y": 0.688
+            },
+            {
+              "x": "2017",
+              "y": 0.83
+            },
+            {
+              "x": "2018",
+              "y": 0.765
+            },
+            {
+              "x": "2019",
+              "y": 0.716
+            },
+            {
+              "x": "2020",
+              "y": 1.099
+            },
+            {
+              "x": "2021",
+              "y": 1.215
+            },
+            {
+              "x": "2022",
+              "y": 0.94
+            },
+            {
+              "x": "2023",
+              "y": 0.733
+            },
+            {
+              "x": "2024",
+              "y": 0.781
+            },
+            {
+              "x": "2025",
+              "y": 0.781
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:TH"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-21T00:00:18Z",
+      "until": "2026-12-21T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, East Asia & Pacific",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Mongolia",
+          "value": 8.60536487369694,
+          "text": "8.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:MN"
+          ]
+        },
+        {
+          "label": "Laos",
+          "value": 7.74226936553694,
+          "text": "7.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LA"
+          ]
+        },
+        {
+          "label": "Papua New Guinea",
+          "value": 4.42141364166485,
+          "text": "4.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PG"
+          ]
+        },
+        {
+          "label": "Solomon Islands",
+          "value": 3.36462189317824,
+          "text": "3.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:SB"
+          ]
+        },
+        {
+          "label": "Vietnam",
+          "value": 3.30999314219739,
+          "text": "3.3%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:VN"
+          ]
+        },
+        {
+          "label": "Japan",
+          "value": 3.17253034260247,
+          "text": "3.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:JP"
+          ]
+        },
+        {
+          "label": "Australia",
+          "value": 2.87403791660173,
+          "text": "2.9%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:AU"
+          ]
+        },
+        {
+          "label": "New Zealand",
+          "value": 2.8397963180572,
+          "text": "2.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NZ"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 2.12309421458659,
+        "label": "median 2.1%"
+      },
+      "t": "2026-12-21T00:00:36Z",
+      "until": "2026-12-21T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+          "cites": [
+            "news:bbc:33e004ebbf1c"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129",
+          "cites": [
+            "news:dw:ac039a739c49"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+          "cites": [
+            "news:france24:8de00880dab2"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:01:01Z",
+      "until": "2026-12-21T00:01:21Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1389651107:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Thailand:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q869:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:east-asia-pacific"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:01:22Z",
+      "until": "2026-12-21T00:01:28Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:32:14Z"
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "id": "story-2026-12-22-iran-blames-us-for-deadly-drone-strike-in-iraq",
+  "title": "Iraq War",
+  "subtitle": "Conflict · 22 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-22T00:01:26Z"
+  },
+  "focus": "2026-12-22T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 41.42,
+    "south": 27.67,
+    "east": 61.42,
+    "north": 43.67
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-22T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-22T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-22T00:00:49Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": 89.42000000000007,
+      "lat": 20.9895,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T00:00:04Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:14Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:23Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:29Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:31Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:34Z",
+      "lon": 51.42,
+      "lat": 33.67,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:41Z",
+      "lon": 51.42,
+      "lat": 33.67,
+      "range": 1086646.2165764899,
+      "heading": -2,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:48Z",
+      "lon": 51.42,
+      "lat": 33.67,
+      "range": 983999.9999999999,
+      "heading": 12,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:52Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1983245.2239114551,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:54Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1795904.9325889803,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:57Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1626261.083607393,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:00Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1983245.2239114551,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:09Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1902261.99265879,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:18Z",
+      "lon": 47.142864267886885,
+      "lat": 34.0104714333272,
+      "range": 1824585.605998539,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:22Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:01:23Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:26Z",
+      "lon": 26.420000000000073,
+      "lat": 34.9825,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "text": "Iran blames US for deadly drone strike in Iraq, BBC News reports.",
+      "cites": [
+        "news:bbc:1f93f831a08f"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:08Z",
+      "text": "On 18 December, a Pentagon report found that insurgent attacks were averaging about 960 attacks per week, the highest since the reports had begun in 2005.",
+      "cites": [
+        "wiki:rev:1392917608:234"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:16Z",
+      "text": "The Iraq War, also referred to as the Second Gulf War (Gulf War II), was a protracted armed conflict in Iraq from 2003 to 2011.",
+      "cites": [
+        "wiki:rev:1392917608:0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "text": "The article lists two sides: Invasion (2003):, Coalition of the willing, Iraqi National Congress; Invasion (2003):.",
+      "cites": [
+        "wiki:box:1392917608:side-1",
+        "wiki:box:1392917608:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:41Z",
+      "text": "Wikipedia lists it as see.",
+      "cites": [
+        "wiki:box:1392917608:status"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:58Z",
+      "text": "Al Jazeera headlined it: “Iran war live: Rezaei vows ‘painful revenge’ after deadly strike in Iraq”",
+      "cites": [
+        "news:aljazeera:a926fd45d3fb"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:05Z",
+      "text": "DW headlined it: “Iran vows revenge over 'assassinations' in Iraq”",
+      "cites": [
+        "news:dw:fc099259614b"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:12Z",
+      "text": "BBC News headlined it: “Iran blames US for deadly drone strike in Iraq”",
+      "cites": [
+        "news:bbc:1f93f831a08f"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:19Z",
+      "text": "Sources: Al Jazeera, DW, BBC News and The Guardian, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392917608:234",
+        "views:en:Iraq_War:30d",
+        "wd:Q545449:P580"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IR",
+    "lon": 51.42,
+    "lat": 35.67,
+    "label": "Tehran"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-22T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-22T00:00:49Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-22T00:00:58Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-22T00:01:19Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "Invasion (2003):, Coalition of the willing, Iraqi National Congress",
+          "cites": [
+            "wiki:box:1392917608:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "Invasion (2003):",
+          "cites": [
+            "wiki:box:1392917608:side-2"
+          ]
+        },
+        {
+          "label": "Status",
+          "text": "See",
+          "cites": [
+            "wiki:box:1392917608:status"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:33Z",
+      "until": "2026-12-22T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+          "cites": [
+            "news:aljazeera:a926fd45d3fb"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+          "cites": [
+            "news:dw:fc099259614b"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "cites": [
+            "news:bbc:1f93f831a08f"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "cites": [
+            "news:guardian:8ae3f8d100b2"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:59Z",
+      "until": "2026-12-22T00:01:19Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392917608:234"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Iraq_War:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q545449:P580"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:01:20Z",
+      "until": "2026-12-22T00:01:26Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:33:48Z"
+  }
+}

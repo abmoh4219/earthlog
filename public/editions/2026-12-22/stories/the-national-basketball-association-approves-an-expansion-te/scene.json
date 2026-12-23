@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "id": "story-2026-12-22-the-national-basketball-association-approves-an-expansion-te",
+  "title": "The National Basketball Association approves an expansion team in Las Vegas",
+  "subtitle": "Sports · 22 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-22T00:01:06Z"
+  },
+  "focus": "2026-12-22T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -125.14055556,
+    "south": 28.169166670000003,
+    "east": -105.14055556,
+    "north": 44.16916667
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-22T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-22T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-22T00:00:42Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": -77.14055556,
+      "lat": 21.289000002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T00:00:04Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:14Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:23Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:29Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:31Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:34Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1100000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:38Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 996092.3651951158,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:41Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 902000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:44Z",
+      "lon": -116.05259507132041,
+      "lat": 37.288228174265335,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:47Z",
+      "lon": -116.05259507132041,
+      "lat": 37.288228174265335,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:50Z",
+      "lon": -116.05259507132041,
+      "lat": 37.288228174265335,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:53Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:56Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:58Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:01Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:02Z",
+      "lon": -115.14055556,
+      "lat": 35.48166667,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:06Z",
+      "lon": -140.14055556,
+      "lat": 35.48166667,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "text": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+      "cites": [
+        "wiki:2026-12-22:19"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:08Z",
+      "text": "In December 2026, it was reported that the bid led by the Lauries would be the winning bid and in the same month Raiders and Aces owner Mark Davis joined the bid, resulting in the Foley bid withdrawing.",
+      "cites": [
+        "wiki:rev:1392945588:53"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:16Z",
+      "text": "Since beginning with 11 teams in 1946, the National Basketball Association (NBA) expanded several times before reaching its current 30 teams.",
+      "cites": [
+        "wiki:rev:1392945588:0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:24Z",
+      "text": "On the map: Las Vegas, United States, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-22:19"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "text": "Sport: basketball. Country: Canada.",
+      "cites": [
+        "wd:Q28456407:P641",
+        "wd:Q28456407:P17"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:42Z",
+      "text": "Also named in the reports: Nevada.",
+      "cites": [
+        "wiki:2026-12-22:19"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:51Z",
+      "text": "Reported by AFP.",
+      "cites": [
+        "wiki:2026-12-22:19"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:59Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-22:19",
+        "wiki:rev:1392945588:53",
+        "views:en:Expansion_of_the_NBA:30d",
+        "wd:Q28456407:P641"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -115.14055556,
+    "lat": 36.16916667,
+    "label": "Las Vegas"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-22T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-22T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-22T00:00:51Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-22T00:00:59Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Expansion of the National Basketball Association",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Sport",
+          "text": "basketball",
+          "cites": [
+            "wd:Q28456407:P641"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Canada",
+          "cites": [
+            "wd:Q28456407:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:33Z",
+      "until": "2026-12-22T00:00:42Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029",
+          "cites": [
+            "wiki:2026-12-22:19"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:52Z",
+      "until": "2026-12-22T00:00:59Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-22:19"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392945588:53"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Expansion_of_the_NBA:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q28456407:P641"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:01:00Z",
+      "until": "2026-12-22T00:01:06Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:33:48Z"
+  }
+}

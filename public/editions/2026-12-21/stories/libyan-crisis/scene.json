@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "id": "story-2026-12-21-libyan-crisis",
+  "title": "Libyan crisis",
+  "subtitle": "Conflict · 21 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T00:01:07Z"
+  },
+  "focus": "2026-12-21T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 8.010000000000002,
+    "south": 18.64,
+    "east": 28.01,
+    "north": 34.64
+  },
+  "imagery": {
+    "day": "2026-12-21",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-21T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-21T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "lon": 56.00999999999999,
+      "lat": 14.709,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-21T00:00:04Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:10Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:16Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:19Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:22Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:24Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:27Z",
+      "lon": 18.01,
+      "lat": 24.64,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:31Z",
+      "lon": 18.01,
+      "lat": 24.64,
+      "range": 1086646.2165764899,
+      "heading": -4.699999999999999,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:35Z",
+      "lon": 18.01,
+      "lat": 24.64,
+      "range": 983999.9999999999,
+      "heading": 6.600000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:38Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-21T00:00:41Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 4002480.231056738,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:43Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 3624400,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:46Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:53Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:00:59Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:02Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:03Z",
+      "lon": 18.01,
+      "lat": 24.515,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-21T00:01:07Z",
+      "lon": -6.990000000000009,
+      "lat": 24.515,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "text": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+      "cites": [
+        "wiki:2026-12-21:18"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:09Z",
+      "text": "The Libyan crisis is the current humanitarian crisis and political-military instability occurring in Libya, beginning with the Arab Spring protests of 2011, which led to two civil wars, foreign military intervention…",
+      "cites": [
+        "wiki:rev:1391017101:0"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:25Z",
+      "text": "The article lists two sides: As of April 2026:, Government of National Unity (Tripoli-based) (recognized by UN); As of April 2026:, Government of National Stability (Benghazi-based).",
+      "cites": [
+        "wiki:box:1391017101:side-1",
+        "wiki:box:1391017101:side-2"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:36Z",
+      "text": "Reported by Reuters.",
+      "cites": [
+        "wiki:2026-12-21:18"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:44Z",
+      "text": "Al Jazeera headlined it: “Who is Saddam Haftar, eastern Libya’s new military commander?”",
+      "cites": [
+        "news:aljazeera:d1fef53bf565"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:00:52Z",
+      "text": "France 24 headlined it: “Saddam Haftar takes over from his father as head of eastern Libya's military”",
+      "cites": [
+        "news:france24:11085be0c276"
+      ]
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-21:18",
+        "wiki:rev:1391017101:0",
+        "views:en:Libyan_crisis:30d",
+        "wd:Q18702324:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LY",
+    "lon": 18.01,
+    "lat": 26.64,
+    "label": "Libya"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-21T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-21T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-21T00:00:25Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-21T00:00:36Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-21T00:00:44Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-21T00:01:00Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Side 1",
+          "text": "As of April 2026:, Government of National Unity (Tripoli-based) (recognized by UN)",
+          "cites": [
+            "wiki:box:1391017101:side-1"
+          ]
+        },
+        {
+          "label": "Side 2",
+          "text": "As of April 2026:, Government of National Stability (Benghazi-based)",
+          "cites": [
+            "wiki:box:1391017101:side-2"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:26Z",
+      "until": "2026-12-21T00:00:36Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/",
+          "cites": [
+            "wiki:2026-12-21:18"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:37Z",
+      "until": "2026-12-21T00:00:44Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya",
+          "cites": [
+            "news:aljazeera:d1fef53bf565"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+          "cites": [
+            "news:france24:11085be0c276"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:00:45Z",
+      "until": "2026-12-21T00:01:00Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-21:18"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1391017101:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Libyan_crisis:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q18702324:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-21T00:01:01Z",
+      "until": "2026-12-21T00:01:07Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:32:14Z"
+  }
+}

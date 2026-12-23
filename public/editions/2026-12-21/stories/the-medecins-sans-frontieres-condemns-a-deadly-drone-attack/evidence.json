@@ -1,0 +1,53 @@
+[
+  {
+    "id": "wiki:2026-12-21:5",
+    "kind": "report",
+    "source": "wikipedia",
+    "t": "2026-12-21T00:00:00Z",
+    "lon": 24.88333333,
+    "lat": 12.05,
+    "label": "Conflict: The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_21&oldid=1392930791",
+    "quote": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+    "precision": "day",
+    "links": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
+      },
+      {
+        "name": "MEO",
+        "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+      }
+    ]
+  },
+  {
+    "id": "news:aljazeera:835d139669ab",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-21T00:00:00Z",
+    "label": "Al Jazeera: Sudan drone attack kills more than 40 civilians, says MSF (15:48 UTC)",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
+    "quote": "Sudan drone attack kills more than 40 civilians, says MSF",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q132128135:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-21T00:00:00Z",
+    "label": "Wikidata: \"Darfur campaign\" is an instance of Wikimedia disambiguation page",
+    "url": "https://www.wikidata.org/wiki/Q132128135",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Darfur_campaign:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-21T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Darfur campaign\", 22 November 2026 to 21 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Darfur_campaign&range=latest-30"
+  }
+]

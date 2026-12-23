@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "id": "story-2026-12-22-india-bans-foreigners-from-joining-anti-government-protests",
+  "title": "India bans foreigners from joining anti-government protests",
+  "subtitle": "Politics · 22 December 2026 · headline from BBC News",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-22T00:01:56Z"
+  },
+  "focus": "2026-12-22T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 69.36,
+    "south": 14.690000000000001,
+    "east": 89.36,
+    "north": 30.69
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-22T00:00:49Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-12-22T00:00:49Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-22T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-22T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": 117.36000000000001,
+      "lat": 12.339,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T00:00:04Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:10Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:16Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:20Z",
+      "lon": 79.36,
+      "lat": 14.690000000000001,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:27Z",
+      "lon": 79.36,
+      "lat": 14.690000000000001,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:34Z",
+      "lon": 79.36,
+      "lat": 14.690000000000001,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:38Z",
+      "lon": 80.3016,
+      "lat": 23.0244,
+      "range": 3500000,
+      "heading": 68.94669662525679,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:43Z",
+      "lon": 80.3016,
+      "lat": 23.0244,
+      "range": 3169384.7983480957,
+      "heading": 82.6466966252568,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:48Z",
+      "lon": 80.3016,
+      "lat": 23.0244,
+      "range": 2870000,
+      "heading": 96.3466966252568,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:52Z",
+      "lon": 75.7628335851368,
+      "lat": 28.87135374750244,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:01:04Z",
+      "lon": 75.7628335851368,
+      "lat": 28.87135374750244,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:16Z",
+      "lon": 75.7628335851368,
+      "lat": 28.87135374750244,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:20Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:01:24Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 9236492.840900164,
+      "heading": 21.3,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:27Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 8363999.999999999,
+      "heading": 32.6,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:30Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:39Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:48Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:51Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:52Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:56Z",
+      "lon": 54.360000000000014,
+      "lat": 20.565,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "text": "India bans foreigners from joining anti-government protests, BBC News reports.",
+      "cites": [
+        "news:bbc:080955dad6d0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:09Z",
+      "text": "Also reported by DW and Al Jazeera.",
+      "cites": [
+        "news:dw:e1b728efcb07",
+        "news:aljazeera:7b73be5dafbe"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:17Z",
+      "text": "Inflation in India was 2.4% in 2025, down from 6.7% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:IN"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "text": "The economy grew 7.6% in 2025; unemployment stood at 4.2%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:IN",
+        "wb:SL.UEM.TOTL.ZS:IN"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:35Z",
+      "text": "Across South Asia, India's 2.4% compares with a median of 2.7%; the highest is Bangladesh at 8.8%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:south-asia"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:49Z",
+      "text": "17 December: Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+      "cites": [
+        "wiki:2026-12-17:11"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:58Z",
+      "text": "20 December: Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+      "cites": [
+        "wiki:2026-12-20:6"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:08Z",
+      "text": "21 December: Eight people are killed and 35 others are injured when a bus crashes into several other vehicles and pedestrians in Delhi, India.",
+      "cites": [
+        "wiki:2026-12-21:11"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:17Z",
+      "text": "India, officially the Republic of India, is a country in South Asia.",
+      "cites": [
+        "wiki:rev:1392888768:0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:28Z",
+      "text": "DW headlined it: “India news: New orders bar foreigners from joining protests”",
+      "cites": [
+        "news:dw:e1b728efcb07"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:35Z",
+      "text": "BBC News headlined it: “India bans foreigners from joining anti-government protests”",
+      "cites": [
+        "news:bbc:080955dad6d0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:42Z",
+      "text": "Al Jazeera headlined it: “India bans ‘overseas citizens’, foreigners from antigovernment protests”",
+      "cites": [
+        "news:aljazeera:7b73be5dafbe"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:49Z",
+      "text": "Sources: 3 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, Wikipedia, Portal:Current events/2026 December 16 and Wikipedia, Portal:Current events/2026 December 17. Every caption links to the evidence it rests",
+      "cites": [
+        "wiki:rev:1392888768:0",
+        "views:en:India:30d",
+        "wd:Q668:P571",
+        "wiki:2026-12-16:6",
+        "wiki:2026-12-17:11"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 79.36,
+    "lat": 22.69,
+    "label": "India"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-22T00:00:17Z",
+      "title": "India in numbers"
+    },
+    {
+      "t": "2026-12-22T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-22T00:00:49Z",
+      "title": "The week in India"
+    },
+    {
+      "t": "2026-12-22T00:01:17Z",
+      "title": "About India"
+    },
+    {
+      "t": "2026-12-22T00:01:28Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-22T00:01:49Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, India",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "India",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 11.9893899204244
+            },
+            {
+              "x": "2011",
+              "y": 8.9117933648336
+            },
+            {
+              "x": "2012",
+              "y": 9.47899691419792
+            },
+            {
+              "x": "2013",
+              "y": 10.0178784746104
+            },
+            {
+              "x": "2014",
+              "y": 6.66565671867899
+            },
+            {
+              "x": "2015",
+              "y": 4.90697344127249
+            },
+            {
+              "x": "2016",
+              "y": 4.94821634062134
+            },
+            {
+              "x": "2017",
+              "y": 3.32817337461304
+            },
+            {
+              "x": "2018",
+              "y": 3.93882646691642
+            },
+            {
+              "x": "2019",
+              "y": 3.72950573539123
+            },
+            {
+              "x": "2020",
+              "y": 6.62343677628529
+            },
+            {
+              "x": "2021",
+              "y": 5.13140747176363
+            },
+            {
+              "x": "2022",
+              "y": 6.69903414079857
+            },
+            {
+              "x": "2023",
+              "y": 5.64914318907925
+            },
+            {
+              "x": "2024",
+              "y": 4.9530355097366
+            },
+            {
+              "x": "2025",
+              "y": 2.39884954182294
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IN"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-22T00:00:18Z",
+      "until": "2026-12-22T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, India",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "India",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 8.49758470165625
+            },
+            {
+              "x": "2011",
+              "y": 5.24131620024293
+            },
+            {
+              "x": "2012",
+              "y": 5.45638755164772
+            },
+            {
+              "x": "2013",
+              "y": 6.38610640091713
+            },
+            {
+              "x": "2014",
+              "y": 7.41022760516977
+            },
+            {
+              "x": "2015",
+              "y": 7.99625378567987
+            },
+            {
+              "x": "2016",
+              "y": 8.25630550176662
+            },
+            {
+              "x": "2017",
+              "y": 6.79538341902422
+            },
+            {
+              "x": "2018",
+              "y": 6.45385134495295
+            },
+            {
+              "x": "2019",
+              "y": 3.87143694070524
+            },
+            {
+              "x": "2020",
+              "y": -5.77772470687303
+            },
+            {
+              "x": "2021",
+              "y": 9.68959249191741
+            },
+            {
+              "x": "2022",
+              "y": 7.6093649776932
+            },
+            {
+              "x": "2023",
+              "y": 7.210224629335
+            },
+            {
+              "x": "2024",
+              "y": 7.09927893176518
+            },
+            {
+              "x": "2025",
+              "y": 7.56666179284244
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:IN"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-22T00:00:18Z",
+      "until": "2026-12-22T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, India",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "India",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.631
+            },
+            {
+              "x": "2011",
+              "y": 7.609
+            },
+            {
+              "x": "2012",
+              "y": 7.645
+            },
+            {
+              "x": "2013",
+              "y": 7.678
+            },
+            {
+              "x": "2014",
+              "y": 7.656
+            },
+            {
+              "x": "2015",
+              "y": 7.629
+            },
+            {
+              "x": "2016",
+              "y": 7.611
+            },
+            {
+              "x": "2017",
+              "y": 7.626
+            },
+            {
+              "x": "2018",
+              "y": 7.652
+            },
+            {
+              "x": "2019",
+              "y": 6.51
+            },
+            {
+              "x": "2020",
+              "y": 7.859
+            },
+            {
+              "x": "2021",
+              "y": 6.38
+            },
+            {
+              "x": "2022",
+              "y": 4.822
+            },
+            {
+              "x": "2023",
+              "y": 4.172
+            },
+            {
+              "x": "2024",
+              "y": 4.173
+            },
+            {
+              "x": "2025",
+              "y": 4.219
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:IN"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-22T00:00:18Z",
+      "until": "2026-12-22T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, South Asia",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Bangladesh",
+          "value": 8.7687628116114,
+          "text": "8.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BD"
+          ]
+        },
+        {
+          "label": "Bhutan",
+          "value": 3.55513663074987,
+          "text": "3.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BT"
+          ]
+        },
+        {
+          "label": "Nepal",
+          "value": 2.65334269811436,
+          "text": "2.7%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NP"
+          ]
+        },
+        {
+          "label": "India",
+          "value": 2.39884954182294,
+          "text": "2.4%",
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IN"
+          ]
+        },
+        {
+          "label": "Sri Lanka",
+          "value": 0,
+          "text": "-4.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LK"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 2.65334269811436,
+        "label": "median 2.7%"
+      },
+      "t": "2026-12-22T00:00:36Z",
+      "until": "2026-12-22T00:00:49Z"
+    },
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "16 December",
+          "text": "India and the European Union sign a free trade agreement in Brussels, Belgium…",
+          "cites": [
+            "wiki:2026-12-16:6"
+          ]
+        },
+        {
+          "label": "17 December",
+          "text": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India…",
+          "cites": [
+            "wiki:2026-12-17:11"
+          ]
+        },
+        {
+          "label": "18 December",
+          "text": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India…",
+          "cites": [
+            "wiki:2026-12-18:3"
+          ]
+        },
+        {
+          "label": "20 December",
+          "text": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests…",
+          "cites": [
+            "wiki:2026-12-20:6"
+          ]
+        },
+        {
+          "label": "21 December",
+          "text": "Eight people are killed and 35 others are injured when a bus crashes into several other…",
+          "cites": [
+            "wiki:2026-12-21:11"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:50Z",
+      "until": "2026-12-22T00:01:17Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525",
+          "cites": [
+            "news:dw:e1b728efcb07"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+          "cites": [
+            "news:bbc:080955dad6d0"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
+          "cites": [
+            "news:aljazeera:7b73be5dafbe"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:01:29Z",
+      "until": "2026-12-22T00:01:49Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392888768:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:India:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q668:P571"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_16&oldid=1391990280",
+          "cites": [
+            "wiki:2026-12-16:6"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_17&oldid=1392196320",
+          "cites": [
+            "wiki:2026-12-17:11"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_18&oldid=1392304275",
+          "cites": [
+            "wiki:2026-12-18:3"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_20&oldid=1392636939",
+          "cites": [
+            "wiki:2026-12-20:6"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_21&oldid=1392930791",
+          "cites": [
+            "wiki:2026-12-21:11"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:01:50Z",
+      "until": "2026-12-22T00:01:56Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:33:48Z"
+  }
+}

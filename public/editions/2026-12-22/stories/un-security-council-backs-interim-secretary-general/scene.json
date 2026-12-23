@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "id": "story-2026-12-22-un-security-council-backs-interim-secretary-general",
+  "title": "Catherine Pollard",
+  "subtitle": "People · 22 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-22T00:00:00Z",
+    "end": "2026-12-22T00:01:19Z"
+  },
+  "focus": "2026-12-22T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -68.94,
+    "south": -2.88,
+    "east": -48.94,
+    "north": 13.120000000000001
+  },
+  "imagery": {
+    "day": "2026-12-22",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-22T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-22T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "lon": -20.940000000000055,
+      "lat": 1.797,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-22T00:00:04Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:14Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:23Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:26Z",
+      "lon": -58.15083333333333,
+      "lat": 5.905833333333333,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:29Z",
+      "lon": -58.15083333333333,
+      "lat": 5.905833333333333,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:31Z",
+      "lon": -58.15083333333333,
+      "lat": 5.905833333333333,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:35Z",
+      "lon": -69.1594573585361,
+      "lat": 19.959934189364414,
+      "range": 10205986.825465871,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:38Z",
+      "lon": -69.1594573585361,
+      "lat": 19.959934189364414,
+      "range": 9241914.14193499,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:41Z",
+      "lon": -69.1594573585361,
+      "lat": 19.959934189364414,
+      "range": 8368909.196882014,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:45Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:00:48Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:50Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:00:53Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:02Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:11Z",
+      "lon": -58.54602304962681,
+      "lat": 5.663057054003787,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:14Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-22T00:01:15Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 8004960.462113476,
+      "heading": -8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:16Z",
+      "lon": -58.94,
+      "lat": 2.995,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-22T00:01:19Z",
+      "lon": -83.94,
+      "lat": 2.995,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "text": "UN Security Council backs interim secretary-general, NPR reports.",
+      "cites": [
+        "news:npr:f3e1cc5044b5"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:08Z",
+      "text": "After the ambassadors of the ten non-permanent members consulted their governments over the intervening weekend, the Council voted on 21 December to approve the nomination (Resolution 2846),…",
+      "cites": [
+        "wiki:rev:1392854043:17"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:16Z",
+      "text": "Catherine Pollard (born 1960) is a Guyanese diplomat and United Nations official who has served as Under-Secretary-General for Management Strategy, Policy and Compliance since 2019.",
+      "cites": [
+        "wiki:rev:1392854043:0"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:24Z",
+      "text": "Catherine Pollard was born on 1960 in Georgetown.",
+      "cites": [
+        "wd:Q5052882:P569",
+        "wd:Q5052882:P19"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "text": "Educated at University of the West Indies.",
+      "cites": [
+        "wd:Q5052882:P69:Q746153"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:51Z",
+      "text": "Al Jazeera headlined it: “UN Security Council recommends Catherine Pollard as interim chief”",
+      "cites": [
+        "news:aljazeera:a61830460290"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:00:58Z",
+      "text": "NPR headlined it: “UN Security Council backs interim secretary-general”",
+      "cites": [
+        "news:npr:f3e1cc5044b5"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:05Z",
+      "text": "France 24 headlined it: “UN Security Council picks interim chief”",
+      "cites": [
+        "news:france24:f0831c8ac946"
+      ]
+    },
+    {
+      "t": "2026-12-22T00:01:12Z",
+      "text": "Sources: Al Jazeera, NPR, France 24 and DW, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1392854043:17",
+        "views:en:Catherine_Pollard:30d",
+        "wd:Q5052882:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GY",
+    "lon": -58.94,
+    "lat": 5.12,
+    "label": "Guyana"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-22T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-22T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-22T00:00:42Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-22T00:00:51Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-22T00:01:12Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1960 born",
+          "text": "Georgetown",
+          "cites": [
+            "wd:Q5052882:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "University of the West Indies",
+          "cites": [
+            "wd:Q5052882:P69:Q746153"
+          ]
+        },
+        {
+          "label": "worked for",
+          "text": "United Nations",
+          "cites": [
+            "wd:Q5052882:P108:Q1065"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:33Z",
+      "until": "2026-12-22T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+          "cites": [
+            "news:aljazeera:a61830460290"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+          "cites": [
+            "news:npr:f3e1cc5044b5"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+          "cites": [
+            "news:france24:f0831c8ac946"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936",
+          "cites": [
+            "news:dw:1e7068321636"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:00:52Z",
+      "until": "2026-12-22T00:01:12Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392854043:17"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Catherine_Pollard:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q5052882:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-22T00:01:13Z",
+      "until": "2026-12-22T00:01:19Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-23T06:33:48Z"
+  }
+}
