@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "id": "story-2026-12-23-kenya-s-ministry-of-health-declares-the-country-ebola-free-a",
+  "title": "Kenya's Ministry of Health declares the country Ebola-free after forty-two…",
+  "subtitle": "News · 23 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-23T00:00:00Z",
+    "end": "2026-12-23T00:01:18Z"
+  },
+  "focus": "2026-12-23T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 27.909999999999997,
+    "south": -7.45,
+    "east": 47.91,
+    "north": 8.55
+  },
+  "imagery": {
+    "day": "2026-12-23",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-23T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-23T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "lon": 75.90999999999997,
+      "lat": -0.945,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-23T00:00:04Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:14Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:23Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:26Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:29Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:31Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:34Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 3400000,
+      "heading": 20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:38Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 3078830.9469667217,
+      "heading": 30.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:41Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 2788000,
+      "heading": 41,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:44Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:47Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 4002480.231056738,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:49Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 3624400,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:52Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:01Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:10Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:13Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:14Z",
+      "lon": 37.91,
+      "lat": -1.575,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:18Z",
+      "lon": 12.909999999999968,
+      "lat": -1.575,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "text": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+      "cites": [
+        "wiki:2026-12-23:12"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:08Z",
+      "text": "A November 2026 analysis of satellite imagery from cemeteries in Bunia and Mongbwalu suggested that the epidemic's death toll had been substantially underestimated.",
+      "cites": [
+        "wiki:rev:1392982980:59"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:16Z",
+      "text": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries.",
+      "cites": [
+        "wiki:rev:1392982980:0"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:24Z",
+      "text": "On the map: Kenya, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-23:12"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "text": "Began: 15 May 2026. Country: Democratic Republic of the Congo, Uganda.",
+      "cites": [
+        "wd:Q139821980:P580",
+        "wd:Q139821980:P17"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:42Z",
+      "text": "Reported by DW and Reuters.",
+      "cites": [
+        "wiki:2026-12-23:12"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:50Z",
+      "text": "DW headlined it: “Kenya: Ebola outbreak over, says Health Ministry”",
+      "cites": [
+        "news:dw:ee88b557fb17"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:57Z",
+      "text": "AllAfrica headlined it: “Kenya: Ebola Outbreak Over, Says Health Ministry”",
+      "cites": [
+        "news:allafrica:964b8ff5b48f"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:04Z",
+      "text": "BBC News headlined it: “Kenya declares itself free of Ebola after 42 days with no new cases”",
+      "cites": [
+        "news:bbc:846b9b9676bd"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:11Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-23:12",
+        "wiki:rev:1392982980:59",
+        "views:en:2026_Ebola_epidemic:30d",
+        "wd:Q139821980:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "KE",
+    "lon": 37.91,
+    "lat": 0.55,
+    "label": "Kenya"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-23T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-23T00:00:42Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-23T00:00:50Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-23T00:01:11Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: 2026 Ebola epidemic",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Began",
+          "text": "15 May 2026",
+          "cites": [
+            "wd:Q139821980:P580"
+          ]
+        },
+        {
+          "label": "Country",
+          "text": "Democratic Republic of the Congo, Uganda",
+          "cites": [
+            "wd:Q139821980:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:33Z",
+      "until": "2026-12-23T00:00:42Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318",
+          "cites": [
+            "wiki:2026-12-23:12"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/",
+          "cites": [
+            "wiki:2026-12-23:12"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:43Z",
+      "until": "2026-12-23T00:00:50Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318",
+          "cites": [
+            "news:dw:ee88b557fb17"
+          ]
+        },
+        {
+          "label": "AllAfrica",
+          "text": "Open",
+          "url": "https://allafrica.com/stories/202612230139.html",
+          "cites": [
+            "news:allafrica:964b8ff5b48f"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+          "cites": [
+            "news:bbc:846b9b9676bd"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+          "cites": [
+            "news:aljazeera:87a7dedb7470"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+          "cites": [
+            "news:france24:fe862cb1c26b"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:51Z",
+      "until": "2026-12-23T00:01:11Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-23:12"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392982980:59"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Ebola_epidemic:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q139821980:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:01:12Z",
+      "until": "2026-12-23T00:01:18Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-24T06:42:14Z"
+  }
+}

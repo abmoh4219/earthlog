@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-23",
+  "title": "The world on 23 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-23T00:00:00Z",
+    "end": "2026-12-24T00:00:00Z"
+  },
+  "focus": "2026-12-23T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-23",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    },
+    {
+      "kind": "outages",
+      "file": "data/outages.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "lon": -148.2,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-23T00:54:07Z",
+      "lon": -148.2,
+      "lat": -13.2,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T01:38:24Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T02:43:04Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T03:36:00Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T04:55:12Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T06:00:00Z",
+      "lon": 111.225,
+      "lat": 34.97638889,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T06:54:07Z",
+      "lon": 111.225,
+      "lat": 34.97638889,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T07:38:24Z",
+      "lon": 111.225,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-23T09:16:48Z",
+      "lon": -97.48,
+      "lat": 38.26,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T10:10:55Z",
+      "lon": -97.48,
+      "lat": 38.26,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T10:55:12Z",
+      "lon": -58.94,
+      "lat": 3.84,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T12:10:26Z",
+      "lon": -58.94,
+      "lat": 3.84,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T13:12:00Z",
+      "lon": 37.91,
+      "lat": -0.73,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T14:31:12Z",
+      "lon": 37.91,
+      "lat": -0.73,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T15:36:00Z",
+      "lon": 7.5,
+      "lat": 8.16,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T16:30:07Z",
+      "lon": 7.5,
+      "lat": 8.16,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T17:14:24Z",
+      "lon": -25.2217,
+      "lat": -58.658100000000005,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T18:08:31Z",
+      "lon": -25.2217,
+      "lat": -58.658100000000005,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T18:52:48Z",
+      "lon": 48.80694444,
+      "lat": 29.14333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T19:46:55Z",
+      "lon": 48.80694444,
+      "lat": 29.14333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T20:31:12Z",
+      "lon": 44.7,
+      "lat": 22.529999999999998,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T21:46:26Z",
+      "lon": 44.7,
+      "lat": 22.529999999999998,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-23T22:48:00Z",
+      "lon": -70.27111111,
+      "lat": -33.785000000000004,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-23T23:27:36Z",
+      "lon": -70.27111111,
+      "lat": -33.785000000000004,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": -70.27111111,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "speed": 738
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone 08P at 12.0°S, 148.2°W, sustained winds of 60 knots.",
+      "cites": [
+        "eonet:EONET_27376:2026-12-23T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-23T01:38:24Z",
+      "text": "Politics: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed…",
+      "cites": [
+        "wiki:2026-12-23:16"
+      ]
+    },
+    {
+      "t": "2026-12-23T03:36:00Z",
+      "text": "Conflict: The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
+      "cites": [
+        "wiki:2026-12-23:1"
+      ]
+    },
+    {
+      "t": "2026-12-23T06:00:00Z",
+      "text": "Disaster: At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
+      "cites": [
+        "wiki:2026-12-23:11"
+      ]
+    },
+    {
+      "t": "2026-12-23T07:38:24Z",
+      "text": "06:00 UTC. Internet outage signal in Zimbabwe: responsive address blocks down to 83% of normal.",
+      "cites": [
+        "ioda:ZW:ping:2026-12-23T06:00Z",
+        "ioda:ZW:ping:baseline"
+      ]
+    },
+    {
+      "t": "2026-12-23T09:16:48Z",
+      "text": "Business: United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement…",
+      "cites": [
+        "wiki:2026-12-23:10"
+      ]
+    },
+    {
+      "t": "2026-12-23T10:55:12Z",
+      "text": "World: Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
+      "cites": [
+        "wiki:2026-12-23:14"
+      ]
+    },
+    {
+      "t": "2026-12-23T13:12:00Z",
+      "text": "Health & environment: Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+      "cites": [
+        "wiki:2026-12-23:12"
+      ]
+    },
+    {
+      "t": "2026-12-23T15:36:00Z",
+      "text": "Politics: The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku…",
+      "cites": [
+        "wiki:2026-12-23:17"
+      ]
+    },
+    {
+      "t": "2026-12-23T17:14:24Z",
+      "text": "16:21 UTC. The day's strongest earthquake: magnitude 5.3, 35 km deep, South Sandwich Islands region.",
+      "cites": [
+        "usgs:us7000u83r"
+      ]
+    },
+    {
+      "t": "2026-12-23T18:52:48Z",
+      "text": "Conflict: Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports…",
+      "cites": [
+        "wiki:2026-12-23:2"
+      ]
+    },
+    {
+      "t": "2026-12-23T20:31:12Z",
+      "text": "World: Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability…",
+      "cites": [
+        "wiki:2026-12-23:15"
+      ]
+    },
+    {
+      "t": "2026-12-23T22:48:00Z",
+      "text": "Health & environment: Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated…",
+      "cites": [
+        "wiki:2026-12-23:13"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-24T06:42:59Z"
+  }
+}

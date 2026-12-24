@@ -1,0 +1,1127 @@
+{
+  "version": 1,
+  "id": "story-2026-12-23-clint-eastwood",
+  "title": "Clint Eastwood",
+  "subtitle": "People · 23 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-23T00:00:00Z",
+    "end": "2026-12-23T00:01:58Z"
+  },
+  "focus": "2026-12-23T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -131.92333333333,
+    "south": 28.555277777778002,
+    "east": -111.92333333333,
+    "north": 44.555277777778
+  },
+  "imagery": {
+    "day": "2026-12-23",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-23T00:01:06Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-23T00:01:06Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-23T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-23T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "lon": -83.92333333332999,
+      "lat": 21.520666666666802,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-23T00:00:04Z",
+      "lon": -121.92333333333,
+      "lat": 35.867777777778,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:14Z",
+      "lon": -121.92333333333,
+      "lat": 35.867777777778,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:23Z",
+      "lon": -121.92333333333,
+      "lat": 35.867777777778,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:26Z",
+      "lon": -122.41944444444445,
+      "lat": 36.875,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:29Z",
+      "lon": -122.41944444444445,
+      "lat": 36.875,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:31Z",
+      "lon": -122.41944444444445,
+      "lat": 36.875,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:34Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 4800597.67428445,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:38Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 4347126.083389245,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:41Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 3936490.0929132486,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:44Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 4800597.67428445,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:48Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 4347126.083389245,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:51Z",
+      "lon": -121.5296717341169,
+      "lat": 37.65812502604097,
+      "range": 3936490.0929132486,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:54Z",
+      "lon": -121.92333333333,
+      "lat": 35.655277777778004,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:55Z",
+      "lon": -121.92333333333,
+      "lat": 35.655277777778004,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:56Z",
+      "lon": -121.92333333333,
+      "lat": 35.655277777778004,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:59Z",
+      "lon": -122.16938721647122,
+      "lat": 36.86539737702303,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:02Z",
+      "lon": -122.16938721647122,
+      "lat": 36.86539737702303,
+      "range": 1358307.7707206125,
+      "heading": -9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:05Z",
+      "lon": -122.16938721647122,
+      "lat": 36.86539737702303,
+      "range": 1230000,
+      "heading": -19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:10Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:01:20Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:29Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:32Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:41Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:50Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:54Z",
+      "lon": -121.92333333333,
+      "lat": 35.867777777778,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:01:55Z",
+      "lon": -121.92333333333,
+      "lat": 35.867777777778,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:01:58Z",
+      "lon": -146.92333333333,
+      "lat": 35.867777777778,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "text": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
+      "cites": [
+        "wiki:rev:1393086362:0"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:12Z",
+      "text": "Eastwood died of natural causes at his home in Carmel-by-the-Sea, California, on December 22, 2026, at the age of 96.",
+      "cites": [
+        "wiki:rev:1393086362:446"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:24Z",
+      "text": "Clint Eastwood was born on 31 May 1930 in San Francisco.",
+      "cites": [
+        "wd:Q43203:P569",
+        "wd:Q43203:P19"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "text": "Educated at Los Angeles City College, Seattle University, Oakland Technical High School and Piedmont High School.",
+      "cites": [
+        "wd:Q43203:P69:Q1727138",
+        "wd:Q43203:P69:Q615873",
+        "wd:Q43203:P69:Q7074057",
+        "wd:Q43203:P69:Q7191516"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:42Z",
+      "text": "28 awards on record, among them Knight Commander of the Order of the Rising Sun (2009) and National Medal of Arts (2010).",
+      "cites": [
+        "wd:Q43203:P166:Q3910622",
+        "wd:Q43203:P166:Q3910622"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:57Z",
+      "text": "Readers also turned to Clint Eastwood filmography (643,320), Scott Eastwood (350,912), Sondra Locke (349,810).",
+      "cites": [
+        "views:en:Clint_Eastwood_filmography:2026-12-23",
+        "views:en:Scott_Eastwood:2026-12-23",
+        "views:en:Sondra_Locke:2026-12-23"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:06Z",
+      "text": "4,144,898 people read about it on 23 December 2026: about 329× the usual.",
+      "cites": [
+        "views:en:Clint_Eastwood:2026-12-23",
+        "views:en:Clint_Eastwood:prior"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:14Z",
+      "text": "Read in 11 languages; after English, most in French (642,815).",
+      "cites": [
+        "views:en:Clint_Eastwood:2026-12-23",
+        "views:fr:Clint_Eastwood:2026-12-23"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:22Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:fr:Clint_Eastwood:2026-12-23",
+        "views:de:Clint_Eastwood:2026-12-23",
+        "views:es:Clint_Eastwood:2026-12-23",
+        "views:it:Clint_Eastwood:2026-12-23",
+        "views:ja:クリント・イーストウッド:2026-12-23",
+        "views:ru:Иствуд,_Клинт:2026-12-23"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:30Z",
+      "text": "Al Jazeera headlined it: “Clint Eastwood dead at 96”",
+      "cites": [
+        "news:aljazeera:299f5eb20c88"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:37Z",
+      "text": "France 24 headlined it: “Clint Eastwood dies at 96”",
+      "cites": [
+        "news:france24:b047d8c9dbcc"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:44Z",
+      "text": "The Guardian headlined it: “Clint Eastwood, colossus of American cinema over eight decades, dies aged 96”",
+      "cites": [
+        "news:guardian:ac68fb0311d4"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:01:51Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393086362:0",
+        "views:en:Clint_Eastwood:2026-12-23",
+        "wd:Q43203:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -121.92333333333,
+    "lat": 36.555277777778,
+    "label": "Carmel-by-the-Sea"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-23T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-23T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-23T00:00:52Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-23T00:00:57Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-23T00:01:06Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-23T00:01:30Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-23T00:01:51Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1930 born",
+          "text": "San Francisco",
+          "cites": [
+            "wd:Q43203:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Los Angeles City College",
+          "cites": [
+            "wd:Q43203:P69:Q1727138"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Seattle University",
+          "cites": [
+            "wd:Q43203:P69:Q615873"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Oakland Technical High School",
+          "cites": [
+            "wd:Q43203:P69:Q7074057"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Piedmont High School",
+          "cites": [
+            "wd:Q43203:P69:Q7191516"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "Carmel-by-the-Sea",
+          "cites": [
+            "wd:Q43203:P20"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:33Z",
+      "until": "2026-12-23T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1987",
+          "text": "Owen Wister Award",
+          "cites": [
+            "wd:Q43203:P166:Q3910622"
+          ]
+        },
+        {
+          "label": "1989",
+          "text": "Golden Globes",
+          "cites": [
+            "wd:Q43203:P166:Q1011547"
+          ]
+        },
+        {
+          "label": "1992",
+          "text": "Dallas-Fort Worth Film Critics Association Award for Best Director",
+          "cites": [
+            "wd:Q43203:P166:Q5211225"
+          ]
+        },
+        {
+          "label": "1993",
+          "text": "Golden Boot Awards",
+          "cites": [
+            "wd:Q43203:P166:Q3110027"
+          ]
+        },
+        {
+          "label": "1993",
+          "text": "Golden Globe Award for Best Director",
+          "cites": [
+            "wd:Q43203:P166:Q586356"
+          ]
+        },
+        {
+          "label": "1993",
+          "text": "Academy Award for Best Director",
+          "cites": [
+            "wd:Q43203:P166:Q103360"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:43Z",
+      "until": "2026-12-23T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Clint Eastwood",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-24",
+              "y": 9758
+            },
+            {
+              "x": "11-25",
+              "y": 9387
+            },
+            {
+              "x": "11-26",
+              "y": 10590
+            },
+            {
+              "x": "11-27",
+              "y": 11095
+            },
+            {
+              "x": "11-28",
+              "y": 15594
+            },
+            {
+              "x": "11-29",
+              "y": 16873
+            },
+            {
+              "x": "11-30",
+              "y": 27020
+            },
+            {
+              "x": "12-01",
+              "y": 27516
+            },
+            {
+              "x": "12-02",
+              "y": 22262
+            },
+            {
+              "x": "12-03",
+              "y": 14151
+            },
+            {
+              "x": "12-04",
+              "y": 13838
+            },
+            {
+              "x": "12-05",
+              "y": 15119
+            },
+            {
+              "x": "12-06",
+              "y": 15063
+            },
+            {
+              "x": "12-07",
+              "y": 10200
+            },
+            {
+              "x": "12-08",
+              "y": 9189
+            },
+            {
+              "x": "12-09",
+              "y": 8772
+            },
+            {
+              "x": "12-10",
+              "y": 8812
+            },
+            {
+              "x": "12-11",
+              "y": 9000
+            },
+            {
+              "x": "12-12",
+              "y": 10971
+            },
+            {
+              "x": "12-13",
+              "y": 14313
+            },
+            {
+              "x": "12-14",
+              "y": 10283
+            },
+            {
+              "x": "12-15",
+              "y": 9508
+            },
+            {
+              "x": "12-16",
+              "y": 9697
+            },
+            {
+              "x": "12-17",
+              "y": 9519
+            },
+            {
+              "x": "12-18",
+              "y": 9660
+            },
+            {
+              "x": "12-19",
+              "y": 10953
+            },
+            {
+              "x": "12-20",
+              "y": 13157
+            },
+            {
+              "x": "12-21",
+              "y": 15563
+            },
+            {
+              "x": "12-22",
+              "y": 11078
+            },
+            {
+              "x": "12-23",
+              "y": 4144898
+            }
+          ],
+          "cites": [
+            "views:en:Clint_Eastwood:30d"
+          ]
+        },
+        {
+          "label": "Clint Eastwood filmography",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-24",
+              "y": 2067
+            },
+            {
+              "x": "11-25",
+              "y": 2071
+            },
+            {
+              "x": "11-26",
+              "y": 2340
+            },
+            {
+              "x": "11-27",
+              "y": 2589
+            },
+            {
+              "x": "11-28",
+              "y": 3316
+            },
+            {
+              "x": "11-29",
+              "y": 8056
+            },
+            {
+              "x": "11-30",
+              "y": 5109
+            },
+            {
+              "x": "12-01",
+              "y": 4757
+            },
+            {
+              "x": "12-02",
+              "y": 3946
+            },
+            {
+              "x": "12-03",
+              "y": 2721
+            },
+            {
+              "x": "12-04",
+              "y": 2645
+            },
+            {
+              "x": "12-05",
+              "y": 3066
+            },
+            {
+              "x": "12-06",
+              "y": 2967
+            },
+            {
+              "x": "12-07",
+              "y": 2253
+            },
+            {
+              "x": "12-08",
+              "y": 2084
+            },
+            {
+              "x": "12-09",
+              "y": 1933
+            },
+            {
+              "x": "12-10",
+              "y": 2014
+            },
+            {
+              "x": "12-11",
+              "y": 2015
+            },
+            {
+              "x": "12-12",
+              "y": 2290
+            },
+            {
+              "x": "12-13",
+              "y": 2629
+            },
+            {
+              "x": "12-14",
+              "y": 2057
+            },
+            {
+              "x": "12-15",
+              "y": 1860
+            },
+            {
+              "x": "12-16",
+              "y": 1891
+            },
+            {
+              "x": "12-17",
+              "y": 1871
+            },
+            {
+              "x": "12-18",
+              "y": 1928
+            },
+            {
+              "x": "12-19",
+              "y": 2339
+            },
+            {
+              "x": "12-20",
+              "y": 2501
+            },
+            {
+              "x": "12-21",
+              "y": 2928
+            },
+            {
+              "x": "12-22",
+              "y": 2270
+            },
+            {
+              "x": "12-23",
+              "y": 643320
+            }
+          ],
+          "cites": [
+            "views:en:Clint_Eastwood_filmography:30d"
+          ]
+        },
+        {
+          "label": "Scott Eastwood",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-24",
+              "y": 2877
+            },
+            {
+              "x": "11-25",
+              "y": 2493
+            },
+            {
+              "x": "11-26",
+              "y": 2612
+            },
+            {
+              "x": "11-27",
+              "y": 2973
+            },
+            {
+              "x": "11-28",
+              "y": 4516
+            },
+            {
+              "x": "11-29",
+              "y": 4203
+            },
+            {
+              "x": "11-30",
+              "y": 6444
+            },
+            {
+              "x": "12-01",
+              "y": 5251
+            },
+            {
+              "x": "12-02",
+              "y": 3733
+            },
+            {
+              "x": "12-03",
+              "y": 2620
+            },
+            {
+              "x": "12-04",
+              "y": 2669
+            },
+            {
+              "x": "12-05",
+              "y": 2914
+            },
+            {
+              "x": "12-06",
+              "y": 3089
+            },
+            {
+              "x": "12-07",
+              "y": 2675
+            },
+            {
+              "x": "12-08",
+              "y": 2231
+            },
+            {
+              "x": "12-09",
+              "y": 1971
+            },
+            {
+              "x": "12-10",
+              "y": 2074
+            },
+            {
+              "x": "12-11",
+              "y": 1976
+            },
+            {
+              "x": "12-12",
+              "y": 2555
+            },
+            {
+              "x": "12-13",
+              "y": 3117
+            },
+            {
+              "x": "12-14",
+              "y": 2336
+            },
+            {
+              "x": "12-15",
+              "y": 2052
+            },
+            {
+              "x": "12-16",
+              "y": 2222
+            },
+            {
+              "x": "12-17",
+              "y": 2124
+            },
+            {
+              "x": "12-18",
+              "y": 2214
+            },
+            {
+              "x": "12-19",
+              "y": 2772
+            },
+            {
+              "x": "12-20",
+              "y": 2744
+            },
+            {
+              "x": "12-21",
+              "y": 3371
+            },
+            {
+              "x": "12-22",
+              "y": 2683
+            },
+            {
+              "x": "12-23",
+              "y": 350912
+            }
+          ],
+          "cites": [
+            "views:en:Scott_Eastwood:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-23T00:01:07Z",
+      "until": "2026-12-23T00:01:30Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 4144898,
+          "text": "4,144,898",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 642815,
+          "text": "642,815",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 505186,
+          "text": "505,186",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 427391,
+          "text": "427,391",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 347064,
+          "text": "347,064",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 266058,
+          "text": "266,058",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:クリント・イーストウッド:2026-12-23"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 217674,
+          "text": "217,674",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Иствуд,_Клинт:2026-12-23"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:01:07Z",
+      "until": "2026-12-23T00:01:30Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director",
+          "cites": [
+            "news:aljazeera:299f5eb20c88"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+          "cites": [
+            "news:france24:b047d8c9dbcc"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "cites": [
+            "news:guardian:ac68fb0311d4"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
+          "cites": [
+            "news:dw:ed5454a54268"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+          "cites": [
+            "news:bbc:39f879d53a52"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:01:31Z",
+      "until": "2026-12-23T00:01:51Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393086362:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Clint_Eastwood:2026-12-23"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q43203:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:01:52Z",
+      "until": "2026-12-23T00:01:58Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-24T06:42:14Z"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "id": "story-2026-12-23-anthropic-s-internal-ai-agents-could-cheat-safety-controls-r",
+  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "subtitle": "World · 23 December 2026 · headline from BBC News",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-23T00:00:00Z",
+    "end": "2026-12-23T00:00:39Z"
+  },
+  "focus": "2026-12-23T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-23",
+    "nights": []
+  },
+  "layers": [],
+  "camera": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "lon": 48,
+      "lat": 15,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-23T00:00:04Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 30799999.999999996,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-23T00:00:10Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 27890586.225463238,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:15Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 25255999.999999996,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:18Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 30799999.999999996,
+      "heading": -12,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:25Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 29542322.18360635,
+      "heading": -10,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:31Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 28335999.999999996,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:34Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 52800000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:35Z",
+      "lon": 10,
+      "lat": 25,
+      "range": 43296000,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-23T00:00:39Z",
+      "lon": -15,
+      "lat": 25,
+      "range": 129888000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "text": "Anthropic's internal AI agents could cheat safety controls, report says, BBC News reports.",
+      "cites": [
+        "news:bbc:4b44870a09e2"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:08Z",
+      "text": "Also reported by Al Jazeera.",
+      "cites": [
+        "news:aljazeera:136130ea2b69"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:16Z",
+      "text": "Al Jazeera headlined it: “Anthropic’s safety controls cannot stop rogue AI, report finds”",
+      "cites": [
+        "news:aljazeera:136130ea2b69"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:24Z",
+      "text": "BBC News headlined it: “Anthropic's internal AI agents could cheat safety controls, report says”",
+      "cites": [
+        "news:bbc:4b44870a09e2"
+      ]
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "text": "Sources: Al Jazeera and BBC News. Every caption links to the evidence it rests on.",
+      "cites": [
+        "news:aljazeera:136130ea2b69",
+        "news:bbc:4b44870a09e2"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-23T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-23T00:00:16Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-23T00:00:32Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+          "cites": [
+            "news:aljazeera:136130ea2b69"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+          "cites": [
+            "news:bbc:4b44870a09e2"
+          ]
+        }
+      ],
+      "t": "2026-12-23T00:00:17Z",
+      "until": "2026-12-23T00:00:32Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-24T06:42:14Z"
+  }
+}

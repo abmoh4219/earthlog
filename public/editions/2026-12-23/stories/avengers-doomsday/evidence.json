@@ -1,0 +1,608 @@
+[
+  {
+    "id": "views:en:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "English Wikipedia: 597,796 readers of \"Avengers: Doomsday\" on 23 Dec 2026",
+    "value": 597796,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Avengers:_Doomsday:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "\"Avengers: Doomsday\": normally a median of 50,378 readers a day (8 to 60 days before)",
+    "value": 50378,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Dune:_Part_Three:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "English Wikipedia: 201,305 readers of \"Dune: Part Three\" on 23 Dec 2026",
+    "value": 201305,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Dune:_Part_Three:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "\"Dune: Part Three\": normally a median of 16,599 readers a day (8 to 60 days before)",
+    "value": 16599,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Avengers:_Secret_Wars:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "English Wikipedia: 104,632 readers of \"Avengers: Secret Wars\" on 23 Dec 2026",
+    "value": 104632,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Avengers:_Secret_Wars:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "\"Avengers: Secret Wars\": normally a median of 3,583 readers a day (8 to 60 days before)",
+    "value": 3583,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q113244839:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "label": "Wikidata: \"Avengers: Doomsday\" is an instance of film",
+    "url": "https://www.wikidata.org/wiki/Q113244839",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1393086862:11",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC)",
+    "quote": "Avengers: Doomsday premiered at the Intuit Dome in Los Angeles on December 14, 2026, and was released in the United States on December 18, as part of Phase Six of the MCU.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:rev:1393086862:89",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC)",
+    "quote": "Infinity Vision versions of the film initially included an exclusive post-credits scene, but this was added to non-Infinity Vision showings beginning on December 21 following a backlash from viewers.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:rev:1393086862:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC)",
+    "quote": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "views:en:Avengers:_Doomsday:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Avengers: Doomsday\", 24 November 2026 to 23 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Avengers%3A_Doomsday&range=latest-30"
+  },
+  {
+    "id": "views:en:Dune:_Part_Three:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Dune: Part Three\", 24 November 2026 to 23 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Dune%3A_Part_Three&range=latest-30"
+  },
+  {
+    "id": "views:en:Avengers:_Secret_Wars:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Avengers: Secret Wars\", 24 November 2026 to 23 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Avengers%3A_Secret_Wars&range=latest-30"
+  },
+  {
+    "id": "views:es:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Spanish Wikipedia: 22,290 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 22290,
+    "unit": "readers",
+    "url": "https://es.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:ru:Мстители:_Доктор_Дум:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Russian Wikipedia: 16,498 readers of \"Мстители: Доктор Дум\" on 23 December 2026",
+    "value": 16498,
+    "unit": "readers",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%3A_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%94%D1%83%D0%BC"
+  },
+  {
+    "id": "views:it:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Italian Wikipedia: 13,978 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 13978,
+    "unit": "readers",
+    "url": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:zh:復仇者聯盟：末日崛起:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Chinese Wikipedia: 13,244 readers of \"復仇者聯盟：末日崛起\" on 23 December 2026",
+    "value": 13244,
+    "unit": "readers",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7"
+  },
+  {
+    "id": "views:de:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "German Wikipedia: 11,824 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 11824,
+    "unit": "readers",
+    "url": "https://de.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:fr:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "French Wikipedia: 9,903 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 9903,
+    "unit": "readers",
+    "url": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:ja:アベンジャーズ/ドゥームズデイ:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Japanese Wikipedia: 6,558 readers of \"アベンジャーズ/ドゥームズデイ\" on 23 December 2026",
+    "value": 6558,
+    "unit": "readers",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA%2F%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4"
+  },
+  {
+    "id": "views:pt:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Portuguese Wikipedia: 3,177 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 3177,
+    "unit": "readers",
+    "url": "https://pt.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:pl:Avengers:_Doomsday:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Polish Wikipedia: 539 readers of \"Avengers: Doomsday\" on 23 December 2026",
+    "value": 539,
+    "unit": "readers",
+    "url": "https://pl.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "id": "views:ar:المنتقمون:_يوم_القيامة:2026-12-23",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Arabic Wikipedia: 387 readers of \"المنتقمون: يوم القيامة\" on 23 December 2026",
+    "value": 387,
+    "unit": "readers",
+    "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%82%D9%85%D9%88%D9%86%3A_%D9%8A%D9%88%D9%85_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9"
+  },
+  {
+    "id": "wd:Q113244839:P577",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Avengers: Doomsday\": released 14 December 2026",
+    "url": "https://www.wikidata.org/wiki/Q113244839#P577"
+  },
+  {
+    "id": "wd:Q113244839:P57",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Avengers: Doomsday\": director Joe Russo, Anthony Russo",
+    "url": "https://www.wikidata.org/wiki/Q113244839#P57"
+  },
+  {
+    "id": "wd:Q113244839:P136",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Avengers: Doomsday\": genre science fiction film, action film",
+    "url": "https://www.wikidata.org/wiki/Q113244839#P136"
+  },
+  {
+    "id": "wd:Q113244839:P495",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Avengers: Doomsday\": country of origin United States",
+    "url": "https://www.wikidata.org/wiki/Q113244839#P495"
+  },
+  {
+    "id": "wiki:box:1393086862:directed-by",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Directed by: Anthony Russo, Joe Russo",
+    "quote": "Directed by: Anthony Russo, Joe Russo",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:starring",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Starring: Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and 35 more",
+    "quote": "Starring: Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and 35 more",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:music",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Music: Alan Silvestri",
+    "quote": "Music: Alan Silvestri",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:based-on",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Based on: Marvel Comics",
+    "quote": "Based on: Marvel Comics",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:studio",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Studio: Marvel Studios, AGBO",
+    "quote": "Studio: Marvel Studios, AGBO",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:released",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Released: 14 December 2026 (Intuit Dome), 18 December 2026 (United States)",
+    "quote": "Released: 14 December 2026 (Intuit Dome), 18 December 2026 (United States)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:runtime",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Runtime: 150 minutes",
+    "quote": "Runtime: 150 minutes",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:language",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Language: English",
+    "quote": "Language: English",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:budget",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Budget: $400–500 million",
+    "quote": "Budget: $400–500 million",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wiki:box:1393086862:box-office",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Avengers: Doomsday\" (revision of 2026-12-24 04:57 UTC): Box office: $1.171 billion",
+    "quote": "Box office: $1.171 billion",
+    "url": "https://en.wikipedia.org/w/index.php?title=Avengers%3A_Doomsday&oldid=1393086862"
+  },
+  {
+    "id": "wd:Q367466:P159",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Marvel Studios\": headquarters Burbank",
+    "url": "https://www.wikidata.org/wiki/Q367466#P159"
+  },
+  {
+    "id": "wd:Q115248485:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Alex Livinalli\": place of birth Caracas",
+    "url": "https://www.wikidata.org/wiki/Q115248485#P19"
+  },
+  {
+    "id": "wd:Q1279993:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Ebon Moss-Bachrach\": place of birth Amherst",
+    "url": "https://www.wikidata.org/wiki/Q1279993#P19"
+  },
+  {
+    "id": "wd:Q129591:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Hugh Jackman\": place of birth Sydney",
+    "url": "https://www.wikidata.org/wiki/Q129591#P19"
+  },
+  {
+    "id": "wd:Q15542608:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Wyatt Russell\": place of birth Los Angeles",
+    "url": "https://www.wikidata.org/wiki/Q15542608#P19"
+  },
+  {
+    "id": "wd:Q161916:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Owen Wilson\": place of birth Dallas",
+    "url": "https://www.wikidata.org/wiki/Q161916#P19"
+  },
+  {
+    "id": "wd:Q165219:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Robert Downey Jr.\": place of birth Manhattan",
+    "url": "https://www.wikidata.org/wiki/Q165219#P19"
+  },
+  {
+    "id": "wd:Q165625:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Kathryn Newton\": place of birth Orlando",
+    "url": "https://www.wikidata.org/wiki/Q165625#P19"
+  },
+  {
+    "id": "wd:Q170510:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Ian McKellen\": place of birth Burnley",
+    "url": "https://www.wikidata.org/wiki/Q170510#P19"
+  },
+  {
+    "id": "wd:Q178348:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Chris Evans\": place of birth Boston",
+    "url": "https://www.wikidata.org/wiki/Q178348#P19"
+  },
+  {
+    "id": "wd:Q196560:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Kelsey Grammer\": place of birth Charlotte Amalie",
+    "url": "https://www.wikidata.org/wiki/Q196560#P19"
+  },
+  {
+    "id": "wd:Q202792:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Rebecca Romijn\": place of birth Berkeley",
+    "url": "https://www.wikidata.org/wiki/Q202792#P19"
+  },
+  {
+    "id": "wd:Q212064:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Channing Tatum\": place of birth Cullman",
+    "url": "https://www.wikidata.org/wiki/Q212064#P19"
+  },
+  {
+    "id": "wd:Q231726:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Hailee Steinfeld\": place of birth Tarzana",
+    "url": "https://www.wikidata.org/wiki/Q231726#P19"
+  },
+  {
+    "id": "wd:Q234644:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Elizabeth Olsen\": place of birth Sherman Oaks",
+    "url": "https://www.wikidata.org/wiki/Q234644#P19"
+  },
+  {
+    "id": "wd:Q27045579:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Winston Duke\": place of birth Roxborough",
+    "url": "https://www.wikidata.org/wiki/Q27045579#P19"
+  },
+  {
+    "id": "wd:Q276525:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Paul Rudd\": place of birth Passaic",
+    "url": "https://www.wikidata.org/wiki/Q276525#P19"
+  },
+  {
+    "id": "wd:Q316629:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Alan Cumming\": place of birth Aberfeldy",
+    "url": "https://www.wikidata.org/wiki/Q316629#P19"
+  },
+  {
+    "id": "wd:Q41796284:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Mabel Cadena\": place of birth Atizapán de Zaragoza Municipality",
+    "url": "https://www.wikidata.org/wiki/Q41796284#P19"
+  },
+  {
+    "id": "wd:Q455898:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Sebastian Stan\": place of birth Constanța",
+    "url": "https://www.wikidata.org/wiki/Q455898#P19"
+  },
+  {
+    "id": "wd:Q485901:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"James Marsden\": place of birth Stillwater",
+    "url": "https://www.wikidata.org/wiki/Q485901#P19"
+  },
+  {
+    "id": "wd:Q51754587:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Danny Ramirez\": place of birth Chicago",
+    "url": "https://www.wikidata.org/wiki/Q51754587#P19"
+  },
+  {
+    "id": "wd:Q54314:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Chris Hemsworth\": place of birth Melbourne",
+    "url": "https://www.wikidata.org/wiki/Q54314#P19"
+  },
+  {
+    "id": "wd:Q59830990:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lewis Pullman\": place of birth Los Angeles",
+    "url": "https://www.wikidata.org/wiki/Q59830990#P19"
+  },
+  {
+    "id": "wd:Q6141629:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-23T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Tenoch Huerta\": place of birth Ecatepec de Morelos Municipality",
+    "url": "https://www.wikidata.org/wiki/Q6141629#P19"
+  }
+]
