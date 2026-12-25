@@ -3,7 +3,8 @@
 // caption keeps the citations it came with. Sentences come from Wikipedia and the data, so the
 // editor fixes what extraction breaks: repeats, orphan pronouns, cut quotes, clumsy clipping.
 import type { Lens } from "../../src/scene/edition.ts";
-import type { ChapterDraft } from "./film.ts";
+import type { ChapterDraft, PanelDraft } from "./film.ts";
+import { namesAny, privatePeople } from "./private-people.ts";
 
 export const MAX_CAPTION = 220;
 
@@ -100,6 +101,7 @@ export function quotesBalanced(text: string): boolean {
 /** A sentence that leans on one before it: "They also wrote…", "This was…". */
 const ORPHAN = /^(They|These|Those|This|That|Such|Both|Its|Their|His|Her)\b/;
 const SUBJECT_PRONOUN = /^(He|She|It)\b/;
+const PERSON_PRONOUN = /\b(he|him|his|himself|she|her|hers|herself)\b/i;
 const QUOTED_HEADLINE = /^[^“]{2,40} headlined it: “/;
 
 /**
@@ -131,21 +133,50 @@ export interface EditContext {
   title: string;
 }
 
+const rowTexts = (c: ChapterDraft) =>
+  (c.panels ?? []).flatMap((p) => (p.kind === "facts" ? p.items.map(rowText) : []));
+const rowText = (i: { label: string; text?: string | undefined }) => `${i.label}: ${i.text ?? ""}`;
+
+/** The chapter without the panel rows that name these people; a panel left empty goes too. */
+function withoutRowsNaming(c: ChapterDraft, people: string[]): ChapterDraft {
+  if (!people.length || !c.panels) return c;
+  const panels = c.panels.flatMap((p): PanelDraft[] => {
+    if (p.kind !== "facts") return [p];
+    const items = p.items.filter((i) => !namesAny(rowText(i), people));
+    return items.length ? [{ ...p, items }] : [];
+  });
+  return { ...c, panels };
+}
+
 /**
  * Edit a film's chapters. Captions are tidied, clipped where a reader can stop, and dropped when
  * they repeat an earlier caption, lean on a sentence that isn't there, or carry a broken quote.
  * A leading "He"/"She"/"It" opening a chapter of a single-subject film becomes the subject's
  * name. A chapter whose every caption goes stays as a short silent shot (5 seconds): the
  * camera still flies there under the chapter's title.
+ *
+ * A caption or panel row that names a private person tied to a crime or a violent death is
+ * dropped too (private-people.ts), with any "he" or "him" sentence right after it. An outlet's headline, quoted
+ * exactly, stays: it is that outlet's text.
  */
 export function editChapters(chapters: ChapterDraft[], ctx: EditContext): ChapterDraft[] {
   const kept: string[] = [];
   const name = plainName(ctx.title);
   const nameWords = meaning(name);
-  return chapters.map((c) => {
+  const people = privatePeople(
+    chapters.flatMap((c) => [...c.beats.map((b) => tidy(b.text)), ...rowTexts(c)]),
+    ctx.title,
+  );
+  return chapters.map((draft) => {
+    const c = withoutRowsNaming(draft, people);
     const beats: ChapterDraft["beats"] = [];
+    let unnamed = false;
     for (const b of c.beats) {
       let text = tidy(b.text);
+      // "He was armed", "to have him extradited": after a dropped name, someone else.
+      const follows: boolean = unnamed && PERSON_PRONOUN.test(text);
+      unnamed = follows || (!QUOTED_HEADLINE.test(text) && namesAny(text, people));
+      if (unnamed) continue;
       if (SUBJECT_PRONOUN.test(text) && beats.length === 0) {
         if (SUBJECT_LENSES.has(ctx.lens) && name) text = text.replace(SUBJECT_PRONOUN, name);
       }
