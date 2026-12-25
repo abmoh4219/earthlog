@@ -6,7 +6,7 @@
   "category": "daily",
   "window": {
     "start": "2026-12-13T00:00:00Z",
-    "end": "2026-12-13T00:01:11Z"
+    "end": "2026-12-13T00:01:00Z"
   },
   "focus": "2026-12-13T00:00:00Z",
   "timezone": "UTC",
@@ -98,59 +98,32 @@
     {
       "t": "2026-12-13T00:00:34Z",
       "lon": 34.85,
-      "lat": 28.91,
-      "range": 1200000,
-      "heading": -16,
-      "pitch": -42,
-      "move": "flight"
-    },
-    {
-      "t": "2026-12-13T00:00:38Z",
-      "lon": 34.85,
-      "lat": 28.91,
-      "range": 1086646.2165764899,
-      "heading": -4.699999999999999,
-      "pitch": -39.5,
-      "move": "glide"
-    },
-    {
-      "t": "2026-12-13T00:00:42Z",
-      "lon": 34.85,
-      "lat": 28.91,
-      "range": 983999.9999999999,
-      "heading": 6.600000000000001,
-      "pitch": -37,
-      "move": "glide"
-    },
-    {
-      "t": "2026-12-13T00:00:45Z",
-      "lon": 34.85,
-      "lat": 28.91,
-      "range": 1200000,
-      "heading": -28,
+      "lat": 28.785,
+      "range": 3400000,
+      "heading": 0,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:00:54Z",
+      "t": "2026-12-13T00:00:43Z",
       "lon": 34.85,
-      "lat": 28.91,
-      "range": 1150999.5655950527,
-      "heading": -26,
+      "lat": 28.785,
+      "range": 3261165.435852649,
+      "heading": 2,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:01:03Z",
+      "t": "2026-12-13T00:00:52Z",
       "lon": 34.85,
-      "lat": 28.91,
-      "range": 1104000,
-      "heading": -24,
+      "lat": 28.785,
+      "range": 3128000,
+      "heading": 4,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:01:06Z",
+      "t": "2026-12-13T00:00:55Z",
       "lon": 34.85,
       "lat": 28.785,
       "range": 8840000,
@@ -159,20 +132,20 @@
       "move": "flight"
     },
     {
-      "t": "2026-12-13T00:01:07Z",
+      "t": "2026-12-13T00:00:56Z",
       "lon": 34.85,
       "lat": 28.785,
       "range": 7248800,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -65,
       "move": "glide"
     },
     {
-      "t": "2026-12-13T00:01:11Z",
+      "t": "2026-12-13T00:01:00Z",
       "lon": 9.850000000000023,
       "lat": 28.785,
       "range": 21746400,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -88,
       "move": "flight"
     }
@@ -207,34 +180,27 @@
     },
     {
       "t": "2026-12-13T00:00:32Z",
-      "text": "Casualties, as Wikipedia records them from its sources: 1,200 fighters killed; 149 fighters captured.",
-      "cites": [
-        "wiki:box:1391731401:casualties-side-1-"
-      ]
-    },
-    {
-      "t": "2026-12-13T00:00:43Z",
       "text": "France 24 headlined it: “Israel to probe October 7 failures”",
       "cites": [
         "news:france24:fd588805f237"
       ]
     },
     {
-      "t": "2026-12-13T00:00:50Z",
+      "t": "2026-12-13T00:00:39Z",
       "text": "Al Jazeera headlined it: “Israel’s Eisenkot to establish inquiry into October 7 attack failures”",
       "cites": [
         "news:aljazeera:b4ee5f7a6559"
       ]
     },
     {
-      "t": "2026-12-13T00:00:57Z",
+      "t": "2026-12-13T00:00:46Z",
       "text": "DW headlined it: “Israeli PM Eisenkot to launch independent probe into October 7 attacks”",
       "cites": [
         "news:dw:f9756aa7ef8a"
       ]
     },
     {
-      "t": "2026-12-13T00:01:04Z",
+      "t": "2026-12-13T00:00:53Z",
       "text": "Sources: France 24, Al Jazeera and DW, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
       "cites": [
         "wiki:rev:1391731401:14",
@@ -261,35 +227,14 @@
     },
     {
       "t": "2026-12-13T00:00:32Z",
-      "title": "Sides and figures"
-    },
-    {
-      "t": "2026-12-13T00:00:43Z",
       "title": "In the news"
     },
     {
-      "t": "2026-12-13T00:01:04Z",
+      "t": "2026-12-13T00:00:53Z",
       "title": "Sources"
     }
   ],
   "panels": [
-    {
-      "id": "sides",
-      "kind": "facts",
-      "title": "As the article records them",
-      "note": "From the article's infobox; contested figures are attributed there to their sources.",
-      "items": [
-        {
-          "label": "Casualties (side 1)",
-          "text": "Per Israel:; 1,200 fighters killed; 149 fighters captured",
-          "cites": [
-            "wiki:box:1391731401:casualties-side-1-"
-          ]
-        }
-      ],
-      "t": "2026-12-13T00:00:33Z",
-      "until": "2026-12-13T00:00:43Z"
-    },
     {
       "id": "coverage",
       "kind": "facts",
@@ -321,8 +266,8 @@
           ]
         }
       ],
-      "t": "2026-12-13T00:00:44Z",
-      "until": "2026-12-13T00:01:04Z"
+      "t": "2026-12-13T00:00:33Z",
+      "until": "2026-12-13T00:00:53Z"
     },
     {
       "id": "film-sources",
@@ -355,12 +300,12 @@
           ]
         }
       ],
-      "t": "2026-12-13T00:01:05Z",
-      "until": "2026-12-13T00:01:11Z"
+      "t": "2026-12-13T00:00:54Z",
+      "until": "2026-12-13T00:01:00Z"
     }
   ],
   "generatedBy": {
     "method": "template",
-    "at": "2026-12-16T11:56:56Z"
+    "at": "2026-12-17T00:00:00Z"
   }
 }

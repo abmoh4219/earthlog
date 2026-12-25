@@ -6,7 +6,7 @@
   "category": "daily",
   "window": {
     "start": "2026-12-15T00:00:00Z",
-    "end": "2026-12-15T00:01:14Z"
+    "end": "2026-12-15T00:01:03Z"
   },
   "focus": "2026-12-15T00:00:00Z",
   "timezone": "UTC",
@@ -30,19 +30,19 @@
       "kind": "regions",
       "file": "data/regions.json",
       "from": "2026-12-15T00:00:24Z",
-      "until": "2026-12-15T00:00:43Z"
+      "until": "2026-12-15T00:00:32Z"
     },
     {
       "kind": "regions",
       "file": "data/regions-curiosity.json",
       "name": "curiosity",
-      "from": "2026-12-15T00:00:43Z"
+      "from": "2026-12-15T00:00:32Z"
     },
     {
       "kind": "columns",
       "file": "data/columns-curiosity.json",
       "name": "curiosity",
-      "from": "2026-12-15T00:00:43Z"
+      "from": "2026-12-15T00:00:32Z"
     }
   ],
   "camera": [
@@ -109,34 +109,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-15T00:00:34Z",
-      "lon": -93.27797222222222,
-      "lat": 42.955,
-      "range": 1200000,
-      "heading": -16,
-      "pitch": -42,
-      "move": "glide"
-    },
-    {
-      "t": "2026-12-15T00:00:38Z",
-      "lon": -93.27797222222222,
-      "lat": 42.955,
-      "range": 1086646.2165764899,
-      "heading": -4.699999999999999,
-      "pitch": -39.5,
-      "move": "glide"
-    },
-    {
-      "t": "2026-12-15T00:00:42Z",
-      "lon": -93.27797222222222,
-      "lat": 42.955,
-      "range": 983999.9999999999,
-      "heading": 6.600000000000001,
-      "pitch": -37,
-      "move": "glide"
-    },
-    {
-      "t": "2026-12-15T00:00:47Z",
+      "t": "2026-12-15T00:00:36Z",
       "lon": 23.84825644605239,
       "lat": 44.58929729603309,
       "range": 22000000,
@@ -145,25 +118,25 @@
       "move": "flight"
     },
     {
-      "t": "2026-12-15T00:00:57Z",
+      "t": "2026-12-15T00:00:46Z",
       "lon": 23.84825644605239,
       "lat": 44.58929729603309,
       "range": 19921847.303902317,
-      "heading": -14,
+      "heading": 14,
       "pitch": -57.5,
       "move": "glide"
     },
     {
-      "t": "2026-12-15T00:01:06Z",
+      "t": "2026-12-15T00:00:55Z",
       "lon": 23.84825644605239,
       "lat": 44.58929729603309,
       "range": 18040000,
-      "heading": -28,
+      "heading": 28,
       "pitch": -55,
       "move": "glide"
     },
     {
-      "t": "2026-12-15T00:01:10Z",
+      "t": "2026-12-15T00:00:59Z",
       "lon": -93.27797222222222,
       "lat": 44.2675,
       "range": 2860000,
@@ -172,20 +145,20 @@
       "move": "flight"
     },
     {
-      "t": "2026-12-15T00:01:11Z",
+      "t": "2026-12-15T00:01:00Z",
       "lon": -93.27797222222222,
       "lat": 44.2675,
       "range": 2345200,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -65,
       "move": "glide"
     },
     {
-      "t": "2026-12-15T00:01:14Z",
+      "t": "2026-12-15T00:01:03Z",
       "lon": -118.27797222222222,
       "lat": 44.2675,
       "range": 14000000,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -88,
       "move": "flight"
     }
@@ -201,32 +174,25 @@
       "t": "2026-12-15T00:00:00Z",
       "text": "On December 15, 2026, Hennepin County attorney Mary Moriarty filed charges against Jesus Ochoa, accusing him of intentional second-degree murder and unintentional second-degree murder while committing a felony.",
       "cites": [
-        "wiki:rev:1391850136:143"
+        "wiki:rev:1392178266:147"
       ]
     },
     {
       "t": "2026-12-15T00:00:08Z",
       "text": "In December 2026, Hennepin County charged Ochoa with two counts of second-degree murder in Pretti's killing.",
       "cites": [
-        "wiki:rev:1391850136:8"
+        "wiki:rev:1392178266:8"
       ]
     },
     {
       "t": "2026-12-15T00:00:16Z",
-      "text": "On January 24, 2026, Alex Jeffrey Pretti, a 37-year-old American intensive care nurse for the United States Department of Veterans Affairs, was shot multiple times and killed by two United States Customs…",
+      "text": "On January 24, 2026, Alex Jeffrey Pretti, a 37-year-old American intensive care nurse for the United States Department of Veterans Affairs, was shot and killed by two United States Customs…",
       "cites": [
-        "wiki:rev:1391850136:0"
+        "wiki:rev:1392178266:0"
       ]
     },
     {
       "t": "2026-12-15T00:00:32Z",
-      "text": "Casualties, as Wikipedia records them from its sources: 1 (Pretti).",
-      "cites": [
-        "wiki:box:1391850136:casualties"
-      ]
-    },
-    {
-      "t": "2026-12-15T00:00:43Z",
       "text": "49,919 people read about it on 15 December 2026: about 27× the usual.",
       "cites": [
         "views:en:Killing_of_Alex_Pretti:2026-12-15",
@@ -234,7 +200,7 @@
       ]
     },
     {
-      "t": "2026-12-15T00:00:51Z",
+      "t": "2026-12-15T00:00:40Z",
       "text": "Read in 11 languages; after English, most in German (422).",
       "cites": [
         "views:en:Killing_of_Alex_Pretti:2026-12-15",
@@ -242,7 +208,7 @@
       ]
     },
     {
-      "t": "2026-12-15T00:00:59Z",
+      "t": "2026-12-15T00:00:48Z",
       "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
       "cites": [
         "views:de:Tötung_von_Alex_Pretti:2026-12-15",
@@ -254,10 +220,10 @@
       ]
     },
     {
-      "t": "2026-12-15T00:01:07Z",
+      "t": "2026-12-15T00:00:56Z",
       "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
       "cites": [
-        "wiki:rev:1391850136:143",
+        "wiki:rev:1392178266:147",
         "views:en:Killing_of_Alex_Pretti:2026-12-15",
         "wd:Q137880720:P31"
       ]
@@ -281,35 +247,14 @@
     },
     {
       "t": "2026-12-15T00:00:32Z",
-      "title": "Sides and figures"
-    },
-    {
-      "t": "2026-12-15T00:00:43Z",
       "title": "Readers"
     },
     {
-      "t": "2026-12-15T00:01:07Z",
+      "t": "2026-12-15T00:00:56Z",
       "title": "Sources"
     }
   ],
   "panels": [
-    {
-      "id": "sides",
-      "kind": "facts",
-      "title": "As the article records them",
-      "note": "From the article's infobox; contested figures are attributed there to their sources.",
-      "items": [
-        {
-          "label": "Casualties",
-          "text": "1 (Pretti)",
-          "cites": [
-            "wiki:box:1391850136:casualties"
-          ]
-        }
-      ],
-      "t": "2026-12-15T00:00:33Z",
-      "until": "2026-12-15T00:00:43Z"
-    },
     {
       "id": "readers",
       "kind": "line",
@@ -448,8 +393,8 @@
         }
       ],
       "mark": 29,
-      "t": "2026-12-15T00:00:44Z",
-      "until": "2026-12-15T00:01:07Z"
+      "t": "2026-12-15T00:00:33Z",
+      "until": "2026-12-15T00:00:56Z"
     },
     {
       "id": "languages",
@@ -522,8 +467,8 @@
           ]
         }
       ],
-      "t": "2026-12-15T00:00:44Z",
-      "until": "2026-12-15T00:01:07Z"
+      "t": "2026-12-15T00:00:33Z",
+      "until": "2026-12-15T00:00:56Z"
     },
     {
       "id": "film-sources",
@@ -536,7 +481,7 @@
           "text": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/",
           "cites": [
-            "wiki:rev:1391850136:143"
+            "wiki:rev:1392178266:147"
           ]
         },
         {
@@ -556,12 +501,12 @@
           ]
         }
       ],
-      "t": "2026-12-15T00:01:08Z",
-      "until": "2026-12-15T00:01:14Z"
+      "t": "2026-12-15T00:00:57Z",
+      "until": "2026-12-15T00:01:03Z"
     }
   ],
   "generatedBy": {
     "method": "template",
-    "at": "2026-12-16T11:55:47Z"
+    "at": "2026-12-19T00:00:00Z"
   }
 }
