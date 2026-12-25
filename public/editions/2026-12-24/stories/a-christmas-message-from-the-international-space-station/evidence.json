@@ -1,0 +1,70 @@
+[
+  {
+    "id": "news:aljazeera:5e701fb9a649",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-24T00:00:00Z",
+    "label": "Al Jazeera: Astronauts spacewalk to fix International Space Station cooling equipment (18:51 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+    "quote": "Astronauts spacewalk to fix International Space Station cooling equipment",
+    "precision": "day"
+  },
+  {
+    "id": "news:bbc:94646b45f2ac",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-24T00:00:00Z",
+    "label": "BBC News: Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (20:54 UTC)",
+    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+    "quote": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1393169729:463",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-24T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"International Space Station\" (revision of 2026-12-24 19:40 UTC)",
+    "quote": "As of December 2026, the ISS is maintained in a nearly circular orbit with an eccentricity of 0.0007424 and at an inclination of about 51.6 degrees to Earth's equator.",
+    "url": "https://en.wikipedia.org/w/index.php?title=International_Space_Station&oldid=1393169729"
+  },
+  {
+    "id": "wiki:rev:1393169729:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-24T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"International Space Station\" (revision of 2026-12-24 19:40 UTC)",
+    "quote": "The International Space Station (ISS) is a space station in low Earth orbit (LEO).",
+    "url": "https://en.wikipedia.org/w/index.php?title=International_Space_Station&oldid=1393169729"
+  },
+  {
+    "id": "views:en:International_Space_Station:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-24T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"International Space Station\", 25 November 2026 to 24 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=International_Space_Station&range=latest-30"
+  },
+  {
+    "id": "wd:Q25271:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-24T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"International Space Station\": location low Earth orbit",
+    "url": "https://www.wikidata.org/wiki/Q25271#P276"
+  },
+  {
+    "id": "wd:Q25271:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-24T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"International Space Station\": founded 20 November 1998",
+    "url": "https://www.wikidata.org/wiki/Q25271#P571"
+  }
+]

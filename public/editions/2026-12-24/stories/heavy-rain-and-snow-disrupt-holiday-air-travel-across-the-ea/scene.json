@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "id": "story-2026-12-24-heavy-rain-and-snow-disrupt-holiday-air-travel-across-the-ea",
+  "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+  "subtitle": "Disasters · 24 December 2026 · headline from France 24",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-24T00:00:00Z",
+    "end": "2026-12-24T00:01:37Z"
+  },
+  "focus": "2026-12-24T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-24",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-24T00:00:35Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-thread.json",
+      "name": "thread",
+      "from": "2026-12-24T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-24T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:10Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:16Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:20Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:27Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:34Z",
+      "lon": -97.48,
+      "lat": 31.54,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:38Z",
+      "lon": -85.81493308917602,
+      "lat": 36.82807262671481,
+      "range": 8381598.13347351,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:50Z",
+      "lon": -85.81493308917602,
+      "lat": 36.82807262671481,
+      "range": 7589859.917169633,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:02Z",
+      "lon": -85.81493308917602,
+      "lat": 36.82807262671481,
+      "range": 6872910.469448278,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:06Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:01:10Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:13Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:16Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:29Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:32Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:33Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:37Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "text": "Heavy rain and snow disrupt holiday air travel across the eastern US, France 24 reports.",
+      "cites": [
+        "news:france24:afc16936595b"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:09Z",
+      "text": "Also reported by The Guardian.",
+      "cites": [
+        "news:guardian:6c90c9bd400d"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:17Z",
+      "text": "Inflation in United States was 2.9% in 2024, down from 8.0% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:US"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:26Z",
+      "text": "The economy grew 2.2% in 2025; unemployment stood at 4.2%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:US",
+        "wb:SL.UEM.TOTL.ZS:US"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:35Z",
+      "text": "18 December: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
+      "cites": [
+        "wiki:2026-12-18:5"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:42Z",
+      "text": "21 December: Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
+      "cites": [
+        "wiki:2026-12-21:15"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:49Z",
+      "text": "22 December: SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
+      "cites": [
+        "wiki:2026-12-22:18"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:56Z",
+      "text": "23 December: United States president Donald Trump announces that China and the U.S.",
+      "cites": [
+        "wiki:2026-12-23:10"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:03Z",
+      "text": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America.",
+      "cites": [
+        "wiki:rev:1392697736:0"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:14Z",
+      "text": "France 24 headlined it: “Heavy rain and snow disrupt holiday air travel across the eastern US”",
+      "cites": [
+        "news:france24:afc16936595b"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:22Z",
+      "text": "The Guardian headlined it: “Christmas storm brings snow and rain and threatens US holiday travelers”",
+      "cites": [
+        "news:guardian:6c90c9bd400d"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:30Z",
+      "text": "Sources: 2 outlets, Wikipedia articles, Wikimedia pageviews, Wikidata, Wikipedia, Portal:Current events/2026 December 17 and Wikipedia, Portal:Current events/2026 December 18. Every caption links to the evidence it rests",
+      "cites": [
+        "wiki:rev:1392697736:0",
+        "views:en:United_States:30d",
+        "wd:Q30:P571",
+        "wiki:2026-12-17:13",
+        "wiki:2026-12-18:5"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-24T00:00:17Z",
+      "title": "United States in numbers"
+    },
+    {
+      "t": "2026-12-24T00:00:35Z",
+      "title": "The week in United States"
+    },
+    {
+      "t": "2026-12-24T00:01:03Z",
+      "title": "About United States"
+    },
+    {
+      "t": "2026-12-24T00:01:14Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-24T00:01:30Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, United States",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 1.6400434423899
+            },
+            {
+              "x": "2011",
+              "y": 3.156841568622
+            },
+            {
+              "x": "2012",
+              "y": 2.06933726526066
+            },
+            {
+              "x": "2013",
+              "y": 1.46483265562716
+            },
+            {
+              "x": "2014",
+              "y": 1.62222297740817
+            },
+            {
+              "x": "2015",
+              "y": 0.11862713555245
+            },
+            {
+              "x": "2016",
+              "y": 1.26158320570535
+            },
+            {
+              "x": "2017",
+              "y": 2.13011000365961
+            },
+            {
+              "x": "2018",
+              "y": 2.44258329692816
+            },
+            {
+              "x": "2019",
+              "y": 1.8122100752602
+            },
+            {
+              "x": "2020",
+              "y": 1.23358439630629
+            },
+            {
+              "x": "2021",
+              "y": 4.69785886363742
+            },
+            {
+              "x": "2022",
+              "y": 8.00279982052121
+            },
+            {
+              "x": "2023",
+              "y": 4.11633838374487
+            },
+            {
+              "x": "2024",
+              "y": 2.94952520485207
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:US"
+          ]
+        }
+      ],
+      "mark": 14,
+      "t": "2026-12-24T00:00:18Z",
+      "until": "2026-12-24T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, United States",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 2.69519258673525
+            },
+            {
+              "x": "2011",
+              "y": 1.56440685205419
+            },
+            {
+              "x": "2012",
+              "y": 2.28911339009767
+            },
+            {
+              "x": "2013",
+              "y": 2.11783009443471
+            },
+            {
+              "x": "2014",
+              "y": 2.52381981757846
+            },
+            {
+              "x": "2015",
+              "y": 2.94555045227337
+            },
+            {
+              "x": "2016",
+              "y": 1.81945147909089
+            },
+            {
+              "x": "2017",
+              "y": 2.45762230126449
+            },
+            {
+              "x": "2018",
+              "y": 2.96650506701943
+            },
+            {
+              "x": "2019",
+              "y": 2.58382533052225
+            },
+            {
+              "x": "2020",
+              "y": -2.081375977796
+            },
+            {
+              "x": "2021",
+              "y": 6.15202247867526
+            },
+            {
+              "x": "2022",
+              "y": 2.52421385073222
+            },
+            {
+              "x": "2023",
+              "y": 2.93436322440155
+            },
+            {
+              "x": "2024",
+              "y": 2.79318715363841
+            },
+            {
+              "x": "2025",
+              "y": 2.16138195623856
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:US"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-24T00:00:18Z",
+      "until": "2026-12-24T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, United States",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "United States",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 9.633
+            },
+            {
+              "x": "2011",
+              "y": 8.949
+            },
+            {
+              "x": "2012",
+              "y": 8.069
+            },
+            {
+              "x": "2013",
+              "y": 7.375
+            },
+            {
+              "x": "2014",
+              "y": 6.168
+            },
+            {
+              "x": "2015",
+              "y": 5.28
+            },
+            {
+              "x": "2016",
+              "y": 4.869
+            },
+            {
+              "x": "2017",
+              "y": 4.355
+            },
+            {
+              "x": "2018",
+              "y": 3.896
+            },
+            {
+              "x": "2019",
+              "y": 3.669
+            },
+            {
+              "x": "2020",
+              "y": 8.055
+            },
+            {
+              "x": "2021",
+              "y": 5.349
+            },
+            {
+              "x": "2022",
+              "y": 3.65
+            },
+            {
+              "x": "2023",
+              "y": 3.638
+            },
+            {
+              "x": "2024",
+              "y": 4.022
+            },
+            {
+              "x": "2025",
+              "y": 4.198
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:US"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-24T00:00:18Z",
+      "until": "2026-12-24T00:00:35Z"
+    },
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "17 December",
+          "text": "The United States Congress votes to override president Donald Trump's veto of the…",
+          "cites": [
+            "wiki:2026-12-17:13"
+          ]
+        },
+        {
+          "label": "18 December",
+          "text": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the…",
+          "cites": [
+            "wiki:2026-12-18:5"
+          ]
+        },
+        {
+          "label": "21 December",
+          "text": "Far-right white supremacist and neo-Nazi Payton Gendron…",
+          "cites": [
+            "wiki:2026-12-21:15"
+          ]
+        },
+        {
+          "label": "22 December",
+          "text": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States…",
+          "cites": [
+            "wiki:2026-12-22:18"
+          ]
+        },
+        {
+          "label": "23 December",
+          "text": "United States president Donald Trump announces that China and the U.S.",
+          "cites": [
+            "wiki:2026-12-23:10"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:36Z",
+      "until": "2026-12-24T00:01:03Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+          "cites": [
+            "news:france24:afc16936595b"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+          "cites": [
+            "news:guardian:6c90c9bd400d"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:01:15Z",
+      "until": "2026-12-24T00:01:30Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1392697736:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:United_States:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q30:P571"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_17&oldid=1392196320",
+          "cites": [
+            "wiki:2026-12-17:13"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_18&oldid=1392304275",
+          "cites": [
+            "wiki:2026-12-18:5"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_21&oldid=1392930791",
+          "cites": [
+            "wiki:2026-12-21:15"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_22&oldid=1392948053",
+          "cites": [
+            "wiki:2026-12-22:18"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_23&oldid=1393084998",
+          "cites": [
+            "wiki:2026-12-23:10"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:01:31Z",
+      "until": "2026-12-24T00:01:37Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-25T06:57:24Z"
+  }
+}

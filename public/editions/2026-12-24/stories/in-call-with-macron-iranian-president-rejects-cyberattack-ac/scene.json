@@ -1,0 +1,550 @@
+{
+  "version": 1,
+  "id": "story-2026-12-24-in-call-with-macron-iranian-president-rejects-cyberattack-ac",
+  "title": "Emmanuel Macron",
+  "subtitle": "People · 24 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-24T00:00:00Z",
+    "end": "2026-12-24T00:01:25Z"
+  },
+  "focus": "2026-12-24T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 41.42,
+    "south": 27.67,
+    "east": 61.42,
+    "north": 43.67
+  },
+  "imagery": {
+    "day": "2026-12-24",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-24T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-24T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": 89.42000000000007,
+      "lat": 20.9895,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-24T00:00:04Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:14Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:23Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:27Z",
+      "lon": 2.2977777777778,
+      "lat": 48.991944444444,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:29Z",
+      "lon": 2.2977777777778,
+      "lat": 48.991944444444,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:31Z",
+      "lon": 2.2977777777778,
+      "lat": 48.991944444444,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:34Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1665294.6529218752,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:38Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1507988.4450688455,
+      "heading": 11.700000000000001,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:43Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1365541.6153959376,
+      "heading": 23.400000000000002,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:45Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1665294.6529218752,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:49Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1507988.4450688455,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:53Z",
+      "lon": 3.0153512857201736,
+      "lat": 48.49647725793828,
+      "range": 1365541.6153959376,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:57Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 10111043.190051029,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:59Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 9155939.023425361,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:02Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 8291055.415841843,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:04Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 10111043.190051029,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:11Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 9698171.932884624,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:18Z",
+      "lon": 29.87898858935928,
+      "lat": 43.43367158247779,
+      "range": 9302159.734846946,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:21Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:01:22Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2589840.149507301,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:23Z",
+      "lon": 51.42,
+      "lat": 34.9825,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:25Z",
+      "lon": 26.420000000000073,
+      "lat": 34.9825,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "text": "In call with Macron, Iranian president rejects cyberattack accusations, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:b10dd606efde"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:08Z",
+      "text": "In 2007, Macron voted for Ségolène Royal in the second round of the presidential election.",
+      "cites": [
+        "wiki:rev:1393087539:391"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:16Z",
+      "text": "Emmanuel Jean-Michel Frédéric Macron (born 21 December 1977) is a French politician who has served as President of France since 2017.",
+      "cites": [
+        "wiki:rev:1393087539:0"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:24Z",
+      "text": "Emmanuel Macron was born on 21 December 1977 in Amiens.",
+      "cites": [
+        "wd:Q3052772:P569",
+        "wd:Q3052772:P19"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:32Z",
+      "text": "Educated at Paris Institute of Political Studies, Lycée Henri-IV, Paris Nanterre University and 2 more.",
+      "cites": [
+        "wd:Q3052772:P69:Q859363",
+        "wd:Q3052772:P69:Q1878600",
+        "wd:Q3052772:P69:Q1394262",
+        "wd:Q3052772:P69:Q29889309",
+        "wd:Q3052772:P69:Q273579"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:38Z",
+      "text": "Worked for Rothschild & Cie Banque.",
+      "cites": [
+        "wd:Q3052772:P108:Q3022385"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:44Z",
+      "text": "45 awards on record, among them Cross of the Seven Arms (2024) and Knight Grand Cross of the Order of St. Olav (2025).",
+      "cites": [
+        "wd:Q3052772:P166:Q908793",
+        "wd:Q3052772:P166:Q908793"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:03Z",
+      "text": "France 24 headlined it: “Macron condemns Tehran's 'hostile actions' against France in call with Iranian president”",
+      "cites": [
+        "news:france24:7e76c374af48"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:11Z",
+      "text": "Al Jazeera headlined it: “In call with Macron, Iranian president rejects cyberattack accusations”",
+      "cites": [
+        "news:aljazeera:b10dd606efde"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:19Z",
+      "text": "Sources: France 24 and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393087539:391",
+        "views:en:Emmanuel_Macron:30d",
+        "wd:Q3052772:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IR",
+    "lon": 51.42,
+    "lat": 35.67,
+    "label": "Tehran"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-24T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-24T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-24T00:00:43Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-24T00:00:53Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-24T00:01:02Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-24T00:01:18Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1977 born",
+          "text": "Amiens",
+          "cites": [
+            "wd:Q3052772:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Paris Institute of Political Studies",
+          "cites": [
+            "wd:Q3052772:P69:Q859363"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Lycée Henri-IV",
+          "cites": [
+            "wd:Q3052772:P69:Q1878600"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Paris Nanterre University",
+          "cites": [
+            "wd:Q3052772:P69:Q1394262"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "La Providence",
+          "cites": [
+            "wd:Q3052772:P69:Q29889309"
+          ]
+        },
+        {
+          "label": "2002–04",
+          "text": "École nationale d'administration",
+          "cites": [
+            "wd:Q3052772:P69:Q273579"
+          ]
+        },
+        {
+          "label": "2008–12",
+          "text": "Rothschild & Cie Banque",
+          "cites": [
+            "wd:Q3052772:P108:Q3022385"
+          ]
+        },
+        {
+          "label": "2017–",
+          "text": "Élysée Palace",
+          "cites": [
+            "wd:Q3052772:P551:Q188190"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:33Z",
+      "until": "2026-12-24T00:00:43Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1994",
+          "text": "Concours général",
+          "cites": [
+            "wd:Q3052772:P166:Q908793"
+          ]
+        },
+        {
+          "label": "2012",
+          "text": "Grand Officer of the Order of the Southern Cross",
+          "cites": [
+            "wd:Q3052772:P166:Q22058252"
+          ]
+        },
+        {
+          "label": "2014",
+          "text": "Commander of the Order of the British Empire",
+          "cites": [
+            "wd:Q3052772:P166:Q12201477"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "Grand Cross of the Order of the Redeemer",
+          "cites": [
+            "wd:Q3052772:P166:Q21450802"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "Grand Cross of the Legion of Honour",
+          "cites": [
+            "wd:Q3052772:P166:Q10855226"
+          ]
+        },
+        {
+          "label": "2017",
+          "text": "Grand Cross of the National Order of Merit",
+          "cites": [
+            "wd:Q3052772:P166:Q13422143"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:44Z",
+      "until": "2026-12-24T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+          "cites": [
+            "news:france24:7e76c374af48"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+          "cites": [
+            "news:aljazeera:b10dd606efde"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:01:03Z",
+      "until": "2026-12-24T00:01:18Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393087539:391"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Emmanuel_Macron:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q3052772:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:01:19Z",
+      "until": "2026-12-24T00:01:25Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-25T06:57:24Z"
+  }
+}
