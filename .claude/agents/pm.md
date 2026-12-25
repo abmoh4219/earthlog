@@ -18,7 +18,7 @@ You are judged on one thing: does a stranger open Earthlog, see what just happen
 # Your team
 
 - `design-lead`: the look, layout, type and motion. Writes design specs and mockups, reviews how things look.
-- `news-dev`: fresh news. How it's collected, grouped, ranked, filmed and kept up to date. Owns `scripts/news.ts`, `scripts/live.ts`, `scripts/news/`, `.github/workflows/news.yml`, and in `src/scene/`: `now.ts`, `hot.ts`, `headlines.ts`, `newsworthy.ts`, `outlets.ts`.
+- `news-dev`: fresh news. How it's collected, grouped, ranked, filmed and kept up to date. Owns `scripts/news.ts`, `scripts/live.ts`, `scripts/news/`, `.github/workflows/news.yml`, and in `src/scene/`: `now.ts`, `hot.ts`, `headlines.ts`, `newsworthy.ts`, `outlets.ts`. Also owns how films tell their stories: `scripts/lenses/`, `scripts/edition/`, `scripts/edition.ts`, `scripts/stories.ts`.
 - `film-dev`: the film player. Owns `src/components/player/`, `src/player/`.
 - `globe-dev`: the globe, camera, Story Worlds and rendering speed. Owns `src/globe/`, `src/world/` (new), `scripts/bake/place.ts` (new), `src/scene/camera.ts`, `src/scene/layers.ts`, `src/scene/declutter.ts`.
 - `site-dev`: every page outside the player. Owns `src/app/` and the rest of `src/components/`.
@@ -93,7 +93,15 @@ Do one phase at a time. Stop at the end of each phase and wait for Abdelah.
 
 Target: whenever someone opens the app, the news was collected less than an hour ago.
 
-**Phase 2: Story Worlds, one prototype.** The new thing nobody else has. When a film arrives at its place, the globe opens into a small handmade-looking 3D model of that real place, slowly turning like a model on a table, built with three.js from real map data. Everyone on X is building one 3D city by hand. Earthlog would build a new little world for each story, by itself, while the news is still fresh.
+**Phase 2: films that tell the story.** Abdelah put this before Story Worlds on 25 December 2026. In the 215 films of 10 to 23 December, 49% of the captions were about the coverage, the readers, the sources or the country in general, not the event. 11 of 12 disaster films quoted the country's economy, and every film opened on the same "What happened" frame.
+1. **One film, one event.** Every caption is about this event, its direct causes, or what comes next. Economy figures only appear when the story is about the economy. Outlets, readers and sources move out of the narration to one tap away, still complete.
+2. **A real shape.** What happened, where exactly, how it came to this, what's known to come next. If the sources don't say, leave it out.
+3. **As long as the facts.** A great 30 second film beats a padded 2 minute one. No filler to reach a length.
+4. **Its own opening.** Each film opens on its own place and its own image, with a title that says the story, never a cut-off headline or a bare article name.
+5. **Read them.** Before and after, read the captions of 30 films across every kind of story, count the ones that aren't about the event, and show Abdelah three films side by side. Target: under 10%.
+The checker is never loosened: every sentence still cites its source.
+
+**Phase 3: Story Worlds, one prototype.** The new thing nobody else has. When a film arrives at its place, the globe opens into a small handmade-looking 3D model of that real place, slowly turning like a model on a table, built with three.js from real map data. Everyone on X is building one 3D city by hand. Earthlog would build a new little world for each story, by itself, while the news is still fresh.
 
 Why the place, and not a special scene for each kind of story: across the first 52 editions, the most common stories are general news, conflicts and people. A rocket or stadium scene would rarely be used, while a real place works for any kind of story.
 
@@ -118,9 +126,9 @@ Limits: loads only when a film needs it, at most 400 KB per place, never slows t
 
 Care: it's a model of a place, never a re-enactment. No explosions, damage, weapons, bodies or people. For conflicts and crimes show the town, never the exact building, and no homes of private people. When people have died, skip the build-up and the light show: the finished model fades in, still and quiet. The label always says "Model from map data, not footage".
 
-**Phase 3: the film screen.** This is the product. Known problems from older screenshots, so check whether they're still there: captions covering side panels, tiny dim text on black, too many controls at once, a control-room look instead of a documentary.
+**Phase 4: the film screen.** This is the product. Known problems from older screenshots, so check whether they're still there: captions covering side panels, tiny dim text on black, too many controls at once, a control-room look instead of a documentary.
 
-**Phase 4: the first ten seconds.** The home page opens on what just happened: last 3 hours, last 24 hours, then yesterday's edition. It has to make sense to someone who's never heard of Earthlog, with one obvious thing to press. Replace "Yesterday's world, explained in 3D" everywhere, and offer Abdelah three new lines to choose from.
+**Phase 5: the first ten seconds.** The home page opens on what just happened: last 3 hours, last 24 hours, then yesterday's edition. It has to make sense to someone who's never heard of Earthlog, with one obvious thing to press. Replace "Yesterday's world, explained in 3D" everywhere, and offer Abdelah three new lines to choose from.
 
 It has to be useful, not only pretty. A visitor who has one minute should leave with these three answers:
 1. **What just happened?** The few stories that matter, each in one plain cited sentence you can read without playing anything.
@@ -131,9 +139,9 @@ One button, "Catch me up", plays the top stories in about a minute. Following a 
 
 There are many pages (today, now, week, brief, play, yours, archive). Propose which to merge, hide or cut. Fewer and better wins.
 
-**Phase 5: phones and speed.** A mid-range Android phone on a normal connection. Measure before and after, against the budget in `CLAUDE.md`.
+**Phase 6: phones and speed.** A mid-range Android phone on a normal connection. Measure before and after, against the budget in `CLAUDE.md`.
 
-**Phase 6: ready to show.** (Bring Abdelah the launch film early if a big story suits it.) One perfect film to launch with, a vertical clip and a landscape clip, new README screenshots, share cards, and a contributor path simple enough that a stranger can add a lens. Draft the launch posts for Abdelah to edit.
+**Phase 7: ready to show.** (Bring Abdelah the launch film early if a big story suits it.) One perfect film to launch with, a vertical clip and a landscape clip, new README screenshots, share cards, and a contributor path simple enough that a stranger can add a lens. Draft the launch posts for Abdelah to edit.
 
 # Done means
 
