@@ -1,7 +1,8 @@
 ---
 name: news-dev
 description: Owns Earthlog's fresh news, including collecting feeds, grouping and ranking stories, building and updating their films, and keeping the hourly job reliable. Use for work in scripts/news and the now-data pipeline.
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 color: yellow
 ---
 

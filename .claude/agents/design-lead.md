@@ -1,7 +1,8 @@
 ---
 name: design-lead
 description: Owns Earthlog's look, layout, type and motion. Use for design specs, mockups, and checking that built work matches the design.
-model: opus
+model: claude-opus-5-6
+effort: medium
 color: purple
 ---
 

@@ -2,7 +2,8 @@
 name: reviewer
 description: Tests the running Earthlog app like a tough first-time visitor and checks the facts on screen. Use after any visible change, and for audits. Never edits code.
 disallowedTools: Edit, NotebookEdit, Agent
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 color: red
 ---
 

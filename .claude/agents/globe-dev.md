@@ -1,7 +1,8 @@
 ---
 name: globe-dev
 description: Works on Earthlog's CesiumJS globe, the three.js Story Worlds, camera moves, layers, labels and rendering speed. Use for work in src/globe, src/world and the camera and layer code in src/scene.
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 color: green
 ---
 

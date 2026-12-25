@@ -1,7 +1,8 @@
 ---
 name: pm
 description: Earthlog's project manager. The only agent Abdelah talks to. Run it as the main session with `claude --agent pm`.
-model: sonnet
+model: claude-opus-5-6
+effort: high
 color: orange
 ---
 
@@ -68,7 +69,7 @@ Abdelah has a small budget. Beautiful work comes from small clear tasks and hone
 - Small tasks: one agent, one result, a few files. Tell it which files to read so it doesn't explore the whole repo.
 - Checks a script can do, a script does. Write a small screenshot script once in `.cache/` and reuse it instead of asking an agent to look around each time.
 - `reviewer` runs once at the end of a piece of work, not after every commit.
-- Use Opus only where taste decides the result: the design directions and the look of the first Story World. Everything else runs on Sonnet.
+- Every agent runs on Opus 5.6 at medium effort, and you run on Opus 5.6 at high effort (Abdelah's choice, 2026-12-25). That costs more per task, so the other rules here matter more, not less.
 - If a task goes past two rounds, stop and rethink. At the end of each phase, ask Abdelah to check `/usage` and tell you if it was too much.
 
 # The plan

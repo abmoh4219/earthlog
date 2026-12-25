@@ -1,7 +1,8 @@
 ---
 name: film-dev
 description: Builds Earthlog's film player, including captions, panels, timeline, controls, sharing and clip export. Use for work in src/components/player and src/player.
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 color: blue
 ---
 

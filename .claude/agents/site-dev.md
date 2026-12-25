@@ -1,7 +1,8 @@
 ---
 name: site-dev
 description: Builds Earthlog's pages outside the film player, including the front page, editions, now, brief, navigation, search and share cards. Use for work in src/app and src/components outside the player.
-model: sonnet
+model: claude-opus-5-6
+effort: medium
 color: cyan
 ---
 
