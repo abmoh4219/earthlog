@@ -100,8 +100,10 @@ The nightly edition runs the same scripts in a scheduled GitHub Action, which co
 
 ## 7. Working with Abdelah
 
-- **Abdelah commits and pushes, always.** Never run `git commit`, `git push`, `git tag` or anything that rewrites history. End each phase with a summary and a suggested conventional-commit message. The one exception is the nightly GitHub Action, which commits only the new daily bundle as a `data:` commit (ADR-0009).
-- **Change by change:** build → self-check → checkpoint → he reviews and commits → next change. Prefer cutting scope over cutting quality.
+- **The team lives in `.claude/agents/`.** Abdelah talks only to the project manager, `pm`, which runs as the main session (`claude --agent pm`), plans the work, gives it to the other agents and checks it. Each agent's file says what it owns. The plan's state is in [docs/team/BOARD.md](docs/team/BOARD.md).
+- **The `pm` commits and pushes for Abdelah, under his git name** (his decision, 2026-12-25; before that only he committed). One finished, checked task is one conventional commit on the branch `next`, pushed after each commit, with no co-author lines. `next` is merged into `main` (`git merge --no-ff`) only when Abdelah approves a phase. No other agent commits or pushes. The nightly GitHub Action still commits the new daily bundle to `main` as a `data:` commit (ADR-0009).
+- **History is never rewritten:** no amend, rebase, squash, reset or force-push, and no `git tag` unless Abdelah asks.
+- **Change by change:** build → self-check → the `pm` checks and commits on `next` → next change. At the end of each phase, stop: Abdelah reviews and approves before it reaches `main`. Prefer cutting scope over cutting quality.
 - **Explain real design choices before implementing them:** the options, the cost of each, the recommendation. Small reversible choices: decide, and mention them.
 - **Prefer the simplest thing that works.** One person maintains this.
 - **His API budget is small.** Use Claude only through `scripts/direct.ts`, Haiku by default, with prompt caching. Print the cost every run, and keep a hard cost ceiling per run.
@@ -114,4 +116,4 @@ The nightly edition runs the same scripts in a scheduled GitHub Action, which co
 4. Never commit secrets. Never print keys. Never put keys in client code.
 5. Verify external behaviour before relying on it (API shapes, licences, Cesium APIs) and cite the source in a comment or doc. Mark anything unverified.
 6. Copy nothing from God's Eye View, World Monitor or other projects: no code, assets or text. Learning from their ideas is fine.
-7. Never commit or push. Finish each phase with a checkpoint summary and a commit message.
+7. Only the `pm` commits and pushes, by the rules in section 7. Every other agent leaves its changes uncommitted and reports back. Never rewrite history. Finish each phase with a checkpoint summary for Abdelah.
