@@ -6,7 +6,7 @@
   "category": "daily",
   "window": {
     "start": "2026-12-12T00:00:00Z",
-    "end": "2026-12-12T00:00:57Z"
+    "end": "2026-12-12T00:01:35Z"
   },
   "focus": "2026-12-12T00:00:00Z",
   "timezone": "UTC",
@@ -24,12 +24,25 @@
     {
       "kind": "places",
       "file": "data/places.json",
-      "from": "2026-12-12T00:00:10Z"
+      "from": "2026-12-12T00:00:24Z"
     },
     {
       "kind": "regions",
       "file": "data/regions.json",
-      "from": "2026-12-12T00:00:10Z"
+      "from": "2026-12-12T00:00:24Z",
+      "until": "2026-12-12T00:00:43Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-12T00:00:43Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-12T00:00:43Z"
     }
   ],
   "camera": [
@@ -51,25 +64,25 @@
       "move": "flight"
     },
     {
-      "t": "2026-12-12T00:00:07Z",
+      "t": "2026-12-12T00:00:14Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 2191403.2034292547,
-      "heading": 22.5,
+      "heading": 26,
       "pitch": -53.5,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:09Z",
+      "t": "2026-12-12T00:00:23Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 1984399.9999999998,
-      "heading": 33,
+      "heading": 40,
       "pitch": -51,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:12Z",
+      "t": "2026-12-12T00:00:26Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 1100000,
@@ -78,7 +91,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:15Z",
+      "t": "2026-12-12T00:00:29Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 996092.3651951158,
@@ -87,7 +100,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:17Z",
+      "t": "2026-12-12T00:00:31Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 902000,
@@ -96,7 +109,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:20Z",
+      "t": "2026-12-12T00:00:34Z",
       "lon": -87.95,
       "lat": 41.1103,
       "range": 1200000,
@@ -105,7 +118,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:24Z",
+      "t": "2026-12-12T00:00:38Z",
       "lon": -87.95,
       "lat": 41.1103,
       "range": 1086646.2165764899,
@@ -114,7 +127,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:28Z",
+      "t": "2026-12-12T00:00:42Z",
       "lon": -87.95,
       "lat": 41.1103,
       "range": 983999.9999999999,
@@ -123,56 +136,83 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:31Z",
-      "lon": -87.95,
-      "lat": 41.1103,
-      "range": 1200000,
+      "t": "2026-12-12T00:00:47Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 14000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-12T00:00:57Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 12677539.193392383,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:06Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 11480000,
       "heading": -28,
-      "pitch": -42,
+      "pitch": -55,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:40Z",
-      "lon": -87.95,
-      "lat": 41.1103,
-      "range": 1150999.5655950527,
-      "heading": -26,
-      "pitch": -42,
+      "t": "2026-12-12T00:01:09Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 14000000,
+      "heading": -12,
+      "pitch": -60,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:49Z",
-      "lon": -87.95,
-      "lat": 41.1103,
-      "range": 1104000,
-      "heading": -24,
-      "pitch": -42,
+      "t": "2026-12-12T00:01:18Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 13428328.265275614,
+      "heading": -10,
+      "pitch": -60,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:52Z",
+      "t": "2026-12-12T00:01:27Z",
+      "lon": 44.69634853393533,
+      "lat": 39.1950368605984,
+      "range": 12880000,
+      "heading": -8,
+      "pitch": -60,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-12T00:01:31Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 2860000,
       "heading": 0,
       "pitch": -70,
-      "move": "glide"
+      "move": "flight"
     },
     {
-      "t": "2026-12-12T00:00:53Z",
+      "t": "2026-12-12T00:01:32Z",
       "lon": -87.95,
       "lat": 42.4228,
       "range": 2345200,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -65,
       "move": "glide"
     },
     {
-      "t": "2026-12-12T00:00:57Z",
+      "t": "2026-12-12T00:01:35Z",
       "lon": -112.94999999999999,
       "lat": 42.4228,
       "range": 14000000,
-      "heading": 16.200000000000003,
+      "heading": -16.200000000000003,
       "pitch": -88,
       "move": "flight"
     }
@@ -186,45 +226,76 @@
   "beats": [
     {
       "t": "2026-12-12T00:00:00Z",
-      "text": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community center in Milwaukee, Wisconsin, United States.",
+      "text": "On December 11, 2026, a shooting occurred outside the Milwaukee Islamic Dawah Center, a mosque and community center with a predominantly Black congregation in Milwaukee, Wisconsin, United States.",
       "cites": [
-        "wiki:rev:1391222806:0"
+        "wiki:rev:1391771323:0"
       ]
     },
     {
-      "t": "2026-12-12T00:00:18Z",
-      "text": "Casualties, as Wikipedia records them from its sources: on one side, 3 (including the perpetrator); on the other, 0 (one wounded, died after attack).",
+      "t": "2026-12-12T00:00:12Z",
+      "text": "The Washington Post reported that as of December 12, investigators were still working to determine if the document was authentic.",
       "cites": [
-        "wiki:box:1391222806:casualties",
-        "wiki:box:1391222806:injured"
+        "wiki:rev:1391771323:48"
       ]
     },
     {
-      "t": "2026-12-12T00:00:29Z",
+      "t": "2026-12-12T00:00:32Z",
+      "text": "Casualties, as Wikipedia records them from its sources: 2 dead (including the perpetrator) and 1 injured.",
+      "cites": [
+        "wiki:box:1391771323:deaths",
+        "wiki:box:1391771323:injured"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:43Z",
+      "text": "79,982 people read the article on 12 December 2026. It hadn't existed weeks before.",
+      "cites": [
+        "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:2026-12-12",
+        "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:prior"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:51Z",
+      "text": "Read in 3 languages; after English, most in Russian (1,457).",
+      "cites": [
+        "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:2026-12-12",
+        "views:ru:Стрельба_в_исламском_центре_Милуоки:2026-12-12"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:00:59Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:ru:Стрельба_в_исламском_центре_Милуоки:2026-12-12",
+        "views:ar:هجوم_مركز_الدعوة_الإسلامي_في_ميلووكي:2026-12-12"
+      ]
+    },
+    {
+      "t": "2026-12-12T00:01:07Z",
       "text": "Al Jazeera headlined it: “Trump condemns Milwaukee mosque shooting”",
       "cites": [
         "news:aljazeera:d534aab02d77"
       ]
     },
     {
-      "t": "2026-12-12T00:00:36Z",
+      "t": "2026-12-12T00:01:14Z",
       "text": "DW headlined it: “Milwaukee shooting: Gunman kills 1, injures 1 outside mosque”",
       "cites": [
         "news:dw:4ca64bface60"
       ]
     },
     {
-      "t": "2026-12-12T00:00:43Z",
+      "t": "2026-12-12T00:01:21Z",
       "text": "The Guardian headlined it: “One person dead and another injured in ‘targeted attack’ on Milwaukee mosque”",
       "cites": [
         "news:guardian:523af0d1e4a8"
       ]
     },
     {
-      "t": "2026-12-12T00:00:50Z",
+      "t": "2026-12-12T00:01:28Z",
       "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
       "cites": [
-        "wiki:rev:1391222806:0",
+        "wiki:rev:1391771323:0",
         "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:2026-12-12",
         "wd:Q142495178:P31"
       ]
@@ -243,19 +314,23 @@
       "title": "What happened"
     },
     {
-      "t": "2026-12-12T00:00:10Z",
+      "t": "2026-12-12T00:00:24Z",
       "title": "Where"
     },
     {
-      "t": "2026-12-12T00:00:18Z",
-      "title": "Sides and figures"
+      "t": "2026-12-12T00:00:32Z",
+      "title": "Figures"
     },
     {
-      "t": "2026-12-12T00:00:29Z",
+      "t": "2026-12-12T00:00:43Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-12T00:01:07Z",
       "title": "In the news"
     },
     {
-      "t": "2026-12-12T00:00:50Z",
+      "t": "2026-12-12T00:01:28Z",
       "title": "Sources"
     }
   ],
@@ -267,22 +342,89 @@
       "note": "From the article's infobox; contested figures are attributed there to their sources.",
       "items": [
         {
-          "label": "Casualties",
-          "text": "3 (including the perpetrator)",
+          "label": "Dead",
+          "text": "2 (including the perpetrator)",
           "cites": [
-            "wiki:box:1391222806:casualties"
+            "wiki:box:1391771323:deaths"
           ]
         },
         {
           "label": "Injured",
-          "text": "0 (one wounded, died after attack)",
+          "text": "1",
           "cites": [
-            "wiki:box:1391222806:injured"
+            "wiki:box:1391771323:injured"
           ]
         }
       ],
-      "t": "2026-12-12T00:00:19Z",
-      "until": "2026-12-12T00:00:29Z"
+      "t": "2026-12-12T00:00:33Z",
+      "until": "2026-12-12T00:00:43Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2026 Milwaukee Islamic Dawa Center shooting",
+          "color": "#ec5a52",
+          "points": [
+            {
+              "x": "12-11",
+              "y": 2589
+            },
+            {
+              "x": "12-12",
+              "y": 79982
+            }
+          ],
+          "cites": [
+            "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:30d"
+          ]
+        }
+      ],
+      "mark": 1,
+      "t": "2026-12-12T00:00:44Z",
+      "until": "2026-12-12T00:01:07Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 79982,
+          "text": "79,982",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:2026-12-12"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 1457,
+          "text": "1,457",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Стрельба_в_исламском_центре_Милуоки:2026-12-12"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 260,
+          "text": "260",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:هجوم_مركز_الدعوة_الإسلامي_في_ميلووكي:2026-12-12"
+          ]
+        }
+      ],
+      "t": "2026-12-12T00:00:44Z",
+      "until": "2026-12-12T00:01:07Z"
     },
     {
       "id": "coverage",
@@ -323,8 +465,8 @@
           ]
         }
       ],
-      "t": "2026-12-12T00:00:30Z",
-      "until": "2026-12-12T00:00:50Z"
+      "t": "2026-12-12T00:01:08Z",
+      "until": "2026-12-12T00:01:28Z"
     },
     {
       "id": "film-sources",
@@ -337,7 +479,7 @@
           "text": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/",
           "cites": [
-            "wiki:rev:1391222806:0"
+            "wiki:rev:1391771323:0"
           ]
         },
         {
@@ -357,12 +499,12 @@
           ]
         }
       ],
-      "t": "2026-12-12T00:00:51Z",
-      "until": "2026-12-12T00:00:57Z"
+      "t": "2026-12-12T00:01:29Z",
+      "until": "2026-12-12T00:01:35Z"
     }
   ],
   "generatedBy": {
     "method": "template",
-    "at": "2026-12-13T03:05:35Z"
+    "at": "2026-12-16T00:00:00Z"
   }
 }
