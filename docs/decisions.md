@@ -419,7 +419,7 @@ The launch look (navy with one pale blue everywhere) read as a generic template.
 ### Decision
 
 - Earthlog reads eight outlets' **official RSS feeds** (BBC News, The Guardian, Sky News, DW, France 24, Al Jazeera, NPR, AllAfrica) every three hours (`pnpm news`, `.github/workflows/news.yml`) and keeps **only the headline, link and time** of each item, for **72 hours**, in `public/now/now.json`. Never article text or summaries.
-- Headlines are grouped into stories (`scripts/news/cluster.ts`): IDF-weighted word overlap with a light stemmer, places folded into one token each, then a second pass that merges groups naming the same city or region with a telling word in common. Each story is placed from the place names its headlines use (`scripts/news/place.ts`: Natural Earth cities, Wikipedia region coordinates, country names and demonyms; disputed places get no country), given a topic by keyword rules (`scripts/news/topic.ts`) and scored for heat and "breaking" (`scripts/news/hot.ts`).
+- Headlines are grouped into stories (`scripts/news/cluster.ts`): the two most alike groups join, again and again, comparing all their words weighted by rarity, with places and demonyms folded into place tokens; groups with no country in common, or centred on cities more than 200 km apart, never join, and two groups in the same city or region need less likeness when they share a word used mostly there. (Changed 25 December 2026: linking single headlines, then merging groups by place, had chained six events into one story of 62 headlines.) Each story is placed from the place names its headlines use (`scripts/news/place.ts`: Natural Earth cities, Wikipedia region coordinates, country names and demonyms; disputed places get no country), given a topic by keyword rules (`scripts/news/topic.ts`) and scored for heat and "breaking" (`scripts/news/hot.ts`).
 - The nightly edition refreshes the headlines, then credits the outlets that reported each story **that day** (`scripts/edition/coverage.ts`): each headline is `report` evidence quoted exactly, each outlet a credited source, breadth of reporting adds to heat, and a story told in the last week returns as an update when outlets report on it again.
 - The edition page shows "Reported by …", each name opening the outlet's own article, and credits the outlets with links to their home pages.
 
@@ -688,3 +688,31 @@ From 9 to 16 November 2026 the nightly edition failed on almost every run (20 of
 ### Cost
 
 Runs take longer (a full edition with its films about 4 minutes locally). Editions caught up more than three days late have no outlets' headlines (they are kept 72 hours) and rest on Current events and the most-read list.
+
+## ADR-0029: Fresh news comes first
+
+Status: accepted (25 December 2026, decided by Abdelah)
+
+### Context
+
+Earthlog was "yesterday's world, explained". Now (ADR-0018) and its hourly films (ADR-0020) already cover the last 24 hours, but as a side page: the product, its name line and its front page are about the day before. News that is a day old gives people little reason to open the app in the morning, and none to come back a few hours later.
+
+### Decision
+
+- **Earthlog covers what just happened:** the last 3 hours and the last 24 hours come first. Yesterday's edition becomes one part of it, still built nightly and kept forever (ADR-0009, ADR-0012).
+- **Target:** whenever someone opens the app, the news was collected less than an hour ago. When it is older, the page says how old it is.
+- **Fresh never loosens the rules.** Every sentence is cited, a story only one outlet reports is never called breaking, early death tolls are attributed with their time, and a developing story says so.
+- Where `docs/CONCEPT.md`, earlier ADRs or the site say Earthlog is only about yesterday, this decision wins. Their text, and the site's, change as the plan in `.claude/agents/pm.md` reaches them.
+
+### Why
+
+A cited film about something that happened this morning is useful now, and is a reason to return the same day. The editions stay because they are the archive and the fuller account.
+
+### Cost
+
+The hourly job becomes the heart of the product, and it is not reliable yet: GitHub can delay or drop scheduled runs, and on 24 December 2026 it ran at 03:14, 10:33, 17:42 and 22:52 UTC, about every five to seven hours. Until that is fixed (phase 1 of the plan), the 3 hour view will often be empty. Early reports also change, so films must be updated and say what changed.
+
+### Alternatives considered
+
+- **Stay with yesterday only:** calmer and easier to get right, but nothing to come back for during the day.
+- **Drop the editions:** simpler, but loses the archive, which is the long-term value (ADR-0009).

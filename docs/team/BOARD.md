@@ -1,0 +1,12 @@
+# Earthlog team board
+
+Goal: a stranger sees what just happened in the world, understands it in ten seconds, watches a film to the end, and comes back a few hours later.
+
+**Phase:** 0, see the truth
+**Doing:** waiting for Abdelah: (a) design A, B, or B with A's list (.cache/design/), (b) put the fixes on next live, (c) films known by a victim's name: Joanne Young, 21 December
+**Next:** death tolls that are old or without a time; wrong places, topics and background articles; updates every 20 to 30 minutes and more outlets. Abdelah picks a direction, end of phase 0. Then phase 1 (fresh and correct news), phase 2 (films that tell the story), phase 3 (Story Worlds)
+**Done:** team set up. Films never name private people tied to a crime or a violent death. Conflict films say what each casualty figure means or say nothing, 19 films remade. Different events no longer merge: of the stories with 3 or more headlines, 3 still mix events, down from 11. First audit, ten problems (docs/team/reviews/2026-12-25.md). Freshness measured, 25 December 06:40 UTC: news 3.6 h old, runs 4 to 7.6 h apart (each takes 3 to 5 min); 3 h view 0 stories (6 at best, right after a run), 24 h view 61, 60 with a film, 41 with a place
+**Fix first in phase 1:** (1) wrong background articles: the truce story gets "Russians in Ukraine", the Red Cross building "Donald Trump". (2) Wrong places: Man City read as Man in Ivory Coast, Anglo American as the USA, the Eurovision boycott in Gaza. (3) Old death tolls without a time. (4) Casualty mistakes in archived films, 10 December and earlier. (5) Private names still in evidence.json, in an edition's `about` text and in quoted outlet headlines (Duggan, Huang). (6) Real events still split in pieces: 29 of 60 labelled, such as the US storm in 7
+**Films drift off the story:** in the 215 films of 10 to 23 December, 895 of 1,815 captions (49%) are about the coverage, the readers, the sources or the country in general, not the event. 11 of 12 disaster films quote the country's economy. Every film opens on the same "What happened" frame
+**The bar (Abdelah, 25 December):** one story is one event, never mixed. Every film tells that story and nothing else. As jaw-dropping as God's Eye View, in our own look: never its code, assets or spy-screen style
+**Decisions:** storytelling is fixed before Story Worlds (25 December). Whole team on Opus 5.6. fresh news comes first (last 3 hours, last 24 hours), then yesterday's edition. Every finished task is one commit, made by the pm on `next`.

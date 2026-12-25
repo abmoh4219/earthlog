@@ -71,14 +71,66 @@
     "precision": "day"
   },
   {
-    "id": "wiki:rev:1391222806:0",
+    "id": "wiki:rev:1391771323:0",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Milwaukee Islamic Dawa Center shooting\" (revision of 2026-12-13 03:04 UTC)",
-    "quote": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community center in Milwaukee, Wisconsin, United States.",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_Islamic_Dawa_Center_shooting&oldid=1391222806"
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC)",
+    "quote": "On December 11, 2026, a shooting occurred outside the Milwaukee Islamic Dawah Center, a mosque and community center with a predominantly Black congregation in Milwaukee, Wisconsin, United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
+  },
+  {
+    "id": "wiki:rev:1391771323:37",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC)",
+    "quote": "The Milwaukee Police Department named 19-year-old Kaiden S. Fitterer (February 2007 – December 11, 2026) as the perpetrator of the shooting.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
+  },
+  {
+    "id": "wiki:rev:1391771323:48",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC)",
+    "quote": "The Washington Post reported that as of December 12, investigators were still working to determine if the document was authentic.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
+  },
+  {
+    "id": "views:en:2026_Milwaukee_Islamic_Dawa_Center_shooting:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2026 Milwaukee Islamic Dawa Center shooting\", 11 December 2026 to 12 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Milwaukee_Islamic_Dawa_Center_shooting&range=latest-30"
+  },
+  {
+    "id": "views:ru:Стрельба_в_исламском_центре_Милуоки:2026-12-12",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Russian Wikipedia: 1,457 readers of \"Стрельба в исламском центре Милуоки\" on 12 December 2026",
+    "value": 1457,
+    "unit": "readers",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D1%8C%D0%B1%D0%B0_%D0%B2_%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D1%81%D0%BA%D0%BE%D0%BC_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D0%BE%D0%BA%D0%B8"
+  },
+  {
+    "id": "views:ar:هجوم_مركز_الدعوة_الإسلامي_في_ميلووكي:2026-12-12",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Arabic Wikipedia: 260 readers of \"هجوم مركز الدعوة الإسلامي في ميلووكي\" on 12 December 2026",
+    "value": 260,
+    "unit": "readers",
+    "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%AC%D9%88%D9%85_%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D9%81%D9%8A_%D9%85%D9%8A%D9%84%D9%88%D9%88%D9%83%D9%8A"
   },
   {
     "id": "wd:Q142495178:P585",
@@ -86,7 +138,7 @@
     "source": "wikidata",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikidata, \"2026 Milwaukee Islamic Dawa Center shooting\": date 11 December 2026",
+    "label": "Wikidata, \"Q142495178\": date 11 December 2026",
     "url": "https://www.wikidata.org/wiki/Q142495178#P585"
   },
   {
@@ -95,37 +147,47 @@
     "source": "wikidata",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikidata, \"2026 Milwaukee Islamic Dawa Center shooting\": country United States",
+    "label": "Wikidata, \"Q142495178\": country United States",
     "url": "https://www.wikidata.org/wiki/Q142495178#P17"
   },
   {
-    "id": "wiki:week:1391222806:0",
+    "id": "wiki:week:1391771323:0",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Milwaukee Islamic Dawa Center shooting\" (revision of 2026-12-13 03:04 UTC): dated sentence",
-    "quote": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community center in Milwaukee, Wisconsin, United States.",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_Islamic_Dawa_Center_shooting&oldid=1391222806"
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC): dated sentence",
+    "quote": "On December 11, 2026, a shooting occurred outside the Milwaukee Islamic Dawah Center, a mosque and community center with a predominantly Black congregation in Milwaukee, Wisconsin, United States.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
   },
   {
-    "id": "wiki:box:1391222806:casualties",
+    "id": "wiki:week:1391771323:37",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Milwaukee Islamic Dawa Center shooting\" (revision of 2026-12-13 03:04 UTC): Casualties: 3 (including the perpetrator)",
-    "quote": "3 (including the perpetrator)",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_Islamic_Dawa_Center_shooting&oldid=1391222806"
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC): dated sentence",
+    "quote": "The Milwaukee Police Department named 19-year-old Kaiden S. Fitterer (February 2007 – December 11, 2026) as the perpetrator of the shooting.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
   },
   {
-    "id": "wiki:box:1391222806:injured",
+    "id": "wiki:box:1391771323:deaths",
     "kind": "report",
     "source": "wikipedia-article",
     "t": "2026-12-12T00:00:00Z",
     "precision": "day",
-    "label": "Wikipedia, \"2026 Milwaukee Islamic Dawa Center shooting\" (revision of 2026-12-13 03:04 UTC): Injured: 0 (one wounded, died after attack)",
-    "quote": "0 (one wounded, died after attack)",
-    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_Islamic_Dawa_Center_shooting&oldid=1391222806"
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC): Dead: 2 (including the perpetrator)",
+    "quote": "2 (including the perpetrator)",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
+  },
+  {
+    "id": "wiki:box:1391771323:injured",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-12T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Milwaukee mosque shooting\" (revision of 2026-12-15 23:24 UTC): Injured: 1",
+    "quote": "1",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Milwaukee_mosque_shooting&oldid=1391771323"
   }
 ]
