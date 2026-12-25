@@ -2,7 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": {
-      "now-data": false
+      "now-data": false,
+      "next": false
     }
   }
 }
