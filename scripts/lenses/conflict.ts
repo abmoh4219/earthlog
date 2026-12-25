@@ -2,7 +2,8 @@
 //   Day by day       → every place the article's dated sentences of the past week link, pinned
 //                      and coloured by how recent it is; the sentences themselves, cited;
 //   Sides and figures → the infobox's belligerents, status and casualty figures, attributed
-//                      ("as the article records them"), never computed or merged;
+//                      ("as Wikipedia records them"), never computed or merged, and left out
+//                      when unclear (conflict-figures.ts);
 //   Connectivity     → IODA's internet-connectivity signal for the country over two weeks
 //                      (what it measures: responsive address blocks, not people offline).
 // Responsible use (docs/RESPONSIBLE-USE.md, ADR-0011): neutral words, every figure attributed,
@@ -11,6 +12,7 @@ import type { Evidence, LayerData } from "../../src/scene/schema.ts";
 import { baselined, fetchIoda, IODA_COPYRIGHT_FALLBACK, iodaSource } from "../bake/ioda.ts";
 import { median } from "../bake/lib.ts";
 import { fetchCoordinates } from "../bake/wikinews.ts";
+import { type BoxRow, conflictFigures } from "./conflict-figures.ts";
 import { boxItems, linkedSentences } from "./culture.ts";
 import { anyInfobox } from "./election/infobox.ts";
 import type { ChapterDraft, PanelDraft } from "./film.ts";
@@ -39,16 +41,6 @@ export function dailyMedians(
     return m === null ? [] : [{ day, ratio: Math.round(m * 1000) / 1000 }];
   });
 }
-
-const SIDES = ["combatant1", "combatant2", "combatant3", "side1", "side2", "side3", "parties"];
-const FIGURES: [label: string, keys: string[]][] = [
-  ["Status", ["status", "result"]],
-  ["Casualties (side 1)", ["casualties1"]],
-  ["Casualties (side 2)", ["casualties2"]],
-  ["Casualties", ["casualties3", "casualties", "fatalities", "deaths"]],
-  ["Injured", ["injuries", "injured", "non-fatal injuries"]],
-  ["Displaced", ["displaced", "refugees"]],
-];
 
 export async function conflictLens(ctx: LensContext): Promise<LensResult> {
   const title = ctx.story.article?.title;
@@ -113,40 +105,18 @@ export async function conflictLens(ctx: LensContext): Promise<LensResult> {
 
   // ── Sides and figures, attributed ──
   const box = rev ? anyInfobox(rev.wikitext) : undefined;
-  const boxText = (keys: string[]) => {
-    for (const k of keys) {
-      const v = box?.params.get(k);
-      const items = v ? boxItems(v) : [];
-      if (items.length) return items;
-    }
-    return undefined;
-  };
-  const sides = SIDES.flatMap((k) => {
-    const items = boxText([k]);
-    // "----" lines separate groups inside one side's cell: not a name.
-    const names = items?.filter((x) => !/^[-–—\s]+$/.test(x));
-    return names?.length ? [names.slice(0, 3).join(", ")] : [];
-  }).filter((t) => t.length <= 90);
-  const sideIds = sides.map((t, i) =>
-    report(`wiki:box:${rev?.revid}:side-${i + 1}`, `side ${i + 1}: ${t}`, t),
-  );
-  const figures = FIGURES.flatMap(([label, keys]) => {
-    const items = boxText(keys);
-    const text = items?.join("; ");
-    return text && text.length <= 120
-      ? [
-          {
-            label,
-            text,
-            id: report(
-              `wiki:box:${rev?.revid}:${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
-              `${label}: ${text}`,
-              text,
-            ),
-          },
-        ]
-      : [];
-  });
+  const boxId = (r: BoxRow) =>
+    report(`wiki:box:${rev?.revid}:${r.key}`, `${r.label}: ${r.quote}`, r.quote);
+  const { sides, casualties } = box ? conflictFigures(box.params) : {};
+  const statusText = ["status", "result"]
+    .map((k) => boxItems(box?.params.get(k) ?? "").join("; "))
+    .find(Boolean);
+  // "See Aftermath" points elsewhere in the article: not a status.
+  const status: BoxRow | undefined =
+    statusText && statusText.length <= 120 && !/^see\b/i.test(statusText)
+      ? { key: "status", label: "Status", text: statusText, quote: statusText }
+      : undefined;
+  const rows = [...(sides?.rows ?? []), ...(status ? [status] : []), ...(casualties?.rows ?? [])];
 
   // ── Connectivity: IODA for the story's country, the last two weeks ──
   const code = ctx.story.place?.country;
@@ -238,45 +208,21 @@ export async function conflictLens(ctx: LensContext): Promise<LensResult> {
         });
       }
 
-      if (sides.length >= 2 || figures.length) {
+      if (rows.length) {
         const beats: ChapterDraft["beats"] = [];
-        if (sides.length >= 2)
-          beats.push({
-            text: `The article lists ${sides.length === 2 ? "two" : sides.length === 3 ? "three" : sides.length} sides: ${sides.join("; ")}.`,
-            cites: sideIds,
-          });
-        const status = figures.find((f) => f.label === "Status");
+        if (sides) beats.push({ text: sides.text, cites: sides.rows.map(boxId) });
         if (status)
           beats.push({
             text:
               status.text.length <= 30
                 ? `Wikipedia lists it as ${status.text.toLowerCase()}.`
                 : `Its status, as Wikipedia records it: ${status.text}.`,
-            cites: [status.id],
+            cites: [boxId(status)],
           });
-        // Casualty figures: only the parts with a number ("Unknown; Many" says nothing), each
-        // side named as one side or the other, attributed to Wikipedia's sources (ADR-0011).
-        const counts = figures
-          .filter((f) => f.label !== "Status")
-          .slice(0, 2)
-          .map((f) => ({
-            ...f,
-            text: f.text
-              .split(/\s*;\s*/)
-              .filter((part) => /\d/.test(part))
-              .join("; "),
-          }))
-          .filter((f) => f.text);
-        if (counts.length)
-          beats.push({
-            text:
-              counts.length === 2
-                ? `Casualties, as Wikipedia records them from its sources: on one side, ${counts[0]?.text}; on the other, ${counts[1]?.text}.`
-                : `Casualties, as Wikipedia records them from its sources: ${counts[0]?.text}.`,
-            cites: counts.map((f) => f.id),
-          });
+        if (casualties) beats.push({ text: casualties.text, cites: casualties.rows.map(boxId) });
         inserts.push({
-          title: "Sides and figures",
+          // A shooting has no sides: the title promises only what the chapter tells.
+          title: sides ? "Sides and figures" : casualties ? "Figures" : "Status",
           seconds: 5 + beats.length * 6,
           shot: ctx.story.place
             ? {
@@ -294,14 +240,9 @@ export async function conflictLens(ctx: LensContext): Promise<LensResult> {
               kind: "facts",
               title: "As the article records them",
               note: "From the article's infobox; contested figures are attributed there to their sources.",
-              items: [
-                ...sides.map((t, i) => ({
-                  label: `Side ${i + 1}`,
-                  text: t,
-                  cites: [sideIds[i] ?? ""],
-                })),
-                ...figures.map((f) => ({ label: f.label, text: f.text, cites: [f.id] })),
-              ].slice(0, 9),
+              items: rows
+                .slice(0, 9)
+                .map((r) => ({ label: r.label, text: r.text, cites: [boxId(r)] })),
             } satisfies PanelDraft,
           ],
         });
