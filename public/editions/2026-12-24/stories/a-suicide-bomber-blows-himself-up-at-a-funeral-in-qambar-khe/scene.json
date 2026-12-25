@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "id": "story-2026-12-24-a-suicide-bomber-blows-himself-up-at-a-funeral-in-qambar-khe",
+  "title": "A suicide bomber blows himself up at a funeral in Qambar Khel",
+  "subtitle": "Conflict · 24 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-24T00:00:00Z",
+    "end": "2026-12-24T00:01:21Z"
+  },
+  "focus": "2026-12-24T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 61.31999999999999,
+    "south": 26,
+    "east": 81.32,
+    "north": 42
+  },
+  "imagery": {
+    "day": "2026-12-24",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-24T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-24T00:00:24Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-week.json",
+      "name": "week",
+      "from": "2026-12-24T00:00:29Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": 109.31999999999994,
+      "lat": 19.9875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-24T00:00:04Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:14Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:23Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:26Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:27Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 996092.3651951158,
+      "heading": 5.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:28Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 902000,
+      "heading": -1,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:31Z",
+      "lon": 71.39336924983145,
+      "lat": 33.65835507854994,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:32Z",
+      "lon": 71.39336924983145,
+      "lat": 33.65835507854994,
+      "range": 1358307.7707206125,
+      "heading": 6.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:33Z",
+      "lon": 71.39336924983145,
+      "lat": 33.65835507854994,
+      "range": 1230000,
+      "heading": 13,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:36Z",
+      "lon": 71.32,
+      "lat": 32,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:40Z",
+      "lon": 71.32,
+      "lat": 32,
+      "range": 1086646.2165764899,
+      "heading": -27.3,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:44Z",
+      "lon": 71.32,
+      "lat": 32,
+      "range": 983999.9999999999,
+      "heading": -38.6,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:47Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:50Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:52Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:55Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:04Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:13Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:16Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:17Z",
+      "lon": 71.32,
+      "lat": 33.3125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:01:21Z",
+      "lon": 46.319999999999936,
+      "lat": 33.3125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "text": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
+      "cites": [
+        "wiki:2026-12-24:5"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:08Z",
+      "text": "On the morning of 24 December, hundreds of people gathered in Qambar Khel to attend a funeral for a member of the local peace committee, which negotiates with militants in the area, after they…",
+      "cites": [
+        "wiki:rev:1393236112:8"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:16Z",
+      "text": "On 24 December 2026, a suicide bombing took place during funeral prayers in, in the Bara tehsil of Khyber District, Khyber Pakhtunkhwa, Pakistan.",
+      "cites": [
+        "wiki:rev:1393236112:0"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:34Z",
+      "text": "Casualties, as Wikipedia records them from its sources: on one side, 27; on the other, 20–56.",
+      "cites": [
+        "wiki:box:1393236112:casualties",
+        "wiki:box:1393236112:injured"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:45Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-24:5"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:53Z",
+      "text": "Al Jazeera headlined it: “Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan”",
+      "cites": [
+        "news:aljazeera:ee7b0a59c702"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:00Z",
+      "text": "France 24 headlined it: “At least 27 killed in suicide bombing in northwest Pakistan”",
+      "cites": [
+        "news:france24:0cdca87d7b23"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:07Z",
+      "text": "NPR headlined it: “Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan”",
+      "cites": [
+        "news:npr:ab9451a121e3"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:01:14Z",
+      "text": "Sources: Wikipedia, Current events and Wikipedia articles. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-24:5",
+        "wiki:rev:1393236112:8"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PK",
+    "lon": 71.32,
+    "lat": 34,
+    "label": "Khyber Pakhtunkhwa"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-24T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-24T00:00:29Z",
+      "title": "Day by day"
+    },
+    {
+      "t": "2026-12-24T00:00:34Z",
+      "title": "Sides and figures"
+    },
+    {
+      "t": "2026-12-24T00:00:45Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-24T00:00:53Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-24T00:01:14Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "week",
+      "kind": "facts",
+      "title": "Places in the week's reports",
+      "note": "Places the article's dated sentences of the past seven days link to. Red: the latest; amber: a week ago.",
+      "items": [
+        {
+          "label": "Bara Tehsil",
+          "text": "that day",
+          "cites": [
+            "wiki:week:1393236112:0"
+          ]
+        },
+        {
+          "label": "Khyber Pakhtunkhwa",
+          "text": "that day",
+          "cites": [
+            "wiki:week:1393236112:0"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:30Z",
+      "until": "2026-12-24T00:00:34Z"
+    },
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Casualties",
+          "text": "27",
+          "cites": [
+            "wiki:box:1393236112:casualties"
+          ]
+        },
+        {
+          "label": "Injured",
+          "text": "20–56",
+          "cites": [
+            "wiki:box:1393236112:injured"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:35Z",
+      "until": "2026-12-24T00:00:45Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+          "cites": [
+            "wiki:2026-12-24:5"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:46Z",
+      "until": "2026-12-24T00:00:53Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+          "cites": [
+            "news:aljazeera:ee7b0a59c702"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "cites": [
+            "news:france24:0cdca87d7b23"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "cites": [
+            "news:npr:ab9451a121e3"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052",
+          "cites": [
+            "news:dw:c0008d6e47bd"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+          "cites": [
+            "news:bbc:419a0329de39"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:54Z",
+      "until": "2026-12-24T00:01:14Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-24:5"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393236112:8"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:01:15Z",
+      "until": "2026-12-24T00:01:21Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-25T06:57:24Z"
+  }
+}

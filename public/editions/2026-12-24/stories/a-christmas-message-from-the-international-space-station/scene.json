@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "id": "story-2026-12-24-a-christmas-message-from-the-international-space-station",
+  "title": "International Space Station",
+  "subtitle": "Science & space · 24 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-24T00:00:00Z",
+    "end": "2026-12-24T00:00:47Z"
+  },
+  "focus": "2026-12-24T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-24",
+    "nights": []
+  },
+  "layers": [],
+  "camera": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": 38,
+      "lat": 12,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-24T00:00:04Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-24T00:00:14Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 31874955.686243705,
+      "heading": 14,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:23Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 28864000,
+      "heading": 28,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:26Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 35200000,
+      "heading": -12,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:33Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 33762653.924121544,
+      "heading": -10,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:39Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 32384000,
+      "heading": -8,
+      "pitch": -56,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:42Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 41600000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:43Z",
+      "lon": 0,
+      "lat": 20,
+      "range": 34112000,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-24T00:00:47Z",
+      "lon": -25,
+      "lat": 20,
+      "range": 102336000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "text": "Astronauts spacewalk to fix International Space Station cooling equipment, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:5e701fb9a649"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:08Z",
+      "text": "As of December 2026, the ISS is maintained in a nearly circular orbit with an eccentricity of 0.0007424 and at an inclination of about 51.6 degrees to Earth's equator.",
+      "cites": [
+        "wiki:rev:1393169729:463"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:16Z",
+      "text": "The International Space Station (ISS) is a space station in low Earth orbit (LEO).",
+      "cites": [
+        "wiki:rev:1393169729:0"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:24Z",
+      "text": "Al Jazeera headlined it: “Astronauts spacewalk to fix International Space Station cooling equipment”",
+      "cites": [
+        "news:aljazeera:5e701fb9a649"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:32Z",
+      "text": "BBC News headlined it: “Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station”",
+      "cites": [
+        "news:bbc:94646b45f2ac"
+      ]
+    },
+    {
+      "t": "2026-12-24T00:00:40Z",
+      "text": "Sources: Al Jazeera and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393169729:463",
+        "views:en:International_Space_Station:30d",
+        "wd:Q25271:P276"
+      ]
+    }
+  ],
+  "time": "story",
+  "chapters": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-24T00:00:24Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-24T00:00:40Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+          "cites": [
+            "news:aljazeera:5e701fb9a649"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+          "cites": [
+            "news:bbc:94646b45f2ac"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:25Z",
+      "until": "2026-12-24T00:00:40Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393169729:463"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:International_Space_Station:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q25271:P276"
+          ]
+        }
+      ],
+      "t": "2026-12-24T00:00:41Z",
+      "until": "2026-12-24T00:00:47Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-25T06:57:24Z"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-24",
+  "title": "The world on 24 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-24T00:00:00Z",
+    "end": "2026-12-25T00:00:00Z"
+  },
+  "focus": "2026-12-24T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-24",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    },
+    {
+      "kind": "storms",
+      "file": "data/storms.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "lon": -149,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-24T00:58:40Z",
+      "lon": -149,
+      "lat": -15.299999999999999,
+      "range": 3240000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T01:46:40Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T02:46:48Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T03:36:00Z",
+      "lon": 15.31194444,
+      "lat": -4.96194444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T04:52:35Z",
+      "lon": 15.31194444,
+      "lat": -4.96194444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T05:55:15Z",
+      "lon": -141.7883,
+      "lat": -57.5185,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T06:53:55Z",
+      "lon": -141.7883,
+      "lat": -57.5185,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T07:41:55Z",
+      "lon": 139.75305556,
+      "lat": 35.035,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T08:40:35Z",
+      "lon": 139.75305556,
+      "lat": 35.035,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T09:28:35Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T10:27:15Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T11:15:15Z",
+      "lon": 86.85,
+      "lat": 23.09,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T12:19:27Z",
+      "lon": 86.85,
+      "lat": 23.09,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T13:12:00Z",
+      "lon": 44.21388889,
+      "lat": 32.22666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T14:31:12Z",
+      "lon": 44.21388889,
+      "lat": 32.22666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T15:36:00Z",
+      "lon": 4.89361111,
+      "lat": 51.73277778,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T16:55:12Z",
+      "lon": 4.89361111,
+      "lat": 51.73277778,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T18:00:00Z",
+      "lon": 45.87,
+      "lat": 14.05,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T19:19:12Z",
+      "lon": 45.87,
+      "lat": 14.05,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T20:24:00Z",
+      "lon": 114.2,
+      "lat": 21.66,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T21:43:12Z",
+      "lon": 114.2,
+      "lat": 21.66,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-24T22:48:00Z",
+      "lon": 71.32,
+      "lat": 33.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-24T23:27:36Z",
+      "lon": 71.32,
+      "lat": 33.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 71.32,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "speed": 800
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-24T00:00:00Z",
+      "text": "00:00 UTC. Tropical Cyclone 08P at 14.1°S, 149.0°W, sustained winds of 60 knots.",
+      "cites": [
+        "eonet:EONET_27376:2026-12-24T00Z"
+      ]
+    },
+    {
+      "t": "2026-12-24T01:46:40Z",
+      "text": "Conflict: The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of…",
+      "cites": [
+        "wiki:2026-12-24:1"
+      ]
+    },
+    {
+      "t": "2026-12-24T03:36:00Z",
+      "text": "Disaster: The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115…",
+      "cites": [
+        "wiki:2026-12-24:7"
+      ]
+    },
+    {
+      "t": "2026-12-24T05:55:15Z",
+      "text": "05:55 UTC. The day's strongest earthquake: magnitude 5.4, 10 km deep, Pacific-Antarctic Ridge.",
+      "cites": [
+        "usgs:us7000u89z"
+      ]
+    },
+    {
+      "t": "2026-12-24T07:41:55Z",
+      "text": "Law & crime: The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years…",
+      "cites": [
+        "wiki:2026-12-24:8"
+      ]
+    },
+    {
+      "t": "2026-12-24T09:28:35Z",
+      "text": "Conflict: A tanker is attacked while transiting the Strait of Hormuz.",
+      "cites": [
+        "wiki:2026-12-24:2"
+      ]
+    },
+    {
+      "t": "2026-12-24T11:15:15Z",
+      "text": "Law & crime: Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti…",
+      "cites": [
+        "wiki:2026-12-24:9"
+      ]
+    },
+    {
+      "t": "2026-12-24T13:12:00Z",
+      "text": "Conflict: Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
+      "cites": [
+        "wiki:2026-12-24:3"
+      ]
+    },
+    {
+      "t": "2026-12-24T15:36:00Z",
+      "text": "Law & crime: The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the…",
+      "cites": [
+        "wiki:2026-12-24:10"
+      ]
+    },
+    {
+      "t": "2026-12-24T18:00:00Z",
+      "text": "Conflict: The Houthis attempt to storm Taiz after capturing the highest point near the city…",
+      "cites": [
+        "wiki:2026-12-24:4"
+      ]
+    },
+    {
+      "t": "2026-12-24T20:24:00Z",
+      "text": "Law & crime: The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to…",
+      "cites": [
+        "wiki:2026-12-24:11"
+      ]
+    },
+    {
+      "t": "2026-12-24T22:48:00Z",
+      "text": "Conflict: A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
+      "cites": [
+        "wiki:2026-12-24:5"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-25T06:58:21Z"
+  }
+}
