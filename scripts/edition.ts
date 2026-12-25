@@ -21,6 +21,7 @@ import {
   fetchNormal,
   fetchQids,
 } from "./edition/sources.ts";
+import { refusal } from "./news/context.ts";
 import { type Gazetteer, makePlacer } from "./news/place.ts";
 import { report } from "./report.ts";
 
@@ -66,6 +67,10 @@ const now = NowFile.safeParse(
   await readJson(join(ROOT, "public", "now", "now.json")).catch(() => null),
 );
 const byId = new Map(now.success ? now.data.headlines.map((h) => [h.id, h]) : []);
+const placer = makePlacer(
+  (await readJson(join(ROOT, "scripts", "news", "places.json"))) as Gazetteer,
+  countries,
+);
 const outletStories: OutletStory[] = now.success
   ? now.data.clusters.flatMap((c) => {
       const headlines = c.headlines.flatMap((id) => {
@@ -73,13 +78,24 @@ const outletStories: OutletStory[] = now.success
         return h?.t.startsWith(date) ? [h] : [];
       });
       if (new Set(headlines.map((h) => h.outlet)).size < 2) return [];
+      // Judged again on this day's headlines: the article was found for the story's whole run.
+      const context =
+        c.context &&
+        !refusal(
+          c.context,
+          headlines.map((h) => h.title),
+          placer,
+          Number(date.slice(0, 4)),
+        )
+          ? c.context
+          : undefined;
       return [
         {
           id: c.id,
           title: c.title,
           topic: c.topic,
           ...(c.place ? { place: c.place } : {}),
-          ...(c.context ? { context: c.context } : {}),
+          ...(context ? { context } : {}),
           headlines,
         },
       ];
@@ -147,16 +163,7 @@ for (const d of await readdir(editionsDir).catch(() => [])) {
   if (past.success) history.push({ date: d, stories: past.data.stories });
 }
 
-const coverage = now.success
-  ? makeCoverage(
-      now.data.headlines,
-      date,
-      makePlacer(
-        (await readJson(join(ROOT, "scripts", "news", "places.json"))) as Gazetteer,
-        countries,
-      ),
-    )
-  : undefined;
+const coverage = now.success ? makeCoverage(now.data.headlines, date, placer) : undefined;
 const dayHeadlines = now.success
   ? now.data.headlines.filter((h) => h.t.startsWith(date)).length
   : 0;

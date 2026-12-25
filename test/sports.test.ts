@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { headline } from "../scripts/edition/build.ts";
 import { anyInfobox } from "../scripts/lenses/election/infobox.ts";
+import { titleFromText } from "../scripts/lenses/title.ts";
 
 // From "2026 Melbourne Cup" (Wikipedia, retrieved 2026-11-05).
 const MELBOURNE_CUP = `{{Infobox horse race
@@ -27,12 +27,14 @@ describe("anyInfobox", () => {
   });
 });
 
-describe("headline", () => {
+describe("titleFromText", () => {
   it("skips the sport lead-in of sports news", () => {
     expect(
-      headline("In thoroughbred racing, Point Of Law wins the 2026 Melbourne Cup at Flemington."),
-    ).toBe("Point Of Law wins the 2026 Melbourne Cup at Flemington.");
-    expect(headline("In association football, the AFC postpones the Asian Cup")).toBe(
+      titleFromText(
+        "In thoroughbred racing, Point Of Law wins the 2026 Melbourne Cup at Flemington.",
+      ),
+    ).toBe("Point Of Law wins the 2026 Melbourne Cup at Flemington");
+    expect(titleFromText("In association football, the AFC postpones the Asian Cup")).toBe(
       "The AFC postpones the Asian Cup",
     );
   });

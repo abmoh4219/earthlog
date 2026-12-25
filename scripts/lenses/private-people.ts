@@ -71,6 +71,10 @@ const TIED = [
   re(String.raw`${NAME}${ASIDE} (?:${TRIED}|accused of|is accused of|pleaded|found guilty)\b`),
   re(`${NAME}${ASIDE} (?:is (?:an? )?[^.;]{1,60}? who )?(?:shot|stabbed|killed|murdered|raped) `),
 ];
+/** "N tells men …, after ex-husband given life sentence for drugging and raping her". */
+const WRONGED = re(
+  String.raw`^${NAME}\b[^.;]{0,200}\b(?:raping|abusing|assaulting|attacking|stabbing|shooting|murdering|killing|beating|kidnapping|drugging) (?:her|him)\b`,
+);
 /** A surname alone is a person when it's charged with what only people are charged with. */
 const SURNAME = re(
   String.raw`\b(?:charged|convicted) (?<name>${P}) (?:with|of) [^.;]{0,60}?\b(?:murder|manslaughter|homicide|rape|assault|kidnapping)\b`,
@@ -106,7 +110,7 @@ function isPublic(text: string, name: string): boolean {
 export function privatePeople(texts: string[], title: string): string[] {
   const found = new Set<string>();
   for (const text of texts)
-    for (const pattern of [...TIED, SURNAME])
+    for (const pattern of [...TIED, WRONGED, SURNAME])
       for (const m of text.matchAll(pattern)) {
         const name = m.groups?.name?.replace(/['’]s$/, "");
         if (!name || words(name).some((w) => NOT_A_PERSON.has(w) || PUBLIC_IN.test(w))) continue;
@@ -116,8 +120,16 @@ export function privatePeople(texts: string[], title: string): string[] {
   return [...found];
 }
 
+/** Given names that are also places, faiths or words in the news: alone, they prove nothing. */
+const ALSO_A_WORD = new Set(
+  "Jesus Christian Jordan Israel Georgia Chad Kenya Paris Sydney Santiago Victoria Virginia Florence Austin Houston Dallas Carolina Mary Joseph Will Mark Grace Hope Faith Rose April May June August".split(
+    " ",
+  ),
+);
+
 /**
- * Whether a text names one of these people, in full or by surname. A surname after another
+ * Whether a text names one of these people, in full, by surname or by given name alone ("called
+ * Joanne a hero"). A surname after another
  * given name is someone else: "Jensen Huang" isn't Alice Huang.
  */
 export function namesAny(text: string, people: string[]): boolean {
@@ -127,6 +139,42 @@ export function namesAny(text: string, people: string[]): boolean {
       `(?:(\\p{Lu}[\\p{L}.'’-]*) )?(?<![\\p{L}])${quoteRe(surname(p))}(?![\\p{L}])`,
       "gu",
     );
-    return [...text.matchAll(alone)].some((m) => !m[1] || NOT_A_PERSON.has(m[1]));
+    if ([...text.matchAll(alone)].some((m) => !m[1] || NOT_A_PERSON.has(m[1]))) return true;
+    const given = p.split(" ")[0] ?? "";
+    return (
+      given !== p &&
+      given.length > 2 &&
+      !ALSO_A_WORD.has(given) &&
+      new RegExp(
+        `(?<![\\p{L}-]|\\p{Lu}[\\p{L}.'’-]* )${quoteRe(given)}(?![\\p{L}-]| \\p{Lu})`,
+        "u",
+      ).test(text)
+    );
   });
+}
+
+/** The private people a story's headlines (and its article's lead) name. */
+export function privateInStory(
+  story: { title: string; about?: string | undefined },
+  headlines: string[],
+): string[] {
+  return privatePeople([...headlines, ...(story.about ? [story.about] : [])], story.title);
+}
+
+/**
+ * Evidence of an outlet's report whose headline names a private person: the outlet, the link and
+ * the longest part of the headline without the name, still its exact words.
+ */
+export function withoutNames<E extends { label: string; quote?: string | undefined }>(
+  e: E,
+  people: string[],
+): E {
+  if (!e.quote || !namesAny(e.quote, people)) return e;
+  const names = people.flatMap((p) => [p, surname(p), p.split(" ")[0] ?? p]).map(quoteRe);
+  const part = e.quote
+    .split(new RegExp(names.join("|"), "u"))
+    .map((s) => s.replace(/^['’]s\b/, "").replace(/^[\s,:;–-]+|[\s,:;–-]+$/g, ""))
+    .sort((a, b) => b.length - a.length)[0];
+  if (!part) return e;
+  return { ...e, label: e.label.replace(e.quote, `“… ${part}”`), quote: part };
 }

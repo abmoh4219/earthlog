@@ -7,6 +7,7 @@ import type { EditionStory } from "../../src/scene/edition.ts";
 import type { Headline } from "../../src/scene/headlines.ts";
 import { fetchJson } from "../bake/lib.ts";
 import { makeCoverage } from "../edition/coverage.ts";
+import { namesAny, privatePeople } from "../lenses/private-people.ts";
 import { DEMONYMS } from "./demonyms.ts";
 import type { Placer } from "./place.ts";
 import { isTitleCase, words } from "./text.ts";
@@ -14,7 +15,8 @@ import { isTitleCase, words } from "./text.ts";
 export { isTitleCase };
 
 const API = "https://en.wikipedia.org/w/api.php";
-const fold = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const unaccented = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "");
+const fold = (s: string) => unaccented(s).toLowerCase();
 
 /** Proper names and telling words a story's headlines repeat: the search for its article. */
 export function searchTerms(titles: string[]): string {
@@ -323,6 +325,251 @@ export function cleanLead(text: string): string {
     .trim();
 }
 
+// ── Is the article about the story? (ADR-0019, tightened 25 December 2026) ──
+// The search rules above ask whether a title's words are in the headlines. That let in a
+// different thing with the same word (Epik the web host for Epik the festival) and people only
+// mentioned (Donald Trump for a Senate vote). refusal() then reads the article's own lead.
+
+/** Words after a name that make it a label for something else: "Nvidia chips", "Bondi attack". */
+const ADJUNCT =
+  /^(supporters?|allies|ally|critics?|aides?|backers?|attack(er|ers)?|lawyers?|scandal|chips?|boss|chief|chair|shares?|stock|troubles|settlement|contract|administration|era|officials?|laureates?|products?|users?|customers?|stores?|workers?|employees?|staff|fans?|deal|probe|inquiry|trial|case|bill|veto|family|foundation|support|event|office|concerns?|turmoil|crisis|seats?|raids?|building|spokes(man|woman|person))$/;
+const PREPOSITION =
+  /^(of|with|to|for|over|on|against|in|at|by|under|from|as|near|about|after|before|than|like)$/i;
+const TITLE_BEFORE =
+  /^(President|PM|Prime|Minister|Premier|Chancellor|Senator|Sen|VP|Chief|King|Queen|Prince|Princess|Pope|Sir|Lady|Dame|Secretary|Dr|Mr|Mrs|Ms|Judge|Justice|General|Gen|Governor|Mayor|Leader|Author|Star)$/;
+
+interface Mention {
+  /** Token position, after a short label ("Watch: …") that doesn't hold the name. */
+  at: number;
+  /** The thing itself, not "X's …", "X supporters" or a longer name it is part of. */
+  plain: boolean;
+  /** The word before it. */
+  before: string;
+}
+
+const EDGE = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}.]+$|\.$/gu;
+
+/** Where a headline says exactly this name: hyphens count ("Anglo American" ≠ "Anglo-American"). */
+function mentionsOf(name: string, headline: string): Mention[] {
+  const wanted = name.split(/\s+/).map((w) => w.replace(EDGE, ""));
+  const label = /^([^:]{2,40}):\s+/.exec(headline);
+  const body =
+    label && !fold(label[1] ?? "").includes(fold(name))
+      ? headline.slice(label[0].length)
+      : headline;
+  const raw = body.replace(/[\u200b-\u200f]/g, "").split(/\s+/);
+  const bare = raw.map((w) => w.replace(EDGE, "").replace(/['’]s?$/, ""));
+  const out: Mention[] = [];
+  for (let i = 0; i + wanted.length <= raw.length; i++) {
+    const same = wanted.every((w, k) => {
+      const have = bare[i + k] ?? "";
+      if (fold(have) === fold(w)) return true;
+      // "S-400 missile systems": a common noun closing the name may be plural.
+      return k === wanted.length - 1 && k > 0 && /^\p{Ll}/u.test(w) && fold(have) === `${fold(w)}s`;
+    });
+    if (!same || !/^[\p{Lu}\p{N}]/u.test(bare[i] ?? "")) continue;
+    const last = raw[i + wanted.length - 1] ?? "";
+    const next = raw[i + wanted.length] ?? "";
+    const possessive = /['’]s?[^\p{L}\p{N}]*$/u.test(last) && !/^['‘]/.test(raw[i] ?? "");
+    const stops = /[,.;:!?]$/.test(last);
+    const longer = !stops && !isTitleCase(headline) && /^\p{Lu}/u.test(next);
+    const adjunct = !stops && ADJUNCT.test(next.replace(EDGE, ""));
+    out.push({ at: i, plain: !possessive && !longer && !adjunct, before: bare[i - 1] ?? "" });
+  }
+  return out;
+}
+
+/** A surname in a headline that belongs to someone else: "Alice Huang" for Jensen Huang. */
+const otherPerson = (m: Mention, given: string, placer: Placer) =>
+  /^\p{Lu}\p{Ll}/u.test(m.before) &&
+  fold(m.before) !== fold(given) &&
+  !TITLE_BEFORE.test(m.before) &&
+  words(m.before).length > 0 &&
+  !placer.mentions(m.before).length &&
+  m.at === 1;
+
+/**
+ * Someone in office now: nearly every headline names them for what their office does, and their
+ * life explains none of it. A party's president or a company's is not one of these.
+ */
+const OFFICE =
+  /\b(?:who is|serving as|has served as|has been)(?: currently)?(?: [\p{L}\d-]+){0,5}? (?:president|prime minister|chancellor|secretary of|attorney general|governor|mayor|king|queen|supreme leader)\b.{0,30}/iu;
+const inOffice = (lead: string, placer: Placer) => {
+  const said = OFFICE.exec(lead)?.[0];
+  return (
+    !!said &&
+    (/mayor|governor/i.test(said) || placer.mentions(said).some((p) => p.kind === "country"))
+  );
+};
+/** News about the person, not their office, said right after their name. */
+const PERSONAL =
+  /^(?:\S+\s+){1,6}?(dies|died|dead|death|depos\w+|lawsuit|sued|sues|indict\w*|convict\w*|sentenced|impeach\w*|oust\w*|resign\w*|sworn|elected|inaugurat\w*|hospital\w*|surgery|cancer|diagnos\w*|injured|assassinat\w*|arrested)\b/i;
+
+const MONTH =
+  "January|February|March|April|May|June|July|August|September|October|November|December";
+/** A person's lead, by role, birth or life dates. */
+const personLead = (lead: string) =>
+  isPersonLead(lead) || /\([^)]*\b\d{4} – [^)]*\d{4}\)/.test(lead.slice(0, 240));
+
+const GEOGRAPHY =
+  /\b(is|are) (?:one of |officially )*(?:a|an|the) (?:(?!(?:of|in|by|for)\b)[\p{L}-]+ ){0,4}?(sea|ocean|gulf|strait|river|lake|island|islands|archipelago|mountain|city|town|village|municipality|suburb|state|province|county|region|country|district)\b/iu;
+const GEOGRAPHIC_NAME = /\b(Ocean|Sea|Gulf|Strait|River|Desert|Peninsula|Islands?)$/;
+/** Held or run year after year: the article is its history, not this week's edition of it. */
+const RECURRING =
+  /\b(annual (?!film|report)|held every|intergovernmental|continental union|(football|soccer|cricket|basketball|hockey|rugby|baseball) (league|competition))\b/i;
+const PEOPLE_LEAD =
+  /\b(ethnic (group|minority)|demographic group|(are|is) (a|an) (\w+ )?people|expatriates)\b/i;
+const DISEASE = /\b(is|are) (a|an|the)\b[^.]{0,60}\b(disease|fever|infection|virus|illness)\b/i;
+const OUTBREAK = /\b(outbreak|epidemic|cases?|contain|spread\w*|\w+-free|free of)\b/i;
+const WORK =
+  /\b(is|was) (a|an|the)\b[^.]{0,60}\b(album|single|song|film|novel|television (series|special)|video game|painting)\b/i;
+
+/** Headlines and titles in the same words: "EU" is the European Union, an outbreak an epidemic. */
+const alike = (s: string) =>
+  s.replace(/\bEU\b/g, "European Union").replace(/\boutbreaks?\b/gi, "epidemic");
+
+/** Why a refused article was refused; `broad` ones may have an article on this year's event. */
+export interface Refusal {
+  why: string;
+  broad?: boolean;
+}
+
+/**
+ * Whether an article is really about a story, judged by its lead and every headline: undefined
+ * when it is, else why not. When in doubt it is refused: a short true film beats a wrong one.
+ */
+export function refusal(
+  article: { title: string; text: string },
+  headlines: string[],
+  placer: Placer,
+  year = new Date().getUTCFullYear(),
+): Refusal | undefined {
+  const lead = article.text;
+  const bare = article.title
+    .replace(/\s*\([^)]*\)\s*$/, "")
+    .replace(/ (F\.C\.|A\.F\.C\.|FC)$/, "")
+    .trim();
+  if (!headlines.length) return { why: "no headlines" };
+  if (
+    /\b(is|are) (a|an) (\w+ )?(surname|given name)\b|^(\S+ ){1,4}(most |commonly |may |can |also )*refers? to\b|abbreviated for/i.test(
+      lead,
+    )
+  )
+    return { why: "a word with several meanings" };
+  if (CALENDAR.test(bare)) return { why: "a date" };
+  // Wikipedia writes a common noun in lower case in its own lead: "A house is…", "The mind is…".
+  const small = bare.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  if (new RegExp(`(?<![\\p{L}-])${small}(?![\\p{L}-])`, "u").test(lead))
+    return { why: "an everyday word" };
+
+  const titleWords = [...new Set(words(alike(bare)).filter((w) => !/^\d{4}$/.test(w)))];
+  const said = headlines.map((h) => new Set(words(alike(h))));
+  const inOne = Math.max(...said.map((s) => titleWords.filter((w) => s.has(w)).length));
+  const share = titleWords.length ? inOne / titleWords.length : 0;
+  const per = headlines.map((h) => mentionsOf(bare, h));
+  const full = per.filter((m) => m.length).length;
+
+  const leadWords = new Set(words(lead));
+  const own = new Set(words(article.title));
+  const all = new Set(said.flatMap((s) => [...s]));
+  const shared = [...leadWords].filter((w) => all.has(w) && !own.has(w) && !/^\d+$/.test(w)).length;
+  const countriesOf = (t: string) =>
+    new Set(placer.mentions(t).flatMap((p) => (p.country ? [p.country] : [])));
+  const leadCountries = countriesOf(lead.replace(/-/g, " "));
+  const storyCountry = placer.place(headlines)?.country;
+  const sameCountry = !!storyCountry && leadCountries.has(storyCountry);
+
+  if (personLead(lead)) {
+    const parts = bare.split(/\s+/);
+    const surname = parts.at(-1) ?? bare;
+    const named = headlines.map((h, i) =>
+      per[i]?.length
+        ? (per[i] ?? [])
+        : mentionsOf(surname, h).filter((m) => !otherPerson(m, parts[0] ?? "", placer)),
+    );
+    const count = named.filter((m) => m.length).length;
+    const dead = /\d{4} – [^)]*\d{4}\)|\bwas an?\b/.test(lead.slice(0, 260));
+    const plain = named.flat().filter((m) => m.plain);
+    if (!count) return { why: "a person the headlines don't name" };
+    // A surname in one headline can be anyone's (Ravi Kishan, an actor, for Kishan the batter):
+    // the lead must share a word with the news.
+    if (!full && count < 2 && !shared) return { why: "maybe someone with the same surname" };
+    // A private person the news is not named after: a victim's life is not ours to film
+    // (docs/RESPONSIBLE-USE.md, rule 8).
+    if (count * 2 < headlines.length && namesAny(bare, privatePeople([lead], "")))
+      return { why: "a private person" };
+    const office = inOffice(lead, placer);
+    // Their own country (the first their lead names), not every country they dealt with.
+    const home = placer.mentions(lead).find((p) => p.country)?.country;
+    const atHome = !!storyCountry && home === storyCountry;
+    // Known by more than the name: "Holocaust survivor" is in the lead and the headlines.
+    if (full && shared >= 2 && !office && (atHome || !storyCountry)) return undefined;
+    if (count * 2 < headlines.length) return { why: "a person only mentioned" };
+    if (office)
+      return headlines.some((h, i) =>
+        (named[i] ?? []).some(
+          (m) => m.plain && m.at <= 4 && PERSONAL.test(h.split(/\s+/).slice(m.at).join(" ")),
+        ),
+      )
+        ? undefined
+        : { why: "an office holder, not the person's own news" };
+    if (dead && headlines.some((h) => /\b(dies|died|dead|death)\b/i.test(h))) return undefined;
+    if (!plain.length) return { why: "a person only mentioned" };
+    if (plain.some((m) => m.at <= 4 && !PREPOSITION.test(m.before))) return undefined;
+    return atHome ? undefined : { why: "a person only mentioned" };
+  }
+
+  if (PEOPLE_LEAD.test(lead) || isPeople(bare.split(" in ")[0] ?? bare))
+    return { why: "a people, not an event" };
+
+  // An event of these days: most of its title in one headline ("G20 summit" for the 2026 G20
+  // Miami summit). Words from different headlines prove nothing ("Lebanon", "since war").
+  const dated = new RegExp(
+    `(\\d{1,2} (${MONTH})|(${MONTH}) \\d{1,2},?|\\bIn (${MONTH})) ${year}`,
+  ).test(lead);
+  const thisYear = new RegExp(`\\b${year}\\b|\\b${year}[–-]`).test(article.title);
+  if (thisYear || (dated && titleWords.length >= 2 && !GEOGRAPHY.test(lead))) {
+    // "Nobel Peace Prize laureate discusses…" is about a laureate, not this year's prize.
+    const name = bare.replace(/^20\d{2} /, "");
+    const uses = headlines.flatMap((h) => mentionsOf(name, h));
+    if (uses.length && !uses.some((m) => m.plain)) return { why: "only mentioned" };
+    return share >= 0.6 ? undefined : { why: "another event" };
+  }
+
+  if (placer.mentions(unaccented(bare)).some((p) => fold(p.name) === fold(bare)))
+    return { why: "a place" };
+  if (GEOGRAPHY.test(lead.slice(0, 200)) || GEOGRAPHIC_NAME.test(bare)) return { why: "a place" };
+  if (RECURRING.test(lead)) return { why: "an institution, not this event", broad: true };
+  if (DISEASE.test(lead) && headlines.some((h) => OUTBREAK.test(h)))
+    return { why: "a disease, not this outbreak", broad: true };
+  if (WORK.test(lead) && !shared) return { why: "a work with the same name" };
+
+  // Long descriptive titles ("India–European Union Free Trade Agreement") are never quoted
+  // whole; most of their words in one headline is enough.
+  if (titleWords.length >= 4 && share >= 0.6) return undefined;
+  if (!full) {
+    // "SpaceX makes … catch of Starship rocket": every word in one headline, and more in common.
+    return share === 1 && titleWords.length >= 2 && shared >= 2 && !/ in /.test(bare)
+      ? undefined
+      : { why: "a different name" };
+  }
+  const plain = per.flat().filter((m) => m.plain);
+  // "Raids in Carrefour" is a town, whatever company shares its name.
+  const asPlace = /^(in|near|across|as)$/i;
+  if (!plain.some((m) => !asPlace.test(m.before)))
+    return { why: "only part of what the headlines name" };
+  if (full * 2 < headlines.length && shared < 2) return { why: "only mentioned" };
+  if (titleWords.length < 2) {
+    // One word can name two things (Epik): it must be in most headlines, or fit the lead.
+    if (full * 2 <= headlines.length && !shared && !sameCountry)
+      return { why: "another thing with the same name" };
+  }
+  // A lone headline: the subject opens it, or the lead has more in common with it.
+  if (headlines.length === 1 && !plain.some((m) => m.at <= 4 && !PREPOSITION.test(m.before)))
+    return shared || sameCountry ? undefined : { why: "only mentioned" };
+  return undefined;
+}
+
 export interface Context {
   title: string;
   /** The exact revision read, for the citation. */
@@ -330,28 +577,57 @@ export interface Context {
   text: string;
 }
 
+/**
+ * Stories looked up in one run. Most are now refused an article, so the hourly job, which stops
+ * at 60 cards, would otherwise search Wikipedia for every story it has (ADR-0028). 200 is as
+ * deep as it went before (the 60th card was the 182nd story on 25 December 2026).
+ */
+const MAX_LOOKUPS = 200;
+let lookups = 0;
+
 /** The first one or two sentences of an article's lead, if it explains the story. */
 export async function findContext(
   headlines: string[],
   placer: Placer,
+  year = new Date().getUTCFullYear(),
 ): Promise<Context | undefined> {
+  if (++lookups > MAX_LOOKUPS) return undefined;
+  const search = async (q: string) => {
+    const json = (await fetchJson(
+      `${API}?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=5&format=json&formatversion=2`,
+    )) as { query?: { search?: { title: string }[] } };
+    return (json.query?.search ?? []).map((r) => r.title);
+  };
+  const read = new Set<string>();
   // Searches, best first (searchQueries): the subject before a colon, the names the headlines
   // repeat, a COP summit, telling words, then a headline itself (Wikipedia's search reads a
   // sentence well, and finds event articles written within hours: "2026 … collision").
   for (const query of searchQueries(headlines).slice(0, 6)) {
-    const search = (await fetchJson(
-      `${API}?action=query&list=search&srsearch=${encodeURIComponent(query.q)}&srlimit=5&format=json&formatversion=2`,
-    )) as { query?: { search?: { title: string }[] } };
-    const found = (search.query?.search ?? []).map((r) => r.title);
+    const found = await search(query.q);
     const titles = found.filter(
       (t, rank) => acceptArticle(t, headlines, placer) || acceptNamed(t, query, rank, placer),
     );
     for (const title of titles.slice(0, 2)) {
+      if (read.has(title)) continue;
+      read.add(title);
       const context = await leadOf(title);
       // A full name found from a single word must be a person's ("Messi" → "Lionel Messi").
       const byOneName = !acceptArticle(title, headlines, placer) && !query.q.includes(" ");
-      if (context && (!byOneName || query.kind === "label" || isPersonLead(context.text)))
-        return context;
+      if (!context || (byOneName && query.kind !== "label" && !isPersonLead(context.text)))
+        continue;
+      const refused = refusal(context, headlines, placer, year);
+      if (!refused) return context;
+      // Ebola the disease for this year's outbreak, the G20 for this year's summit: the event
+      // itself may have its article ("2026 Ebola epidemic").
+      // One headline alone rarely says which year it means.
+      if (!refused.broad || headlines.length < 2) continue;
+      const event = (await search(`${year} ${title}`)).find(
+        (t) => t.startsWith(`${year} `) && fold(t).includes(fold(title)) && !read.has(t),
+      );
+      if (!event) continue;
+      read.add(event);
+      const own = await leadOf(event);
+      if (own && !refusal(own, headlines, placer, year)) return own;
     }
   }
   return undefined;

@@ -761,7 +761,14 @@ export async function generalLens(ctx: LensContext, hooks: LensHooks = {}): Prom
       ],
     });
   }
-  const scene = buildFilm({ date, story, chapters, layers, at });
+  const scene = buildFilm({
+    date,
+    story,
+    ...(background ? {} : { subject: story.article?.title }),
+    chapters,
+    layers,
+    at,
+  });
   return { scene, evidence: shipped, sources, layers };
 }
 

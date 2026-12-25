@@ -26,6 +26,9 @@ import { outletById } from "../../src/scene/outlets.ts";
 import type { Country, Evidence, NewsStory, Source } from "../../src/scene/schema.ts";
 import type { Topic } from "../../src/scene/topics.ts";
 import type { RawStory } from "../bake/wikinews.ts";
+import { cleanTitle, storyTitle } from "../lenses/title.ts";
+import { refusal } from "../news/context.ts";
+import type { Placer } from "../news/place.ts";
 import { words } from "../news/text.ts";
 import type { Coverage } from "./coverage.ts";
 import {
@@ -360,14 +363,15 @@ export function buildEdition(input: BuildInput): {
       ids.push(id);
     }
 
-    // News-only stories are titled by what happened, not by the broad topic they sit under,
-    // unless the topic is the event itself (a race, an election, a crash: same lens).
+    // Titled by what happened, not by the article or the broad topic it sits under, unless
+    // that name is the event itself (an election, a crash).
     const topicLens = c.topic ? lensFromTypes(typeLabels(topicQid)) : undefined;
-    const title =
-      c.lead?.title ??
-      (c.topic && topicLens && topicLens === lens
-        ? c.topic
-        : headline(firstNews?.raw?.text ?? c.topic ?? "Untitled"));
+    const title = storyTitle({
+      article: c.lead?.title ?? c.topic,
+      own: !!c.lead || (!!topicLens && topicLens === lens),
+      news: firstNews?.raw?.text,
+      headlines: reported.map((h) => h.title),
+    });
     const summary = firstNews?.raw?.text ?? c.lead?.description ?? "";
     const about = c.lead?.extract;
     const story: Omit<EditionStory, "slug" | "heat"> & {
@@ -459,7 +463,12 @@ export function buildEdition(input: BuildInput): {
       same.why = reasonsOf(same.signals);
       continue;
     }
-    const reported = firstPerOutlet(day);
+    // One headline per outlet; for the outlet whose headline is the title, that one, so the
+    // title can be cited and credited.
+    const titled = day.find((h) => h.title === o.title);
+    const reported = firstPerOutlet(day).map((h) =>
+      titled && h.outlet === titled.outlet ? titled : h,
+    );
     const signals = headlineSignals(day);
     const qid = o.context ? qids.get(o.context.title) : undefined;
     const lens: Lens = lensFromTypes(typeLabels(qid)) ?? TOPIC_LENS[o.topic] ?? "general";
@@ -470,13 +479,11 @@ export function buildEdition(input: BuildInput): {
         ? countryAt(o.place.lon, o.place.lat, countries)
         : undefined;
     const continent = asContinent(country?.continent);
-    // The headline is the title (a statement, not a question), without a short label before a
-    // colon ("Ukraine: …").
+    // The headline is the title (a statement, not a question), without a label or an
+    // emoji ("Ukraine: …", "LIVE:").
     const statement =
       [o.title, ...day.map((h) => h.title)].find((t) => !/\?\s*$/.test(t)) ?? o.title;
-    const title = statement.replace(/^[^:]{2,32}:\s+(?=\S)/, (m) =>
-      m.split(/\s+/).length <= 5 ? "" : m,
-    );
+    const title = cleanTitle(statement);
     scored.push({
       lens,
       title,
@@ -790,17 +797,29 @@ function asContinent(name: string | undefined): Continent | undefined {
   return all.find((c) => c === name);
 }
 
-/** A short title from a news sentence: up to the first clause, at most ~80 characters. */
-export function headline(text: string): string {
-  // Sports items open with the sport ("In association football, …"): skip that lead-in.
-  // An aside after the subject would leave a title without its verb ("Several floors of Aramco
-  // Tower, a skyscraper … in Riyadh, Saudi Arabia, are damaged…"): drop it.
-  const body = text
-    .replace(/^In [^,]{3,40}, /, "")
-    .replace(/^([^,]{3,80}), (?:a|an|the) .+?, ((?:is|are|was|were|has|have|had) .+)$/, "$1 $2");
-  const clean = body.charAt(0).toUpperCase() + body.slice(1);
-  const first = clean.split(/[,;:]| — /)[0]?.trim() ?? clean;
-  return first.length <= 80 ? first : `${first.slice(0, first.lastIndexOf(" ", 78))}…`;
+/**
+ * A stored story as it should be filmed: its own title, and only an article that is about it.
+ * Editions built before 25 December 2026 took articles by a shared word (scripts/news/context.ts,
+ * refusal). Without one, a story the outlets found keeps the lens of its topic.
+ */
+export function corrected(story: EditionStory, placer: Placer, date: string): EditionStory {
+  const headlines = (story.coverage ?? []).map((c) => c.title);
+  if (story.foundBy !== "outlets")
+    return {
+      ...story,
+      title: storyTitle({
+        article: story.article?.title,
+        own: story.title === story.article?.title,
+        news: story.evidence.some((id) => id.startsWith("wiki:")) ? story.summary : undefined,
+        headlines,
+      }),
+    };
+  const title = cleanTitle(story.title);
+  const { article, about, ...rest } = story;
+  const year = Number(date.slice(0, 4));
+  if (!article || !refusal({ title: article.title, text: about ?? "" }, headlines, placer, year))
+    return { ...story, title };
+  return { ...rest, title, lens: (story.topic && TOPIC_LENS[story.topic]) ?? "general" };
 }
 
 export function slugify(title: string): string {

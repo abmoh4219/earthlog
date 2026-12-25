@@ -129,8 +129,10 @@ export function plainName(title: string): string {
 
 export interface EditContext {
   lens: Lens;
-  /** The story's title: the subject of single-subject films. */
+  /** The story's title. */
   title: string;
+  /** Who or what a single-subject film is about (its article's name), when the title says more. */
+  subject?: string | undefined;
 }
 
 const rowTexts = (c: ChapterDraft) =>
@@ -161,7 +163,7 @@ function withoutRowsNaming(c: ChapterDraft, people: string[]): ChapterDraft {
  */
 export function editChapters(chapters: ChapterDraft[], ctx: EditContext): ChapterDraft[] {
   const kept: string[] = [];
-  const name = plainName(ctx.title);
+  const name = plainName(ctx.subject ?? ctx.title);
   const nameWords = meaning(name);
   const people = privatePeople(
     chapters.flatMap((c) => [...c.beats.map((b) => tidy(b.text)), ...rowTexts(c)]),
@@ -178,7 +180,8 @@ export function editChapters(chapters: ChapterDraft[], ctx: EditContext): Chapte
       unnamed = follows || (!QUOTED_HEADLINE.test(text) && namesAny(text, people));
       if (unnamed) continue;
       if (SUBJECT_PRONOUN.test(text) && beats.length === 0) {
-        if (SUBJECT_LENSES.has(ctx.lens) && name) text = text.replace(SUBJECT_PRONOUN, name);
+        if (SUBJECT_LENSES.has(ctx.lens) && name && !namesAny(name, people))
+          text = text.replace(SUBJECT_PRONOUN, name);
       }
       const leaning = ORPHAN.test(text) || (SUBJECT_PRONOUN.test(text) && beats.length === 0);
       const broken = !quotesBalanced(text);
