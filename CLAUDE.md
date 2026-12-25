@@ -6,14 +6,15 @@ Guidance for Claude Code, and any human, working in this repo. Read it before pr
 
 ## 1. Purpose
 
-**Earthlog: yesterday's world, explained in 3D.** Every morning, Earthlog turns the previous day's hottest stories (every topic, everywhere) into short, cinematic explainers on a 3D globe. **Each story gets the analysis its kind deserves** (a *lens*: red and blue states for an election, a flight to the headquarters for a tech story, a life drawn across the globe for a person), and **every claim links to its source**. Full concept: [docs/CONCEPT.md](docs/CONCEPT.md).
+**Earthlog: what just happened in the world, explained in 3D.** Fresh news comes first: the last 3 hours, then the last 24 hours, then yesterday's edition (ADR-0029). Earthlog turns the hottest stories (every topic, everywhere) into short, cinematic explainers on a 3D globe. **Each story gets the analysis its kind deserves** (a *lens*: red and blue states for an election, a flight to the headquarters for a tech story, a life drawn across the globe for a person), and **every claim links to its source**. Full concept: [docs/CONCEPT.md](docs/CONCEPT.md) (written when Earthlog was only about yesterday; where they differ, ADR-0029 wins).
 
-- **Editions:** one per day, built nightly, kept forever as an archive (ADR-0009, ADR-0012).
+- **Now:** the stories of the last 3 and 24 hours, collected through the day from outlets' feeds and filmed without AI (ADR-0018, ADR-0020). The page always says how old its news is.
+- **Editions:** yesterday's stories in full, one per day, built nightly, kept forever as an archive (ADR-0009, ADR-0012).
 - **Stories:** discovered from what the news reported (eight outlets' headlines and Wikipedia Current events), with what the world read (Wikipedia most-read) as a bonus, typed via Wikidata, ranked by newsworthiness (ADR-0021).
 - **Lenses:** one analysis module per kind of story, in `scripts/lenses/` (how to add one: [CONTRIBUTING.md](CONTRIBUTING.md)).
 - **Story films:** chapters, captions with citations, globe layers and chart panels; exportable as video clips.
 - **Classics:** hand-made deep replays of landmark events (the planet's black box) use the same player.
-- **Not God's Eye View, not World Monitor:** they show the world *now*, as a spy simulator and an intelligence dashboard. Earthlog is the newsroom's data team: depth over breadth, editorial calm, proof everywhere.
+- **Not God's Eye View, not World Monitor:** they show live feeds, as a spy simulator and an intelligence dashboard. Earthlog explains what just happened, story by story. It is the newsroom's data team: depth over breadth, editorial calm, proof everywhere.
 - **Open source (MIT), free, no accounts, no backend.** Visitors only download static files.
 
 ## 2. Architecture in one picture
