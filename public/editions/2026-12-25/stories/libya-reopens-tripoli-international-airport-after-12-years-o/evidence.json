@@ -1,0 +1,61 @@
+[
+  {
+    "id": "news:dw:9ea2bc1b808b",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-25T00:00:00Z",
+    "label": "DW: Libya reopens Tripoli airport after 12-year closure due to conflict (00:37 UTC)",
+    "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+    "quote": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+    "precision": "day"
+  },
+  {
+    "id": "news:aljazeera:88e12cf00a8f",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-25T00:00:00Z",
+    "label": "Al Jazeera: Libya reopens Tripoli International Airport after 12 years of closure (01:15 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+    "quote": "Libya reopens Tripoli International Airport after 12 years of closure",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1393235852:87",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Tripoli International Airport\" (revision of 2026-12-25 06:11 UTC)",
+    "quote": "On 26 December the Airport has been reopened for commercial flights after 12 years of it being closed.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tripoli_International_Airport&oldid=1393235852"
+  },
+  {
+    "id": "wiki:rev:1393235852:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Tripoli International Airport\" (revision of 2026-12-25 06:11 UTC)",
+    "quote": "Tripoli International Airport is an international airport built to serve Tripoli, the capital city of Libya.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tripoli_International_Airport&oldid=1393235852"
+  },
+  {
+    "id": "views:en:Tripoli_International_Airport:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Tripoli International Airport\", 26 November 2026 to 25 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tripoli_International_Airport&range=latest-30"
+  },
+  {
+    "id": "wd:Q44588:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Tripoli International Airport\": country Libya",
+    "url": "https://www.wikidata.org/wiki/Q44588#P17"
+  }
+]

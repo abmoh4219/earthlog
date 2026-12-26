@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-national-payments-corporation-of-india",
+  "title": "National Payments Corporation of India",
+  "subtitle": "Tech & business · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:00:59Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 62.8775,
+    "south": 11.075833333333332,
+    "east": 82.8775,
+    "north": 27.075833333333332
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-25T00:00:28Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-25T00:00:28Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-25T00:00:10Z",
+      "until": "2026-12-25T00:00:28Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 110.87750000000005,
+      "lat": 11.033,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 72.8775,
+      "lat": 18.388333333333332,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:07Z",
+      "lon": 72.8775,
+      "lat": 18.388333333333332,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:09Z",
+      "lon": 72.8775,
+      "lat": 18.388333333333332,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:12Z",
+      "lon": 72.8775,
+      "lat": 18.27583333333333,
+      "range": 800000,
+      "heading": 18,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:15Z",
+      "lon": 72.8775,
+      "lat": 18.27583333333333,
+      "range": 724430.8110509933,
+      "heading": 9.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:17Z",
+      "lon": 72.8775,
+      "lat": 18.27583333333333,
+      "range": 656000,
+      "heading": 0.1999999999999993,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:20Z",
+      "lon": 72.8775,
+      "lat": 17.075833333333332,
+      "range": 2600000,
+      "heading": -10,
+      "pitch": -46,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "lon": 72.8775,
+      "lat": 17.075833333333332,
+      "range": 2354400.1359157283,
+      "heading": 0.5,
+      "pitch": -43.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:27Z",
+      "lon": 72.8775,
+      "lat": 17.075833333333332,
+      "range": 2132000,
+      "heading": 11,
+      "pitch": -41,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": 71.46091160962241,
+      "lat": 22.194213874650174,
+      "range": 14000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "lon": 71.46091160962241,
+      "lat": 22.194213874650174,
+      "range": 12677539.193392383,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": 71.46091160962241,
+      "lat": 22.194213874650174,
+      "range": 11480000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:55Z",
+      "lon": 72.8775,
+      "lat": 18.388333333333332,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:56Z",
+      "lon": 72.8775,
+      "lat": 18.388333333333332,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:59Z",
+      "lon": 47.877500000000055,
+      "lat": 18.388333333333332,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "National Payments Corporation of India (NPCI) is an Indian public sector company that operates retail payments and settlement systems in India.",
+      "cites": [
+        "wiki:rev:1390497279:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:10Z",
+      "text": "National Payments Corporation of India is headquartered in Mumbai, India.",
+      "cites": [
+        "wd:Q6974841:P159"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:18Z",
+      "text": "Founded in 2008.",
+      "cites": [
+        "wd:Q6974841:P571"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:28Z",
+      "text": "117,177 people read about it on 25 December 2026: about 81× the usual.",
+      "cites": [
+        "views:en:National_Payments_Corporation_of_India:2026-12-25",
+        "views:en:National_Payments_Corporation_of_India:prior"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:36Z",
+      "text": "Read in 5 languages; after English, most in Hindi (1,146).",
+      "cites": [
+        "views:en:National_Payments_Corporation_of_India:2026-12-25",
+        "views:hi:भारतीय_राष्ट्रीय_भुगतान_निगम:2026-12-25"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:44Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:hi:भारतीय_राष्ट्रीय_भुगतान_निगम:2026-12-25",
+        "views:bn:ন্যাশনাল_পেমেন্ট_কর্পোরেশন_অফ_ইন্ডিয়া:2026-12-25",
+        "views:te:నేషనల్_పేమెంట్స్_కార్పొరేషన్_ఆఫ్_ఇండియా:2026-12-25",
+        "views:ar:شركة_المدفوعات_الوطنية_الهندية:2026-12-25"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:52Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1390497279:0",
+        "views:en:National_Payments_Corporation_of_India:2026-12-25",
+        "wd:Q6974841:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 72.8775,
+    "lat": 19.075833333333332,
+    "label": "Mumbai"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:10Z",
+      "title": "Headquarters"
+    },
+    {
+      "t": "2026-12-25T00:00:18Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-25T00:00:28Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-25T00:00:52Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: National Payments Corporation of India",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "2008",
+          "cites": [
+            "wd:Q6974841:P571"
+          ]
+        },
+        {
+          "label": "Industry",
+          "text": "payment system",
+          "cites": [
+            "wd:Q6974841:P452"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "npci.org.in",
+          "url": "https://www.npci.org.in",
+          "cites": [
+            "wd:Q6974841:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:19Z",
+      "until": "2026-12-25T00:00:28Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "National Payments Corporation of India",
+          "color": "#4cc9e8",
+          "points": [
+            {
+              "x": "11-26",
+              "y": 1337
+            },
+            {
+              "x": "11-27",
+              "y": 1024
+            },
+            {
+              "x": "11-28",
+              "y": 1171
+            },
+            {
+              "x": "11-29",
+              "y": 996
+            },
+            {
+              "x": "11-30",
+              "y": 1257
+            },
+            {
+              "x": "12-01",
+              "y": 1433
+            },
+            {
+              "x": "12-02",
+              "y": 1351
+            },
+            {
+              "x": "12-03",
+              "y": 1445
+            },
+            {
+              "x": "12-04",
+              "y": 1177
+            },
+            {
+              "x": "12-05",
+              "y": 1091
+            },
+            {
+              "x": "12-06",
+              "y": 889
+            },
+            {
+              "x": "12-07",
+              "y": 1268
+            },
+            {
+              "x": "12-08",
+              "y": 1860
+            },
+            {
+              "x": "12-09",
+              "y": 1959
+            },
+            {
+              "x": "12-10",
+              "y": 2226
+            },
+            {
+              "x": "12-11",
+              "y": 2158
+            },
+            {
+              "x": "12-12",
+              "y": 1768
+            },
+            {
+              "x": "12-13",
+              "y": 1538
+            },
+            {
+              "x": "12-14",
+              "y": 2811
+            },
+            {
+              "x": "12-15",
+              "y": 7235
+            },
+            {
+              "x": "12-16",
+              "y": 3548
+            },
+            {
+              "x": "12-17",
+              "y": 5984
+            },
+            {
+              "x": "12-18",
+              "y": 10492
+            },
+            {
+              "x": "12-19",
+              "y": 10260
+            },
+            {
+              "x": "12-20",
+              "y": 12641
+            },
+            {
+              "x": "12-21",
+              "y": 33271
+            },
+            {
+              "x": "12-22",
+              "y": 37903
+            },
+            {
+              "x": "12-23",
+              "y": 49764
+            },
+            {
+              "x": "12-24",
+              "y": 45278
+            },
+            {
+              "x": "12-25",
+              "y": 117177
+            }
+          ],
+          "cites": [
+            "views:en:National_Payments_Corporation_of_India:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-25T00:00:29Z",
+      "until": "2026-12-25T00:00:52Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 117177,
+          "text": "117,177",
+          "color": "#4cc9e8",
+          "cites": [
+            "views:en:National_Payments_Corporation_of_India:2026-12-25"
+          ]
+        },
+        {
+          "label": "Hindi",
+          "value": 1146,
+          "text": "1,146",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:hi:भारतीय_राष्ट्रीय_भुगतान_निगम:2026-12-25"
+          ]
+        },
+        {
+          "label": "Bengali",
+          "value": 12,
+          "text": "12",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:bn:ন্যাশনাল_পেমেন্ট_কর্পোরেশন_অফ_ইন্ডিয়া:2026-12-25"
+          ]
+        },
+        {
+          "label": "Telugu",
+          "value": 3,
+          "text": "3",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:te:నేషనల్_పేమెంట్స్_కార్పొరేషన్_ఆఫ్_ఇండియా:2026-12-25"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 2,
+          "text": "2",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:شركة_المدفوعات_الوطنية_الهندية:2026-12-25"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:29Z",
+      "until": "2026-12-25T00:00:52Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1390497279:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:National_Payments_Corporation_of_India:2026-12-25"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q6974841:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:53Z",
+      "until": "2026-12-25T00:00:59Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

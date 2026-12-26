@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-at-least-eight-workers-are-killed-and-several-others-are-fea",
+  "title": "At least eight workers are killed and several others are feared trapped…",
+  "subtitle": "Accident · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:00:33Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 81.88,
+    "south": 17.57,
+    "east": 101.88,
+    "north": 33.57
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-25T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 129.88,
+      "lat": 14.929499999999999,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:07Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:09Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:12Z",
+      "lon": 91.88,
+      "lat": 25.57,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:15Z",
+      "lon": 91.88,
+      "lat": 25.57,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:17Z",
+      "lon": 91.88,
+      "lat": 25.57,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:20Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:25Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:28Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": 91.88,
+      "lat": 24.8825,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:33Z",
+      "lon": 66.88,
+      "lat": 24.8825,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "At least eight workers are killed and several others are feared trapped following an explosion at an illegal rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
+      "cites": [
+        "wiki:2026-12-25:11"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:10Z",
+      "text": "On the map: Meghalaya, India, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-25:11"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:18Z",
+      "text": "Reported by The New Indian Express and The Business Standard.",
+      "cites": [
+        "wiki:2026-12-25:11"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-25:11"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 91.88,
+    "lat": 25.57,
+    "label": "Meghalaya"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-25T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "The New Indian Express",
+          "text": "Open",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast",
+          "cites": [
+            "wiki:2026-12-25:11"
+          ]
+        },
+        {
+          "label": "The Business Standard",
+          "text": "Open",
+          "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006",
+          "cites": [
+            "wiki:2026-12-25:11"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:19Z",
+      "until": "2026-12-25T00:00:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-25:11"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:27Z",
+      "until": "2026-12-25T00:00:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}
