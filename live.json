@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-26T16:26:35Z",
+  "quakes": [
+    {
+      "id": "us7000u7bn",
+      "t": "2026-12-19T21:36:22Z",
+      "mag": 5.8,
+      "place": "34 km ESE of Erciş, Turkey",
+      "lon": 43.7259,
+      "lat": 38.91,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    },
+    {
+      "id": "us7000u8jv",
+      "t": "2026-12-25T21:52:23Z",
+      "mag": 5.5,
+      "place": "199 km N of Palu, Indonesia",
+      "lon": 119.93,
+      "lat": 0.8933,
+      "depthKm": 35,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv"
+    },
+    {
+      "id": "us7000u8mq",
+      "t": "2026-12-26T08:58:07Z",
+      "mag": 5.1,
+      "place": "0 km WNW of Yunjin, China",
+      "lon": 105.6369,
+      "lat": 29.0843,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq"
+    },
+    {
+      "id": "us7000u8nl",
+      "t": "2026-12-26T14:57:32Z",
+      "mag": 5,
+      "place": "77 km WNW of Diego de Almagro, Chile",
+      "lon": -70.8028,
+      "lat": -26.248,
+      "depthKm": 34.676,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
+    },
+    {
+      "id": "us7000u8mi",
+      "t": "2026-12-26T07:41:39Z",
+      "mag": 4.9,
+      "place": "Mid-Indian Ridge",
+      "lon": 74.3125,
+      "lat": -28.5982,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi"
+    },
+    {
+      "id": "us7000u8mn",
+      "t": "2026-12-26T08:56:05Z",
+      "mag": 4.6,
+      "place": "49 km NNE of Chamba, India",
+      "lon": 76.4055,
+      "lat": 32.9365,
+      "depthKm": 21.843,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn"
+    },
+    {
+      "id": "us7000u8ly",
+      "t": "2026-12-26T05:05:02Z",
+      "mag": 4.6,
+      "place": "183 km SE of Gizo, Solomon Islands",
+      "lon": 158.0181,
+      "lat": -9.2832,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly"
+    },
+    {
+      "id": "us7000u8l1",
+      "t": "2026-12-26T01:53:56Z",
+      "mag": 4.6,
+      "place": "23 km SE of Kushima, Japan",
+      "lon": 131.4107,
+      "lat": 31.3369,
+      "depthKm": 48.744,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1"
+    }
+  ],
+  "events": [
+    {
+      "id": "EONET_27376",
+      "kind": "storm",
+      "title": "Tropical Cyclone 08P",
+      "t": "2026-12-25T06:00:00Z",
+      "lon": -148.9,
+      "lat": -15.3,
+      "size": "35 kts",
+      "agency": "JTWC",
+      "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376"
+    },
+    {
+      "id": "EONET_27375",
+      "kind": "wildfire",
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "t": "2026-12-19T11:11:00Z",
+      "lon": -93.79166667,
+      "lat": 31.12416667,
+      "size": "939 acres",
+      "agency": "IRWIN",
+      "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375"
+    }
+  ],
+  "sources": [
+    {
+      "id": "usgs",
+      "name": "USGS Earthquake Hazards Program",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "license": "Public domain (U.S. Government work)",
+      "ok": true
+    },
+    {
+      "id": "eonet",
+      "name": "NASA EONET",
+      "url": "https://eonet.gsfc.nasa.gov/",
+      "license": "NASA data, no copyright restrictions; credited with the reporting agency",
+      "ok": true
+    }
+  ]
+}
