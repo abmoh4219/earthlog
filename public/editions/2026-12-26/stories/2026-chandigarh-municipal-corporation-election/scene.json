@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-2026-chandigarh-municipal-corporation-election",
+  "title": "2026 Chandigarh Municipal Corporation election",
+  "subtitle": "Election · 26 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:00:57Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 69.36,
+    "south": 14.690000000000001,
+    "east": 89.36,
+    "north": 30.69
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-12-26T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 117.36000000000001,
+      "lat": 12.339,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:14Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:23Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "lon": 79.36,
+      "lat": 18.565,
+      "range": 3400000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:32Z",
+      "lon": 79.36,
+      "lat": 18.565,
+      "range": 3078830.9469667217,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:37Z",
+      "lon": 79.36,
+      "lat": 18.565,
+      "range": 2788000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:40Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 5440000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:45Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 4926129.515146755,
+      "heading": -2.8999999999999986,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:49Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 4460800,
+      "heading": 9.200000000000003,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:52Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:53Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:57Z",
+      "lon": 54.360000000000014,
+      "lat": 20.565,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "The 2026 Chandigarh Municipal Corporation election was held on 23 December 2026 to elect 35 members of the Chandigarh Municipal Corporation (CMC) which governs the city of Chandigarh.",
+      "cites": [
+        "wiki:rev:1393479524:0"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:08Z",
+      "text": "The votes were counted and the result was declared on 26 December 2026.",
+      "cites": [
+        "wiki:rev:1393479524:1"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:16Z",
+      "text": "The election recorded a voter turnout of 75.30%, up from 60.8% in the 2021 civic elections.",
+      "cites": [
+        "wiki:rev:1393479524:2"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "text": "Bharatiya Janata Party, led by Jatinder Pal Singh Malhotra, won the most seats: 17, short of the 18 needed for a majority.",
+      "cites": [
+        "elex:2026-chandigarh-municipal-corporation-election:party1",
+        "elex:2026-chandigarh-municipal-corporation-election:summary"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:38Z",
+      "text": "77,265 people read about it on 26 December 2026: about 405× the usual.",
+      "cites": [
+        "views:en:2026_Chandigarh_Municipal_Corporation_election:2026-12-26",
+        "views:en:2026_Chandigarh_Municipal_Corporation_election:prior"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:50Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393479524:0",
+        "views:en:2026_Chandigarh_Municipal_Corporation_election:2026-12-26",
+        "wd:Q142392773:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 79.36,
+    "lat": 22.69,
+    "label": "India"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-26T00:00:38Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-26T00:00:50Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "parliament",
+      "kind": "seats",
+      "title": "The new parliament",
+      "total": 35,
+      "majority": 18,
+      "note": "One dot per seat; parties ordered by size, not by political position.",
+      "items": [
+        {
+          "label": "Bharatiya Janata Party",
+          "value": 17,
+          "color": "#ff9933",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party1"
+          ]
+        },
+        {
+          "label": "Indian National Congress",
+          "value": 13,
+          "color": "#00bfff",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party2"
+          ]
+        },
+        {
+          "label": "Aam Aadmi Party",
+          "value": 2,
+          "color": "#558bc9",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party3"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:25Z",
+      "until": "2026-12-26T00:00:38Z"
+    },
+    {
+      "id": "votes",
+      "kind": "bars",
+      "title": "Share of the vote",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Bharatiya Janata Party",
+          "value": 32.66,
+          "text": "32.66%",
+          "color": "#ff9933",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party1"
+          ]
+        },
+        {
+          "label": "Indian National Congress",
+          "value": 33.84,
+          "text": "33.84%",
+          "color": "#00bfff",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party2"
+          ]
+        },
+        {
+          "label": "Aam Aadmi Party",
+          "value": 18.34,
+          "text": "18.34%",
+          "color": "#558bc9",
+          "cites": [
+            "elex:2026-chandigarh-municipal-corporation-election:party3"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:25Z",
+      "until": "2026-12-26T00:00:38Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2026 Chandigarh Municipal Corporation election",
+          "color": "#4a8cf7",
+          "points": [
+            {
+              "x": "11-27",
+              "y": 472
+            },
+            {
+              "x": "11-28",
+              "y": 502
+            },
+            {
+              "x": "11-29",
+              "y": 354
+            },
+            {
+              "x": "11-30",
+              "y": 584
+            },
+            {
+              "x": "12-01",
+              "y": 516
+            },
+            {
+              "x": "12-02",
+              "y": 634
+            },
+            {
+              "x": "12-03",
+              "y": 603
+            },
+            {
+              "x": "12-04",
+              "y": 469
+            },
+            {
+              "x": "12-05",
+              "y": 614
+            },
+            {
+              "x": "12-06",
+              "y": 724
+            },
+            {
+              "x": "12-07",
+              "y": 736
+            },
+            {
+              "x": "12-08",
+              "y": 726
+            },
+            {
+              "x": "12-09",
+              "y": 576
+            },
+            {
+              "x": "12-10",
+              "y": 581
+            },
+            {
+              "x": "12-11",
+              "y": 581
+            },
+            {
+              "x": "12-12",
+              "y": 476
+            },
+            {
+              "x": "12-13",
+              "y": 493
+            },
+            {
+              "x": "12-14",
+              "y": 637
+            },
+            {
+              "x": "12-15",
+              "y": 677
+            },
+            {
+              "x": "12-16",
+              "y": 700
+            },
+            {
+              "x": "12-17",
+              "y": 636
+            },
+            {
+              "x": "12-18",
+              "y": 706
+            },
+            {
+              "x": "12-19",
+              "y": 822
+            },
+            {
+              "x": "12-20",
+              "y": 1038
+            },
+            {
+              "x": "12-21",
+              "y": 1666
+            },
+            {
+              "x": "12-22",
+              "y": 3499
+            },
+            {
+              "x": "12-23",
+              "y": 10064
+            },
+            {
+              "x": "12-24",
+              "y": 7981
+            },
+            {
+              "x": "12-25",
+              "y": 7503
+            },
+            {
+              "x": "12-26",
+              "y": 77265
+            }
+          ],
+          "cites": [
+            "views:en:2026_Chandigarh_Municipal_Corporation_election:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-26T00:00:39Z",
+      "until": "2026-12-26T00:00:50Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393479524:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Chandigarh_Municipal_Corporation_election:2026-12-26"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142392773:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:51Z",
+      "until": "2026-12-26T00:00:57Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}

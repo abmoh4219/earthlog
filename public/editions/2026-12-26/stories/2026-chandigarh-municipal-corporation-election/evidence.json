@@ -1,0 +1,127 @@
+[
+  {
+    "id": "views:en:2026_Chandigarh_Municipal_Corporation_election:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "English Wikipedia: 77,265 readers of \"2026 Chandigarh Municipal Corporation election\" on 26 Dec 2026",
+    "value": 77265,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:2026_Chandigarh_Municipal_Corporation_election:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "\"2026 Chandigarh Municipal Corporation election\": normally a median of 191 readers a day (8 to 60 days before)",
+    "value": 191,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q142392773:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "Wikidata: \"2026 Chandigarh Municipal Corporation election\" is an instance of municipal election",
+    "url": "https://www.wikidata.org/wiki/Q142392773",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1393479524:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC)",
+    "quote": "The 2026 Chandigarh Municipal Corporation election was held on 23 December 2026 to elect 35 members of the Chandigarh Municipal Corporation (CMC) which governs the city of Chandigarh.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "wiki:rev:1393479524:1",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC)",
+    "quote": "The votes were counted and the result was declared on 26 December 2026.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "wiki:rev:1393479524:2",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC)",
+    "quote": "The election recorded a voter turnout of 75.30%, up from 60.8% in the 2021 civic elections.",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "views:en:2026_Chandigarh_Municipal_Corporation_election:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"2026 Chandigarh Municipal Corporation election\", 27 November 2026 to 26 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=2026_Chandigarh_Municipal_Corporation_election&range=latest-30"
+  },
+  {
+    "id": "wd:Q142392773:P585",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Chandigarh Municipal Corporation election\": date 23 December 2026",
+    "url": "https://www.wikidata.org/wiki/Q142392773#P585"
+  },
+  {
+    "id": "wd:Q142392773:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"2026 Chandigarh Municipal Corporation election\": country India",
+    "url": "https://www.wikidata.org/wiki/Q142392773#P17"
+  },
+  {
+    "id": "elex:2026-chandigarh-municipal-corporation-election:party1",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC): Bharatiya Janata Party (Jatinder Pal Singh Malhotra): 17 seats, 32.66% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "elex:2026-chandigarh-municipal-corporation-election:party2",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC): Indian National Congress (Harmohinder Singh Lucky): 13 seats, 33.84% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "elex:2026-chandigarh-municipal-corporation-election:party3",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC): Aam Aadmi Party (Vijay Pal Singh): 2 seats, 18.34% of the vote",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  },
+  {
+    "id": "elex:2026-chandigarh-municipal-corporation-election:summary",
+    "kind": "sensor",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"2026 Chandigarh Municipal Corporation election\" (revision of 2026-12-27 03:56 UTC): All 35 wards for Chandigarh Municipal Corporation; 18 for a majority; turnout 75.02%",
+    "url": "https://en.wikipedia.org/w/index.php?title=2026_Chandigarh_Municipal_Corporation_election&oldid=1393479524"
+  }
+]

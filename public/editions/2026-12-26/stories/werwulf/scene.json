@@ -1,0 +1,923 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-werwulf",
+  "title": "Werwulf",
+  "subtitle": "Culture · 26 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:01:59Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -12.120000000000001,
+    "south": 46.4,
+    "east": 7.88,
+    "north": 62.4
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-26T00:01:28Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-26T00:01:28Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-26T00:00:24Z",
+      "until": "2026-12-26T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-filming.json",
+      "name": "filming",
+      "from": "2026-12-26T00:00:42Z",
+      "until": "2026-12-26T00:01:01Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-filming.json",
+      "name": "filming",
+      "from": "2026-12-26T00:00:42Z",
+      "until": "2026-12-26T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-26T00:01:01Z",
+      "until": "2026-12-26T00:01:19Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-26T00:01:01Z",
+      "until": "2026-12-26T00:01:19Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 35.879999999999995,
+      "lat": 31.365,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:14Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:23Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:28Z",
+      "lon": -118.3525,
+      "lat": 31.938888888889,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:35Z",
+      "lon": -118.3525,
+      "lat": 31.938888888889,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:41Z",
+      "lon": -118.3525,
+      "lat": 31.938888888889,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:46Z",
+      "lon": -2.4267994868619396,
+      "lat": 51.01059908735356,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:53Z",
+      "lon": -2.4267994868619396,
+      "lat": 51.01059908735356,
+      "range": 1358307.7707206125,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:01Z",
+      "lon": -2.4267994868619396,
+      "lat": 51.01059908735356,
+      "range": 1230000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:05Z",
+      "lon": -51.14632896448837,
+      "lat": 52.413256968076695,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:01:12Z",
+      "lon": -51.14632896448837,
+      "lat": 52.413256968076695,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:19Z",
+      "lon": -51.14632896448837,
+      "lat": 52.413256968076695,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:23Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:01:25Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:28Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:32Z",
+      "lon": 21.288305923293972,
+      "lat": 41.054249703160885,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:01:42Z",
+      "lon": 21.288305923293972,
+      "lat": 41.054249703160885,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:52Z",
+      "lon": 21.288305923293972,
+      "lat": 41.054249703160885,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:55Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:01:56Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:57Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:59Z",
+      "lon": -27.120000000000005,
+      "lat": 52.275,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "Werwulf premiered at the Academy Museum of Motion Pictures in Los Angeles on 9 December 2026, and is scheduled to be released in the United States by Focus Features on 25 December…",
+      "cites": [
+        "wiki:rev:1393492367:6"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:12Z",
+      "text": "Werwulf is a 2026 gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón.",
+      "cites": [
+        "wiki:rev:1393492367:0"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "text": "Werwulf stars Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp; with music by Robin Carolan.",
+      "cites": [
+        "wiki:box:1393492367:starring",
+        "wiki:box:1393492367:music"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:33Z",
+      "text": "Box office, as Wikipedia records it: $9.3 million.",
+      "cites": [
+        "wiki:box:1393492367:box-office"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:42Z",
+      "text": "The article places the filming in Elstree, Bourne Wood, Surrey, Wales, Dartmoor, Widecombe in the Moor and 3 more places.",
+      "cites": [
+        "wiki:film:1393492367:0",
+        "wiki:film:1393492367:3",
+        "wiki:film:1393492367:5",
+        "wiki:film:1393492367:6",
+        "wiki:film:1393492367:9"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:02Z",
+      "text": "5 of the people credited have a birthplace on record; 2 were born in the United Kingdom.",
+      "cites": [
+        "wd:Q112757067:P19",
+        "wd:Q188772:P19",
+        "wd:Q20670730:P19",
+        "wd:Q20826736:P19",
+        "wd:Q45923:P19"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:11Z",
+      "text": "Born further afield: Willem Dafoe in Appleton, United States, Lily-Rose Depp in Paris, France and Robert Eggers in New York City, United States.",
+      "cites": [
+        "wd:Q188772:P19",
+        "wd:Q20670730:P19",
+        "wd:Q20826736:P19"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:20Z",
+      "text": "Readers also turned to Robert Eggers (77,914).",
+      "cites": [
+        "views:en:Robert_Eggers:2026-12-26"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:29Z",
+      "text": "423,713 people read about it on 26 December 2026: about 64× the usual.",
+      "cites": [
+        "views:en:Werwulf:2026-12-26",
+        "views:en:Werwulf:prior"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:37Z",
+      "text": "Read in 11 languages; after English, most in German (5,044).",
+      "cites": [
+        "views:en:Werwulf:2026-12-26",
+        "views:de:Werwulf:2026-12-26"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:45Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Werwulf:2026-12-26",
+        "views:it:Werwulf:2026-12-26",
+        "views:es:Werwulf:2026-12-26",
+        "views:fr:Werwulf_:_La_Bête_maudite:2026-12-26",
+        "views:nl:Werwulf:2026-12-26",
+        "views:pt:Werwulf:2026-12-26"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:53Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393492367:6",
+        "views:en:Werwulf:2026-12-26",
+        "wd:Q131853471:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -2.12,
+    "lat": 54.4,
+    "label": "United Kingdom"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-26T00:00:42Z",
+      "title": "Where it was filmed"
+    },
+    {
+      "t": "2026-12-26T00:01:01Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-26T00:01:19Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-26T00:01:28Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-26T00:01:52Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-27).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Robert Eggers",
+          "cites": [
+            "wiki:box:1393492367:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+          "cites": [
+            "wiki:box:1393492367:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Robin Carolan",
+          "cites": [
+            "wiki:box:1393492367:music"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Focus Features, Working Title Films, Maiden Voyage Pictures",
+          "cites": [
+            "wiki:box:1393492367:studio"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "120 minutes",
+          "cites": [
+            "wiki:box:1393492367:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "Middle English, Old English and 1 more",
+          "cites": [
+            "wiki:box:1393492367:language"
+          ]
+        },
+        {
+          "label": "Budget",
+          "text": "$50 million",
+          "cites": [
+            "wiki:box:1393492367:budget"
+          ]
+        },
+        {
+          "label": "Box office",
+          "text": "$9.3 million",
+          "cites": [
+            "wiki:box:1393492367:box-office"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:25Z",
+      "until": "2026-12-26T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United Kingdom",
+          "value": 2,
+          "text": "2",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q112757067:P19",
+            "wd:Q45923:P19"
+          ]
+        },
+        {
+          "label": "United States",
+          "value": 2,
+          "text": "2",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q188772:P19",
+            "wd:Q20826736:P19"
+          ]
+        },
+        {
+          "label": "France",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q20670730:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:02Z",
+      "until": "2026-12-26T00:01:19Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Werwulf",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-27",
+              "y": 10785
+            },
+            {
+              "x": "11-28",
+              "y": 9116
+            },
+            {
+              "x": "11-29",
+              "y": 8039
+            },
+            {
+              "x": "11-30",
+              "y": 9262
+            },
+            {
+              "x": "12-01",
+              "y": 11512
+            },
+            {
+              "x": "12-02",
+              "y": 9276
+            },
+            {
+              "x": "12-03",
+              "y": 9427
+            },
+            {
+              "x": "12-04",
+              "y": 9559
+            },
+            {
+              "x": "12-05",
+              "y": 9536
+            },
+            {
+              "x": "12-06",
+              "y": 9307
+            },
+            {
+              "x": "12-07",
+              "y": 8894
+            },
+            {
+              "x": "12-08",
+              "y": 10371
+            },
+            {
+              "x": "12-09",
+              "y": 11580
+            },
+            {
+              "x": "12-10",
+              "y": 46372
+            },
+            {
+              "x": "12-11",
+              "y": 56156
+            },
+            {
+              "x": "12-12",
+              "y": 35622
+            },
+            {
+              "x": "12-13",
+              "y": 33936
+            },
+            {
+              "x": "12-14",
+              "y": 35915
+            },
+            {
+              "x": "12-15",
+              "y": 36025
+            },
+            {
+              "x": "12-16",
+              "y": 28884
+            },
+            {
+              "x": "12-17",
+              "y": 26766
+            },
+            {
+              "x": "12-18",
+              "y": 35825
+            },
+            {
+              "x": "12-19",
+              "y": 30969
+            },
+            {
+              "x": "12-20",
+              "y": 30653
+            },
+            {
+              "x": "12-21",
+              "y": 35810
+            },
+            {
+              "x": "12-22",
+              "y": 42657
+            },
+            {
+              "x": "12-23",
+              "y": 108208
+            },
+            {
+              "x": "12-24",
+              "y": 179375
+            },
+            {
+              "x": "12-25",
+              "y": 333235
+            },
+            {
+              "x": "12-26",
+              "y": 423713
+            }
+          ],
+          "cites": [
+            "views:en:Werwulf:30d"
+          ]
+        },
+        {
+          "label": "Robert Eggers",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-27",
+              "y": 5579
+            },
+            {
+              "x": "11-28",
+              "y": 5175
+            },
+            {
+              "x": "11-29",
+              "y": 4740
+            },
+            {
+              "x": "11-30",
+              "y": 4483
+            },
+            {
+              "x": "12-01",
+              "y": 5165
+            },
+            {
+              "x": "12-02",
+              "y": 4563
+            },
+            {
+              "x": "12-03",
+              "y": 4387
+            },
+            {
+              "x": "12-04",
+              "y": 4733
+            },
+            {
+              "x": "12-05",
+              "y": 4964
+            },
+            {
+              "x": "12-06",
+              "y": 4844
+            },
+            {
+              "x": "12-07",
+              "y": 4346
+            },
+            {
+              "x": "12-08",
+              "y": 5184
+            },
+            {
+              "x": "12-09",
+              "y": 5298
+            },
+            {
+              "x": "12-10",
+              "y": 13349
+            },
+            {
+              "x": "12-11",
+              "y": 15823
+            },
+            {
+              "x": "12-12",
+              "y": 11244
+            },
+            {
+              "x": "12-13",
+              "y": 12448
+            },
+            {
+              "x": "12-14",
+              "y": 12683
+            },
+            {
+              "x": "12-15",
+              "y": 11935
+            },
+            {
+              "x": "12-16",
+              "y": 10794
+            },
+            {
+              "x": "12-17",
+              "y": 10928
+            },
+            {
+              "x": "12-18",
+              "y": 13582
+            },
+            {
+              "x": "12-19",
+              "y": 12084
+            },
+            {
+              "x": "12-20",
+              "y": 12037
+            },
+            {
+              "x": "12-21",
+              "y": 13436
+            },
+            {
+              "x": "12-22",
+              "y": 15728
+            },
+            {
+              "x": "12-23",
+              "y": 29822
+            },
+            {
+              "x": "12-24",
+              "y": 43246
+            },
+            {
+              "x": "12-25",
+              "y": 56009
+            },
+            {
+              "x": "12-26",
+              "y": 77914
+            }
+          ],
+          "cites": [
+            "views:en:Robert_Eggers:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-26T00:01:29Z",
+      "until": "2026-12-26T00:01:52Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 423713,
+          "text": "423,713",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 5044,
+          "text": "5,044",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 4481,
+          "text": "4,481",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 2888,
+          "text": "2,888",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 1814,
+          "text": "1,814",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Werwulf_:_La_Bête_maudite:2026-12-26"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "value": 1069,
+          "text": "1,069",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 589,
+          "text": "589",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Werwulf:2026-12-26"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:29Z",
+      "until": "2026-12-26T00:01:52Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393492367:6"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Werwulf:2026-12-26"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q131853471:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:53Z",
+      "until": "2026-12-26T00:01:59Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}

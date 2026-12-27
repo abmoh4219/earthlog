@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-26",
+  "title": "The world on 26 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-27T00:00:00Z"
+  },
+  "focus": "2026-12-26T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 73.06388889,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T01:12:00Z",
+      "lon": 73.06388889,
+      "lat": 33.05305556,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T02:31:12Z",
+      "lon": 73.06388889,
+      "lat": 33.05305556,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T03:36:00Z",
+      "lon": 46.715,
+      "lat": 23.9983,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T04:55:12Z",
+      "lon": 46.715,
+      "lat": 23.9983,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T06:00:00Z",
+      "lon": 9.8125,
+      "lat": 9.66666667,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T07:19:12Z",
+      "lon": 9.8125,
+      "lat": 9.66666667,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T08:24:00Z",
+      "lon": 35.48833333,
+      "lat": 33.181111109999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T09:43:12Z",
+      "lon": 35.48833333,
+      "lat": 33.181111109999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T10:48:00Z",
+      "lon": -82.67055556,
+      "lat": 27.18222222,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T12:07:12Z",
+      "lon": -82.67055556,
+      "lat": 27.18222222,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T13:12:00Z",
+      "lon": 45.87,
+      "lat": 14.05,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T14:31:12Z",
+      "lon": 45.87,
+      "lat": 14.05,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T15:36:00Z",
+      "lon": -58.13,
+      "lat": -26.830000000000002,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T16:55:12Z",
+      "lon": -58.13,
+      "lat": -26.830000000000002,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T18:00:00Z",
+      "lon": 35.50583333,
+      "lat": 33.25805556,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T19:19:12Z",
+      "lon": 35.50583333,
+      "lat": 33.25805556,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T20:24:00Z",
+      "lon": 23.46,
+      "lat": -3.14,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T21:34:24Z",
+      "lon": 23.46,
+      "lat": -3.14,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-26T22:32:00Z",
+      "lon": 123.4662,
+      "lat": -7.8337,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-26T23:20:24Z",
+      "lon": 123.4662,
+      "lat": -7.8337,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 123.4662,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 960
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T01:12:00Z",
+      "text": "Politics: Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations…",
+      "cites": [
+        "wiki:2026-12-26:16"
+      ]
+    },
+    {
+      "t": "2026-12-26T03:36:00Z",
+      "text": "Conflict: Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
+      "cites": [
+        "wiki:2026-12-26:1"
+      ]
+    },
+    {
+      "t": "2026-12-26T06:00:00Z",
+      "text": "Disaster: At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria…",
+      "cites": [
+        "wiki:2026-12-26:10"
+      ]
+    },
+    {
+      "t": "2026-12-26T08:24:00Z",
+      "text": "Business: Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade…",
+      "cites": [
+        "wiki:2026-12-26:9"
+      ]
+    },
+    {
+      "t": "2026-12-26T10:48:00Z",
+      "text": "Law & crime: Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+      "cites": [
+        "wiki:2026-12-26:15"
+      ]
+    },
+    {
+      "t": "2026-12-26T13:12:00Z",
+      "text": "Conflict: Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
+      "cites": [
+        "wiki:2026-12-26:2"
+      ]
+    },
+    {
+      "t": "2026-12-26T15:36:00Z",
+      "text": "Disaster: The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department…",
+      "cites": [
+        "wiki:2026-12-26:11"
+      ]
+    },
+    {
+      "t": "2026-12-26T18:00:00Z",
+      "text": "Conflict: An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+      "cites": [
+        "wiki:2026-12-26:3"
+      ]
+    },
+    {
+      "t": "2026-12-26T20:24:00Z",
+      "text": "Disaster: The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people…",
+      "cites": [
+        "wiki:2026-12-26:12"
+      ]
+    },
+    {
+      "t": "2026-12-26T22:32:00Z",
+      "text": "21:08 UTC. The day's strongest earthquake: magnitude 5.5, 639 km deep, 190 km SSE of Baubau, Indonesia.",
+      "cites": [
+        "usgs:us7000u8pf"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:33:37Z"
+  }
+}

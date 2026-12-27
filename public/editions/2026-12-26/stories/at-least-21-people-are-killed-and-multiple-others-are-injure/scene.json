@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-at-least-21-people-are-killed-and-multiple-others-are-injure",
+  "title": "At least 21 people are killed and multiple others are injured in a crowd crush…",
+  "subtitle": "Accident · 26 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:01:02Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -0.1875,
+    "south": 2.3066666700000003,
+    "east": 19.8125,
+    "north": 18.30666667
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-site.json",
+      "name": "site",
+      "from": "2026-12-26T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 47.8125,
+      "lat": 5.771500002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:10Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:16Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:19Z",
+      "lon": 9.8125,
+      "lat": 10.30666667,
+      "range": 140000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:22Z",
+      "lon": 9.8125,
+      "lat": 10.30666667,
+      "range": 126775.39193392382,
+      "heading": 14.3,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:25Z",
+      "lon": 9.8125,
+      "lat": 10.30666667,
+      "range": 114800,
+      "heading": 4.600000000000001,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:28Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:31Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:33Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:36Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:45Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:54Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:57Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:58Z",
+      "lon": 9.8125,
+      "lat": 9.61916667,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:02Z",
+      "lon": -15.1875,
+      "lat": 9.61916667,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+      "cites": [
+        "wiki:2026-12-26:10"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:09Z",
+      "text": "On 26 December 2026, a crowd crush killed 21 people at the Government House in Bauchi State, Nigeria, during the state's annual Christmas homage, at which food and gifts are distributed to Christians.",
+      "cites": [
+        "wiki:rev:1393473289:0"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:17Z",
+      "text": "Government House: surge at an unopened gate during a gift distribution.",
+      "cites": [
+        "wiki:box:1393473289:summary"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "text": "Reported by AP.",
+      "cites": [
+        "wiki:2026-12-26:10"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:34Z",
+      "text": "Al Jazeera headlined it: “At least 20 dead as Nigeria suffers second Christmas crush in two days”",
+      "cites": [
+        "news:aljazeera:680a7bfded3a"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:41Z",
+      "text": "Sky News headlined it: “Almost 40 people killed in crushes in Nigeria”",
+      "cites": [
+        "news:sky:7b556f93d1a8"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:48Z",
+      "text": "BBC News headlined it: “Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria”",
+      "cites": [
+        "news:bbc:b68152266c2d"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:55Z",
+      "text": "Sources: Wikipedia, Current events and Wikipedia articles. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-26:10",
+        "wiki:rev:1393473289:0"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NG",
+    "lon": 9.8125,
+    "lat": 10.30666667,
+    "label": "Bauchi State"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:17Z",
+      "title": "The site"
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-26T00:00:34Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-26T00:00:55Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b",
+          "cites": [
+            "wiki:2026-12-26:10"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:27Z",
+      "until": "2026-12-26T00:00:34Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+          "cites": [
+            "news:aljazeera:680a7bfded3a"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+          "cites": [
+            "news:sky:7b556f93d1a8"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+          "cites": [
+            "news:bbc:b68152266c2d"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:35Z",
+      "until": "2026-12-26T00:00:55Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-26:10"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393473289:0"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:56Z",
+      "until": "2026-12-26T00:01:02Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}

@@ -1,0 +1,435 @@
+[
+  {
+    "id": "views:en:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "English Wikipedia: 423,713 readers of \"Werwulf\" on 26 Dec 2026",
+    "value": 423713,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Werwulf",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Werwulf:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "\"Werwulf\": normally a median of 6,630 readers a day (8 to 60 days before)",
+    "value": 6630,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Werwulf",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Robert_Eggers:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "English Wikipedia: 77,914 readers of \"Robert Eggers\" on 26 Dec 2026",
+    "value": 77914,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Robert_Eggers",
+    "precision": "day"
+  },
+  {
+    "id": "views:en:Robert_Eggers:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "\"Robert Eggers\": normally a median of 4,387 readers a day (8 to 60 days before)",
+    "value": 4387,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Robert_Eggers",
+    "precision": "day"
+  },
+  {
+    "id": "wd:Q131853471:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "Wikidata: \"Q131853471\" is an instance of film",
+    "url": "https://www.wikidata.org/wiki/Q131853471",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1393492367:6",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC)",
+    "quote": "Werwulf premiered at the Academy Museum of Motion Pictures in Los Angeles on 9 December 2026, and is scheduled to be released in the United States by Focus Features on 25 December and in the United Kingdom by Universal Pictures on 1 January 2027.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:rev:1393492367:38",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC)",
+    "quote": "The film premiered at the Academy Museum of Motion Pictures in Los Angeles on 9 December 2026, and was released in the United States by Focus Features on 25 December and is scheduled to be released in the United Kingdom by Universal Pictures on 1 January 2027.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:rev:1393492367:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC)",
+    "quote": "Werwulf is a 2026 gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "views:en:Werwulf:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Werwulf\", 27 November 2026 to 26 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Werwulf&range=latest-30"
+  },
+  {
+    "id": "views:en:Robert_Eggers:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Robert Eggers\", 27 November 2026 to 26 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Robert_Eggers&range=latest-30"
+  },
+  {
+    "id": "views:de:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "German Wikipedia: 5,044 readers of \"Werwulf\" on 26 December 2026",
+    "value": 5044,
+    "unit": "readers",
+    "url": "https://de.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "id": "views:it:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Italian Wikipedia: 4,481 readers of \"Werwulf\" on 26 December 2026",
+    "value": 4481,
+    "unit": "readers",
+    "url": "https://it.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "id": "views:es:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Spanish Wikipedia: 2,888 readers of \"Werwulf\" on 26 December 2026",
+    "value": 2888,
+    "unit": "readers",
+    "url": "https://es.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "id": "views:fr:Werwulf_:_La_Bête_maudite:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "French Wikipedia: 1,814 readers of \"Werwulf : La Bête maudite\" on 26 December 2026",
+    "value": 1814,
+    "unit": "readers",
+    "url": "https://fr.wikipedia.org/wiki/Werwulf_%3A_La_B%C3%AAte_maudite"
+  },
+  {
+    "id": "views:nl:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Dutch Wikipedia: 1,069 readers of \"Werwulf\" on 26 December 2026",
+    "value": 1069,
+    "unit": "readers",
+    "url": "https://nl.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "id": "views:pt:Werwulf:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Portuguese Wikipedia: 589 readers of \"Werwulf\" on 26 December 2026",
+    "value": 589,
+    "unit": "readers",
+    "url": "https://pt.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "id": "views:ru:Вервульф_(фильм):2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Russian Wikipedia: 410 readers of \"Вервульф (фильм)\" on 26 December 2026",
+    "value": 410,
+    "unit": "readers",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%B2%D1%83%D0%BB%D1%8C%D1%84_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC)"
+  },
+  {
+    "id": "views:zh:人狼沃武夫:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Chinese Wikipedia: 198 readers of \"人狼沃武夫\" on 26 December 2026",
+    "value": 198,
+    "unit": "readers",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E7%8B%BC%E6%B2%83%E6%AD%A6%E5%A4%AB"
+  },
+  {
+    "id": "views:fa:ورولف:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Persian Wikipedia: 157 readers of \"ورولف\" on 26 December 2026",
+    "value": 157,
+    "unit": "readers",
+    "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%B1%D9%88%D9%84%D9%81"
+  },
+  {
+    "id": "views:ar:ويروولف:2026-12-26",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Arabic Wikipedia: 29 readers of \"ويروولف\" on 26 December 2026",
+    "value": 29,
+    "unit": "readers",
+    "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D8%B1%D9%88%D9%88%D9%84%D9%81"
+  },
+  {
+    "id": "wd:Q131853471:P577",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q131853471\": released 25 December 2026",
+    "url": "https://www.wikidata.org/wiki/Q131853471#P577"
+  },
+  {
+    "id": "wd:Q131853471:P57",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q131853471\": director Robert Eggers",
+    "url": "https://www.wikidata.org/wiki/Q131853471#P57"
+  },
+  {
+    "id": "wd:Q131853471:P136",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q131853471\": genre werewolf film",
+    "url": "https://www.wikidata.org/wiki/Q131853471#P136"
+  },
+  {
+    "id": "wd:Q131853471:P495",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Q131853471\": country of origin United Kingdom, United States",
+    "url": "https://www.wikidata.org/wiki/Q131853471#P495"
+  },
+  {
+    "id": "wiki:box:1393492367:directed-by",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Directed by: Robert Eggers",
+    "quote": "Directed by: Robert Eggers",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:starring",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Starring: Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+    "quote": "Starring: Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:music",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Music: Robin Carolan",
+    "quote": "Music: Robin Carolan",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:studio",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Studio: Focus Features, Working Title Films, Maiden Voyage Pictures",
+    "quote": "Studio: Focus Features, Working Title Films, Maiden Voyage Pictures",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:runtime",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Runtime: 120 minutes",
+    "quote": "Runtime: 120 minutes",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:language",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Language: Middle English, Old English and 1 more",
+    "quote": "Language: Middle English, Old English and 1 more",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:budget",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Budget: $50 million",
+    "quote": "Budget: $50 million",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:box:1393492367:box-office",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\" (revision of 2026-12-27 05:47 UTC): Box office: $9.3 million",
+    "quote": "Box office: $9.3 million",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wd:Q649649:P159",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Focus Features\": headquarters Universal City",
+    "url": "https://www.wikidata.org/wiki/Q649649#P159"
+  },
+  {
+    "id": "wiki:film:1393492367:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\", filming (revision of 2026-12-27 05:47 UTC)",
+    "quote": "In July 2025, a casting call announced that shooting for Werwulf would begin in Elstree in September.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:film:1393492367:3",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\", filming (revision of 2026-12-27 05:47 UTC)",
+    "quote": "In late November, filming occurred at Bourne Wood in Surrey. Jarin Blaschke was the cinematographer, after working with Eggers on his previous films.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:film:1393492367:5",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\", filming (revision of 2026-12-27 05:47 UTC)",
+    "quote": "Dafoe said that filming would also be in Wales.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:film:1393492367:6",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\", filming (revision of 2026-12-27 05:47 UTC)",
+    "quote": "Filming was expected near Sharp Tor on Dartmoor in the fourth quarter of 2025, with a small set constructed between Widecombe and Postbridge.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wiki:film:1393492367:9",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Werwulf\", filming (revision of 2026-12-27 05:47 UTC)",
+    "quote": "Production took place in the Forest of Dean in Gloucestershire in early December.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Werwulf&oldid=1393492367"
+  },
+  {
+    "id": "wd:Q112757067:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Robin Carolan\": place of birth London",
+    "url": "https://www.wikidata.org/wiki/Q112757067#P19"
+  },
+  {
+    "id": "wd:Q188772:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Willem Dafoe\": place of birth Appleton",
+    "url": "https://www.wikidata.org/wiki/Q188772#P19"
+  },
+  {
+    "id": "wd:Q20670730:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Lily-Rose Depp\": place of birth Paris",
+    "url": "https://www.wikidata.org/wiki/Q20670730#P19"
+  },
+  {
+    "id": "wd:Q20826736:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Robert Eggers\": place of birth New York City",
+    "url": "https://www.wikidata.org/wiki/Q20826736#P19"
+  },
+  {
+    "id": "wd:Q45923:P19",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Aaron Taylor-Johnson\": place of birth High Wycombe",
+    "url": "https://www.wikidata.org/wiki/Q45923#P19"
+  }
+]

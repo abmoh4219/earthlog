@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-five-people-are-killed-and-more-than-20-others-are-injured-f",
+  "title": "Five people are killed and more than 20 others are injured from renewed…",
+  "subtitle": "Conflict · 26 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:01:03Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 20.52333333,
+    "south": 42.45,
+    "east": 40.52333333,
+    "north": 58.45
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-26T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-26T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-26T00:00:18Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 68.52333333000001,
+      "lat": 29.8575,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:07Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:09Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:12Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:15Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:17Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:20Z",
+      "lon": 34.46916378532609,
+      "lat": 48.78004235310129,
+      "range": 1539327.2915074718,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:23Z",
+      "lon": 34.46916378532609,
+      "lat": 48.78004235310129,
+      "range": 1393920.1478246083,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "lon": 34.46916378532609,
+      "lat": 48.78004235310129,
+      "range": 1262248.379036127,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:29Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:32Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:34Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:37Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:46Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:55Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:58Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:59Z",
+      "lon": 30.52333333,
+      "lat": 49.7625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:03Z",
+      "lon": 5.523333330000014,
+      "lat": 49.7625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia…",
+      "cites": [
+        "wiki:2026-12-26:4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:10Z",
+      "text": "On the map: Kyiv, Ukraine, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-26:4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:18Z",
+      "text": "Also named in the reports: Sloviansk, Zaporizhzhia.",
+      "cites": [
+        "wiki:2026-12-26:4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:27Z",
+      "text": "Reported by ABC News.",
+      "cites": [
+        "wiki:2026-12-26:4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:35Z",
+      "text": "Al Jazeera headlined it: “Kyiv attacked by missiles as Christmas ceasefire ends”",
+      "cites": [
+        "news:aljazeera:a766eb8decef"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:42Z",
+      "text": "France 24 headlined it: “Russia restarts strikes across Ukraine”",
+      "cites": [
+        "news:france24:de2a15641b8a"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:49Z",
+      "text": "DW headlined it: “Ukraine: Russian missiles hit Kyiv as Christmas truce ends”",
+      "cites": [
+        "news:dw:7424f94fbd9c"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:56Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-26:4"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "UA",
+    "lon": 30.52333333,
+    "lat": 50.45,
+    "label": "Kyiv"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-26T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-26T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-26T00:00:35Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-26T00:00:56Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "ABC News",
+          "text": "Open",
+          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+          "cites": [
+            "wiki:2026-12-26:4"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:28Z",
+      "until": "2026-12-26T00:00:35Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+          "cites": [
+            "news:aljazeera:a766eb8decef"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "cites": [
+            "news:france24:de2a15641b8a"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150",
+          "cites": [
+            "news:dw:7424f94fbd9c"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "cites": [
+            "news:npr:562ca3a03a8d"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "cites": [
+            "news:guardian:f9b623171fa8"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:36Z",
+      "until": "2026-12-26T00:00:56Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-26:4"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:57Z",
+      "until": "2026-12-26T00:01:03Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}
