@@ -1,0 +1,592 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-three-airstrikes-are-carried-out-against-a-building-in-dahie",
+  "title": "Three airstrikes are carried out against a building in Dahieh",
+  "subtitle": "Conflict · 27 December 2026 · Update, day 8",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:01:38Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 25.509999999999998,
+    "south": 25.85,
+    "east": 45.51,
+    "north": 41.85
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-27T00:00:40Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-27T00:00:40Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-27T00:00:53Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-thread.json",
+      "name": "thread",
+      "from": "2026-12-27T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 73.50999999999999,
+      "lat": 19.8975,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:14Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:23Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:26Z",
+      "lon": 35.505833329999994,
+      "lat": 33.59805556,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:33Z",
+      "lon": 35.505833329999994,
+      "lat": 33.59805556,
+      "range": 1358307.7707206125,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:39Z",
+      "lon": 35.505833329999994,
+      "lat": 33.59805556,
+      "range": 1230000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:42Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:45Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 996092.3651951158,
+      "heading": 20.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:47Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 902000,
+      "heading": 29.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:50Z",
+      "lon": 35.51,
+      "lat": 31.85,
+      "range": 1200000,
+      "heading": -16,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:51Z",
+      "lon": 35.51,
+      "lat": 31.85,
+      "range": 1086646.2165764899,
+      "heading": -22.5,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:52Z",
+      "lon": 35.51,
+      "lat": 31.85,
+      "range": 983999.9999999999,
+      "heading": -29,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:55Z",
+      "lon": 35.66128470959289,
+      "lat": 33.26456701132364,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:58Z",
+      "lon": 35.66128470959289,
+      "lat": 33.26456701132364,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:01Z",
+      "lon": 35.66128470959289,
+      "lat": 33.26456701132364,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:04Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:07Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:09Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:12Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:21Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:30Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:33Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:34Z",
+      "lon": 35.51,
+      "lat": 33.1625,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:38Z",
+      "lon": 10.509999999999991,
+      "lat": 33.1625,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility.",
+      "cites": [
+        "wiki:2026-12-27:3"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:12Z",
+      "text": "Since 2 March 2026, there has been an ongoing war in Lebanon between Israel and the militant group Hezbollah, with Israel invading parts of Lebanon.",
+      "cites": [
+        "wiki:rev:1393539928:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "text": "20 December: One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon.",
+      "cites": [
+        "wiki:2026-12-20:1"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:32Z",
+      "text": "26 December: An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+      "cites": [
+        "wiki:2026-12-26:3"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:40Z",
+      "text": "On the map: Dahieh, Lebanon, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-27:3"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "text": "Also named in the reports: Beqaa Valley, Northern District.",
+      "cites": [
+        "wiki:2026-12-27:3"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:02Z",
+      "text": "Reported by Al Jazeera and The Guardian.",
+      "cites": [
+        "wiki:2026-12-27:3",
+        "wiki:2026-12-27:4"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:10Z",
+      "text": "Sky News headlined it: “Hezbollah military commander killed in Israeli airstrike near Beirut”",
+      "cites": [
+        "news:sky:1a6801e24024"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:17Z",
+      "text": "Al Jazeera headlined it: “Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut”",
+      "cites": [
+        "news:aljazeera:1ba66c6a31d6"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:24Z",
+      "text": "The Guardian headlined it: “Hezbollah says top commander killed in Israeli strike near Beirut”",
+      "cites": [
+        "news:guardian:e31d59641e03"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:31Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews, Wikidata and Wikipedia, Portal:Current events/2026 December 20. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-27:3",
+        "wiki:rev:1393539928:438",
+        "views:en:2026_Lebanon_war:30d",
+        "wd:Q138521081:P31",
+        "wiki:2026-12-20:1"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LB",
+    "lon": 35.51,
+    "lat": 33.85,
+    "label": "Dahieh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "title": "How it unfolded"
+    },
+    {
+      "t": "2026-12-27T00:00:40Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-27T00:00:48Z",
+      "title": "Status"
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-27T00:01:02Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-27T00:01:10Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-27T00:01:31Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "thread",
+      "kind": "facts",
+      "title": "The days before",
+      "note": "Earlier items under the same topic on Wikipedia's Current events.",
+      "items": [
+        {
+          "label": "20 December",
+          "text": "One person is killed and 23 others are injured in a shooting shortly after a…",
+          "cites": [
+            "wiki:2026-12-20:1"
+          ]
+        },
+        {
+          "label": "26 December",
+          "text": "An Israeli Air Force airstrike just south of Beirut, Lebanon…",
+          "cites": [
+            "wiki:2026-12-26:3"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:25Z",
+      "until": "2026-12-27T00:00:40Z"
+    },
+    {
+      "id": "sides",
+      "kind": "facts",
+      "title": "As the article records them",
+      "note": "From the article's infobox; contested figures are attributed there to their sources.",
+      "items": [
+        {
+          "label": "Status",
+          "text": "De jure temporary ceasefire since 16 April 2026 with continued Israeli airstrikes",
+          "cites": [
+            "wiki:box:1393539928:status"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:49Z",
+      "until": "2026-12-27T00:00:53Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://aje.news/9cu07l?update=5282349",
+          "cites": [
+            "wiki:2026-12-27:3"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "cites": [
+            "wiki:2026-12-27:4"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:03Z",
+      "until": "2026-12-27T00:01:10Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+          "cites": [
+            "news:sky:1a6801e24024"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+          "cites": [
+            "news:aljazeera:1ba66c6a31d6"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "cites": [
+            "news:guardian:e31d59641e03"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+          "cites": [
+            "news:france24:dcbbe968044b"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524",
+          "cites": [
+            "news:dw:6eb9d897d4fd"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "cites": [
+            "news:npr:46216ceac021"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:11Z",
+      "until": "2026-12-27T00:01:31Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-27:3"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393539928:438"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Lebanon_war:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q138521081:P31"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_20&oldid=1392636939",
+          "cites": [
+            "wiki:2026-12-20:1"
+          ]
+        },
+        {
+          "label": "Wikipedia, Portal:Current events/2026 December…",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_26&oldid=1393492831",
+          "cites": [
+            "wiki:2026-12-26:3"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:32Z",
+      "until": "2026-12-27T00:01:38Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}
