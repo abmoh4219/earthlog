@@ -143,7 +143,7 @@ export function dataSpans(
 
 const FLAG_IN_MS = 600;
 const FLAG_OUT_MS = 250;
-const BORDER_IN_MS = 300;
+const POINT_IN_MS = 300;
 /** Below this share of the fitting distance the flag is gone and the real place is left. */
 const GONE_AT = 0.4;
 const EARTH_M = 6_371_000;
@@ -151,6 +151,7 @@ const EARTH_M = 6_371_000;
 const MAX_FIT_M = 9_000_000;
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
+const easeOut = (x: number) => 1 - (1 - clamp01(x)) ** 2;
 const smooth = (x: number) => clamp01(x) ** 2 * (3 - 2 * clamp01(x));
 
 /**
@@ -190,10 +191,137 @@ export function arrivalTime(scene: Pick<Scene, "camera" | "window">, fit: number
   return end;
 }
 
+// ── The opening: a line of light draws the border, then the flag pours in ──────
+
+const DRAW_MS = 1200;
+const POUR_MS = 900;
+const OPENING_MS = DRAW_MS + POUR_MS;
+/** However early the camera leaves, less than this would only be a flicker. */
+const SHORTEST_OPENING_MS = 500;
+
+/**
+ * How long the border and the flag may take together. The camera must not dive, and no data
+ * may colour the ground, before the flag is full: then the opening is shortened, never the film.
+ */
+export function openingTime(
+  scene: Pick<Scene, "camera">,
+  arrival: number,
+  fit: number,
+  busy: readonly Span[],
+): number {
+  let leaves = arrival + OPENING_MS;
+  for (const { from } of busy) if (from > arrival) leaves = Math.min(leaves, from - FLAG_OUT_MS);
+  for (let t = arrival; t < leaves; t += 50)
+    if (cameraAt(t, scene.camera).range < 0.8 * fit) leaves = t;
+  return Math.max(SHORTEST_OPENING_MS, leaves - arrival);
+}
+
+export interface BorderPath {
+  /** The ring, opened opposite the place, so the point nearest to it lies halfway. */
+  points: number[];
+  /** Length up to each point, 0..1. */
+  along: number[];
+  /** Where on the line, 0..1, the drawing starts. */
+  middle: number;
+  /** When this ring starts, as a share of the drawing: islands farther away start later. */
+  start: number;
+}
+
+/** The outlines, ready to be drawn from the point nearest to the place, both ways round. */
+export function borderPaths(rings: readonly number[][], place: LonLat): BorderPath[] {
+  const cos = Math.cos((place.lat * Math.PI) / 180);
+  const paths = rings.map((ring) => {
+    const pts: [number, number][] = [];
+    for (let i = 0; i + 1 < ring.length; i += 2) pts.push([ring[i] ?? 0, ring[i + 1] ?? 0]);
+    const [first, last] = [pts[0], pts.at(-1)];
+    if (first && last && pts.length > 1 && first[0] === last[0] && first[1] === last[1]) pts.pop();
+    const x = wrapNear(place.lon, first?.[0] ?? 0);
+    const off = pts.map(([lon, lat]) => Math.hypot((lon - x) * cos, lat - place.lat));
+    const distance = Math.min(...off);
+    const step = (i: number) => {
+      const [a = [0, 0], b = [0, 0]] = [pts[i % pts.length], pts[(i + 1) % pts.length]];
+      return Math.hypot((b[0] - a[0]) * cos, b[1] - a[1]);
+    };
+    const total = pts.reduce((sum, _, i) => sum + step(i), 0) || 1;
+    // Walk half the ring on from the nearest point: the line opens there.
+    const nearest = off.indexOf(distance);
+    let open = nearest;
+    for (let walked = 0; walked < total / 2 && open < nearest + pts.length; open++)
+      walked += step(open);
+    const points: number[] = [];
+    const along: number[] = [];
+    let length = 0;
+    for (let k = 0; k <= pts.length; k++) {
+      const i = (open + k) % pts.length;
+      points.push(...(pts[i] ?? [0, 0]));
+      along.push(length / total);
+      length += step(i);
+    }
+    const at = (nearest - (open % pts.length) + pts.length) % pts.length;
+    return { points, along, middle: along[at] ?? 0.5, distance };
+  });
+  const near = Math.min(...paths.map((p) => p.distance));
+  const far = Math.max(...paths.map((p) => p.distance));
+  return paths.map(({ distance, ...p }) => ({
+    ...p,
+    start: far > near ? (0.6 * (distance - near)) / (far - near) : 0,
+  }));
+}
+
+/** The part of a border drawn so far, flat [lon, lat, …]; `u` runs 0..1 over the drawing. */
+export function drawnBorder(path: BorderPath, u: number): number[] {
+  const { points, along, middle, start } = path;
+  if (u >= 1) return points;
+  const done = smooth((u - start) / (1 - start));
+  if (done <= 0) return [];
+  const [from, to] = [middle * (1 - done), middle + (1 - middle) * done];
+  const at = (d: number) => {
+    const i = Math.max(
+      1,
+      along.findIndex((a) => a >= d),
+    );
+    const [a, b] = [along[i - 1] ?? 0, along[i] ?? 1];
+    const f = b > a ? clamp01((d - a) / (b - a)) : 0;
+    const [x0 = 0, y0 = 0, x1 = 0, y1 = 0] = points.slice(2 * i - 2, 2 * i + 2);
+    return [x0 + (x1 - x0) * f, y0 + (y1 - y0) * f];
+  };
+  const between = along.flatMap((a, i) =>
+    a > from && a < to ? points.slice(2 * i, 2 * i + 2) : [],
+  );
+  return [...at(from), ...between, ...at(to)];
+}
+
+/** Degrees (of latitude) from the place to the farthest land: how far the flag has to pour. */
+export function pourReach(rings: readonly number[][], { lon, lat }: LonLat): number {
+  const cos = Math.cos((lat * Math.PI) / 180);
+  let reach = 0;
+  for (const r of rings)
+    for (let i = 0; i + 1 < r.length; i += 2)
+      reach = Math.max(
+        reach,
+        Math.hypot((wrapNear(r[i] ?? 0, lon) - lon) * cos, (r[i + 1] ?? 0) - lat),
+      );
+  return reach;
+}
+
+/** Width of the pouring flag's soft edge, and how far past the last land it runs to be full. */
+export const POUR_EDGE = 0.18;
+export const POUR_OVERRUN = 1.25;
+
+/**
+ * How much of the flag has reached a spot, 0..1. `far` is its distance from the place as a share
+ * of `pourReach`. The shader in src/globe/flag.ts does the same sum for every pixel.
+ */
+export function poured(far: number, pour: number): number {
+  return 1 - smooth((far - pour * POUR_OVERRUN + POUR_EDGE) / POUR_EDGE);
+}
+
 export interface FlagMoment {
   /** Player clock, ms. */
   t: number;
   arrival: number;
+  /** How long the border and flag take to appear, ms (openingTime). */
+  opening?: number;
   /** Camera to the story's place, metres. */
   distance: number;
   fit: number;
@@ -204,22 +332,39 @@ export interface FlagMoment {
   still: boolean;
 }
 
-/** Strength 0..1 of the flag, and of the border and point, at one moment. */
-export function flagLook(m: FlagMoment): { flag: number; border: number } {
+export interface FlagLook {
+  /** Strength of the flag, and how far it has poured out from the place. */
+  flag: number;
+  pour: number;
+  /** Strength of the border, and how much of it is drawn. */
+  border: number;
+  draw: number;
+  /** Strength of the place's point and name, which come last. */
+  point: number;
+}
+
+/** Everything 0..1, from the clock and the camera alone. */
+export function flagLook(m: FlagMoment): FlagLook {
   const since = m.t - m.arrival;
-  if (since < 0) return { flag: 0, border: 0 };
-  const border = m.still ? 1 : clamp01(since / BORDER_IN_MS);
-  if (m.grave) return { flag: 0, border };
+  if (since < 0) return { flag: 0, pour: 0, border: 0, draw: 0, point: 0 };
+  // People died: no drawing and no pouring, the border is simply there.
+  if (m.grave || m.still) {
+    const shown = m.still ? 1 : clamp01(since / POINT_IN_MS);
+    if (m.grave) return { flag: 0, pour: 0, border: shown, draw: 1, point: shown };
+  }
+  const pace = (m.opening ?? OPENING_MS) / OPENING_MS;
+  const draw = m.still ? 1 : clamp01(since / (DRAW_MS * pace));
+  const pour = m.still ? 1 : easeOut((since - DRAW_MS * pace) / (POUR_MS * pace));
+  const point = m.still ? 1 : clamp01((since - OPENING_MS * pace) / POINT_IN_MS);
   let flag = smooth((m.distance / m.fit - GONE_AT) / (1 - GONE_AT));
   if (m.still) flag = flag >= 0.5 ? 1 : 0;
-  else flag *= smooth(since / FLAG_IN_MS);
   for (const { from, until } of m.busy) {
     // Gone just before the data arrives, and back after it has left.
     if (m.t >= from && m.t < until) flag = 0;
     else if (!m.still && m.t < from) flag *= clamp01((from - m.t) / FLAG_OUT_MS);
     else if (!m.still) flag *= clamp01((m.t - until) / FLAG_IN_MS);
   }
-  return { flag, border };
+  return { flag: pour > 0 ? flag : 0, pour, border: 1, draw, point };
 }
 
 // ── The ground under the paint ─────────────────────────────────────────────────
