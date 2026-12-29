@@ -11,6 +11,8 @@ Five researchers looked for free, keyless data behind real stories of the day. N
 | London's exodus | more births than deaths and a net gain from abroad, and still 26,737 fewer people; one departure every 75 seconds | ONS, Open Government Licence | facts ready |
 | Serbia's election | he won 87% of the votes, but turnout fell by 2.30 million since October, more than the 1.82 million who voted for him | RIK: licence forbids derivatives. Wikipedia's national totals can be used | facts ready, provisional count |
 | South Africa's roads | deaths fell 5%, and the whole fall is people on foot (440 to 368); for everyone else they rose (585 to 602) | SAnews | facts ready; calm film, no lights |
+| Hong Kong's flu season | flu tests have stayed above the baseline for 26 straight weeks, the longest run since 2017, and the virus swapped from H3 to H1 within a year | Centre for Health Protection, open data | facts ready; no lights |
+| South Africa beat England | the player of the match, with 182 runs, was not in the team one Test earlier | Wikipedia; Cricsheet (open licence, about a day late) | facts ready |
 | Uruguay river at Paysandú | the river peaked nine days after it peaked 300 km upstream (model values) | GloFAS through Open-Meteo: free API is for non-commercial use | facts ready |
 | Sudan, Gallabat | people flee a region where 153,235 displaced people already lived | IOM: licence unclear. UNHCR can be used | licence first |
 
