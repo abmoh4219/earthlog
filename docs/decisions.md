@@ -689,6 +689,14 @@ From 9 to 16 November 2026 the nightly edition failed on almost every run (20 of
 
 Runs take longer (a full edition with its films about 4 minutes locally). Editions caught up more than three days late have no outlets' headlines (they are kept 72 hours) and rest on Current events and the most-read list.
 
+### Update (29 December 2026): leftover films
+
+Between 17 November and 22 December, 40 more runs failed, for two linked reasons. An edition rebuilt with the most-read list (ADR-0021) can drop, merge or retitle a story, but its old film stayed in the folder, and the validator refused the whole night's work (22 runs). By then the run had already pushed older films to the archive, so the next runs found nothing to archive, and `git commit` failed on "nothing to commit" (18 runs). No edition was lost, but eight came out a day late.
+
+- `pnpm edition` now removes the films of stories that are no longer in the edition it writes. The validator is unchanged.
+- The archive step commits and pushes only when there is something new. A push that fails still stops the job, so films never leave this repository before the archive holds them.
+- **Cost:** a rebuild can now really replace stories, so a shared link may point at a film that is gone. The 404 page says so and offers that day's edition.
+
 ## ADR-0029: Fresh news comes first
 
 Status: accepted (25 December 2026, decided by Abdelah)

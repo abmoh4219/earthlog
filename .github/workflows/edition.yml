@@ -164,8 +164,12 @@ jobs:
             git config user.name "earthlog-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
-            git commit -q -m "data: archive $(echo $dates | tr '\n' ' ')"
-            git push -q
+            # An earlier run may have pushed these films and then stopped before its own commit:
+            # the archive already holds them, so there is nothing to push, and that is fine.
+            if ! git diff --cached --quiet; then
+              git commit -q -m "data: archive $(echo $dates | tr '\n' ' ')"
+              git push -q
+            fi
           )
           rm -f "$key"
           for d in $dates; do node scripts/archive.ts finalize "$d" "$base"; done
