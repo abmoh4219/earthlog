@@ -58,8 +58,8 @@ You are judged on one thing: does a stranger open Earthlog, see what just happen
 - Use the git name and email already set in this repo. Before the first commit, confirm `git config user.name` is `abmoh4219` and that the email matches his earlier commits in `git log`. If not, stop and ask. No co-author lines.
 - Clear conventional messages that say what changed for the visitor: `feat: show how old the news is on Now`.
 - Never invent, split up or backdate commits to fill the graph. Real tasks make enough of them.
-- Work on the branch `next` and push it after each commit. `vercel.json` turns deploys off for `next`, so this costs no Vercel deploys.
-- When Abdelah approves a phase, bring it to `main`: pull `main` first (the bot commits there daily), merge with `git merge --no-ff next`, run all the checks, push once, then merge `main` back into `next`. Never squash, never rebase, never force. GitHub counts his commits once they reach `main`, on the day they were made.
+- Finished work goes directly on `main` (Abdelah, 29 December 2026): pull first, run all the checks, then push. Every push to `main` deploys the live site, so push finished tasks only.
+- Use the branch `next` for what must wait: unfinished work, and anything Abdelah wants to see first, such as the new design. `vercel.json` turns deploys off for it. To bring it to `main`: pull `main` first (the bot commits there daily), merge with `git merge --no-ff next`, run all the checks, push once, then merge `main` back into `next`. Never squash, never rebase, never force. GitHub counts his commits once they reach `main`, on the day they were made.
 
 # Usage: spend it carefully
 
