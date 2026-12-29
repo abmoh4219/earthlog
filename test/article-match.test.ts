@@ -4,11 +4,11 @@ import { describe, expect, it } from "vitest";
 import { z } from "zod";
 import { corrected } from "../scripts/edition/build";
 import { editChapters } from "../scripts/lenses/editor";
+import { statement } from "../scripts/lenses/event";
 import { withCoverage } from "../scripts/lenses/film";
 import { privateInStory, withoutNames } from "../scripts/lenses/private-people";
 import { cleanTitle, storyTitle, titleCredit, titleFromText } from "../scripts/lenses/title";
 import { refusal } from "../scripts/news/context";
-import { leadLine } from "../scripts/news/film";
 import { type Gazetteer, makePlacer } from "../scripts/news/place";
 import type { EditionStory } from "../src/scene/edition";
 import { Country } from "../src/scene/schema";
@@ -239,15 +239,11 @@ describe("the film of 21 December about a private person", () => {
 });
 
 it("the lead caption carries no emoji", () => {
-  const h = {
-    id: "aaaaaaaaaaaa",
-    outlet: "france24",
-    title: "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-    url: "https://example.org/a",
-    t: "2026-12-16T10:00:00Z",
-    seen: "2026-12-16T10:00:00Z",
-  };
-  expect(leadLine([h])?.text).toMatch(/^Israeli military/);
+  expect(
+    statement(
+      "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+    ),
+  ).toMatch(/^Israeli military/);
 });
 
 describe("matches a wider search would wrongly find (recorded, 25 December)", () => {
