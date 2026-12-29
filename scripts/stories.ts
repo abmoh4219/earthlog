@@ -14,11 +14,14 @@ import {
   newsMismatches,
   parsePortal,
 } from "./bake/wikinews.ts";
+import { corrected } from "./edition/build.ts";
 import { captionIssues } from "./lenses/editor.ts";
 import { layerKey } from "./lenses/film.ts";
 import { LENS_FILMS } from "./lenses/index.ts";
 import { revisionCutoff, setRevisionCutoff } from "./lenses/news-context.ts";
+import { privateInStory, withoutNames } from "./lenses/private-people.ts";
 import { buildOutletStoryFilm } from "./news/film.ts";
+import { type Gazetteer, makePlacer } from "./news/place.ts";
 import { report } from "./report.ts";
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
@@ -44,6 +47,10 @@ const editionSources = z
 const countries = z
   .array(Country)
   .parse(await readJson(join(ROOT, "public", "geo", "countries.json")));
+const placer = makePlacer(
+  (await readJson(join(ROOT, "scripts", "news", "places.json"))) as Gazetteer,
+  countries,
+);
 // The exact Current events revision the edition was built from: its item numbers are the ids
 // of the edition's news evidence. Each item must still read as the edition quoted it.
 const portalRevision = editionPortalRevision(date, evidence);
@@ -59,8 +66,15 @@ if (mismatched.length) {
 let failed = 0;
 let issues = 0;
 const headlines = new Map<string, string>();
-for (const story of edition.stories) {
-  if (only && story.slug !== only) continue;
+// Titled by what happened, and without an article that isn't about the story (ADR-0019).
+const filmed = new Map<string, Edition["stories"][number]>();
+for (const stored of edition.stories) {
+  if (only && stored.slug !== only) continue;
+  const story = corrected(stored, placer, date);
+  const people = privateInStory(
+    { title: story.title, about: stored.about },
+    (story.coverage ?? []).map((c) => c.title),
+  );
   try {
     // Found by the outlets alone (ADR-0021): filmed from their headlines, as Now films are.
     const film =
@@ -77,10 +91,10 @@ for (const story of edition.stories) {
       // A lens may already have copied it as the edition has it (exact time): replace it.
       if (e && e.precision !== "day") {
         const asDay = {
-          ...e,
+          ...withoutNames(e, people),
           t: `${date}T00:00:00Z`,
           precision: "day" as const,
-          label: `${e.label} (${e.t.slice(11, 16)} UTC)`,
+          label: `${withoutNames(e, people).label} (${e.t.slice(11, 16)} UTC)`,
         };
         const idx = film.evidence.findIndex((x) => x.id === e.id);
         if (idx >= 0) film.evidence[idx] = asDay;
@@ -111,13 +125,14 @@ for (const story of edition.stories) {
     // The quality check: what a reader would trip on (ADR-0019). Reported, never hidden.
     const found = captionIssues(
       film.scene.beats.map((b) => b.text),
-      story.title,
+      story.article?.title ?? story.title,
     );
     issues += found.length;
     for (const f of found)
       console.log(`    caption ${f.index + 1} (${f.kind}): ${f.text.slice(0, 90)}`);
     const first = film.scene.beats[0]?.text;
     if (first) headlines.set(story.slug, first);
+    filmed.set(story.slug, story);
     const secs = (Date.parse(film.scene.window.end) - Date.parse(film.scene.window.start)) / 1000;
     console.log(
       `✓ ${story.slug.padEnd(44)} ${story.lens.padEnd(12)} ${film.scene.chapters.length} chapters, ${film.scene.panels.length} panels, ${secs}s, ${(bytes / 1024).toFixed(0)} KB`,
@@ -130,9 +145,10 @@ for (const story of edition.stories) {
 // The edition page shows each story's headline: the first sentence of its film.
 await writeJson(join(dir, "edition.json"), {
   ...edition,
-  stories: edition.stories.map((s) =>
-    headlines.has(s.slug) ? { ...s, headline: headlines.get(s.slug) } : s,
-  ),
+  stories: edition.stories.map((s) => {
+    const story = filmed.get(s.slug) ?? s;
+    return headlines.has(s.slug) ? { ...story, headline: headlines.get(s.slug) } : story;
+  }),
 });
 
 report(

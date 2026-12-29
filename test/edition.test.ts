@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import { buildEdition, headline, slugify } from "../scripts/edition/build.ts";
+import { buildEdition, slugify } from "../scripts/edition/build.ts";
 import { isNotAStory, lensFromHeading, lensFromTypes } from "../scripts/edition/lens.ts";
 import {
   feedUrl,
@@ -14,6 +14,7 @@ import {
   parseMostRead,
   type WdEntity,
 } from "../scripts/edition/sources.ts";
+import { titleFromText } from "../scripts/lenses/title.ts";
 import { Edition } from "../src/scene/edition.ts";
 import { Country, Evidence, NewsStory } from "../src/scene/schema.ts";
 
@@ -145,15 +146,17 @@ describe("source parsers", () => {
 
   it("makes short titles and stable slugs", () => {
     expect(
-      headline(
+      titleFromText(
         "A commercial vessel is hit by an unidentified object in the waters of Musandam Governorate, Oman, killing…",
       ),
-    ).toBe("A commercial vessel is hit by an unidentified object in the waters of Musandam…");
+    ).toBe(
+      "A commercial vessel is hit by an unidentified object in the waters of Musandam Governorate, Oman, killing",
+    );
     expect(
-      headline(
+      titleFromText(
         "Several floors of Aramco Tower, a skyscraper owned by Saudi Aramco located in Riyadh, Saudi Arabia, are damaged after a drone strike.",
       ),
-    ).toBe("Several floors of Aramco Tower are damaged after a drone strike.");
+    ).toBe("Several floors of Aramco Tower are damaged after a drone strike");
     expect(slugify("Jesús de Miguel")).toBe("jesus-de-miguel");
     expect(slugify("2026 Palm Beach County Learjet 60 crash")).toBe(
       "2026-palm-beach-county-learjet-60-crash",
@@ -237,7 +240,8 @@ describe("the 3 Nov 2026 edition", () => {
     links: new Map(input.links.map(([k, v]) => [k, new Set(v)])),
     countries,
   });
-  const story = (title: string) => edition.stories.find((s) => s.title.startsWith(title));
+  const story = (title: string) =>
+    edition.stories.find((s) => s.title.startsWith(title) || s.article?.title.startsWith(title));
 
   it("is a valid edition", () => {
     expect(() => Edition.parse(edition)).not.toThrow();

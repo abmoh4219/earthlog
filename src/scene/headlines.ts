@@ -60,6 +60,11 @@ export const Cluster = z.object({
   context: z.object({ title: z.string(), url: z.url(), text: z.string() }).optional(),
   /** This story has its own short film this hour: films/<id>/ beside now.json (ADR-0020). */
   nowFilm: z.boolean().optional(),
+  /**
+   * Hard news only one outlet has reported so far, shown on Now as a plain card: its headline,
+   * its link and nothing else (scripts/news/lone.ts, ADR-0023).
+   */
+  card: z.boolean().optional(),
   /** Earthlog's film of the same story, from one of the last editions. */
   film: z.object({ date: z.iso.date(), slug: z.string(), title: z.string() }).optional(),
 });

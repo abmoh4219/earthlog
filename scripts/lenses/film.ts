@@ -14,6 +14,8 @@ import type {
   Scene,
 } from "../../src/scene/schema.ts";
 import { editChapters } from "./editor.ts";
+import { namesAny, privateInStory } from "./private-people.ts";
+import { titleCredit } from "./title.ts";
 
 export interface Shot {
   lon: number;
@@ -56,6 +58,8 @@ export function layerKey(l: LayerData): string {
 export interface FilmInput {
   date: string;
   story: EditionStory;
+  /** Who or what the film is about, when an article explains the story (not just its place). */
+  subject?: string | undefined;
   chapters: ChapterDraft[];
   layers: LayerData[];
   at: string;
@@ -64,6 +68,8 @@ export interface FilmInput {
 /**
  * "In the news": the outlets that reported the story that day (ADR-0017), each headline quoted
  * exactly and credited, with a panel linking to each article. Placed before the sources.
+ * A headline that names a private person is never quoted: another outlet's is, or none, and the
+ * panel keeps its link (docs/RESPONSIBLE-USE.md, rule 8).
  */
 export function withCoverage(chapters: ChapterDraft[], story: EditionStory): ChapterDraft[] {
   const coverage = story.coverage ?? [];
@@ -72,15 +78,27 @@ export function withCoverage(chapters: ChapterDraft[], story: EditionStory): Cha
   const before = chapters[at > 0 ? at - 1 : chapters.length - 1];
   const shot = before?.shot ?? chapters[0]?.shot ?? { lon: 0, lat: 20, range: SPACE };
   const name = (id: string) => outletById(id)?.name ?? id;
-  const quoted = coverage.slice(0, 3);
+  const people = privateInStory(
+    story,
+    coverage.map((c) => c.title),
+  );
+  const quoted = coverage.filter((c) => !namesAny(c.title, people)).slice(0, 3);
+  const outlets = coverage.slice(0, 6).map((c) => name(c.outlet));
   const chapter: ChapterDraft = {
     title: "In the news",
-    seconds: 6 + quoted.length * 5,
+    seconds: 6 + Math.max(1, quoted.length) * 5,
     shot: { ...shot, heading: (shot.heading ?? 0) - 12, motion: "still" },
-    beats: quoted.map((c) => ({
-      text: `${name(c.outlet)} headlined it: “${c.title}”`,
-      cites: [c.evidence],
-    })),
+    beats: quoted.length
+      ? quoted.map((c) => ({
+          text: `${name(c.outlet)} headlined it: “${c.title}”`,
+          cites: [c.evidence],
+        }))
+      : [
+          {
+            text: `Reported by ${outlets.length > 1 ? `${outlets.slice(0, -1).join(", ")} and ` : ""}${outlets.at(-1)}.`,
+            cites: coverage.slice(0, 6).map((c) => c.evidence),
+          },
+        ],
     panels: [
       {
         id: "coverage",
@@ -101,12 +119,20 @@ export function withCoverage(chapters: ChapterDraft[], story: EditionStory): Cha
 const iso = (t: number) => new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
 const SPACE = 2.2e7;
 
-export function buildFilm({ date, story, chapters: drafts, layers, at }: FilmInput): Scene {
+export function buildFilm({
+  date,
+  story,
+  subject,
+  chapters: drafts,
+  layers,
+  at,
+}: FilmInput): Scene {
   // How the outlets reported it, then the writing rules (ADR-0019): repeats, orphan pronouns,
   // broken quotes, clean clipping.
   const chapters = editChapters(withCoverage(drafts, story), {
     lens: story.lens,
     title: story.title,
+    subject,
   });
   const start = Date.parse(`${date}T00:00:00Z`);
   const total = chapters.reduce((s, c) => s + c.seconds, 0);
@@ -253,7 +279,7 @@ export function buildFilm({ date, story, chapters: drafts, layers, at }: FilmInp
     version: 1,
     id: `story-${date}-${story.slug}`,
     title: story.title,
-    subtitle: `${LENS_INFO[story.lens].label} · ${day}${story.update ? ` · Update, day ${story.update.day}` : ""}`,
+    subtitle: `${LENS_INFO[story.lens].label} · ${day}${story.update ? ` · Update, day ${story.update.day}` : ""}${titleCredit(story.title, story.coverage ?? [])}`,
     category: "daily",
     window: { start: iso(start), end: iso(end) },
     focus: iso(start),

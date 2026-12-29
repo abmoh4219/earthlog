@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Cluster, Headline, NowFile } from "../src/scene/headlines";
-import { ago, blindSpot, isLate, storiesIn, windowCounts } from "../src/scene/now";
+import { ago, blindSpot, cardsIn, isLate, storiesIn, windowCounts } from "../src/scene/now";
 
 const NOW = Date.parse("2026-11-08T12:00:00Z");
 const iso = (minutesAgo: number) =>
@@ -96,10 +96,59 @@ describe("stories in a window, at the moment of viewing", () => {
   });
 });
 
+describe("cards for hard news one outlet reported (ADR-0023)", () => {
+  const lone = [{ ...h("bangkokpost", 30), title: "Tourist bus overturns, 11 passengers injured" }];
+  const card = { ...cluster("card", lone, "disaster"), region: "Asia" as const, card: true };
+  const f = {
+    ...file,
+    headlines: [...file.headlines, ...lone],
+    clusters: [...file.clusters, card],
+  };
+  const ids = (cards: { cluster: Cluster }[]) => cards.map((c) => c.cluster.id);
+
+  it("lists them apart from the stories, which they never change or outnumber in the counts", () => {
+    expect(ids(cardsIn(f, "1h", NOW))).toEqual(["card"]);
+    expect(storiesIn(f, "1h", NOW).map((s) => s.cluster.id)).not.toContain("card");
+    expect(windowCounts(f, NOW)).toEqual(windowCounts(file, NOW));
+    expect(cardsIn(f, "1h", NOW + 2 * 3_600_000)).toEqual([]);
+  });
+
+  it("filters them by topic and region like stories", () => {
+    expect(ids(cardsIn(f, "24h", NOW, "disaster"))).toEqual(["card"]);
+    expect(cardsIn(f, "24h", NOW, "politics")).toEqual([]);
+    expect(ids(cardsIn(f, "24h", NOW, { regions: ["Asia"] }))).toEqual(["card"]);
+    expect(cardsIn(f, "24h", NOW, { regions: ["Africa"] })).toEqual([]);
+  });
+
+  it("makes it a story, not a card, once a second outlet has its own report", () => {
+    const both = [...lone, { ...h("bbc", 10), title: "Eleven hurt in Thailand coach accident" }];
+    const c = { ...cluster("card", both, "disaster"), card: true };
+    const g = { ...file, headlines: both, clusters: [c] };
+    expect(cardsIn(g, "24h", NOW)).toEqual([]);
+    expect(storiesIn(g, "24h", NOW).map((s) => s.cluster.id)).toEqual(["card"]);
+  });
+
+  it("keeps both links of one agency report, still as a card", () => {
+    const title = "Chinese foreign minister hails 'historic' year in US ties";
+    const wire = [
+      { ...h("hkfp", 20), title },
+      { ...h("france24", 30), title: "Chinese foreign minister hails ‘historic’ year in US ties" },
+    ];
+    const g = { ...file, headlines: wire, clusters: [{ ...cluster("w", wire), card: true }] };
+    expect(storiesIn(g, "24h", NOW)).toEqual([]);
+    const [only] = cardsIn(g, "24h", NOW);
+    expect(only?.headline.outlet).toBe("hkfp");
+    expect(only?.copies.map((x) => x.outlet)).toEqual(["france24"]);
+  });
+});
+
 describe("blind spots", () => {
   it("flags stories several outlets from one region reported", () => {
     expect(blindSpot(["bbc", "guardian", "dw"])).toBe("Europe");
+    expect(blindSpot(["mercopress", "jamaicaobserver"])).toBe("Latin America and the Caribbean");
+    expect(blindSpot(["mainichi", "hkfp"])).toBe("Asia");
     expect(blindSpot(["bbc", "aljazeera"])).toBeUndefined();
+    expect(blindSpot(["bbc", "batimes"])).toBeUndefined();
     expect(blindSpot(["bbc"])).toBeUndefined();
   });
 });

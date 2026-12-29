@@ -48,7 +48,7 @@ Researched 2026-11-04. Endpoints marked ✅ were called successfully from the de
 
 ## News outlets (verified 2026-11-08, ADR-0017)
 
-Read every three hours from each outlet's **official public RSS feed** (`pnpm news`, `.github/workflows/news.yml`). Only the **headline, the link and the time** are kept, for **72 hours** (`public/now/now.json`); never the article or its summary. Every headline is shown with the outlet's name and links to the outlet's own article; the edition credits each outlet with a link to its home page.
+Read on every news run (every 30 minutes) from each outlet's **official public RSS feed** (`pnpm news`, `.github/workflows/news.yml`). Only the **headline, the link and the time** are kept, for **72 hours** (`public/now/now.json`); never the article or its summary. Every headline is shown with the outlet's name and links to the outlet's own article; the edition credits each outlet with a link to its home page.
 
 | Outlet | Feed | Terms found | Notes |
 | --- | --- | --- | --- |
@@ -61,12 +61,35 @@ Read every three hours from each outlet's **official public RSS feed** (`pnpm ne
 | France 24 | `france24.com/en/rss` | Terms page blocked (**unverified**) | |
 | Sky News | `feeds.skynews.com/feeds/rss/world.xml` | Feed list at https://news.sky.com/info/rss; no terms stated; feed says "All Rights Reserved" (**unverified**) | |
 
+### Added on 29 December 2026 (feeds and terms checked that day)
+
+Freshness is what the feed held at 07:09 UTC: how many items, and how many of them from the last 24 hours.
+
+| Outlet | Feed | Items (24 h) | Owner | Terms found |
+| --- | --- | --- | --- | --- |
+| The Mainichi (Japan) | `mainichi.jp/rss/etc/english_latest.rss` | 20 (20) | The Mainichi Newspapers Co., private | RSS terms: "Use of our RSS service for commercial purposes is prohibited" (https://mainichi.jp/english/rss/); copyright page: permission needed "for all purposes other than personal or non-commercial" (https://mainichi.jp/english/info/copyright_en.html). **Non-commercial allowed.** Carries agency stories (AP, Kyodo) |
+| Bangkok Post (Thailand) | `bangkokpost.com/rss/data/thailand.xml` | 10 (10) | Bangkok Post PCL, listed company | **Explicitly allowed**: websites may republish the feeds' headlines and summaries with a link, but not news from AP, AFP and Reuters (https://www.bangkokpost.com/terms, section 7). So only the Thailand feed is read, never "world" or "top stories" |
+| Hong Kong Free Press | `hongkongfp.com/feed/` | 30 (9) | Non-profit, funded by readers | Feed linked from the site's menu; the terms page (https://hongkongfp.com/privacy-policy/) says nothing about headlines or RSS (**unverified**). Carries AFP stories, labelled |
+| MercoPress (Uruguay) | `en.mercopress.com/rss/` | 10 (6) | Not stated on its site (**unverified**) | Feeds page offers them to subscribers, with "a link back to the main article" (https://en.mercopress.com/feeds); no other terms found |
+| Buenos Aires Times (Argentina) | `batimes.com.ar/feed` | 100 (9) | Perfil, private | No terms page found; robots.txt lists the feed as a sitemap (**unverified**). Carries AFP and Bloomberg stories |
+| Jamaica Observer | `jamaicaobserver.com/app-feed-category/?category=international-news` (its world and Caribbean desk) | 25 (10) | ATL Group (Adam Stewart), private | **Explicitly allowed** for non-commercial use: credit the site, link straight to the article with no page in between, don't change the text, no advertising with it (https://www.jamaicaobserver.com/rssfeeds/) |
+| Premium Times (Nigeria) | `premiumtimesng.com/category/news/headlines/feed` (the main feed also carries paid "Promoted Stories") | 15 (12) | Published by Dapo Olorunyomi; no public funder or owner stated on its site (**unverified**) | No terms page found, only a copyright line (**unverified**) |
+| PNG Post-Courier (Papua New Guinea) | `postcourier.com.pg/feed/` | 10 (10) | News Corp Australia (majority) | No terms page found, only a copyright line (**unverified**) |
+
+Sport, culture and opinion items are left out where a feed marks them (`skip` in `src/scene/outlets.ts`).
+
+**AllAfrica republishes other newsrooms' articles** (Premium Times and DW were both seen on 29 December 2026). Its copy of an article we also have from its source is dropped (`scripts/news/reprints.ts`): one report is not two outlets agreeing.
+
+**Checked on 29 December 2026 and left out because of their terms:** RNZ ("for personal use only. No audio or text from these may be posted to a web site", https://www.rnz.co.nz/rss), The Straits Times (no display or linking on another website without permission, https://www.sph.com.sg/tnc/website), South China Morning Post (no automated access, metadata included, https://www.scmp.com/terms-conditions), The Times of India (no displaying or aggregating, https://timesofindia.indiatimes.com/rss.cms), The Indian Express (https://indianexpress.com/rss/), Deccan Herald (https://www.deccanherald.com/terms), Hindustan Times (https://www.hindustantimes.com/termsofuse), Dawn (https://dawn.com/news/1342354/reproduction-copyrights), The Japan Times (permission and a fee, https://japantimes.co.jp/republishing), Yonhap (https://en.yna.co.kr/aboutus/copyright), The Korea Herald, Taipei Times (https://www.taipeitimes.com/Service), Free Malaysia Today (https://www.freemalaysiatoday.com/disclaimers-copyright), Philippine Star (https://www.philstar.com/copyright-notice), Daily Maverick (https://www.dailymaverick.co.za/terms-and-conditions/), Africanews (https://www.euronews.com/terms-and-conditions), Buenos Aires Herald, Islands Business, The West Australian (https://thewest.com.au/terms), ABC News Australia (personal, non-commercial, no republishing without permission; read from an archived copy of https://help.abc.net.au/hc/en-us/articles/360001548096-ABC-Terms-of-Use). The Hindu's terms contradict themselves (credited non-commercial use allowed, automated collection and storing not: https://www.thehindu.com/termsofuse/), so it is out until it says yes. **State-owned, not added:** CNA (Mediacorp, Singapore) and Agência Brasil (EBC, Brazil).
+
 Not usable: Reuters (feeds closed in 2020), AP (no public feed, 403), CNN (feed frozen since 2023), NHK English (404). If any outlet objects, it is removed from `src/scene/outlets.ts`.
 
 | Gazetteer | Source | Licence |
 | --- | --- | --- |
-| Cities (3,089 with 100k+ people or a capital) | Natural Earth 10m populated places v5.1.2 | Public domain |
-| Regions (130: Gaza Strip, Darfur, US states…) | Wikipedia article coordinates (`prop=coordinates`) | Facts |
+| Cities (3,088 with 100k+ people or a capital) | Natural Earth 10m populated places v5.1.2 | Public domain |
+| Regions (131: Gaza Strip, Darfur, US states…) | Wikipedia article coordinates (`prop=coordinates`) | Facts |
+| States and provinces (2,821) | Natural Earth 10m admin-1 v5.1.2 | Public domain |
+| Towns of 100k+ people that Natural Earth lacks (1,603, e.g. Leverkusen) | Wikidata (`query.wikidata.org/sparql`: name, coordinates, country, population) | CC0 (https://www.wikidata.org/wiki/Wikidata:Licensing) |
 
 ## The living Earth on Now (verified 2026-11-09, ADR-0022)
 

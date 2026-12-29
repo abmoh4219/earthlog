@@ -23,6 +23,8 @@ import { lensFromTypes } from "../edition/lens.ts";
 import { fetchEntities, fetchQids } from "../edition/sources.ts";
 import { buildFilm, type ChapterDraft } from "../lenses/film.ts";
 import { LENS_FILMS } from "../lenses/index.ts";
+import { namesAny, privateInStory, withoutNames } from "../lenses/private-people.ts";
+import { cleanTitle, titleCredit } from "../lenses/title.ts";
 
 export interface NowFilm {
   scene: Scene;
@@ -59,17 +61,27 @@ export function dayReports(cluster: Cluster, byId: Map<string, Headline>, at: st
     .sort((a, b) => a.t.localeCompare(b.t)))
     if (!firstOf.has(h.outlet)) firstOf.set(h.outlet, h);
   const day = [...firstOf.values()];
+  // Headlines that name a private person are linked, never quoted (RESPONSIBLE-USE, rule 8).
+  const people = privateInStory(
+    { title: cluster.title, about: cluster.context?.text },
+    day.map((h) => h.title),
+  );
+  const quotable = day.filter((h) => !namesAny(h.title, people));
   const idOf = (h: Headline) => `news:${h.outlet}:${h.id}`;
-  const evidence: Evidence[] = day.map((h) => ({
-    id: idOf(h),
-    kind: "report",
-    source: `outlet:${h.outlet}`,
-    t: dayStart,
-    precision: "day",
-    label: `${name(h.outlet)}: ${h.title} (${h.t.slice(11, 16)} UTC)`,
-    url: h.url,
-    quote: h.title,
-  }));
+  const evidence = day
+    .map(
+      (h): Evidence => ({
+        id: idOf(h),
+        kind: "report",
+        source: `outlet:${h.outlet}`,
+        t: dayStart,
+        precision: "day",
+        label: `${name(h.outlet)}: ${h.title} (${h.t.slice(11, 16)} UTC)`,
+        url: h.url,
+        quote: h.title,
+      }),
+    )
+    .map((e) => withoutNames(e, people));
   const sources: Source[] = day.map((h) => ({
     id: `outlet:${h.outlet}`,
     name: name(h.outlet),
@@ -85,7 +97,29 @@ export function dayReports(cluster: Cluster, byId: Map<string, Headline>, at: st
     t: h.t,
     evidence: idOf(h),
   }));
-  return { all, date, dayStart, day, evidence, sources, coverage, idOf };
+  const dayLabel = new Date(dayStart).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  // The film is titled with the story's own title; one outlet's headline says whose it is.
+  const title = cleanTitle(cluster.title);
+  const when = `Now · ${dayLabel}${titleCredit(title, all)}`;
+  return {
+    all,
+    title,
+    when,
+    quotable,
+    people,
+    date,
+    dayStart,
+    day,
+    evidence,
+    sources,
+    coverage,
+    idOf,
+  };
 }
 
 /**
@@ -98,15 +132,14 @@ export function leadLine(
   preferred?: string,
 ): { text: string; headline: Headline } | undefined {
   const usable = day.filter((h) => !/\?\s*$/.test(h.title));
-  const h = usable.find((x) => x.title === preferred) ?? usable[0];
+  const h =
+    usable.find((x) => x.title === preferred || cleanTitle(x.title) === preferred) ?? usable[0];
   // Only questions ("After the midterms, where does the Republican Party stand?"): the news is
   // the question an outlet asks, quoted as asked.
   const asked = day[0];
   if (!h && asked) return { text: `${name(asked.outlet)} asks: “${asked.title}”`, headline: asked };
   if (!h) return undefined;
-  const statement = h.title
-    .replace(/^[^:]{2,32}:\s+(?=\S)/, (m) => (m.split(/\s+/).length <= 5 ? "" : m))
-    .replace(/[.!…\s]+$/, "");
+  const statement = cleanTitle(h.title).replace(/[.!…\s]+$/, "");
   return { text: `${statement}, ${name(h.outlet)} reports.`, headline: h };
 }
 
@@ -131,7 +164,7 @@ export async function buildLensFilm(
   const typeEntities = typeIds.length ? await fetchEntities(typeIds) : new Map();
   const labels = typeIds.map((t) => typeEntities.get(t)?.label ?? t);
   const lens: Lens = lensFromTypes(labels) ?? TOPIC_LENS[cluster.topic] ?? "general";
-  const lead = leadLine(r.day, cluster.title);
+  const lead = leadLine(r.quotable, cluster.title);
   const place = cluster.place;
   // Where it happened, lately: the other stories from the same country or region.
   const country = place?.country ? countries.find((c) => c.code === place.country) : undefined;
@@ -142,7 +175,7 @@ export async function buildLensFilm(
   const story = {
     slug: cluster.id,
     lens,
-    title: context.title,
+    title: r.title,
     summary: lead?.headline.title ?? cluster.title,
     about: context.text,
     article: {
@@ -185,13 +218,12 @@ export async function buildLensFilm(
   film.scene.beats = creditOutlets(film.scene.beats, [
     ...new Set([...r.day, ...lately.lately].map((h) => name(h.outlet))),
   ]);
-  const dayLabel = film.scene.subtitle.split(" · ").at(-1) ?? r.date;
   return {
     ...film,
     scene: {
       ...film.scene,
       id: `now-${cluster.id}`,
-      subtitle: `${LENS_INFO[lens].label} · Now · ${dayLabel}`,
+      subtitle: `${LENS_INFO[lens].label} · ${r.when}`,
     },
   };
 }
@@ -308,11 +340,12 @@ export async function buildPlaceFilm(
   const region = !country && place?.basis === "region" ? place.name : undefined;
   if (!place || (!country && !region)) return undefined;
   const r = dayReports(cluster, byId, at);
-  if (!r.day.length) return undefined;
+  // What was done to a private person is not told through a country's charts: the short film.
+  if (!r.day.length || r.people.length) return undefined;
   const label = country ? countryName(country) : (region ?? place.name);
   const title = (await canonicalTitle(label)) ?? label;
   const qid = (await fetchQids([title])).get(title);
-  const lead = leadLine(r.day, cluster.title);
+  const lead = leadLine(r.quotable, cluster.title);
   const others = r.day.filter((h) => h !== lead?.headline);
   const alsoBeats = others.length
     ? [
@@ -339,7 +372,7 @@ export async function buildPlaceFilm(
   const story = {
     slug: cluster.id,
     lens,
-    title: cluster.title,
+    title: r.title,
     summary: lead?.headline.title ?? cluster.title,
     article: {
       title,
@@ -372,14 +405,12 @@ export async function buildPlaceFilm(
   film.scene.beats = creditOutlets(film.scene.beats, [
     ...new Set([...r.day, ...lately].map((h) => name(h.outlet))),
   ]);
-  const titleFrom = r.all.find((h) => h.title === cluster.title);
-  const dayLabel = film.scene.subtitle.split(" · ").at(-1) ?? r.date;
   return {
     ...film,
     scene: {
       ...film.scene,
       id: `now-${cluster.id}`,
-      subtitle: `${TOPIC_LABEL[cluster.topic]} · Now · ${dayLabel}${titleFrom ? ` · headline from ${name(titleFrom.outlet)}` : ""}`,
+      subtitle: `${TOPIC_LABEL[cluster.topic]} · ${r.when}`,
     },
   };
 }
@@ -421,7 +452,7 @@ export function buildNowFilm(
   const home = place
     ? { lon: place.lon, lat: place.lat, range: place.basis === "country" ? 4.5e6 : 1.6e6 }
     : { lon: 10, lat: 25, range: 2.2e7 };
-  const lead = leadLine(r.day, cluster.title);
+  const lead = leadLine(r.quotable, cluster.title);
   const others = r.day.filter((h) => h !== lead?.headline).map((h) => name(h.outlet));
   const opening: ChapterDraft["beats"] = [];
   if (lead) opening.push({ text: lead.text, cites: [r.idOf(lead.headline)] });
@@ -475,7 +506,7 @@ export function buildNowFilm(
   const story = {
     slug: cluster.id,
     lens: "general",
-    title: context?.title ?? cluster.title,
+    title: r.title,
     summary: cluster.title,
     heat: cluster.heat,
     sources: r.day.length,
@@ -485,14 +516,11 @@ export function buildNowFilm(
     coverage: r.coverage,
   } satisfies EditionStory;
   const scene = buildFilm({ date: r.date, story, chapters, layers: [], at });
-  // A title that is one outlet's headline says whose it is.
-  const titleFrom = context ? undefined : r.all.find((h) => h.title === cluster.title);
-  const dayLabel = scene.subtitle.split(" · ").at(-1) ?? r.date;
   return {
     scene: {
       ...scene,
       id: `now-${cluster.id}`,
-      subtitle: `${TOPIC_LABEL[cluster.topic]} · Now · ${dayLabel}${titleFrom ? ` · headline from ${name(titleFrom.outlet)}` : ""}`,
+      subtitle: `${TOPIC_LABEL[cluster.topic]} · ${r.when}`,
     },
     evidence,
     sources,

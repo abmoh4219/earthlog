@@ -10,17 +10,21 @@ import { Edition } from "../src/scene/edition.ts";
 import { nearestCountry } from "../src/scene/geo.ts";
 import { type Cluster, type Headline, NowFile } from "../src/scene/headlines.ts";
 import { heatOf, normalise } from "../src/scene/hot.ts";
+import { worthListing } from "../src/scene/now.ts";
 import { OUTLETS } from "../src/scene/outlets.ts";
 import { regionOf } from "../src/scene/regions.ts";
 import { Country, LayerData, Scene } from "../src/scene/schema.ts";
 import { validateBundle } from "../src/scene/validate.ts";
+import { independentOutlets } from "../src/scene/wire.ts";
 import { ROOT, readJson, USER_AGENT, writeJson } from "./bake/lib.ts";
 import { layerKey } from "./lenses/film.ts";
 import { clusterHeadlines } from "./news/cluster.ts";
 import { findContext, matchFilms } from "./news/context.ts";
 import { parseFeed } from "./news/feeds.ts";
 import { buildLensFilm, buildNowFilm, buildPlaceFilm, type NowFilm } from "./news/film.ts";
+import { commonWords, pickCards } from "./news/lone.ts";
 import { type Gazetteer, makePlacer } from "./news/place.ts";
+import { withoutReprints } from "./news/reprints.ts";
 import { topicOf } from "./news/topic.ts";
 import { report } from "./report.ts";
 
@@ -34,31 +38,39 @@ const known = new Map<string, Headline>(
   previous.success ? previous.data.headlines.map((h) => [h.id, h]) : [],
 );
 
-const status: NowFile["outlets"] = [];
-for (const outlet of OUTLETS) {
-  try {
+// All feeds are asked at once (each outlet has its own server), so a slow or dead one costs the
+// run its own 20 seconds at most, however many outlets there are.
+const feeds = await Promise.allSettled(
+  OUTLETS.map(async (outlet) => {
     const res = await fetch(outlet.feed, {
       headers: { "user-agent": USER_AGENT },
       signal: AbortSignal.timeout(20_000),
     });
     if (!res.ok) throw new Error(`${res.status}`);
-    const items = parseFeed(await res.text(), outlet.id, seen);
-    for (const h of items) {
-      const before = known.get(h.id);
-      // First sight wins: a re-dated item keeps the time we first saw it.
-      known.set(h.id, before ? { ...h, seen: before.seen } : h);
-    }
-    status.push({ id: outlet.id, ok: true, items: items.length });
-    console.log(`  ${outlet.name}: ${items.length} headlines`);
-  } catch (err) {
+    return parseFeed(await res.text(), outlet.id, seen, outlet.skip);
+  }),
+);
+const status: NowFile["outlets"] = [];
+OUTLETS.forEach((outlet, i) => {
+  const feed = feeds[i];
+  if (feed?.status !== "fulfilled") {
+    const err: unknown = feed?.reason;
     status.push({ id: outlet.id, ok: false, items: 0 });
     console.log(`  ${outlet.name}: failed (${err instanceof Error ? err.message : String(err)})`);
+    return;
   }
-}
+  for (const h of feed.value) {
+    const before = known.get(h.id);
+    // First sight wins: a re-dated item keeps the time we first saw it.
+    known.set(h.id, before ? { ...h, seen: before.seen } : h);
+  }
+  status.push({ id: outlet.id, ok: true, items: feed.value.length });
+  console.log(`  ${outlet.name}: ${feed.value.length} headlines`);
+});
 
-const headlines = [...known.values()]
-  .filter((h) => now - Date.parse(h.t) <= KEEP_MS)
-  .sort((a, b) => b.t.localeCompare(a.t));
+const headlines = withoutReprints(
+  [...known.values()].filter((h) => now - Date.parse(h.t) <= KEEP_MS),
+).sort((a, b) => b.t.localeCompare(a.t));
 
 const gazetteer = (await readJson(join(ROOT, "scripts", "news", "places.json"))) as Gazetteer;
 const countries = z
@@ -73,7 +85,12 @@ const clusters: Cluster[] = groups
   .map((g, i): Cluster => {
     const oldest = [...g.headlines].sort((a, b) => a.t.localeCompare(b.t));
     const outlets = [...new Set(oldest.map((h) => h.outlet))];
-    const place = placer.place(g.headlines.map((h) => h.title));
+    const topic = topicOf(g.headlines);
+    // Where it happened, or nothing: a wrong place costs more than a missing one.
+    const place = placer.where(
+      g.headlines.map((h) => h.title),
+      topic,
+    );
     // The reader's region (ADR-0023): the country's; for a region without one (the Gaza Strip,
     // the Strait of Hormuz), the nearest country's.
     const country = place
@@ -89,7 +106,7 @@ const clusters: Cluster[] = groups
       outlets,
       first: oldest[0]?.t ?? seen,
       last: g.headlines[0]?.t ?? seen,
-      topic: topicOf(g.headlines),
+      topic,
       ...(place ? { place } : {}),
       ...(region ? { region } : {}),
       heat: heat[i] ?? 0,
@@ -151,6 +168,7 @@ console.log(
 const filmsDir = join(ROOT, "public", "now", "films");
 await rm(filmsDir, { recursive: true, force: true });
 const byId = new Map(headlines.map((h) => [h.id, h]));
+const told = (c: Cluster) => c.headlines.flatMap((id) => byId.get(id) ?? []);
 const since = now - 24 * 3_600_000;
 const kinds = { lens: 0, place: 0, short: 0 };
 let made = 0;
@@ -185,7 +203,7 @@ for (const c of clusters) {
     }
   };
   if (c.context) await attempt("lens", () => buildLensFilm(c, byId, countries, seen, clusters));
-  const agreed = c.outlets.length >= 2;
+  const agreed = independentOutlets(told(c)).length >= 2;
   if (agreed && (c.place?.country || c.place?.basis === "region"))
     await attempt("place", () => buildPlaceFilm(c, byId, clusters, countries, seen));
   if (agreed) await attempt("short", async () => buildNowFilm(c, byId, seen));
@@ -205,10 +223,33 @@ console.log(
   `  films: ${made} made (${kinds.lens} by a lens, ${kinds.place} by place, ${kinds.short} short)`,
 );
 
+// Hard news one outlet has reported so far: a plain card on Now, no film (ADR-0023). Decided
+// last, once it is known which lone reports are stories through their own article.
+// Every candidate is compared with every headline, so each headline is read once.
+const once = <T>(read: (text: string) => T) => {
+  const known = new Map<string, T>();
+  return (text: string): T => {
+    if (!known.has(text)) known.set(text, read(text));
+    return known.get(text) as T;
+  };
+};
+const picked = pickCards(
+  clusters.filter((c) => !worthListing(c, told(c))),
+  headlines,
+  {
+    common: commonWords(headlines.map((h) => h.title)),
+    mask: once((text) => placer.mask(text)),
+    country: once((text) => placer.place([text])?.country),
+  },
+  now,
+);
+for (const c of picked) c.card = true;
+console.log(`  cards: ${picked.length} lone reports shown as cards`);
+
 const file = NowFile.parse({ version: 1, generatedAt: seen, outlets: status, headlines, clusters });
 const bytes = await writeJson(FILE, file, false);
 
-const multi = clusters.filter((c) => c.outlets.length > 1);
+const multi = clusters.filter((c) => independentOutlets(told(c)).length > 1);
 console.log(
   `✓ ${headlines.length} headlines, ${clusters.length} stories (${multi.length} told by 2+ outlets) → public/now/now.json (${(bytes / 1024).toFixed(0)} KB)`,
 );

@@ -5,6 +5,7 @@
 // the last two hours that at least three outlets reported within that window.
 import type { Headline } from "./headlines.ts";
 import { headlineSignals, newsworthiness, reasonsOf } from "./newsworthy.ts";
+import { independentOutlets } from "./wire.ts";
 
 const HOUR = 3_600_000;
 export const BREAKING_WINDOW_H = 2;
@@ -23,18 +24,14 @@ export function heatOf(headlines: Headline[], now: number): Heat {
   const times = headlines.map((h) => Date.parse(h.t));
   const first = Math.min(...times);
   const last = Math.max(...times);
-  const recent = new Set(
-    headlines.filter((h) => now - Date.parse(h.t) <= 3 * HOUR).map((h) => h.outlet),
-  );
+  const recent = independentOutlets(headlines.filter((h) => now - Date.parse(h.t) <= 3 * HOUR));
   const fade = Math.exp(-Math.max(0, now - last) / (10 * HOUR));
   const signals = headlineSignals(headlines);
-  const raw = (newsworthiness(signals) + 1.5 * recent.size) * fade;
-  const early = new Set(
-    headlines
-      .filter((h) => Date.parse(h.t) - first <= BREAKING_WINDOW_H * HOUR)
-      .map((h) => h.outlet),
+  const raw = (newsworthiness(signals) + 1.5 * recent.length) * fade;
+  const early = independentOutlets(
+    headlines.filter((h) => Date.parse(h.t) - first <= BREAKING_WINDOW_H * HOUR),
   );
-  const breaking = now - first <= BREAKING_WINDOW_H * HOUR && early.size >= BREAKING_OUTLETS;
+  const breaking = now - first <= BREAKING_WINDOW_H * HOUR && early.length >= BREAKING_OUTLETS;
   return { raw, breaking, why: reasonsOf(signals) };
 }
 

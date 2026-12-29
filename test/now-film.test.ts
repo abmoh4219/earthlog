@@ -60,7 +60,9 @@ describe("a film for a Now story", () => {
       "In the news",
       "Sources",
     ]);
-    expect(film?.scene.title).toBe("2026 Kraków shooting");
+    // The story's own title, credited to its outlet: never the article's name.
+    expect(film?.scene.title).toBe(cluster.title);
+    expect(film?.scene.subtitle).toMatch(/headline from /);
   });
 
   it("quotes only the film's day, one headline per outlet, at day precision", () => {

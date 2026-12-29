@@ -431,6 +431,27 @@ Wikipedia alone was one source: slower than the news and missing whole regions. 
 
 196 real headlines recorded from the eight feeds on 8 November 2026: the Krakow shooting is one story from six outlets (Al Jazeera's headline joins without naming Krakow) placed in Kraków; the Egypt train crash one story from four outlets despite different tolls; unrelated stories that share a country or a theme stay apart; the Kenyan cult leader's sentencing on 6 November matches BBC and AllAfrica.
 
+### Update (29 December 2026): eight outlets from four more regions
+
+- **Eight outlets added**, sixteen in all: The Mainichi (Japan), Bangkok Post, Hong Kong Free Press, MercoPress (Uruguay), Buenos Aires Times, Jamaica Observer, Premium Times (Nigeria) and PNG Post-Courier. Five of the first eight are based in Europe, and none was in Asia, Latin America or Oceania. Outlets' regions gain "Latin America and the Caribbean". Feeds, owners and terms: docs/DATA-SOURCES.md.
+- **The terms chose, not the reputation.** RNZ, The Straits Times, South China Morning Post, Yonhap, Dawn, The Japan Times and others forbid showing their headlines, so they are out. Three of the eight allow our use in writing (Bangkok Post, Jamaica Observer, The Mainichi for non-commercial use); MercoPress offers its feeds with a link back; for the other four no terms were found, as with Sky News, and the promise stands: an outlet that objects is removed. State-owned outlets (CNA, Agência Brasil) were not added.
+- **A copy is not a second report.** AllAfrica republishes other outlets' articles; its copy of a headline we have from the source is dropped (`scripts/news/reprints.ts`).
+- **Only news.** Where one feed mixes desks, sport, culture and opinion items are left out (`skip` in `src/scene/outlets.ts`).
+- **Feeds are read at the same time**, so a dead one costs the run at most its own 20 seconds.
+- **Measured on 29 December 2026** (same code and starting data, old list against new): stories told by two or more outlets in the 72 hours kept rose from 42 to 53; the last 24 hours list 37 stories instead of 32, 28 of them told by two or more outlets instead of 20.
+- **Cost:** the free outlets that allow this are smaller, and publish mostly about their own country: on that day they confirmed Caribbean, Latin American and Nigerian stories, but no more Asian ones. Agency copy (AFP, AP) appears in several of them, so two outlets can still rest on one agency's report.
+
+### Update (29 December 2026): the place shown is where it happened, or none
+
+Now showed news from Papua New Guinea in the United Kingdom, a Manipur killing in the Philippines and Trump blaming Cuba in Cuba: any place a headline named could be the story's place.
+
+- **Two questions, two answers** (`scripts/news/place.ts`). `place` is still what a story is *about*: it tells stories apart and helps match articles, and is never shown. **`where` is what Now shows**: only a place the headlines tie to the event ("in Taiz", "strikes on Kyiv", "Peru landslide", "Kenya declares…", a feed's "Nigeria:"). Who acts, who is blamed, topics, borders, plans, reactions and names with a place in them ("Monroe Doctrine", "Man City") don't count.
+- **In doubt, none.** The headlines must agree on the country (60% of what they say) and enough of them must say it; a feed's country that contradicts the headline voids it; a name shared by two places (Punjab, Georgia) needs its country named; live pages are not read; sport needs "in …".
+- **Towns and states:** 2,821 states and provinces and 1,603 towns were added, read by `where` only, so grouping, article matching and the daily game don't meet them. Three towns in one headline give the country.
+- **Towns in disputed areas** (Srinagar, Sevastopol, Bethlehem, Jerusalem…) are shown without a country, as regions already were.
+- **Measured** on 301 stories placed by hand (`test/fixtures/headline-places-2026-12.json`). On the 70 set aside: wrong 12 → 1, missing 2 → 11 when first scored; on 82 more from 8 November: wrong 11 → 1, missing 0 → 9.
+- **Cost:** fewer stories have a point, and those told by two outlets get the short film instead of the place film. The rules read English headlines only.
+
 ---
 
 ## ADR-0018: "Now": the outlets' stories, live while the page is open
@@ -469,7 +490,7 @@ The editions explain yesterday; readers also want to know what is happening, wit
 - **A quality check** (`captionIssues`) runs on every film and reports repeats, orphan sentences, broken quotes, cuts and stray punctuation in the run log and the nightly health report.
 - **Lens fixes found by reading every caption of a day**: future elections show no results (a 2028 race never borrows 2026's); "none of the races had been called" instead of "Democrats won 0, Republicans 0"; "worked for" an employer, "in" a place; casualty figures only with numbers, one side and the other, attributed; "most in Turkish (14)" no longer shown.
 - **Multi-source films**: when outlets reported the story that day (ADR-0017), the film gets an "In the news" chapter quoting each outlet's headline exactly, credited, with a panel of links.
-- **Context for "Now"**: each hour the hottest stories get a background card, the lead of the Wikipedia article their headlines name (every word of the title must appear in the headlines; places, regions, lists and year pages never qualify; CC BY-SA, linked to the exact revision), and a link to Earthlog's film when one of the last week's editions told the same story.
+- **Context for "Now"**: each hour the hottest stories get a background card, the lead of the Wikipedia article their headlines name (the title's words must be in the headlines, and the article's own lead must fit the story: a different thing with the same name, a place, a people, a yearly institution, or a person only mentioned or named for their office is refused; when unsure, no article; CC BY-SA, linked to the exact revision), and a link to Earthlog's film when one of the last week's editions told the same story.
 - **Films read the exact Current events revision their edition was built from**, and refuse to run if an item no longer reads as quoted (`editionPortalRevision`, `newsMismatches`).
 
 ### Why
@@ -489,7 +510,7 @@ Reading them also exposed a real fault: news evidence ids count items in a revis
 
 - Each hour, every Now story of the last 24 hours that can be explained gets a film (up to 120; `scripts/news/film.ts`), with no AI. A story whose headlines name a Wikipedia article (ADR-0019) is typed through Wikidata and filmed by that article's lens, like an edition story: a person's life across the globe, a conflict's week and figures, a company's numbers, an event's facts on record, with their maps, charts and panels. It opens on the news itself as an outlet reported it ("…, France 24 reports."). A story no article explains but whose place is known is filmed by its place, with the place's article as background (never presented as the story): the news as reported and who else reported it; the country in World Bank charts and against its region (all topics but sports and culture); "Lately in <country>", the other stories placed there over the last three days, each cited with its own date; "About <country>" and its record from Wikipedia and Wikidata. Regions without a country (the Strait of Hormuz, the Gaza Strip) are filmed the same way without the charts. Only a story told by two or more outlets that names no place gets the short headlines film; a single report naming neither a place nor a subject gets none, because there is nothing to analyse beyond its headline. Every caption is cited and every film passes the same validator as edition films; a lens film that fails falls back to the short film. Downloads are cached between hourly runs (about a minute when warm).
 - Films are built in story time like edition films. The film's day is the day of its latest headline; only that day's headlines are quoted, cited at day precision with the exact time kept in the label, so every citation falls inside the film's window. Edition films cite their outlets' headlines the same way.
-- When a film's title is one outlet's headline (no Wikipedia article explains the story), its subtitle says whose headline it is.
+- A film is titled with its story's own title, never an article's name. When that is one outlet's headline, the subtitle says whose, if that headline is among the story's stored ones.
 - The films are written beside `now.json` (`films/<story>/`) and published with it to the `now-data` branch (ADR-0018). `/now/film?id=<story>` loads one in the browser (side branch first, deployed copy second) and says plainly when a film has been replaced by a newer hour.
 - The Now list offers "Watch the film" for stories with a film this hour, and "Earlier on Earthlog" for an edition's film of the same story.
 
@@ -519,7 +540,7 @@ Editions waited for Wikipedia's most-read list, and ranked stories mostly by how
 - **Editions never wait.** Yesterday's edition is built at 00:40 UTC from the outlets' headlines and Current events. Built without the most-read list, it says so (`mostRead: false`), and the 11:30 and 17:30 runs rebuild it once the list is published (within two days, while the outlets' headlines are still kept).
 - **Stories found by the outlets:** a story two or more outlets reported that day, that neither Wikipedia list had, joins the edition (`foundBy: "outlets"`), titled by its headline and filmed the way a Now story is (the article its headlines name, else its place, else the short film), from the headlines stored in the edition. If its headlines were partly credited to another story, or it happened in the same city or region as one, it is that story: its outlets join that story's coverage. A story found by the outlets the day after an edition story in the same city, sharing a word, is that story's update.
 - **Now lists what Earthlog can explain or the newsrooms agree on:** a story with a film, or one told by two or more outlets. A lone report with nothing to explain (an opinion piece, a feature) stays in the data for editions to credit, but is not listed.
-- **Finding a story's article** searches the subject before a headline's colon ("Ebola: …"), the proper names the headlines repeat ("Lisa Nandy"), a COP summit by its number, then telling words and a headline. A full name found from one word ("Messi" → "Lionel Messi") must be a person's; a label finds the subject itself ("Ebola" → "Ebola disease"); asides naming a country are accepted ("Republican Party (United States)"); disambiguation written as prose is refused.
+- **Finding a story's article** searches the subject before a headline's colon ("Ebola: …"), the proper names the headlines repeat ("Lisa Nandy"), a COP summit by its number, then telling words and a headline. A full name found from one word ("Messi" → "Lionel Messi") must be a person's; a label finds the subject itself, but not a disease for an outbreak: for a disease or a yearly institution, this year's event article is searched instead ("2026 Ebola epidemic"), and at most 200 stories are looked up per run; asides naming a country are accepted ("Republican Party (United States)"); disambiguation written as prose is refused.
 - Lens films of Now stories also get "Lately in <country>" when the place is known.
 
 ### Why
@@ -580,6 +601,19 @@ The rule for what is news must not depend on how a feed writes its headlines. Fi
 ### Cost
 
 Lone reports about local news, however important there, wait for a second outlet. Preferences don't follow a reader across devices.
+
+### Update (29 December 2026): a card for hard news one outlet has reported so far
+
+With the article matching fixed, the 24 hour view fell from about 64 stories to 37, and real news went with the bogus. The rule above stays: only a confirmed story is listed as a story. A lone report of hard news now gets a **card** below them, chosen by `scripts/news/lone.ts`:
+
+- **What a card is:** the outlet's headline exactly as published, linking straight to its article, its age, the place if known, and "Reported by one outlet so far". No film, no background, no reasons, never "breaking". When a second outlet reports the event, the next run makes it a story by itself.
+- **Which reports:** the headline must say that something happened (deaths, disasters, violence, courts, laws, posts, closures). Left out: questions, explainers, live pages, videos, opinion, features, sport, showbiz, statements and plans ("warns", "urges", "says"), reports whose event another outlet's headline seems to tell already (then "one outlet" would be false), and any headline about crime or death that may name a private person, because we may not reword it. In doubt, out.
+- **How many:** at most 20 in 24 hours and 4 per outlet, preferring fresh, placed and many people affected; shown newest first, because they have no rank.
+- **The tabs and chips count stories only.** A number that mixed both would present unconfirmed reports as stories; the cards have their own count beside their heading. Filters work on both. On the globe a card is the smallest point.
+
+**One agency report is one report** (`src/scene/wire.ts`): outlets whose headlines are the same text, word for word and in order (80%), count once for listing, films, heat, "breaking" and "Reported by N outlets", on Now and in editions. Every link stays visible. A report several outlets carried gets a card even when it is a statement ("SpaceX says it slowed Starlink in Ukraine …", three outlets): its card says who else carried it.
+
+**Cost:** a headline is all the rule can judge by, so some real news is left out, and two outlets that word one event very differently can still leave a card saying "one outlet" until grouping improves.
 
 ## ADR-0024: Reasons to come back: the daily game, following stories, history
 

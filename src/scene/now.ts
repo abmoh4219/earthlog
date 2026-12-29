@@ -6,6 +6,7 @@ import { heatOf, normalise } from "./hot.ts";
 import { outletById, type Region } from "./outlets.ts";
 import type { Region as WorldRegion } from "./regions.ts";
 import type { Topic } from "./topics.ts";
+import { independentOutlets } from "./wire.ts";
 
 /** What the reader narrowed the news to: topics and regions (any of each; empty = all). */
 export interface NowFilter {
@@ -39,12 +40,14 @@ export interface NowStory {
 }
 
 /**
- * Whether a story belongs on Now (ADR-0021): two or more outlets told it, or a lone report
- * names a subject with its own Wikipedia article and was filmed through it. A lone local
- * headline is not news enough, however many a feed publishes.
+ * Whether a story is confirmed on Now (ADR-0021): two or more outlets each reported it (one
+ * agency's report carried by two counts once), or a lone report names a subject with its own
+ * Wikipedia article and was filmed through it.
  */
-export function worthListing(cluster: Cluster): boolean {
-  return cluster.outlets.length >= 2 || (cluster.nowFilm === true && !!cluster.context);
+export function worthListing(cluster: Cluster, headlines: readonly Headline[]): boolean {
+  return (
+    independentOutlets(headlines).length >= 2 || (cluster.nowFilm === true && !!cluster.context)
+  );
 }
 
 /** Stories with at least one headline in the window, hottest first; optionally filtered. */
@@ -60,9 +63,10 @@ export function storiesIn(
     if (!passes(cluster, filter)) return [];
     // Earthlog lists what it can explain or what the newsrooms agree on (ADR-0021): a story
     // with a film, or one told by two or more outlets. A lone report with nothing to explain
-    // (an opinion piece, a feature) stays in the data, for editions to credit, but not here.
-    if (!worthListing(cluster)) return [];
+    // (an opinion piece, a feature) stays in the data, for editions to credit, but not here;
+    // hard news from one outlet is a card (cardsIn).
     const all = cluster.headlines.flatMap((id) => byId.get(id) ?? []);
+    if (!worthListing(cluster, all)) return [];
     const inside = all.filter((h) => Date.parse(h.t) >= since && Date.parse(h.t) <= now);
     if (!inside.length) return [];
     const outlets = [
@@ -89,7 +93,48 @@ export function storiesIn(
     );
 }
 
-/** How many stories each window holds (for the tabs). */
+/** Hard news one outlet has reported so far: a headline and its link, never a film. */
+export interface NowCard {
+  cluster: Cluster;
+  /** The report shown: the newest in the window. */
+  headline: Headline;
+  /** The same agency report in other outlets, one headline each. */
+  copies: Headline[];
+}
+
+/** The lone reports with a card in a window, newest first (ADR-0023). They have no rank. */
+export function cardsIn(
+  file: NowFile,
+  window: NowWindow,
+  now: number,
+  filter?: Topic | NowFilter,
+): NowCard[] {
+  const byId = new Map(file.headlines.map((h) => [h.id, h]));
+  const since = now - HOURS[window] * HOUR;
+  return file.clusters
+    .flatMap((cluster): NowCard[] => {
+      if (!cluster.card || !passes(cluster, filter)) return [];
+      const all = cluster.headlines
+        .flatMap((id) => byId.get(id) ?? [])
+        .sort((a, b) => b.t.localeCompare(a.t));
+      if (worthListing(cluster, all)) return [];
+      const [headline, ...rest] = all.filter(
+        (h) => Date.parse(h.t) >= since && Date.parse(h.t) <= now,
+      );
+      if (!headline) return [];
+      const copies = rest.filter(
+        (h, i) =>
+          h.outlet !== headline.outlet && rest.findIndex((x) => x.outlet === h.outlet) === i,
+      );
+      return [{ cluster, headline, copies }];
+    })
+    .sort((a, b) => b.headline.t.localeCompare(a.headline.t));
+}
+
+/**
+ * How many stories each window holds (for the tabs). Cards aren't
+ * stories yet, so they are counted apart, beside their own heading.
+ */
 export function windowCounts(
   file: NowFile,
   now: number,
