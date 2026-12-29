@@ -54,7 +54,7 @@ function ClockHud({
         </h1>
         <p className="mt-1.5 text-sm text-dust/70 md:text-base">{scene.subtitle}</p>
         {/* Results and reports fill in for days: say when this film read its sources. */}
-        <p className="font-medium mt-1 text-xs text-dust/45">
+        <p className="font-medium mt-1 text-xs text-dust/70">
           Data as of {asOf(scene.generatedBy.at)}
         </p>
       </div>
@@ -148,7 +148,7 @@ function StoryHud({
         </h1>
         <p className="mt-1.5 text-sm text-dust/70 md:text-base">{scene.subtitle}</p>
         {/* Results and reports fill in for days: say when this film read its sources. */}
-        <p className="font-medium mt-1 text-xs text-dust/45">
+        <p className="font-medium mt-1 text-xs text-dust/70">
           Data as of {asOf(scene.generatedBy.at)}
         </p>
         {follow && <FollowButton target={follow} className="pointer-events-auto mt-2" />}

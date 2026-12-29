@@ -232,6 +232,8 @@ export function createFlag(
             backgroundPadding: new C.Cartesian2(8, 5),
             verticalOrigin: C.VerticalOrigin.CENTER,
             pixelOffset: new C.Cartesian2(14, 0),
+            // On top of a nearer stretch of border; still hidden once it is behind the Earth.
+            disableDepthTestDistance: 5_000_000,
             show: false,
           })
         : undefined;

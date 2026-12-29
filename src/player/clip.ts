@@ -286,13 +286,26 @@ export function recordClip(
     top.addColorStop(1, "rgba(0,0,0,0)");
     ctx.fillStyle = top;
     ctx.fillRect(0, 0, W, H * 0.25);
-    const bottom = ctx.createLinearGradient(0, H * 0.6, 0, H);
+    // The caption's lines are needed first: the dark behind it starts above the first one,
+    // and is deep enough there for 4.5:1 even over a white flag.
+    const pad = vertical ? 40 : 48;
+    const lh = vertical ? 42 : 36;
+    const captionFont = `500 ${vertical ? 32 : 28}px ${font}`;
+    const beat = scene.beats[activeBeatIndex(clock.t, scene.beats)];
+    ctx.font = captionFont;
+    const lines = beat ? wrap(ctx, beat.text, W - pad * 2 - (vertical ? 0 : 160)) : [];
+    const y0 = H - pad - 70 - lines.length * lh;
+    const fade = beat ? y0 - 90 : H * 0.6;
+    const bottom = ctx.createLinearGradient(0, fade, 0, H);
     bottom.addColorStop(0, "rgba(0,0,0,0)");
+    if (beat) {
+      bottom.addColorStop(45 / (H - fade), "rgba(0,0,0,0.3)");
+      bottom.addColorStop(85 / (H - fade), "rgba(0,0,0,0.7)");
+    }
     bottom.addColorStop(1, "rgba(0,0,0,0.85)");
     ctx.fillStyle = bottom;
-    ctx.fillRect(0, H * 0.6, W, H * 0.4);
+    ctx.fillRect(0, fade, W, H - fade);
 
-    const pad = vertical ? 40 : 48;
     ctx.textBaseline = "top";
     ctx.fillStyle = "rgba(154,217,255,0.85)";
     ctx.font = `500 ${vertical ? 18 : 15}px ${font}`;
@@ -343,12 +356,8 @@ export function recordClip(
     if (!vertical) drawLegend(ctx, bundle.layers[legendIndex], pad, H - pad - 150, font);
 
     // The caption, with its citation count.
-    const beat = scene.beats[activeBeatIndex(clock.t, scene.beats)];
     if (beat) {
-      ctx.font = `500 ${vertical ? 32 : 28}px ${font}`;
-      const lines = wrap(ctx, beat.text, W - pad * 2 - (vertical ? 0 : 160));
-      const lh = vertical ? 42 : 36;
-      const y0 = H - pad - 70 - lines.length * lh;
+      ctx.font = captionFont;
       ctx.fillStyle = "#ffffff";
       ctx.shadowColor = "rgba(0,0,0,0.8)";
       ctx.shadowBlur = 8;
