@@ -1,6 +1,6 @@
 # Home, list and film: build spec
 
-29 December 2026. **Waiting for Abdelah's yes before anything here is built.** Look at `.cache/design/final/overview-phone.png` and `overview-desk.png` first. The mockup is `.cache/design/final/index.html?v=<view>&k=<story>` (views are listed at the end). Where this page and `identity.md` differ, this page wins.
+29 December 2026. **Abdelah said yes on 29 December: build it, the flag in today's films first.** Look at `.cache/design/final/overview-phone.png` and `overview-desk.png` first. The mockup is `.cache/design/final/index.html?v=<view>&k=<story>` (views are listed at the end). Where this page and `identity.md` differ, this page wins.
 
 Marked **[untested]**: a proposal nobody has rendered or run yet.
 
