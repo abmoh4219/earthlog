@@ -1,0 +1,998 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-cuba",
+  "title": "Cuba",
+  "subtitle": "Conflict · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:01:41Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -92.34177222,
+    "south": 15.133019440000002,
+    "east": -72.34177222,
+    "north": 31.13301944
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-28T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-28T00:00:24Z",
+      "until": "2026-12-28T00:00:41Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-28T00:00:32Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:41Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:41Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": -44.341772219999996,
+      "lat": 13.467311664,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:31Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "lon": -81.68428725917715,
+      "lat": 22.29863767487674,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:37Z",
+      "lon": -81.68428725917715,
+      "lat": 22.29863767487674,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:40Z",
+      "lon": -81.68428725917715,
+      "lat": 22.29863767487674,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:45Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:55Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:04Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:08Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:01:10Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:12Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:15Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:24Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:33Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:36Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:37Z",
+      "lon": -82.34177222,
+      "lat": 22.44551944,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:41Z",
+      "lon": -107.34177222,
+      "lat": 22.44551944,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+      "cites": [
+        "wiki:2026-12-28:1"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:08Z",
+      "text": "On December 28, 2026, U.S. President Donald Trump announced that his administration had launched strikes against Cuba \"to eliminate its offensive drone and missile program\".",
+      "cites": [
+        "wiki:rev:1393813136:258"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:16Z",
+      "text": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean.",
+      "cites": [
+        "wiki:rev:1393813136:0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "text": "On the map: Havana Harbor, Cuba, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-28:1"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "text": "Readers also turned to Miguel Díaz-Canel (136,104), Fidel Castro (121,038), Raúl Castro (96,979).",
+      "cites": [
+        "views:en:Miguel_Díaz-Canel:2026-12-28",
+        "views:en:Fidel_Castro:2026-12-28",
+        "views:en:Raúl_Castro:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "text": "288,592 people read about it on 28 December 2026: about 75× the usual.",
+      "cites": [
+        "views:en:Cuba:2026-12-28",
+        "views:en:Cuba:prior"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:49Z",
+      "text": "Read in 11 languages; after English, most in German (83,365).",
+      "cites": [
+        "views:en:Cuba:2026-12-28",
+        "views:de:Kuba:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:57Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Kuba:2026-12-28",
+        "views:fr:Cuba:2026-12-28",
+        "views:ja:キューバ:2026-12-28",
+        "views:pl:Kuba:2026-12-28",
+        "views:it:Cuba:2026-12-28",
+        "views:es:Cuba:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:05Z",
+      "text": "Reported by CNN and CBS News.",
+      "cites": [
+        "wiki:2026-12-28:1",
+        "wiki:2026-12-28:3"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:13Z",
+      "text": "BBC News headlined it: “Why has the US launched an attack on Cuba?”",
+      "cites": [
+        "news:bbc:9d4664d1af0e"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:20Z",
+      "text": "Al Jazeera headlined it: “Major airlines halt flights to Cuba after US air strikes”",
+      "cites": [
+        "news:aljazeera:87711db4aa64"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:27Z",
+      "text": "France 24 headlined it: “US lawmakers warn against military action in Cuba as fears of attack grow”",
+      "cites": [
+        "news:france24:e64ee6464c60"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:34Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-28:1",
+        "wiki:rev:1393813136:258",
+        "views:en:Cuba:2026-12-28",
+        "wd:Q241:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CU",
+    "lon": -82.34177222,
+    "lat": 23.13301944,
+    "label": "Havana Harbor"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-28T00:01:05Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-28T00:01:13Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-28T00:01:34Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Cuba",
+          "color": "#ec5a52",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 3310
+            },
+            {
+              "x": "11-30",
+              "y": 3695
+            },
+            {
+              "x": "12-01",
+              "y": 3875
+            },
+            {
+              "x": "12-02",
+              "y": 4263
+            },
+            {
+              "x": "12-03",
+              "y": 3629
+            },
+            {
+              "x": "12-04",
+              "y": 4581
+            },
+            {
+              "x": "12-05",
+              "y": 5147
+            },
+            {
+              "x": "12-06",
+              "y": 4104
+            },
+            {
+              "x": "12-07",
+              "y": 4357
+            },
+            {
+              "x": "12-08",
+              "y": 4121
+            },
+            {
+              "x": "12-09",
+              "y": 3700
+            },
+            {
+              "x": "12-10",
+              "y": 3673
+            },
+            {
+              "x": "12-11",
+              "y": 4323
+            },
+            {
+              "x": "12-12",
+              "y": 4409
+            },
+            {
+              "x": "12-13",
+              "y": 4866
+            },
+            {
+              "x": "12-14",
+              "y": 5240
+            },
+            {
+              "x": "12-15",
+              "y": 4842
+            },
+            {
+              "x": "12-16",
+              "y": 5114
+            },
+            {
+              "x": "12-17",
+              "y": 4862
+            },
+            {
+              "x": "12-18",
+              "y": 8262
+            },
+            {
+              "x": "12-19",
+              "y": 8858
+            },
+            {
+              "x": "12-20",
+              "y": 8976
+            },
+            {
+              "x": "12-21",
+              "y": 8631
+            },
+            {
+              "x": "12-22",
+              "y": 8845
+            },
+            {
+              "x": "12-23",
+              "y": 8420
+            },
+            {
+              "x": "12-24",
+              "y": 7797
+            },
+            {
+              "x": "12-25",
+              "y": 8106
+            },
+            {
+              "x": "12-26",
+              "y": 27846
+            },
+            {
+              "x": "12-27",
+              "y": 44259
+            }
+          ],
+          "cites": [
+            "views:en:Cuba:30d"
+          ]
+        },
+        {
+          "label": "Miguel Díaz-Canel",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 1206
+            },
+            {
+              "x": "11-30",
+              "y": 1222
+            },
+            {
+              "x": "12-01",
+              "y": 1184
+            },
+            {
+              "x": "12-02",
+              "y": 1458
+            },
+            {
+              "x": "12-03",
+              "y": 986
+            },
+            {
+              "x": "12-04",
+              "y": 1896
+            },
+            {
+              "x": "12-05",
+              "y": 2394
+            },
+            {
+              "x": "12-06",
+              "y": 1482
+            },
+            {
+              "x": "12-07",
+              "y": 1495
+            },
+            {
+              "x": "12-08",
+              "y": 1344
+            },
+            {
+              "x": "12-09",
+              "y": 1219
+            },
+            {
+              "x": "12-10",
+              "y": 1118
+            },
+            {
+              "x": "12-11",
+              "y": 1764
+            },
+            {
+              "x": "12-12",
+              "y": 2055
+            },
+            {
+              "x": "12-13",
+              "y": 2453
+            },
+            {
+              "x": "12-14",
+              "y": 2222
+            },
+            {
+              "x": "12-15",
+              "y": 1993
+            },
+            {
+              "x": "12-16",
+              "y": 1991
+            },
+            {
+              "x": "12-17",
+              "y": 1899
+            },
+            {
+              "x": "12-18",
+              "y": 3691
+            },
+            {
+              "x": "12-19",
+              "y": 4220
+            },
+            {
+              "x": "12-20",
+              "y": 4757
+            },
+            {
+              "x": "12-21",
+              "y": 4363
+            },
+            {
+              "x": "12-22",
+              "y": 4183
+            },
+            {
+              "x": "12-23",
+              "y": 3797
+            },
+            {
+              "x": "12-24",
+              "y": 3745
+            },
+            {
+              "x": "12-25",
+              "y": 3812
+            },
+            {
+              "x": "12-26",
+              "y": 14284
+            },
+            {
+              "x": "12-27",
+              "y": 23187
+            }
+          ],
+          "cites": [
+            "views:en:Miguel_Díaz-Canel:30d"
+          ]
+        },
+        {
+          "label": "Fidel Castro",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 4174
+            },
+            {
+              "x": "11-30",
+              "y": 4315
+            },
+            {
+              "x": "12-01",
+              "y": 4167
+            },
+            {
+              "x": "12-02",
+              "y": 6666
+            },
+            {
+              "x": "12-03",
+              "y": 3873
+            },
+            {
+              "x": "12-04",
+              "y": 4367
+            },
+            {
+              "x": "12-05",
+              "y": 4497
+            },
+            {
+              "x": "12-06",
+              "y": 3790
+            },
+            {
+              "x": "12-07",
+              "y": 4091
+            },
+            {
+              "x": "12-08",
+              "y": 4634
+            },
+            {
+              "x": "12-09",
+              "y": 4207
+            },
+            {
+              "x": "12-10",
+              "y": 4099
+            },
+            {
+              "x": "12-11",
+              "y": 4294
+            },
+            {
+              "x": "12-12",
+              "y": 4114
+            },
+            {
+              "x": "12-13",
+              "y": 4532
+            },
+            {
+              "x": "12-14",
+              "y": 4400
+            },
+            {
+              "x": "12-15",
+              "y": 4286
+            },
+            {
+              "x": "12-16",
+              "y": 4157
+            },
+            {
+              "x": "12-17",
+              "y": 4046
+            },
+            {
+              "x": "12-18",
+              "y": 6031
+            },
+            {
+              "x": "12-19",
+              "y": 6792
+            },
+            {
+              "x": "12-20",
+              "y": 6506
+            },
+            {
+              "x": "12-21",
+              "y": 6680
+            },
+            {
+              "x": "12-22",
+              "y": 6769
+            },
+            {
+              "x": "12-23",
+              "y": 6829
+            },
+            {
+              "x": "12-24",
+              "y": 6452
+            },
+            {
+              "x": "12-25",
+              "y": 6329
+            },
+            {
+              "x": "12-26",
+              "y": 13672
+            },
+            {
+              "x": "12-27",
+              "y": 20863
+            },
+            {
+              "x": "12-28",
+              "y": 121038
+            }
+          ],
+          "cites": [
+            "views:en:Fidel_Castro:30d"
+          ]
+        }
+      ],
+      "mark": 28,
+      "t": "2026-12-28T00:00:42Z",
+      "until": "2026-12-28T00:01:05Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 288592,
+          "text": "288,592",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 83365,
+          "text": "83,365",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Kuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 58235,
+          "text": "58,235",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 55443,
+          "text": "55,443",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:キューバ:2026-12-28"
+          ]
+        },
+        {
+          "label": "Polish",
+          "value": 49449,
+          "text": "49,449",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pl:Kuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 44811,
+          "text": "44,811",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 40704,
+          "text": "40,704",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Cuba:2026-12-28"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:42Z",
+      "until": "2026-12-28T00:01:05Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "CNN",
+          "text": "Open",
+          "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+          "cites": [
+            "wiki:2026-12-28:1"
+          ]
+        },
+        {
+          "label": "CBS News",
+          "text": "Open",
+          "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+          "cites": [
+            "wiki:2026-12-28:3"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:06Z",
+      "until": "2026-12-28T00:01:13Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "cites": [
+            "news:bbc:9d4664d1af0e"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+          "cites": [
+            "news:aljazeera:87711db4aa64"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+          "cites": [
+            "news:france24:e64ee6464c60"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+          "cites": [
+            "news:dw:82b94d4f70ef"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "cites": [
+            "news:npr:99911ea666d5"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+          "cites": [
+            "news:guardian:a2356fe583d6"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:14Z",
+      "until": "2026-12-28T00:01:34Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-28:1"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393813136:258"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q241:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:35Z",
+      "until": "2026-12-28T00:01:41Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T07:40:16Z"
+  }
+}

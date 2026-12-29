@@ -6,15 +6,15 @@
   "category": "daily",
   "window": {
     "start": "2026-12-28T00:00:00Z",
-    "end": "2026-12-28T00:01:17Z"
+    "end": "2026-12-28T00:01:31Z"
   },
   "focus": "2026-12-28T00:00:00Z",
   "timezone": "UTC",
   "region": {
-    "west": -92.34177222,
-    "south": 15.133019440000002,
-    "east": -72.34177222,
-    "north": 31.13301944
+    "west": -87.02277778,
+    "south": 30.88694444,
+    "east": -67.02277778,
+    "north": 46.88694444
   },
   "imagery": {
     "day": "2026-12-28",
@@ -29,27 +29,35 @@
     {
       "kind": "regions",
       "file": "data/regions.json",
-      "from": "2026-12-28T00:00:24Z"
+      "from": "2026-12-28T00:00:24Z",
+      "until": "2026-12-28T00:00:41Z"
     },
     {
-      "kind": "arcs",
-      "file": "data/arcs.json",
-      "from": "2026-12-28T00:00:32Z"
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:41Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:41Z"
     }
   ],
   "camera": [
     {
       "t": "2026-12-28T00:00:00Z",
-      "lon": -44.341772219999996,
-      "lat": 13.467311664,
+      "lon": -39.02277778000001,
+      "lat": 22.919666664,
       "range": 25299999.999999996,
       "heading": 0,
       "pitch": -90
     },
     {
       "t": "2026-12-28T00:00:04Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 2420000,
       "heading": 12,
       "pitch": -56,
@@ -57,8 +65,8 @@
     },
     {
       "t": "2026-12-28T00:00:14Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 2191403.2034292547,
       "heading": 26,
       "pitch": -53.5,
@@ -66,8 +74,8 @@
     },
     {
       "t": "2026-12-28T00:00:23Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1984399.9999999998,
       "heading": 40,
       "pitch": -51,
@@ -75,8 +83,8 @@
     },
     {
       "t": "2026-12-28T00:00:26Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1100000,
       "heading": 12,
       "pitch": -42,
@@ -84,8 +92,8 @@
     },
     {
       "t": "2026-12-28T00:00:29Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 996092.3651951158,
       "heading": 3.0999999999999996,
       "pitch": -39.5,
@@ -93,118 +101,145 @@
     },
     {
       "t": "2026-12-28T00:00:31Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 902000,
       "heading": -5.800000000000001,
       "pitch": -37,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:00:35Z",
-      "lon": -79.90360431805952,
-      "lat": 30.16370925781864,
-      "range": 4366773.029168341,
-      "heading": 0,
-      "pitch": -55,
-      "move": "flight"
+      "t": "2026-12-28T00:00:34Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
+      "range": 2200000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
     },
     {
-      "t": "2026-12-28T00:00:38Z",
-      "lon": -79.90360431805952,
-      "lat": 30.16370925781864,
-      "range": 3954281.1589950304,
-      "heading": 9.7,
-      "pitch": -52.5,
+      "t": "2026-12-28T00:00:37Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
+      "range": 1992184.7303902316,
+      "heading": 21.7,
+      "pitch": -39.5,
       "move": "glide"
     },
     {
       "t": "2026-12-28T00:00:40Z",
-      "lon": -79.90360431805952,
-      "lat": 30.16370925781864,
-      "range": 3580753.8839180395,
-      "heading": 19.4,
-      "pitch": -50,
+      "lon": -77.02277778,
+      "lat": 38.19944444,
+      "range": 1804000,
+      "heading": 31.4,
+      "pitch": -37,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:00:44Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:00:45Z",
+      "lon": 28.851465250646083,
+      "lat": 47.82401637801551,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:55Z",
+      "lon": 28.851465250646083,
+      "lat": 47.82401637801551,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:04Z",
+      "lon": 28.851465250646083,
+      "lat": 47.82401637801551,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:08Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1430000,
       "heading": -10,
       "pitch": -42,
       "move": "flight"
     },
     {
-      "t": "2026-12-28T00:00:46Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:10Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1294920.0747536505,
-      "heading": -18.9,
+      "heading": -1.0999999999999996,
       "pitch": -39.5,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:00:48Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:12Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1172600,
-      "heading": -27.8,
+      "heading": 7.800000000000001,
       "pitch": -37,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:00:51Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:15Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1430000,
       "heading": -22,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:00Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:19Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1371607.8156674379,
       "heading": -20,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:09Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:23Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 1315600,
       "heading": -18,
       "pitch": -42,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:12Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:26Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 2860000,
       "heading": 0,
       "pitch": -70,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:13Z",
-      "lon": -82.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:27Z",
+      "lon": -77.02277778,
+      "lat": 38.19944444,
       "range": 2345200,
-      "heading": -16.200000000000003,
+      "heading": 16.200000000000003,
       "pitch": -65,
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:17Z",
-      "lon": -107.34177222,
-      "lat": 22.44551944,
+      "t": "2026-12-28T00:01:31Z",
+      "lon": -102.02277778000001,
+      "lat": 38.19944444,
       "range": 14000000,
-      "heading": -16.200000000000003,
+      "heading": 16.200000000000003,
       "pitch": -88,
       "move": "flight"
     }
@@ -218,86 +253,99 @@
   "beats": [
     {
       "t": "2026-12-28T00:00:00Z",
-      "text": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+      "text": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
       "cites": [
-        "wiki:2026-12-28:1"
+        "wiki:2026-12-28:2"
       ]
     },
     {
       "t": "2026-12-28T00:00:08Z",
-      "text": "A December 2026 report by the Congressional Research Service said that the Trump administration had tightened existing sanctions, introduced new economic restrictions,…",
+      "text": "Multiple YouGov polls conducted on December 28, 2026, found that 52% of American adults disapproved of the US strikes on Cuba, while 26% approved and 22% were unsure.",
       "cites": [
-        "wiki:rev:1393774819:40"
+        "wiki:rev:1393815323:123"
       ]
     },
     {
       "t": "2026-12-28T00:00:16Z",
       "text": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba.",
       "cites": [
-        "wiki:rev:1393774819:0"
+        "wiki:rev:1393815323:0"
       ]
     },
     {
       "t": "2026-12-28T00:00:24Z",
-      "text": "On the map: Havana Harbor, Cuba, where the reports place it.",
+      "text": "On the map: Federal Aviation Administration, United States, where the reports place it.",
       "cites": [
-        "wiki:2026-12-28:1"
+        "wiki:2026-12-28:2"
       ]
     },
     {
       "t": "2026-12-28T00:00:32Z",
-      "text": "Also named in the reports: Federal Aviation Administration.",
+      "text": "Readers also turned to Marco Rubio (116,300).",
       "cites": [
-        "wiki:2026-12-28:1"
+        "views:en:Marco_Rubio:2026-12-28"
       ]
     },
     {
       "t": "2026-12-28T00:00:41Z",
-      "text": "Reported by CNN, CNBC, CBS News and The Wall Street Journal.",
+      "text": "239,004 people read the article on 28 December 2026. It hadn't existed weeks before.",
       "cites": [
-        "wiki:2026-12-28:1",
-        "wiki:2026-12-28:2",
-        "wiki:2026-12-28:3",
-        "wiki:2026-12-28:4"
+        "views:en:2026_United_States_attack_on_Cuba:2026-12-28",
+        "views:en:2026_United_States_attack_on_Cuba:prior"
       ]
     },
     {
       "t": "2026-12-28T00:00:49Z",
-      "text": "DW headlined it: “Trump says US military launched strike on Cuba”",
+      "text": "Read in 10 languages; after English, most in German (26,490).",
       "cites": [
-        "news:dw:82b94d4f70ef"
+        "views:en:2026_United_States_attack_on_Cuba:2026-12-28",
+        "views:de:US-amerikanischer_Angriff_auf_Kuba_2026:2026-12-28"
       ]
     },
     {
-      "t": "2026-12-28T00:00:56Z",
-      "text": "BBC News headlined it: “Why has the US launched an attack on Cuba?”",
+      "t": "2026-12-28T00:00:57Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
       "cites": [
-        "news:bbc:9d4664d1af0e"
+        "views:de:US-amerikanischer_Angriff_auf_Kuba_2026:2026-12-28",
+        "views:ru:Авиаудар_США_по_Кубе_(2026):2026-12-28",
+        "views:es:Ataques_de_Estados_Unidos_contra_Cuba_de_2026:2026-12-28",
+        "views:fr:Attaque_américaine_de_2026_à_Cuba:2026-12-28",
+        "views:zh:2026年美国袭击古巴:2026-12-28",
+        "views:ja:2026年アメリカ合衆国によるキューバ攻撃:2026-12-28"
       ]
     },
     {
-      "t": "2026-12-28T00:01:03Z",
-      "text": "Al Jazeera headlined it: “US launches strike on Cuba: What we know”",
+      "t": "2026-12-28T00:01:05Z",
+      "text": "Reported by CNBC and The Wall Street Journal.",
       "cites": [
-        "news:aljazeera:700bf1ba4e10"
+        "wiki:2026-12-28:2",
+        "wiki:2026-12-28:4"
       ]
     },
     {
-      "t": "2026-12-28T00:01:10Z",
-      "text": "Sources: Wikipedia, Current events, Wikipedia articles and Wikidata. Every caption links to the evidence it rests on.",
+      "t": "2026-12-28T00:01:13Z",
+      "text": "Al Jazeera headlined it: “‘Treacherous attack’: Cuba severs diplomatic ties with US”",
       "cites": [
-        "wiki:2026-12-28:1",
-        "wiki:rev:1393774819:40",
+        "news:aljazeera:05399f0b60aa"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:24Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-28:2",
+        "wiki:rev:1393815323:123",
+        "views:en:2026_United_States_attack_on_Cuba:2026-12-28",
         "wd:Q143198398:P31"
       ]
     }
   ],
   "time": "story",
   "spotlight": {
-    "country": "CU",
-    "lon": -82.34177222,
-    "lat": 23.13301944,
-    "label": "Havana Harbor"
+    "country": "US",
+    "lon": -77.02277778,
+    "lat": 38.88694444,
+    "label": "Federal Aviation Administration"
   },
   "chapters": [
     {
@@ -314,18 +362,237 @@
     },
     {
       "t": "2026-12-28T00:00:41Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-28T00:01:05Z",
       "title": "Reported by"
     },
     {
-      "t": "2026-12-28T00:00:49Z",
+      "t": "2026-12-28T00:01:13Z",
       "title": "In the news"
     },
     {
-      "t": "2026-12-28T00:01:10Z",
+      "t": "2026-12-28T00:01:24Z",
       "title": "Sources"
     }
   ],
   "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Marco Rubio",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 4899
+            },
+            {
+              "x": "11-30",
+              "y": 4949
+            },
+            {
+              "x": "12-01",
+              "y": 5763
+            },
+            {
+              "x": "12-02",
+              "y": 9053
+            },
+            {
+              "x": "12-03",
+              "y": 7439
+            },
+            {
+              "x": "12-04",
+              "y": 6922
+            },
+            {
+              "x": "12-05",
+              "y": 7081
+            },
+            {
+              "x": "12-06",
+              "y": 6051
+            },
+            {
+              "x": "12-07",
+              "y": 5140
+            },
+            {
+              "x": "12-08",
+              "y": 5052
+            },
+            {
+              "x": "12-09",
+              "y": 10036
+            },
+            {
+              "x": "12-10",
+              "y": 15007
+            },
+            {
+              "x": "12-11",
+              "y": 19510
+            },
+            {
+              "x": "12-12",
+              "y": 14946
+            },
+            {
+              "x": "12-13",
+              "y": 11432
+            },
+            {
+              "x": "12-14",
+              "y": 10598
+            },
+            {
+              "x": "12-15",
+              "y": 13119
+            },
+            {
+              "x": "12-16",
+              "y": 12793
+            },
+            {
+              "x": "12-17",
+              "y": 9066
+            },
+            {
+              "x": "12-18",
+              "y": 8706
+            },
+            {
+              "x": "12-19",
+              "y": 10273
+            },
+            {
+              "x": "12-20",
+              "y": 11355
+            },
+            {
+              "x": "12-21",
+              "y": 11209
+            },
+            {
+              "x": "12-22",
+              "y": 9094
+            },
+            {
+              "x": "12-23",
+              "y": 7420
+            },
+            {
+              "x": "12-24",
+              "y": 6938
+            },
+            {
+              "x": "12-25",
+              "y": 5653
+            },
+            {
+              "x": "12-26",
+              "y": 10447
+            },
+            {
+              "x": "12-27",
+              "y": 15220
+            },
+            {
+              "x": "12-28",
+              "y": 116300
+            }
+          ],
+          "cites": [
+            "views:en:Marco_Rubio:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-28T00:00:42Z",
+      "until": "2026-12-28T00:01:05Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 239004,
+          "text": "239,004",
+          "color": "#ec5a52",
+          "cites": [
+            "views:en:2026_United_States_attack_on_Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 26490,
+          "text": "26,490",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:US-amerikanischer_Angriff_auf_Kuba_2026:2026-12-28"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 12099,
+          "text": "12,099",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Авиаудар_США_по_Кубе_(2026):2026-12-28"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 11058,
+          "text": "11,058",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Ataques_de_Estados_Unidos_contra_Cuba_de_2026:2026-12-28"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 10243,
+          "text": "10,243",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Attaque_américaine_de_2026_à_Cuba:2026-12-28"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 5519,
+          "text": "5,519",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:2026年美国袭击古巴:2026-12-28"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 4678,
+          "text": "4,678",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:2026年アメリカ合衆国によるキューバ攻撃:2026-12-28"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:42Z",
+      "until": "2026-12-28T00:01:05Z"
+    },
     {
       "id": "sources",
       "kind": "facts",
@@ -333,27 +600,11 @@
       "note": "Via Wikipedia's Current events, which cites each outlet.",
       "items": [
         {
-          "label": "CNN",
-          "text": "Open",
-          "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-          "cites": [
-            "wiki:2026-12-28:1"
-          ]
-        },
-        {
           "label": "CNBC",
           "text": "Open",
           "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "cites": [
             "wiki:2026-12-28:2"
-          ]
-        },
-        {
-          "label": "CBS News",
-          "text": "Open",
-          "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-          "cites": [
-            "wiki:2026-12-28:3"
           ]
         },
         {
@@ -365,8 +616,8 @@
           ]
         }
       ],
-      "t": "2026-12-28T00:00:42Z",
-      "until": "2026-12-28T00:00:49Z"
+      "t": "2026-12-28T00:01:06Z",
+      "until": "2026-12-28T00:01:13Z"
     },
     {
       "id": "coverage",
@@ -375,48 +626,16 @@
       "note": "Each outlet's headline links to its own article.",
       "items": [
         {
-          "label": "DW",
-          "text": "Open",
-          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
-          "cites": [
-            "news:dw:82b94d4f70ef"
-          ]
-        },
-        {
-          "label": "BBC News",
-          "text": "Open",
-          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
-          "cites": [
-            "news:bbc:9d4664d1af0e"
-          ]
-        },
-        {
           "label": "Al Jazeera",
           "text": "Open",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us",
           "cites": [
-            "news:aljazeera:700bf1ba4e10"
-          ]
-        },
-        {
-          "label": "NPR",
-          "text": "Open",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "cites": [
-            "news:npr:99911ea666d5"
-          ]
-        },
-        {
-          "label": "France 24",
-          "text": "Open",
-          "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-          "cites": [
-            "news:france24:85584c2af466"
+            "news:aljazeera:05399f0b60aa"
           ]
         }
       ],
-      "t": "2026-12-28T00:00:50Z",
-      "until": "2026-12-28T00:01:10Z"
+      "t": "2026-12-28T00:01:14Z",
+      "until": "2026-12-28T00:01:24Z"
     },
     {
       "id": "film-sources",
@@ -429,7 +648,7 @@
           "text": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
           "cites": [
-            "wiki:2026-12-28:1"
+            "wiki:2026-12-28:2"
           ]
         },
         {
@@ -437,7 +656,15 @@
           "text": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/",
           "cites": [
-            "wiki:rev:1393774819:40"
+            "wiki:rev:1393815323:123"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_United_States_attack_on_Cuba:2026-12-28"
           ]
         },
         {
@@ -449,12 +676,12 @@
           ]
         }
       ],
-      "t": "2026-12-28T00:01:11Z",
-      "until": "2026-12-28T00:01:17Z"
+      "t": "2026-12-28T00:01:25Z",
+      "until": "2026-12-28T00:01:31Z"
     }
   ],
   "generatedBy": {
     "method": "template",
-    "at": "2026-12-29T01:14:22Z"
+    "at": "2026-12-29T07:40:16Z"
   }
 }

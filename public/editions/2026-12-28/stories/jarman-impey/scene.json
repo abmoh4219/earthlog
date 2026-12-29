@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-jarman-impey",
+  "title": "Jarman Impey",
+  "subtitle": "People · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:00:53Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 138.1944,
+    "south": -44.7961,
+    "east": 158.1944,
+    "north": -28.796100000000003
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": -173.80560000000003,
+      "lat": -22.49016,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": 143.84364024133424,
+      "lat": -37.06367846461232,
+      "range": 2481406.571198077,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:27Z",
+      "lon": 143.84364024133424,
+      "lat": -37.06367846461232,
+      "range": 2247009.218650359,
+      "heading": -6.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:28Z",
+      "lon": 143.84364024133424,
+      "lat": -37.06367846461232,
+      "range": 2034753.388382423,
+      "heading": -13,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:31Z",
+      "lon": 148.1944,
+      "lat": -37.6961,
+      "range": 900000,
+      "heading": -18,
+      "pitch": -34,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "lon": 148.1944,
+      "lat": -37.6961,
+      "range": 814984.6624323674,
+      "heading": -11.5,
+      "pitch": -31.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:33Z",
+      "lon": 148.1944,
+      "lat": -37.6961,
+      "range": 738000,
+      "heading": -5,
+      "pitch": -29,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:36Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 1760000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 1593747.7843121854,
+      "heading": -27.1,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:45Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 1443200,
+      "heading": -39.2,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:48Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:49Z",
+      "lon": 148.1944,
+      "lat": -37.4836,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:53Z",
+      "lon": 123.19439999999997,
+      "lat": -37.4836,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "On 28 December 2026, a boating accident occurred in the Murray River, near Moama.",
+      "cites": [
+        "wiki:rev:1393809484:17"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:12Z",
+      "text": "Jarman Impey (9 July 1995 – 28 December 2026) was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+      "cites": [
+        "wiki:rev:1393809484:0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "text": "146,666 people read about it on 28 December 2026. In the weeks before, almost nobody did: a median of 14 a day.",
+      "cites": [
+        "views:en:Jarman_Impey:2026-12-28",
+        "views:en:Jarman_Impey:prior"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:46Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393809484:17",
+        "views:en:Jarman_Impey:2026-12-28",
+        "wd:Q16236787:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "AU",
+    "lon": 148.1944,
+    "lat": -36.7961,
+    "label": "Murray River"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "title": "In memory"
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-28T00:00:46Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "played for",
+          "text": "Port Adelaide Football Club",
+          "cites": [
+            "wd:Q16236787:P54:Q2738554"
+          ]
+        },
+        {
+          "label": "played for",
+          "text": "Hawthorn Football Club",
+          "cites": [
+            "wd:Q16236787:P54:Q1034556"
+          ]
+        },
+        {
+          "label": "2026 died",
+          "text": "Murray River",
+          "cites": [
+            "wd:Q16236787:P20"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:25Z",
+      "until": "2026-12-28T00:00:29Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Jarman Impey",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 11
+            },
+            {
+              "x": "11-30",
+              "y": 11
+            },
+            {
+              "x": "12-01",
+              "y": 19
+            },
+            {
+              "x": "12-02",
+              "y": 10
+            },
+            {
+              "x": "12-03",
+              "y": 18
+            },
+            {
+              "x": "12-04",
+              "y": 18
+            },
+            {
+              "x": "12-05",
+              "y": 20
+            },
+            {
+              "x": "12-06",
+              "y": 14
+            },
+            {
+              "x": "12-07",
+              "y": 10
+            },
+            {
+              "x": "12-08",
+              "y": 7
+            },
+            {
+              "x": "12-09",
+              "y": 13
+            },
+            {
+              "x": "12-10",
+              "y": 18
+            },
+            {
+              "x": "12-11",
+              "y": 16
+            },
+            {
+              "x": "12-12",
+              "y": 8
+            },
+            {
+              "x": "12-13",
+              "y": 6
+            },
+            {
+              "x": "12-14",
+              "y": 4
+            },
+            {
+              "x": "12-15",
+              "y": 10
+            },
+            {
+              "x": "12-16",
+              "y": 16
+            },
+            {
+              "x": "12-17",
+              "y": 9
+            },
+            {
+              "x": "12-18",
+              "y": 12
+            },
+            {
+              "x": "12-19",
+              "y": 7
+            },
+            {
+              "x": "12-20",
+              "y": 7
+            },
+            {
+              "x": "12-21",
+              "y": 14
+            },
+            {
+              "x": "12-22",
+              "y": 9
+            },
+            {
+              "x": "12-23",
+              "y": 11
+            },
+            {
+              "x": "12-24",
+              "y": 12
+            },
+            {
+              "x": "12-25",
+              "y": 15
+            },
+            {
+              "x": "12-26",
+              "y": 21
+            },
+            {
+              "x": "12-27",
+              "y": 11
+            },
+            {
+              "x": "12-28",
+              "y": 146666
+            }
+          ],
+          "cites": [
+            "views:en:Jarman_Impey:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-28T00:00:35Z",
+      "until": "2026-12-28T00:00:46Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393809484:17"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Jarman_Impey:2026-12-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q16236787:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:47Z",
+      "until": "2026-12-28T00:00:53Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T07:40:16Z"
+  }
+}
