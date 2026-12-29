@@ -778,6 +778,15 @@ The Now films (ADR-0020) filled up with whatever was at hand. A film about a pla
 - A person's article may add one sentence saying who they are. It does not count as a fact.
 - The code is `scripts/lenses/event.ts` (choosing and ordering the facts, pure) and `scripts/news/film.ts`. The validator is unchanged.
 
+### Part 2: the film tells a story (29 December 2026)
+
+- **Every caption has one job,** in this order: what happened, where, who, how it came to this, what changed, what comes next. A job no source fills is left out, silently. About 65 seconds at most.
+- **The words are the source's.** When Wikipedia has an article on the event (Current events files its items under it), captions are its sentences, only ever shortened by tested rules that never drop a denial, a doubt or a speaker. Otherwise they are the outlets' headlines, and a Title Case one is quoted as a headline.
+- **A check refuses a film** with a caption without a job, out of order, repeated, cut, or citing what isn't about the event (`storyErrors` in `scripts/news/story.ts`).
+- **Nothing is said twice:** a headline of which half was already told is left out, and the dead are counted once.
+- **No name a stranger can't place:** a headline that leans on one ("Atiku mourns …") without a word on who that is, is not used. Names three or more outlets use in the same three days pass.
+- One article makes one film per run. A look back at the year gets none.
+
 ### Cost
 
 Far fewer and shorter films. On the news of 29 December, 12:27 UTC: 22 films with 57 captions; the live site had 40 with 379 at 12:01. Stories without a film are listed as headlines. The captions are still the outlets' own headline wording, and the rules compare words, so they can miss a repeat written differently or drop a true report. Editions' own lenses are not changed yet.

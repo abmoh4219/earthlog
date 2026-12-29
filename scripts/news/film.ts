@@ -29,13 +29,18 @@ import { lensFromTypes } from "../edition/lens.ts";
 import { fetchEntities, fetchQids } from "../edition/sources.ts";
 import { editChapters, MAX_CAPTION, plainName, quotesBalanced, tidy } from "../lenses/editor.ts";
 import {
+  deathToll,
   type Item,
   inStory,
   isNews,
+  lexicon,
+  REACTION,
   reader,
+  sameEvent,
   type Telling,
   type Tokens,
   tellEvent,
+  unexplained,
 } from "../lenses/event.ts";
 import { buildFilm, type ChapterDraft, layerKey, type Shot } from "../lenses/film.ts";
 import { LENS_FILMS } from "../lenses/index.ts";
@@ -46,9 +51,11 @@ import {
   fetchRevision,
   type NewsSentences,
   type Sentence,
+  sentences,
 } from "../lenses/news-context.ts";
 import { namesAny, privateInStory, privatePeople, withoutNames } from "../lenses/private-people.ts";
-import { titleCredit } from "../lenses/title.ts";
+import { cleanTitle, titleCredit } from "../lenses/title.ts";
+import { JOB_TITLE, JOBS, type Job, storyErrors, tellStory, trimmed } from "./story.ts";
 
 export interface NowFilm {
   scene: Scene;
@@ -147,6 +154,21 @@ const isOwnArticle = (title: string, found: NewsSentences, date: string) =>
 /** A biography's opening: "Name (born 28 September 1947) is …". */
 const BIOGRAPHY = /^[^.(]{3,80}\((?:born [^)]*|[^)]*\d{4}\s*[–-]\s*[^)]*)\d{4}\) (?:is|was) /;
 
+/** Cities, states and regions by their first word: a headline may open on one. */
+let places: Promise<string[]> | undefined;
+const allPlaces = () => {
+  places ??= readJson(join(ROOT, "scripts", "news", "places.json")).then((x) => {
+    const named = z.array(z.tuple([z.string()]).rest(z.unknown()));
+    const g = z
+      .object({ cities: named, regions: named, states: named.optional(), towns: named.optional() })
+      .parse(x);
+    return [...g.cities, ...g.regions, ...(g.states ?? []), ...(g.towns ?? [])].flatMap(
+      ([n]) => n.split(" ")[0] ?? [],
+    );
+  });
+  return places;
+};
+
 /** How the camera sees the place, chapter by chapter; without one, how it turns the globe. */
 const VIEWS = {
   arrive: { far: 1.8, pitch: -56, heading: 0, lon: 10 },
@@ -178,7 +200,7 @@ async function currentEvents(from: string, date: string, at: string) {
       const id = `wiki:${d}:${i + 1}`;
       const outlet = raw.sources[0]?.name.replace(/\s*\{\{.*$/, "").replace(/^.* via /, "");
       if (!outlet) return;
-      items.push({ id, date: d, text: raw.text, source: outlet });
+      items.push({ id, date: d, text: raw.text, source: outlet, topic: raw.topic });
       evidence.push({
         id,
         kind: "report",
@@ -193,6 +215,72 @@ async function currentEvents(from: string, date: string, at: string) {
     });
   }
   return { items, evidence, sources };
+}
+
+/** Which story an article told in this run: one event is one film. */
+const taken = new Map<string, string>();
+
+/**
+ * The event as a story, when Wikipedia has written it (scripts/news/story.ts): from the event's
+ * own article, which Current events files its items under or the story's headlines name, else
+ * from the part of a person's article that tells it. The article must open on this very event.
+ */
+async function fromStory(
+  telling: Telling,
+  items: Item[],
+  context: Cluster["context"],
+  reports: string[],
+  date: string,
+  read: (text: string) => Tokens,
+  place: { country?: Country | undefined },
+  run: { at: string; cluster: string },
+) {
+  // A march against a strike is its own story: the strike's article doesn't tell it.
+  if (REACTION.test(cleanTitle(telling.title))) return undefined;
+  const mine = items.filter((i) => inStory(read(i.text), telling.core));
+  const filed = mine.flatMap((i) => (i.topic ?? "").split(/, (?=[\p{Lu}\d])/u));
+  const titles = [...new Set(filed.filter((t) => /\b20\d{2}\b/.test(t)))].slice(0, 2);
+  if (context) titles.push(context.title);
+  for (const title of titles) {
+    const revision = await fetchRevision(title).catch(() => undefined);
+    if (!revision) continue;
+    const all = sentences(revision.wikitext);
+    const first = all[0];
+    if (!first) continue;
+    const day = dateMatch(first.text, date);
+    const own =
+      !BIOGRAPHY.test(first.text) &&
+      !!day?.withYear &&
+      !day.month &&
+      Math.abs(day.days) <= 4 &&
+      sameEvent(read(`${revision.title} . ${first.text}`), telling.core);
+    if (!own && !BIOGRAPHY.test(first.text)) continue;
+    const key = `${run.at} ${revision.title}`;
+    if (own && (taken.get(key) ?? run.cluster) !== run.cluster) continue;
+    // The dead are counted by the reports, with their source and time, never by the article.
+    const counted = deathToll(telling.opening.text) !== undefined;
+    const lead = own && !counted && trimmed(first.text);
+    const captions = tellStory({
+      article: revision.title,
+      revid: revision.revid,
+      own,
+      sentences: all.filter((s) => !privatePeople([s.text], telling.title).length),
+      date,
+      read,
+      reports: [...reports, ...mine.map((i) => i.text)].join(" . "),
+      countries: place.country ? [countryName(place.country)] : [],
+      items: mine,
+      opening:
+        lead || !own
+          ? undefined
+          : { text: telling.opening.text, cite: telling.opening.cites[0] ?? "" },
+    });
+    // Without its background or what followed it is no more than the headlines tell.
+    if (captions.length < 4 || new Set(captions.map((c) => c.job)).size < 3) continue;
+    if (own) taken.set(key, run.cluster);
+    return { captions, revision, sentences: all, items: mine };
+  }
+  return undefined;
 }
 
 /** What the story's article adds about the event, and who the person it is about is. */
@@ -268,6 +356,11 @@ export async function buildEventFilm(
   const reports = r.quotable.map((h) => ({ ...h, evidence: r.idOf(h) }));
   const from = new Date(Date.parse(cluster.first) - 86_400_000).toISOString().slice(0, 10);
   const portal = await currentEvents(from, date, at);
+  const lex = lexicon(
+    byId.values(),
+    portal.items.map((i) => i.text),
+    await allPlaces(),
+  );
   const telling = tellEvent({
     title: cluster.title,
     date,
@@ -276,14 +369,33 @@ export async function buildEventFilm(
     place: cluster.place,
     items: portal.items.filter((i) => !privatePeople([i.text], cluster.title).length),
     read,
+    unclear: (h) => !!unexplained(h, lex, read, cluster.context?.title),
   });
   if (!telling) return undefined;
 
   const evidence = new Map([...r.evidence, ...portal.evidence].map((e) => [e.id, e]));
   const context = cluster.context;
-  const article = context ? await fromArticle(context, telling, date, read) : undefined;
+  const place = cluster.place;
+  const country = place?.country ? countries.find((c) => c.code === place.country) : undefined;
+  const allowed = portal.items.filter((i) => !privatePeople([i.text], cluster.title).length);
+  const titles = r.quotable.map((h) => h.title);
+  const documentary = await fromStory(
+    telling,
+    allowed,
+    context,
+    titles,
+    date,
+    read,
+    { country },
+    {
+      at,
+      cluster: cluster.id,
+    },
+  );
+  const article =
+    context && !documentary ? await fromArticle(context, telling, date, read) : undefined;
   const quote = (s: Sentence) => {
-    const rev = article?.revision;
+    const rev = documentary?.revision ?? article?.revision;
     if (!rev) return "";
     const id = `wiki:rev:${rev.revid}:${s.index}`;
     evidence.set(id, {
@@ -309,10 +421,8 @@ export async function buildEventFilm(
     t: f.t,
   }));
   const known = 1 + telling.rest.length + facts.length;
-  const place = cluster.place;
-  const country = place?.country ? countries.find((c) => c.code === place.country) : undefined;
   const economy = !!country && cluster.topic === "business" && ECONOMY.test(telling.opening.text);
-  if (known < 2 && !economy) return undefined;
+  if (known < 2 && !economy && !documentary) return undefined;
   if (article?.who) opening.push({ text: article.who.text, cites: [quote(article.who.sentence)] });
   // In time order: what came before the opening, what else is known, the newest report last.
   const newest = telling.rest.at(-1);
@@ -372,7 +482,7 @@ export async function buildEventFilm(
     evidence: [],
   };
   const articleTitle = article?.revision.title;
-  if ((article?.own && articleTitle) || economy) {
+  if (!documentary && ((article?.own && articleTitle) || economy)) {
     // The kind's own analysis: the shaking, the result, the figures of a story about them.
     const title = article?.own && articleTitle ? articleTitle : countryName(country as Country);
     const qid = (await fetchQids([title])).get(title);
@@ -415,7 +525,7 @@ export async function buildEventFilm(
     else lensChapters.length = 0;
   }
 
-  if (known < 2 && !lensChapters.length) return undefined;
+  if (known < 2 && !lensChapters.length && !documentary) return undefined;
 
   const dayLabel = new Date(dayStart).toLocaleDateString("en-GB", {
     day: "numeric",
@@ -423,11 +533,61 @@ export async function buildEventFilm(
     year: "numeric",
     timeZone: "UTC",
   });
-  const chapters: ChapterDraft[] = [chapter("What happened", opening, "arrive")];
-  if (before.length) chapters.push(chapter("Before that", before, "low"));
-  if (middle.length) chapters.push(chapter("What else is known", middle, "near"));
-  chapters.push(...lensChapters);
-  if (latest) chapters.push(chapter("The latest", [strip(latest)], "side"));
+  const chapters: ChapterDraft[] = [];
+  if (documentary) {
+    // Only what is about this event may be cited: its reports, its items, its own sentences.
+    const belongs = new Set([
+      ...r.evidence.map((e) => e.id),
+      ...documentary.items.map((i) => i.id),
+      ...documentary.sentences.map((s) => `wiki:rev:${documentary.revision.revid}:${s.index}`),
+    ]);
+    const errors = storyErrors(documentary.captions, belongs);
+    if (errors.length) throw new Error(errors.join("; "));
+    for (const c of documentary.captions) {
+      const s =
+        c.cite.startsWith("wiki:rev:") && documentary.sentences.find((x) => x.index === c.index);
+      if (s) quote(s);
+    }
+    const views: Record<Job, View> = {
+      happened: "arrive",
+      where: "near",
+      who: "near",
+      how: "low",
+      changed: "side",
+      next: "arrive",
+    };
+    for (const job of JOBS) {
+      const beats = documentary.captions
+        .filter((c) => c.job === job)
+        .map((c) => ({ text: c.text, cites: [c.cite] }));
+      if (beats.length) chapters.push(chapter(JOB_TITLE[job], beats, views[job]));
+    }
+  } else {
+    // Told from headlines, by the same rule: a job for each caption, and nothing from elsewhere.
+    const belongs = new Set([
+      ...r.evidence.map((e) => e.id),
+      ...telling.opening.cites,
+      ...facts.flatMap((f) => f.cites),
+      ...opening.slice(1).flatMap((b) => b.cites),
+    ]);
+    const as = (job: Job, beats: Beat[]) =>
+      beats.map((b, i) => ({ job, text: b.text, cite: b.cites[0] ?? "", index: i }));
+    const errors = storyErrors(
+      [
+        ...as("happened", opening.slice(0, 1)),
+        ...as("who", opening.slice(1)),
+        ...as("how", before),
+        ...as("changed", latest ? [...middle, latest] : middle),
+      ],
+      belongs,
+    );
+    if (errors.length) throw new Error(errors.join("; "));
+    chapters.push(chapter("What happened", opening, "arrive"));
+    if (before.length) chapters.push(chapter("Before that", before, "low"));
+    if (middle.length) chapters.push(chapter("What else is known", middle, "near"));
+    chapters.push(...lensChapters);
+    if (latest) chapters.push(chapter("The latest", [strip(latest)], "side"));
+  }
   // The editor drops a caption that repeats another; a chapter left with none goes too.
   const edited = editChapters(chapters, { title: telling.title, lens });
   const empty = new Set(chapters.filter((c, i) => c.beats.length && !edited[i]?.beats.length));
@@ -488,7 +648,7 @@ export async function buildEventFilm(
   const sources = [
     ...r.sources,
     ...portal.sources,
-    ...(article ? [WIKIPEDIA_ARTICLES(at)] : []),
+    ...(article || documentary ? [WIKIPEDIA_ARTICLES(at)] : []),
     ...(parts?.sources ?? []),
   ].filter(
     (s, i, xs) =>
