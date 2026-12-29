@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-28",
+  "title": "The world on 28 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-29T00:00:00Z"
+  },
+  "focus": "2026-12-28T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": -82.34177222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T01:12:00Z",
+      "lon": -82.34177222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T03:36:00Z",
+      "lon": -82.34177222,
+      "lat": 22.49301944,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T04:55:12Z",
+      "lon": -82.34177222,
+      "lat": 22.49301944,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T06:00:00Z",
+      "lon": 6.98333333,
+      "lat": 50.39333333,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T07:04:01Z",
+      "lon": 6.98333333,
+      "lat": 50.39333333,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T07:56:24Z",
+      "lon": -177.8961,
+      "lat": -18.8739,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T09:00:25Z",
+      "lon": -177.8961,
+      "lat": -18.8739,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T09:52:48Z",
+      "lon": 139.36666667,
+      "lat": 34.926666669999996,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T10:56:49Z",
+      "lon": 139.36666667,
+      "lat": 34.926666669999996,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T11:49:12Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T12:53:13Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T13:45:36Z",
+      "lon": 78.04,
+      "lat": 15.19,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T14:49:37Z",
+      "lon": 78.04,
+      "lat": 15.19,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T15:42:00Z",
+      "lon": 88.83,
+      "lat": 22.36,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T16:57:54Z",
+      "lon": 88.83,
+      "lat": 22.36,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T18:00:00Z",
+      "lon": -77.98,
+      "lat": 20.049999999999997,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T19:19:12Z",
+      "lon": -77.98,
+      "lat": 20.049999999999997,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T20:24:00Z",
+      "lon": 88.82,
+      "lat": 22.43,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T21:43:12Z",
+      "lon": 88.82,
+      "lat": 22.43,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-28T22:48:00Z",
+      "lon": -82.34177222,
+      "lat": 22.49301944,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-28T23:27:36Z",
+      "lon": -82.34177222,
+      "lat": 22.49301944,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": -82.34177222,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 873
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T01:12:00Z",
+      "text": "Politics: Saddam Haftar is sworn in as the commander-in-chief of the Libyan Arab Armed Forces…",
+      "cites": [
+        "wiki:2026-12-28:18"
+      ]
+    },
+    {
+      "t": "2026-12-28T03:36:00Z",
+      "text": "Conflict: The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One…",
+      "cites": [
+        "wiki:2026-12-28:1"
+      ]
+    },
+    {
+      "t": "2026-12-28T06:00:00Z",
+      "text": "Disaster: Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia…",
+      "cites": [
+        "wiki:2026-12-28:13"
+      ]
+    },
+    {
+      "t": "2026-12-28T07:56:24Z",
+      "text": "07:08 UTC. The day's strongest earthquake: magnitude 5.6, 619 km deep, 295 km E of Levuka, Fiji.",
+      "cites": [
+        "usgs:us7000u8z1"
+      ]
+    },
+    {
+      "t": "2026-12-28T09:52:48Z",
+      "text": "Law & crime: Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in…",
+      "cites": [
+        "wiki:2026-12-28:15"
+      ]
+    },
+    {
+      "t": "2026-12-28T11:49:12Z",
+      "text": "Conflict: The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
+      "cites": [
+        "wiki:2026-12-28:2"
+      ]
+    },
+    {
+      "t": "2026-12-28T13:45:36Z",
+      "text": "Disaster: Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district…",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T15:42:00Z",
+      "text": "Law & crime: Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India…",
+      "cites": [
+        "wiki:2026-12-28:16"
+      ]
+    },
+    {
+      "t": "2026-12-28T18:00:00Z",
+      "text": "Conflict: American Airlines and Delta Air Lines cancel flights to Cuba following the U.S. strikes.",
+      "cites": [
+        "wiki:2026-12-28:3"
+      ]
+    },
+    {
+      "t": "2026-12-28T20:24:00Z",
+      "text": "Law & crime: West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India…",
+      "cites": [
+        "wiki:2026-12-28:17"
+      ]
+    },
+    {
+      "t": "2026-12-28T22:48:00Z",
+      "text": "Conflict: Cuba severs diplomatic relations with the United States in response to the attacks…",
+      "cites": [
+        "wiki:2026-12-28:4"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T01:14:46Z"
+  }
+}

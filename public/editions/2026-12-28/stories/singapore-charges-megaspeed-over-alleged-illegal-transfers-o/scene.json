@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-singapore-charges-megaspeed-over-alleged-illegal-transfers-o",
+  "title": "Megaspeed",
+  "subtitle": "Tech & business · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:01:10Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 93.85,
+    "south": -6.71,
+    "east": 113.85,
+    "north": 9.29
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-28T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": 141.85000000000002,
+      "lat": 0.3615,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": 103.85,
+      "lat": 0.6025,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "lon": 103.85,
+      "lat": 0.6025,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": 103.85,
+      "lat": 0.6025,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": 103.8,
+      "lat": 0.5,
+      "range": 800000,
+      "heading": 18,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "lon": 103.8,
+      "lat": 0.5,
+      "range": 724430.8110509933,
+      "heading": 9.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:31Z",
+      "lon": 103.8,
+      "lat": 0.5,
+      "range": 656000,
+      "heading": 0.1999999999999993,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2600000,
+      "heading": -10,
+      "pitch": -46,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:38Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2354400.1359157283,
+      "heading": 0.5,
+      "pitch": -43.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2132000,
+      "heading": 11,
+      "pitch": -41,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:44Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2600000,
+      "heading": -22,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:53Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2493832.392122614,
+      "heading": -20,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:02Z",
+      "lon": 103.8,
+      "lat": -0.7,
+      "range": 2392000,
+      "heading": -18,
+      "pitch": -46,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:05Z",
+      "lon": 103.85,
+      "lat": 0.6025,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:06Z",
+      "lon": 103.85,
+      "lat": 0.6025,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:10Z",
+      "lon": 78.85000000000002,
+      "lat": 0.6025,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips, NPR reports.",
+      "cites": [
+        "news:npr:f2395d92877e"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:08Z",
+      "text": "In December 2026, a superseding federal indictment in New York, which did not charge the company, described Megaspeed as facilitating the diversion of export-controlled technology to China.",
+      "cites": [
+        "wiki:rev:1393293324:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:16Z",
+      "text": "Ltd. is a cloud computing provider based in Singapore.",
+      "cites": [
+        "wiki:rev:1393293324:0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "text": "Megaspeed International is headquartered in Singapore.",
+      "cites": [
+        "wd:Q142100574:P159"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "text": "Founded in 2015.",
+      "cites": [
+        "wd:Q142100574:P571"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:42Z",
+      "text": "Al Jazeera headlined it: “Singapore charges Megaspeed with illegally transferring Nvidia chips”",
+      "cites": [
+        "news:aljazeera:9a1a778f845a"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:49Z",
+      "text": "BBC News headlined it: “Singapore becomes first country to charge Megaspeed in Nvidia chip scandal”",
+      "cites": [
+        "news:bbc:6a01f5890850"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:56Z",
+      "text": "NPR headlined it: “Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips”",
+      "cites": [
+        "news:npr:f2395d92877e"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:03Z",
+      "text": "Sources: Al Jazeera, BBC News and NPR, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393293324:14",
+        "views:en:Megaspeed:30d",
+        "wd:Q142100574:P571"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SG",
+    "lon": 103.85,
+    "lat": 1.29,
+    "label": "Singapore"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "title": "Headquarters"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "title": "On record"
+    },
+    {
+      "t": "2026-12-28T00:00:42Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-28T00:01:03Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "record",
+      "kind": "facts",
+      "title": "On record: Megaspeed International",
+      "note": "As recorded in Wikidata (CC0).",
+      "items": [
+        {
+          "label": "Founded",
+          "text": "2015",
+          "cites": [
+            "wd:Q142100574:P571"
+          ]
+        },
+        {
+          "label": "Industry",
+          "text": "cloud computing",
+          "cites": [
+            "wd:Q142100574:P452"
+          ]
+        },
+        {
+          "label": "Owned by",
+          "text": "Huang Le Ltd.",
+          "cites": [
+            "wd:Q142100574:P127"
+          ]
+        },
+        {
+          "label": "Website",
+          "text": "megaspeed.ai",
+          "url": "https://megaspeed.ai",
+          "cites": [
+            "wd:Q142100574:P856"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:33Z",
+      "until": "2026-12-28T00:00:42Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+          "cites": [
+            "news:aljazeera:9a1a778f845a"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "cites": [
+            "news:bbc:6a01f5890850"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "cites": [
+            "news:npr:f2395d92877e"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:43Z",
+      "until": "2026-12-28T00:01:03Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393293324:14"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Megaspeed:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142100574:P571"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:04Z",
+      "until": "2026-12-28T00:01:10Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T01:14:22Z"
+  }
+}

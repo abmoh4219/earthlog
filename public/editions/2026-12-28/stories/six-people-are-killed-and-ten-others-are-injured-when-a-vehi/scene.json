@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-six-people-are-killed-and-ten-others-are-injured-when-a-vehi",
+  "title": "Six people are killed and ten others are injured when a vehicle carrying…",
+  "subtitle": "Accident · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:00:42Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 68.04,
+    "south": 7.83,
+    "east": 88.04,
+    "north": 23.83
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-28T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-28T00:00:10Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-28T00:00:18Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": 116.03999999999996,
+      "lat": 9.0855,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:07Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:09Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:12Z",
+      "lon": 78.04,
+      "lat": 15.83,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:15Z",
+      "lon": 78.04,
+      "lat": 15.83,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:17Z",
+      "lon": 78.04,
+      "lat": 15.83,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:20Z",
+      "lon": 79.2778660330113,
+      "lat": 15.873589577165149,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": 79.2778660330113,
+      "lat": 15.873589577165149,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": 79.2778660330113,
+      "lat": 15.873589577165149,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:37Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:38Z",
+      "lon": 78.04,
+      "lat": 15.1425,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:42Z",
+      "lon": 53.039999999999964,
+      "lat": 15.1425,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India.",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:10Z",
+      "text": "On the map: Kurnool district, India, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:18Z",
+      "text": "Also named in the reports: Andhra Pradesh.",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:27Z",
+      "text": "Reported by ThePrint.",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:35Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-28:14"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 78.04,
+    "lat": 15.83,
+    "label": "Kurnool district"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-28T00:00:18Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-28T00:00:27Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-28T00:00:35Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "ThePrint",
+          "text": "Open",
+          "url": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/",
+          "cites": [
+            "wiki:2026-12-28:14"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:28Z",
+      "until": "2026-12-28T00:00:35Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-28:14"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:36Z",
+      "until": "2026-12-28T00:00:42Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T01:14:22Z"
+  }
+}
