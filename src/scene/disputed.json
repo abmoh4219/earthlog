@@ -1,0 +1,559 @@
+{
+  "about": "Ground whose ownership is disputed. No country's flag covers it, for every side alike (decided by Abdelah, 29 December 2026). An area is listed when a government today claims ground that another holds, or when the ground runs itself against its recognised state. scripts/flags.ts cuts every area out of every flag; test/flags.test.ts checks each point against every picture.",
+  "areas": [
+    {
+      "id": "ukraine-occupied",
+      "name": "Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson",
+      "reason": "Ukraine's by its recognised borders; Russia says it has annexed them and holds large parts. The five whole regions are left out, so that no front line is drawn.",
+      "source": "https://en.wikipedia.org/wiki/Russian-occupied_territories_of_Ukraine",
+      "naturalEarth": ["Crimea", "Luhansk People's Republic", "Donetsk People's Republic"],
+      "regions": [
+        "Autonomous Republic of Crimea",
+        "Sevastopol",
+        "Donetsk",
+        "Luhansk",
+        "Zaporizhzhia",
+        "Kherson"
+      ],
+      "points": [
+        [34.1, 44.95],
+        [33.52, 44.6],
+        [37.8, 48],
+        [37.55, 47.1],
+        [39.3, 48.57],
+        [35.14, 47.84],
+        [32.62, 46.64],
+        [34.144, 45.391],
+        [39.385, 48.214],
+        [38.118, 47.955]
+      ]
+    },
+    {
+      "id": "kashmir",
+      "name": "Kashmir, including Ladakh, Azad Kashmir, Gilgit-Baltistan, Aksai Chin, Shaksgam and Siachen",
+      "reason": "Divided between India, Pakistan and China; each claims parts the others hold.",
+      "source": "https://en.wikipedia.org/wiki/Kashmir_conflict",
+      "naturalEarth": [
+        "Jammu and Kashmir",
+        "Aksai Chin",
+        "Shaksam Valley",
+        "Gilgit-Baltistan",
+        "Azad Kashmir",
+        "Siachen Glacier",
+        "Demchok"
+      ],
+      "points": [
+        [74.8, 34.09],
+        [77.58, 34.16],
+        [73.47, 34.37],
+        [74.31, 35.92],
+        [79.5, 35.2],
+        [77, 35.4],
+        [77.464, 34.058],
+        [79.19, 35.072],
+        [76.301, 36.055],
+        [74.896, 35.968],
+        [73.864, 33.456],
+        [77.187, 35.299],
+        [79.397, 32.76]
+      ]
+    },
+    {
+      "id": "india-china-valleys",
+      "name": "Samdu, Tirpani and Bara Hoti valleys",
+      "reason": "Held by India, claimed by China.",
+      "source": "https://en.wikipedia.org/wiki/Sino-Indian_border_dispute",
+      "naturalEarth": ["Samdu Valleys", "Tirpani Valleys", "Bara Hotii Valleys"],
+      "points": [[78.599, 32.089], [79.102, 31.249], [80.122, 30.72]]
+    },
+    {
+      "id": "arunachal",
+      "name": "Arunachal Pradesh",
+      "reason": "A state of India, claimed by China.",
+      "source": "https://en.wikipedia.org/wiki/Arunachal_Pradesh",
+      "naturalEarth": ["Arunachal Pradesh"],
+      "points": [[93.62, 27.1], [94.753, 28.488]]
+    },
+    {
+      "id": "kalapani",
+      "name": "Kalapani and Om Parvat",
+      "reason": "Held by India, claimed by Nepal.",
+      "source": "https://en.wikipedia.org/wiki/Kalapani_territory",
+      "naturalEarth": ["Near Om Parvat"],
+      "points": [[80.95, 30.204]]
+    },
+    {
+      "id": "junagadh",
+      "name": "Junagadh and Manavadar",
+      "reason": "Held by India since 1947, still claimed by Pakistan.",
+      "source": "https://en.wikipedia.org/wiki/Annexation_of_Junagadh",
+      "naturalEarth": ["Junagadh and Manavadar"],
+      "points": [[70.46, 21.52], [70.121, 21.394]]
+    },
+    {
+      "id": "bhutan-china",
+      "name": "Bhutan's north-western valleys and Doklam",
+      "reason": "Held by Bhutan, claimed by China.",
+      "source": "https://en.wikipedia.org/wiki/Bhutan%E2%80%93China_border",
+      "naturalEarth": ["Bhutan (northwest valleys)", "Bhutan (Chumbi salient)"],
+      "points": [[90.417, 28.188], [89.081, 27.572]]
+    },
+    {
+      "id": "palestine",
+      "name": "Gaza, the West Bank and Jerusalem",
+      "reason": "Occupied by Israel in 1967 and claimed for a Palestinian state; the status of the whole of Jerusalem is contested, so a circle over the city is left out too.",
+      "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
+      "naturalEarth": [
+        "Gaza",
+        "West Bank",
+        "East Jerusalem",
+        "No Man's Land (Fort Latrun)",
+        "No Man's Land (Jerusalem)",
+        "Mount Scopus"
+      ],
+      "circles": [[35.21, 31.78, 8]],
+      "countries": ["PS"],
+      "points": [
+        [34.45, 31.5],
+        [35.21, 31.9],
+        [35.23, 31.78],
+        [35.2, 31.77],
+        [35.1, 31.53],
+        [34.289, 31.314],
+        [35.273, 32.183],
+        [35.236, 31.821],
+        [34.982, 31.861],
+        [35.236, 31.754],
+        [35.245, 31.795]
+      ]
+    },
+    {
+      "id": "golan",
+      "name": "Golan Heights, Shebaa Farms and the UN zone beside them",
+      "reason": "Syrian by its recognised borders, held by Israel; Lebanon claims the Shebaa Farms.",
+      "source": "https://en.wikipedia.org/wiki/Golan_Heights",
+      "naturalEarth": ["Golan Heights", "UNDOF Zone", "Shebaa Farms"],
+      "points": [[35.77, 33], [35.738, 32.952], [35.853, 33.036], [35.677, 33.303]]
+    },
+    {
+      "id": "western-sahara",
+      "name": "Western Sahara",
+      "reason": "On the UN list of non-self-governing territories; Morocco holds most of it and the Polisario Front claims it.",
+      "source": "https://en.wikipedia.org/wiki/Western_Sahara",
+      "naturalEarth": ["W. Sahara"],
+      "countries": ["EH"],
+      "points": [[-13.2, 27.15], [-15.93, 23.7], [-13.503, 25.478], [-12.682, 23.869]]
+    },
+    {
+      "id": "ceuta-melilla",
+      "name": "Ceuta, Melilla and the Spanish islands off Morocco",
+      "reason": "Held by Spain, claimed by Morocco.",
+      "source": "https://en.wikipedia.org/wiki/Plazas_de_soberan%C3%ADa",
+      "naturalEarth": [
+        "Ceuta",
+        "Melilla",
+        "Peñón de Vélez de la Gomera",
+        "Penon de Alhucemas",
+        "Islas Chafarinas",
+        "Isla del Perejil"
+      ],
+      "points": [
+        [-5.353, 35.889],
+        [-2.943, 35.303],
+        [-4.298, 35.172],
+        [-3.9, 35.218],
+        [-2.431, 35.183],
+        [-5.418, 35.913]
+      ]
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "reason": "Held by the United Kingdom, claimed by Spain.",
+      "source": "https://en.wikipedia.org/wiki/Status_of_Gibraltar",
+      "naturalEarth": ["Gibraltar"],
+      "countries": ["GI"],
+      "points": [[-5.352, 36.131]]
+    },
+    {
+      "id": "olivenza",
+      "name": "Olivenza",
+      "reason": "Held by Spain; Portugal has never recognised that.",
+      "source": "https://en.wikipedia.org/wiki/Olivenza",
+      "naturalEarth": ["Olivenza"],
+      "points": [[-7.132, 38.693]]
+    },
+    {
+      "id": "northern-cyprus",
+      "name": "Northern Cyprus and the UN buffer zone",
+      "reason": "Cypriot by its recognised borders, run by a government only Turkey recognises.",
+      "source": "https://en.wikipedia.org/wiki/Northern_Cyprus",
+      "naturalEarth": ["N. Cyprus", "Cyprus U.N. Buffer Zone"],
+      "points": [[33.6, 35.25], [33.746, 35.227], [33.28, 35.144]]
+    },
+    {
+      "id": "abkhazia",
+      "name": "Abkhazia",
+      "reason": "Georgian by its recognised borders; runs itself, backed by Russia.",
+      "source": "https://en.wikipedia.org/wiki/Abkhazia",
+      "naturalEarth": ["Abkhazia"],
+      "points": [[41.02, 43], [41.612, 42.933]]
+    },
+    {
+      "id": "south-ossetia",
+      "name": "South Ossetia",
+      "reason": "Georgian by its recognised borders; runs itself, backed by Russia.",
+      "source": "https://en.wikipedia.org/wiki/South_Ossetia",
+      "naturalEarth": ["South Ossetia"],
+      "points": [[43.97, 42.23], [44.131, 42.391]]
+    },
+    {
+      "id": "transnistria",
+      "name": "Transnistria",
+      "reason": "Moldovan by its recognised borders; runs itself, with Russian troops present.",
+      "source": "https://en.wikipedia.org/wiki/Transnistria",
+      "naturalEarth": ["Transnistria"],
+      "points": [[29.64, 46.84], [29.263, 47.274]]
+    },
+    {
+      "id": "kosovo",
+      "name": "Kosovo",
+      "reason": "Declared independence in 2008; about half of the world's countries recognise it, and Serbia claims it.",
+      "source": "https://en.wikipedia.org/wiki/Kosovo",
+      "naturalEarth": ["Kosovo"],
+      "countries": ["XK"],
+      "points": [[21.17, 42.67], [20.855, 42.589]]
+    },
+    {
+      "id": "dragonja",
+      "name": "Dragonja river border",
+      "reason": "Croatia does not accept the 2017 ruling that gave part of it to Slovenia.",
+      "source": "https://en.wikipedia.org/wiki/Croatia%E2%80%93Slovenia_border_disputes",
+      "naturalEarth": ["Dragonja River"],
+      "points": [[13.605, 45.475]]
+    },
+    {
+      "id": "danube-islands",
+      "name": "Vukovar and Šarengrad islands",
+      "reason": "Held by Serbia, claimed by Croatia.",
+      "source": "https://en.wikipedia.org/wiki/Croatia%E2%80%93Serbia_border_dispute",
+      "naturalEarth": ["Vukovar Island", "Šarengrad Island"],
+      "points": [[19.039, 45.347], [19.239, 45.251]]
+    },
+    {
+      "id": "somaliland",
+      "name": "Somaliland",
+      "reason": "Declared independence in 1991; claimed by Somalia.",
+      "source": "https://en.wikipedia.org/wiki/Somaliland",
+      "naturalEarth": ["Somaliland"],
+      "points": [[44.06, 9.56], [47.209, 9.397]]
+    },
+    {
+      "id": "halaib",
+      "name": "Hala'ib Triangle and Bir Tawil",
+      "reason": "Hala'ib is held by Egypt and claimed by Sudan. Neither claims Bir Tawil, because of the same border quarrel.",
+      "source": "https://en.wikipedia.org/wiki/Halaib_Triangle",
+      "naturalEarth": ["Halayib Triangle", "Bir Tawil"],
+      "points": [[36.4, 22.3], [35.562, 22.424], [33.746, 21.889]]
+    },
+    {
+      "id": "abyei",
+      "name": "Abyei",
+      "reason": "Claimed by both Sudan and South Sudan; its final status was never settled.",
+      "source": "https://en.wikipedia.org/wiki/Abyei",
+      "naturalEarth": ["Abyei"],
+      "points": [[28.43, 9.6], [28.407, 9.763]]
+    },
+    {
+      "id": "ilemi",
+      "name": "Ilemi Triangle",
+      "reason": "Held by Kenya, claimed by South Sudan.",
+      "source": "https://en.wikipedia.org/wiki/Ilemi_Triangle",
+      "naturalEarth": ["Ilemi Triangle", "Ilemi Triange"],
+      "points": [[35.304, 4.784], [35.668, 4.609]]
+    },
+    {
+      "id": "doumeira",
+      "name": "Doumeira",
+      "reason": "Claimed by both Eritrea and Djibouti.",
+      "source": "https://en.wikipedia.org/wiki/Djiboutian%E2%80%93Eritrean_border_conflict",
+      "naturalEarth": ["Doumera Island"],
+      "points": [[43.148, 12.715]]
+    },
+    {
+      "id": "mbanie",
+      "name": "Mbanié island",
+      "reason": "Shown as Gabon's on the map we use; the International Court of Justice found for Equatorial Guinea in 2025.",
+      "source": "https://en.wikipedia.org/wiki/Corisco_Bay",
+      "naturalEarth": ["Mbane Island"],
+      "points": [[9.381, 0.81]]
+    },
+    {
+      "id": "mayotte",
+      "name": "Mayotte",
+      "reason": "Held by France, claimed by the Comoros.",
+      "source": "https://en.wikipedia.org/wiki/Mayotte",
+      "naturalEarth": ["Mayotte"],
+      "points": [[45.23, -12.78], [45.147, -12.775]]
+    },
+    {
+      "id": "scattered-islands",
+      "name": "Europa, Juan de Nova, Bassas da India, Glorioso and Tromelin",
+      "reason": "Held by France, claimed by Madagascar (Tromelin by Mauritius).",
+      "source": "https://en.wikipedia.org/wiki/Scattered_Islands_in_the_Indian_Ocean",
+      "naturalEarth": [
+        "Juan De Nova I.",
+        "Europa Island",
+        "Bassas da India",
+        "Tromelin I.",
+        "Glorioso Is."
+      ],
+      "points": [
+        [42.74, -17.07],
+        [40.345, -22.333],
+        [39.695, -21.497],
+        [54.519, -15.89],
+        [47.299, -11.562]
+      ]
+    },
+    {
+      "id": "chagos",
+      "name": "Chagos Archipelago, with Diego Garcia",
+      "reason": "Held by the United Kingdom, claimed by Mauritius.",
+      "source": "https://en.wikipedia.org/wiki/Chagos_Archipelago_sovereignty_dispute",
+      "naturalEarth": ["Diego Garcia NSF", "Br. Indian Ocean Ter."],
+      "countries": ["IO"],
+      "points": [[72.42, -7.31], [72.431, -7.375], [71.349, -6.192]]
+    },
+    {
+      "id": "taiwan",
+      "name": "Taiwan",
+      "reason": "Governs itself; claimed by China.",
+      "source": "https://en.wikipedia.org/wiki/Political_status_of_Taiwan",
+      "naturalEarth": ["Taiwan"],
+      "countries": ["TW"],
+      "points": [[121.56, 25.04], [120.3, 22.63], [120.834, 23.511]]
+    },
+    {
+      "id": "senkaku",
+      "name": "Senkaku or Diaoyu Islands",
+      "reason": "Held by Japan, claimed by China and Taiwan.",
+      "source": "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute",
+      "naturalEarth": ["Pinnacle Is."],
+      "points": [[123.523, 25.769]]
+    },
+    {
+      "id": "dokdo",
+      "name": "Dokdo or Takeshima",
+      "reason": "Held by South Korea, claimed by Japan.",
+      "source": "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute",
+      "naturalEarth": ["Dokdo"],
+      "points": [[131.861, 37.243]]
+    },
+    {
+      "id": "kurils",
+      "name": "Southern Kuril Islands",
+      "reason": "Held by Russia since 1945, claimed by Japan as its Northern Territories.",
+      "source": "https://en.wikipedia.org/wiki/Kuril_Islands_dispute",
+      "naturalEarth": ["Kuril Is."],
+      "points": [[145.86, 44.03], [147.88, 45.23], [147.857, 45.085]]
+    },
+    {
+      "id": "paracels",
+      "name": "Paracel Islands",
+      "reason": "Held by China, claimed by Vietnam and Taiwan.",
+      "source": "https://en.wikipedia.org/wiki/Paracel_Islands",
+      "naturalEarth": ["Paracel Is."],
+      "points": [[111.605, 16.529]]
+    },
+    {
+      "id": "spratlys",
+      "name": "Spratly Islands",
+      "reason": "Claimed in whole or part by China, Taiwan, Vietnam, the Philippines, Malaysia and Brunei.",
+      "source": "https://en.wikipedia.org/wiki/Spratly_Islands_dispute",
+      "naturalEarth": ["Spratly Is."],
+      "points": [[115.819, 10.729]]
+    },
+    {
+      "id": "scarborough",
+      "name": "Scarborough Shoal",
+      "reason": "Controlled by China, claimed by the Philippines and Taiwan.",
+      "source": "https://en.wikipedia.org/wiki/Scarborough_Shoal",
+      "naturalEarth": ["Scarborough Reef"],
+      "points": [[117.754, 15.152]]
+    },
+    {
+      "id": "north-borneo",
+      "name": "Sabah (North Borneo)",
+      "reason": "A state of Malaysia; the Philippines has never dropped its claim.",
+      "source": "https://en.wikipedia.org/wiki/North_Borneo_dispute",
+      "naturalEarth": ["North Borneo"],
+      "points": [[116.07, 5.98], [117.755, 5.21]]
+    },
+    {
+      "id": "matthew-hunter",
+      "name": "Matthew and Hunter islands",
+      "reason": "Held by France, claimed by Vanuatu.",
+      "source": "https://en.wikipedia.org/wiki/Matthew_Island_and_Hunter_Island",
+      "naturalEarth": ["Matthew and Hunter Is."],
+      "points": [[172.057, -22.398]]
+    },
+    {
+      "id": "wake",
+      "name": "Wake Island",
+      "reason": "Held by the United States, claimed by the Marshall Islands.",
+      "source": "https://en.wikipedia.org/wiki/Wake_Island",
+      "naturalEarth": ["Wake Atoll"],
+      "points": [[166.637, 19.279]]
+    },
+    {
+      "id": "abu-musa-tunbs",
+      "name": "Abu Musa and the Tunb islands",
+      "reason": "Held by Iran, claimed by the United Arab Emirates. The Tunbs are missing from Natural Earth's file, so circles are left out.",
+      "source": "https://en.wikipedia.org/wiki/Abu_Musa_and_the_Greater_and_Lesser_Tunbs_conflict",
+      "naturalEarth": ["Abu Musa I."],
+      "circles": [[55.306, 26.262, 6], [55.148, 26.239, 4]],
+      "points": [[55.31, 26.26], [55.034, 25.875]]
+    },
+    {
+      "id": "tiran",
+      "name": "Tiran and Sanafir",
+      "reason": "Egypt agreed in 2016 to hand them to Saudi Arabia; the handover is not known to be complete.",
+      "source": "https://en.wikipedia.org/wiki/Tiran_Island",
+      "naturalEarth": ["Tiran and Sanafir Is."],
+      "points": [[34.562, 27.943]]
+    },
+    {
+      "id": "essequibo",
+      "name": "Essequibo",
+      "reason": "Held by Guyana, claimed by Venezuela; before the International Court of Justice.",
+      "source": "https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute",
+      "naturalEarth": ["West of Essequibo River"],
+      "points": [[-59.3, 3.38], [-60, 6.5], [-59.692, 6.162]]
+    },
+    {
+      "id": "courantyne",
+      "name": "Upper Courantyne (Tigri)",
+      "reason": "Held by Guyana, claimed by Suriname.",
+      "source": "https://en.wikipedia.org/wiki/Tigri_Area",
+      "naturalEarth": ["Courantyne Headwaters"],
+      "points": [[-57.407, 2.336]]
+    },
+    {
+      "id": "lawa",
+      "name": "Upper Lawa and Marowijne",
+      "reason": "Held by France, claimed by Suriname.",
+      "source": "https://en.wikipedia.org/wiki/Borders_of_Suriname",
+      "naturalEarth": ["Lawa Headwaters"],
+      "points": [[-54.182, 2.56]]
+    },
+    {
+      "id": "patagonian-ice",
+      "name": "Southern Patagonian Ice Field",
+      "reason": "Chile and Argentina have never agreed where the border runs.",
+      "source": "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field_dispute",
+      "naturalEarth": ["Southern Patagonian Ice Field"],
+      "points": [[-73.309, -49.516]]
+    },
+    {
+      "id": "brazil-uruguay",
+      "name": "Brazilian Island and the Corner of Artigas",
+      "reason": "Claimed by both Brazil and Uruguay.",
+      "source": "https://en.wikipedia.org/wiki/Brazilian_Island",
+      "naturalEarth": ["Brazilian Island", "Corner of Artigas"],
+      "points": [[-57.623, -30.192], [-55.945, -31.015]]
+    },
+    {
+      "id": "falklands",
+      "name": "Falkland Islands or Malvinas",
+      "reason": "Held by the United Kingdom, claimed by Argentina.",
+      "source": "https://en.wikipedia.org/wiki/Falkland_Islands_sovereignty_dispute",
+      "naturalEarth": ["Falkland Is."],
+      "countries": ["FK"],
+      "points": [[-57.85, -51.69], [-58.728, -51.631]]
+    },
+    {
+      "id": "south-georgia",
+      "name": "South Georgia and the South Sandwich Islands",
+      "reason": "Held by the United Kingdom, claimed by Argentina.",
+      "source": "https://en.wikipedia.org/wiki/South_Georgia_and_the_South_Sandwich_Islands_sovereignty_dispute",
+      "naturalEarth": ["S. Sandwich Is.", "S. Georgia"],
+      "countries": ["GS"],
+      "points": [[-26.36, -58.437], [-36.29, -54.521]]
+    },
+    {
+      "id": "navassa",
+      "name": "Navassa Island",
+      "reason": "Held by the United States, claimed by Haiti.",
+      "source": "https://en.wikipedia.org/wiki/Navassa_Island",
+      "naturalEarth": ["Navassa I."],
+      "points": [[-75.012, 18.406]]
+    },
+    {
+      "id": "caribbean-banks",
+      "name": "Bajo Nuevo and Serranilla banks",
+      "reason": "Held by Colombia; claimed by others, including the United States.",
+      "source": "https://en.wikipedia.org/wiki/Bajo_Nuevo_Bank",
+      "naturalEarth": ["Bajo Nuevo Bank (Petrel Is.)", "Serranilla Bank"],
+      "points": [[-79.987, 15.795], [-78.638, 15.865]]
+    },
+    {
+      "id": "sapodilla",
+      "name": "Sapodilla Cayes",
+      "reason": "Held by Belize, claimed by Guatemala and Honduras.",
+      "source": "https://en.wikipedia.org/wiki/Sapodilla_Cayes",
+      "naturalEarth": ["Sapodilla Cayes"],
+      "points": [[-88.326, 16.157]]
+    },
+    {
+      "id": "rockall",
+      "name": "Rockall",
+      "reason": "Claimed by the United Kingdom; Ireland does not recognise the claim.",
+      "source": "https://en.wikipedia.org/wiki/Rockall",
+      "naturalEarth": ["Rockall I."],
+      "points": [[-13.689, 57.597]]
+    }
+  ],
+  "leftOut": [
+    {
+      "names": ["Israel"],
+      "reason": "The entry covers the whole country. Its undisputed ground keeps its flag; the disputed parts have their own entries."
+    },
+    {
+      "names": [
+        "Korean Demilitarized Zone (south)",
+        "Korean Demilitarized Zone (north)",
+        "Korean islands under UN jurisdiction"
+      ],
+      "reason": "A buffer strip and islands under the 1953 armistice: patrolled ground, not a separate claim. Cutting them out would draw the military line."
+    },
+    {
+      "names": ["Artsakh"],
+      "reason": "Dissolved in 2023, and Armenia recognises the area as Azerbaijan's: no government claims it any more."
+    },
+    {
+      "names": ["Guantanamo Bay USNB"],
+      "reason": "A lease. Both countries agree it is Cuban ground. Natural Earth keeps it out of Cuba's shape, so no flag covers it."
+    },
+    {
+      "names": ["Baykonur"],
+      "reason": "A lease. Russia and Kazakhstan agree it is Kazakh ground, so Kazakhstan's flag covers it."
+    },
+    {
+      "names": ["Belize"],
+      "reason": "The entry covers the whole country, but Guatemala claims only the south, and we have no line we trust for it. Belize therefore has no flag picture at all."
+    },
+    {
+      "names": ["Hans Island"],
+      "reason": "Settled in 2022: Canada and Denmark divided it. It is smaller than one dot of our pictures."
+    },
+    {
+      "names": ["Swains Island"],
+      "reason": "New Zealand gave up Tokelau's claim in a 1980 treaty with the United States; no government claims it today."
+    },
+    {
+      "names": ["Bird Island"],
+      "reason": "Dominica recognised it as Venezuela's in 2006. What remains is a quarrel about the sea around it."
+    }
+  ]
+}
