@@ -4,6 +4,15 @@ Goal: a stranger sees what just happened in the world, understands it in ten sec
 
 **Phase:** 1, fresh and correct news. Phase 0 ended 25 December
 **Paused:** 29 December, 18:53 UTC, at the end of the hour Abdelah set. When he says continue:
+
+**First, broken on the live site (Abdelah, 29 December, 22:00 local):**
+- A Now film loads forever, then says "This film has moved on" (/now/film?id=471c7d2ae5da). Cause not confirmed; suspect links to films a later run removed, perhaps more since the new rules make fewer films. No story may link to a film that isn't there.
+- Now is slow: now.json from GitHub was still loading after 30 s on his connection.
+- "Brief" and "Archive" in the menu didn't react in a click test when coming from Now and Week. "ERR eg" was logged once in the same run.
+- Hong Kong film: the picture stops and only the captions go on. Check whether it freezes, and give the long middle part a moving camera either way.
+
+**Then (his wish):** films with their own idea for war, sport, tech and culture, researched and prototyped without waiting for his specification.
+
 1. **Volcano film into the player** (globe-dev, city agent): spec docs/team/design/film-kilauea.md, prototype .cache/slice/kilauea. Groundwork is uncommitted on his PC: src/world/fountains.ts, fountain-shaders.ts (never compiled), test/fountains.test.ts, public/scenes/kilauea-59/. He wants it live on the site.
 2. **The Earthlog opening** (globe-dev, flags agent): on next, the border draws itself, then the flag pours in from the place. Show him playing, not only paused. Films in very large countries need the camera to wait about 2 seconds. Then Hong Kong's flag and map in its own film, and arrivals as streams of light through the real crossings (his idea).
 3. **Check the first live runs of the story films** (part 2) by reading the captions of one whole hour.
