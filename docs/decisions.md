@@ -431,6 +431,16 @@ Wikipedia alone was one source: slower than the news and missing whole regions. 
 
 196 real headlines recorded from the eight feeds on 8 November 2026: the Krakow shooting is one story from six outlets (Al Jazeera's headline joins without naming Krakow) placed in Kraków; the Egypt train crash one story from four outlets despite different tolls; unrelated stories that share a country or a theme stay apart; the Kenyan cult leader's sentencing on 6 November matches BBC and AllAfrica.
 
+### Update (29 December 2026): eight outlets from four more regions
+
+- **Eight outlets added**, sixteen in all: The Mainichi (Japan), Bangkok Post, Hong Kong Free Press, MercoPress (Uruguay), Buenos Aires Times, Jamaica Observer, Premium Times (Nigeria) and PNG Post-Courier. Five of the first eight are based in Europe, and none was in Asia, Latin America or Oceania. Outlets' regions gain "Latin America and the Caribbean". Feeds, owners and terms: docs/DATA-SOURCES.md.
+- **The terms chose, not the reputation.** RNZ, The Straits Times, South China Morning Post, Yonhap, Dawn, The Japan Times and others forbid showing their headlines, so they are out. Three of the eight allow our use in writing (Bangkok Post, Jamaica Observer, The Mainichi for non-commercial use); MercoPress offers its feeds with a link back; for the other four no terms were found, as with Sky News, and the promise stands: an outlet that objects is removed. State-owned outlets (CNA, Agência Brasil) were not added.
+- **A copy is not a second report.** AllAfrica republishes other outlets' articles; its copy of a headline we have from the source is dropped (`scripts/news/reprints.ts`).
+- **Only news.** Where one feed mixes desks, sport, culture and opinion items are left out (`skip` in `src/scene/outlets.ts`).
+- **Feeds are read at the same time**, so a dead one costs the run at most its own 20 seconds.
+- **Measured on 29 December 2026** (same code and starting data, old list against new): stories told by two or more outlets in the 72 hours kept rose from 42 to 53; the last 24 hours list 37 stories instead of 32, 28 of them told by two or more outlets instead of 20.
+- **Cost:** the free outlets that allow this are smaller, and publish mostly about their own country: on that day they confirmed Caribbean, Latin American and Nigerian stories, but no more Asian ones. Agency copy (AFP, AP) appears in several of them, so two outlets can still rest on one agency's report.
+
 ---
 
 ## ADR-0018: "Now": the outlets' stories, live while the page is open

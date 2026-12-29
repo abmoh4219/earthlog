@@ -99,7 +99,10 @@ describe("stories in a window, at the moment of viewing", () => {
 describe("blind spots", () => {
   it("flags stories several outlets from one region reported", () => {
     expect(blindSpot(["bbc", "guardian", "dw"])).toBe("Europe");
+    expect(blindSpot(["mercopress", "jamaicaobserver"])).toBe("Latin America and the Caribbean");
+    expect(blindSpot(["mainichi", "hkfp"])).toBe("Asia");
     expect(blindSpot(["bbc", "aljazeera"])).toBeUndefined();
+    expect(blindSpot(["bbc", "batimes"])).toBeUndefined();
     expect(blindSpot(["bbc"])).toBeUndefined();
   });
 });

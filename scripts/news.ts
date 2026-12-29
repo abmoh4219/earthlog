@@ -21,6 +21,7 @@ import { findContext, matchFilms } from "./news/context.ts";
 import { parseFeed } from "./news/feeds.ts";
 import { buildLensFilm, buildNowFilm, buildPlaceFilm, type NowFilm } from "./news/film.ts";
 import { type Gazetteer, makePlacer } from "./news/place.ts";
+import { withoutReprints } from "./news/reprints.ts";
 import { topicOf } from "./news/topic.ts";
 import { report } from "./report.ts";
 
@@ -34,31 +35,39 @@ const known = new Map<string, Headline>(
   previous.success ? previous.data.headlines.map((h) => [h.id, h]) : [],
 );
 
-const status: NowFile["outlets"] = [];
-for (const outlet of OUTLETS) {
-  try {
+// All feeds are asked at once (each outlet has its own server), so a slow or dead one costs the
+// run its own 20 seconds at most, however many outlets there are.
+const feeds = await Promise.allSettled(
+  OUTLETS.map(async (outlet) => {
     const res = await fetch(outlet.feed, {
       headers: { "user-agent": USER_AGENT },
       signal: AbortSignal.timeout(20_000),
     });
     if (!res.ok) throw new Error(`${res.status}`);
-    const items = parseFeed(await res.text(), outlet.id, seen);
-    for (const h of items) {
-      const before = known.get(h.id);
-      // First sight wins: a re-dated item keeps the time we first saw it.
-      known.set(h.id, before ? { ...h, seen: before.seen } : h);
-    }
-    status.push({ id: outlet.id, ok: true, items: items.length });
-    console.log(`  ${outlet.name}: ${items.length} headlines`);
-  } catch (err) {
+    return parseFeed(await res.text(), outlet.id, seen, outlet.skip);
+  }),
+);
+const status: NowFile["outlets"] = [];
+OUTLETS.forEach((outlet, i) => {
+  const feed = feeds[i];
+  if (feed?.status !== "fulfilled") {
+    const err: unknown = feed?.reason;
     status.push({ id: outlet.id, ok: false, items: 0 });
     console.log(`  ${outlet.name}: failed (${err instanceof Error ? err.message : String(err)})`);
+    return;
   }
-}
+  for (const h of feed.value) {
+    const before = known.get(h.id);
+    // First sight wins: a re-dated item keeps the time we first saw it.
+    known.set(h.id, before ? { ...h, seen: before.seen } : h);
+  }
+  status.push({ id: outlet.id, ok: true, items: feed.value.length });
+  console.log(`  ${outlet.name}: ${feed.value.length} headlines`);
+});
 
-const headlines = [...known.values()]
-  .filter((h) => now - Date.parse(h.t) <= KEEP_MS)
-  .sort((a, b) => b.t.localeCompare(a.t));
+const headlines = withoutReprints(
+  [...known.values()].filter((h) => now - Date.parse(h.t) <= KEEP_MS),
+).sort((a, b) => b.t.localeCompare(a.t));
 
 const gazetteer = (await readJson(join(ROOT, "scripts", "news", "places.json"))) as Gazetteer;
 const countries = z

@@ -5,6 +5,7 @@
 // a city) never qualifies.
 import type { EditionStory } from "../../src/scene/edition.ts";
 import type { Headline } from "../../src/scene/headlines.ts";
+import { OUTLETS } from "../../src/scene/outlets.ts";
 import { fetchJson } from "../bake/lib.ts";
 import { makeCoverage } from "../edition/coverage.ts";
 import { namesAny, privatePeople } from "../lenses/private-people.ts";
@@ -358,16 +359,22 @@ function mentionsOf(name: string, headline: string): Mention[] {
       ? headline.slice(label[0].length)
       : headline;
   const raw = body.replace(/[\u200b-\u200f]/g, "").split(/\s+/);
-  const bare = raw.map((w) => w.replace(EDGE, "").replace(/['’]s?$/, ""));
+  const whole = raw.map((w) => w.replace(EDGE, "").replace(/’/g, "'"));
+  const bare = whole.map((w) => w.replace(/'s?$/, ""));
   const out: Mention[] = [];
   for (let i = 0; i + wanted.length <= raw.length; i++) {
     const same = wanted.every((w, k) => {
       const have = bare[i + k] ?? "";
-      if (fold(have) === fold(w)) return true;
+      if (fold(whole[i + k] ?? "") === fold(w.replace(/’/g, "'"))) return true;
+      // Only the end of a name takes a possessive: Thailand's "People's Party" is not Egypt's
+      // "People Party".
+      if (fold(have) === fold(w) && k === wanted.length - 1) return true;
       // "S-400 missile systems": a common noun closing the name may be plural.
       return k === wanted.length - 1 && k > 0 && /^\p{Ll}/u.test(w) && fold(have) === `${fold(w)}s`;
     });
     if (!same || !/^[\p{Lu}\p{N}]/u.test(bare[i] ?? "")) continue;
+    // "Four Crew Members Killed - Keyamo": who said it, not who it is about.
+    if (/^[-–—]$/.test(raw[i - 1] ?? "") && i + wanted.length === raw.length) continue;
     const last = raw[i + wanted.length - 1] ?? "";
     const next = raw[i + wanted.length] ?? "";
     const possessive = /['’]s?[^\p{L}\p{N}]*$/u.test(last) && !/^['‘]/.test(raw[i] ?? "");
@@ -461,6 +468,11 @@ export function refusal(
   const small = bare.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   if (new RegExp(`(?<![\\p{L}-])${small}(?![\\p{L}-])`, "u").test(lead))
     return { why: "an everyday word" };
+  // "An automated teller machine (ATM) is…": the short name of an everyday thing.
+  if (new RegExp(`^An? [\\p{Ll}\\s-]+ \\(${small}\\)`, "iu").test(lead) && /^\p{Lu}+$/u.test(bare))
+    return { why: "an everyday thing" };
+  // "PREMIUM TIMES releases authentic letter": the outlet naming itself is not the subject.
+  if (OUTLETS.some((o) => fold(o.name) === fold(bare))) return { why: "the outlet itself" };
 
   const titleWords = [...new Set(words(alike(bare)).filter((w) => !/^\d{4}$/.test(w)))];
   const said = headlines.map((h) => new Set(words(alike(h))));
@@ -478,6 +490,12 @@ export function refusal(
   const leadCountries = countriesOf(lead.replace(/-/g, " "));
   const storyCountry = placer.place(headlines)?.country;
   const sameCountry = !!storyCountry && leadCountries.has(storyCountry);
+
+  // "People's Party (Spain)" for Bangkok's city council: many countries have one of that name.
+  const aside = /\(([^)]*)\)\s*$/.exec(article.title)?.[1];
+  const theirs = aside ? countriesOf(aside) : new Set<string>();
+  if (theirs.size && !(storyCountry && theirs.has(storyCountry)) && !shared)
+    return { why: "another country's" };
 
   if (personLead(lead)) {
     const parts = bare.split(/\s+/);

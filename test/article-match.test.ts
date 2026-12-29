@@ -42,6 +42,54 @@ describe("is the article about the story?", () => {
       else expect(refused?.why).toBeTruthy();
     });
 
+  it("tells Thailand's People's Party from Egypt's People Party (29 December 2026)", () => {
+    const headlines = ["People's Party members on city council downplay departures"];
+    const egypt = {
+      title: "People Party",
+      text: "The People Party is an Islamist party in Egypt which is part of the Anti-Coup Alliance.",
+    };
+    expect(refusal(egypt, headlines, placer, 2026)?.why).toBe("a different name");
+    const spain = {
+      title: "People's Party (Spain)",
+      text: "The People's Party is a conservative and Christian democratic political party in Spain.",
+    };
+    expect(refusal(spain, headlines, placer, 2026)?.why).toBe("another country's");
+    const madrid = ["Spain's People's Party members walk out of Madrid council"];
+    expect(refusal(spain, madrid, placer, 2026)?.why).not.toBe("another country's");
+  });
+
+  it("doesn't tell the life of the minister who only gave the news (Owerri, 29 December 2026)", () => {
+    const keyamo = {
+      title: "Festus Keyamo",
+      text: "Festus Egwarewa Keyamo SAN (born 21 January 1970) is a Nigerian lawyer, columnist and human rights activist who serves as the minister of Aviation and Aerospace Development of Nigeria.",
+    };
+    const crash = [
+      "Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo",
+      "Nigeria: Owerri Aircraft Crash - Search and Rescue Ongoing - Keyamo",
+      "Nigeria: Imo Crash - Four Crew Members Killed, Female Co-Pilot Rescued - Keyamo",
+      "Nigeria: One Dead, Three Missing As Aircraft Crashes Near Owerri Airport",
+      "Four dead, one injured as aircraft crashes in Imo",
+    ];
+    expect(refusal(keyamo, crash, placer, 2026)?.why).toBe("a person the headlines don't name");
+  });
+
+  it("refuses everyday things by their initials, and an outlet that names itself", () => {
+    const atm = {
+      title: "ATM",
+      text: "An automated teller machine (ATM) is an electronic telecommunications device that enables customers of financial institutions to perform financial transactions.",
+    };
+    const bank =
+      "Court finds bank liable for discriminating against blind customer over ATM card issuance";
+    expect(refusal(atm, [bank], placer, 2026)?.why).toBe("an everyday thing");
+    const paper = {
+      title: "Premium Times",
+      text: "Premium Times is a Nigerian online newspaper based in Abuja, the capital of Nigeria.",
+    };
+    const letter =
+      "Peter Obi’s Fake Account: PREMIUM TIMES releases authentic Fidelity Bank letter to EFCC";
+    expect(refusal(paper, [letter], placer, 2026)?.why).toBe("the outlet itself");
+  });
+
   it("offers a disease's or a summit's yearly event another search", () => {
     const ebola = cases.find((c) => c.article.title === "Ebola");
     expect(ebola && refusal(ebola.article, ebola.headlines, placer, 2026)?.broad).toBe(true);

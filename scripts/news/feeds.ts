@@ -74,9 +74,10 @@ function isoTime(raw: string | undefined): string | undefined {
 
 /**
  * One feed's items as headlines. Items without a title, a valid link or a time are skipped
- * (a headline we can't date or link can't be cited).
+ * (a headline we can't date or link can't be cited), and so are those the outlet's `skip`
+ * matches (src/scene/outlets.ts).
  */
-export function parseFeed(xml: string, outlet: string, seen: string): Headline[] {
+export function parseFeed(xml: string, outlet: string, seen: string, skip?: RegExp): Headline[] {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) ?? [];
   const out: Headline[] = [];
   const ids = new Set<string>();
@@ -104,6 +105,7 @@ export function parseFeed(xml: string, outlet: string, seen: string): Headline[]
     if (ids.has(id)) continue;
     ids.add(id);
     const section = tag(block, "category") || tag(block, "dc:subject");
+    if (skip?.test(`${section ?? ""} | ${url} | ${title}`)) continue;
     out.push({
       id,
       outlet,
