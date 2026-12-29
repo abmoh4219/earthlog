@@ -94,6 +94,8 @@ Text on the button is `void`. The other film colours keep their meaning inside c
 
 ## Flags
 
+**Changed by Abdelah, 29 December 2026:** on the globe, the flag fills the country's whole shape, up to its border, instead of standing small beside the marker. Disputed ground is never covered by any country's flag. How it fits odd shapes, night, deaths and towns is being worked out in `home-and-film.md`, which replaces the marker rules below.
+
 **Where it helps:** next to the country's name at the marker, 18px high, and after the place in the list, 16 to 18px. **Where it doesn't:** in the film caption or a second time above the headline (seen in B), because the same flag twice on one screen is noise. In our real list 6 of 11 stories get one, which still reads calmly at this size; much bigger, or two per row, would be confetti.
 
 - It means **where it happened**, never who did it. A Trump statement about Cuba gets no Cuban flag.
