@@ -23,10 +23,11 @@ import type { LiveFile } from "@/scene/live";
 import {
   ago,
   blindSpot,
+  COLLECT_EVERY_MIN,
+  isLate,
   type NowFilter,
   type NowStory,
   type NowWindow,
-  nextCollection,
   storiesIn,
   WINDOWS,
   windowCounts,
@@ -347,8 +348,10 @@ export function NowView({
             Every headline opens the outlet&apos;s own article.
           </p>
           <p className="mt-3 text-xs text-dust/45">
-            Collected {ago(file.generatedAt, now)} · next at{" "}
-            {hhmm(nextCollection(file.generatedAt))}
+            Collected {ago(file.generatedAt, now)} ·{" "}
+            {isLate(file.generatedAt, now)
+              ? "the next update is late"
+              : `updated about every ${COLLECT_EVERY_MIN} minutes`}
             {failed.length > 0 && ` · not reached this time: ${failed.join(", ")}`}
           </p>
 
@@ -408,8 +411,9 @@ export function NowView({
 
         {stories.length === 0 ? (
           <div className="px-5 py-10 text-sm leading-relaxed text-dust/55 sm:px-6">
-            No headlines in this window yet. Headlines are collected every hour; the next collection
-            is at {hhmm(nextCollection(file.generatedAt))}.
+            {isLate(file.generatedAt, now)
+              ? `No headlines in this window: the news was last collected ${ago(file.generatedAt, now)}, and the next update is late.`
+              : `No headlines in this window yet. Headlines are collected about every ${COLLECT_EVERY_MIN} minutes.`}
             {win !== "24h" && (
               <button
                 type="button"

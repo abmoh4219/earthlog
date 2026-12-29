@@ -121,13 +121,13 @@ export function ago(iso: string, now: number): string {
   return `${Math.round(h / 24)} days ago`;
 }
 
+/** Minutes between two news collections: a timer starts the job (.github/workflows/news.yml). */
+export const COLLECT_EVERY_MIN = 30;
+
 /**
- * When the next collection is due: the news job runs at minute 15 of every hour, UTC
- * (.github/workflows/news.yml). GitHub may start scheduled jobs late; this is the plan, not a promise.
+ * Whether the news is older than it should be: two collections missed. The page then says the
+ * update is late instead of promising a time, because the free timers it rests on can slip.
  */
-export function nextCollection(generatedAt: string): string {
-  const d = new Date(generatedAt);
-  d.setUTCMinutes(15, 0, 0);
-  if (d.getTime() <= Date.parse(generatedAt)) d.setUTCHours(d.getUTCHours() + 1);
-  return d.toISOString().replace(/\.\d{3}Z$/, "Z");
+export function isLate(generatedAt: string, now: number): boolean {
+  return now - Date.parse(generatedAt) > 2 * COLLECT_EVERY_MIN * 60_000;
 }

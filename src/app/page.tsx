@@ -354,7 +354,7 @@ export default async function Landing() {
           heading={
             <Heading title="Happening now.">
               While yesterday becomes films, the news keeps coming: {nowFile.outlets.length}{" "}
-              outlets, grouped into stories every hour.
+              outlets, grouped into stories all day long.
             </Heading>
           }
         />
