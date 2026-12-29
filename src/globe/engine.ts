@@ -7,8 +7,11 @@ import type { SceneBundle } from "@/player/store";
 import { usePlayer } from "@/player/store";
 import { activeBeatIndex } from "@/scene/beats";
 import { cinematicPose, tiltShift } from "@/scene/camera";
+import { isGrave, isLocator } from "@/scene/flag";
+import { countryName } from "@/scene/geo";
 import { Country, type TerrainLayer } from "@/scene/schema";
 import { decodeGrid, heightAt } from "@/scene/terrain";
+import { createFlag } from "./flag";
 import { publishGlobeFrame } from "./frames";
 import {
   BLACK_MARBLE,
@@ -196,17 +199,20 @@ export async function createGlobe(
   // Reduced motion: no handheld drift (the bank into turns stays; it follows the director).
   const drift = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1;
 
-  const overlays = createOverlays(C, s, countries, bundle.layers, scene.layers);
+  // The country where it happened, filled with its flag (or bordered, or left alone).
+  const flag = story ? createFlag(C, s, scene, bundle.layers, countries, drift === 0) : undefined;
+  // No spinning radar over a story in which people died.
+  const grave = isGrave(scene);
+  // The flag or border says "here" better than a film's faint country tint: that one is dropped.
+  const home = countries.find((c) => c.code === scene.spotlight?.country);
+  const homeNames = home ? [home.name, countryName(home), ...home.aliases] : [];
+  const drawn = bundle.layers.map((l) =>
+    l.kind === "regions" && isLocator(l, homeNames) ? { ...l, regions: [] } : l,
+  );
+  const overlays = createOverlays(C, s, countries, drawn, scene.layers);
   const spot =
     story && scene.spotlight
-      ? createSpotlight(
-          C,
-          s,
-          countries,
-          scene.spotlight,
-          Date.parse(scene.window.start),
-          terrain !== undefined,
-        )
+      ? createSpotlight(C, s, scene.spotlight, Date.parse(scene.window.start))
       : undefined;
   // The reticle (a DOM overlay) locks onto the spotlight point on screen; hidden behind the Earth.
   const spotPoint = scene.spotlight
@@ -262,10 +268,13 @@ export async function createGlobe(
       lastBeat = beatIndex;
     }
     overlays.update(clock.t, { labels: layers.labels, active });
-    spot?.update(clock.t);
+    const marked = flag?.marks() ?? false;
+    spot?.update(clock.t, !marked && !grave);
+    flag?.update(clock.t);
     if (hud.reticle && spotPoint) {
       occluder.cameraPosition = s.camera.positionWC;
       const seen =
+        !marked &&
         clock.t - Date.parse(scene.window.start) > 3000 &&
         occluder.isPointVisible(spotPoint) &&
         C.SceneTransforms.worldToWindowCoordinates(s, spotPoint, screen) !== undefined;
@@ -295,7 +304,7 @@ export async function createGlobe(
   });
 
   const removePostRender = s.postRender.addEventListener(() =>
-    publishGlobeFrame(s.canvas, s.globe.tilesLoaded),
+    publishGlobeFrame(s.canvas, s.globe.tilesLoaded && (flag?.settled() ?? true)),
   );
 
   return {
@@ -305,6 +314,7 @@ export async function createGlobe(
       handler.destroy();
       overlays.destroy();
       spot?.destroy();
+      flag?.destroy();
       lens?.destroy();
       widget.destroy();
     },

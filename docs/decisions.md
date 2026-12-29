@@ -778,6 +778,37 @@ The Now films (ADR-0020) filled up with whatever was at hand. A film about a pla
 - A person's article may add one sentence saying who they are. It does not count as a fact.
 - The code is `scripts/lenses/event.ts` (choosing and ordering the facts, pure) and `scripts/news/film.ts`. The validator is unchanged.
 
+### Part 2: the film tells a story (29 December 2026)
+
+- **Every caption has one job,** in this order: what happened, where, who, how it came to this, what changed, what comes next. A job no source fills is left out, silently. About 65 seconds at most.
+- **The words are the source's.** When Wikipedia has an article on the event (Current events files its items under it), captions are its sentences, only ever shortened by tested rules that never drop a denial, a doubt or a speaker. Otherwise they are the outlets' headlines, and a Title Case one is quoted as a headline.
+- **A check refuses a film** with a caption without a job, out of order, repeated, cut, or citing what isn't about the event (`storyErrors` in `scripts/news/story.ts`).
+- **Nothing is said twice:** a headline of which half was already told is left out, and the dead are counted once.
+- **No name a stranger can't place:** a headline that leans on one ("Atiku mourns …") without a word on who that is, is not used. Names three or more outlets use in the same three days pass.
+- One article makes one film per run. A look back at the year gets none.
+
 ### Cost
 
 Far fewer and shorter films. On the news of 29 December, 12:27 UTC: 22 films with 57 captions; the live site had 40 with 379 at 12:01. Stories without a film are listed as headlines. The captions are still the outlets' own headline wording, and the rules compare words, so they can miss a repeat written differently or drop a true report. Editions' own lenses are not changed yet.
+
+## ADR-0031: The flag fills the country where it happened
+
+Status: accepted (29 December 2026; Abdelah's idea and decision)
+
+### Context
+
+A visitor should know where the news happened in one second, without reading.
+
+### Decision
+
+- When a film arrives, the country is filled up to its border with its own flag. The flag means where it happened, never who did it.
+- **People died:** border only. Until films carry a `grave` field, `src/scene/flag.ts` decides from the film's own words; when in doubt, no flag.
+- **Disputed ground is never covered by any flag, for every side alike.** `src/scene/disputed.json` lists each area with its reason and source. For Ukraine, five whole regions are left out, so no front line is drawn. A test checks every area against every picture.
+- Where a government and its opponents fly different flags, we use the one flown at the United Nations.
+- Pictures are baked by hand with `scripts/flags.ts` from Natural Earth 1:10m and hampusborgos/country-flags, both public domain.
+- The flag is painted on the ground, under pins, labels and routes. A screen pass would cover them, because Cesium runs it last.
+- Its strength depends only on the player's clock and the camera, so pausing, seeking and clips stay exact. It leaves before a film colours the ground as data.
+
+### Cost
+
+6.75 MB in the repository; a visitor loads only the country on screen, under 60 KB, and some NASA tiles (speed not measured yet). Some readers will take a missing flag as a position. The word rule removes some flags wrongly. Belize has no flag, because we have no trusted line for Guatemala's claim.

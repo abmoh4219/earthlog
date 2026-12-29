@@ -124,7 +124,9 @@ describe("the Owerri plane crash (recorded, 29 December 2026)", () => {
     const f = await film();
     const own = new Set(owerri.headlines.map((h) => h.id));
     const cites = f?.scene.beats.flatMap((b) => b.cites) ?? [];
-    expect(cites.length).toBeGreaterThanOrEqual(4);
+    // What happened and who died; not Atiku or Keyamo, whom nobody explains, nor the count again.
+    expect(cites).toHaveLength(2);
+    expect(texts(f)[1]).toMatch(/^Ukrainian pilot among four killed/);
     for (const id of cites)
       expect(own.has(id.split(":")[2] ?? "") || id === "wiki:2026-12-28:2").toBe(true);
     const all = texts(f).join(" ");
@@ -308,6 +310,50 @@ describe("what a film of Now holds", () => {
     expect(
       await film("Leo Costa", "City win against Newcastle despite Costa howler"),
     ).toBeUndefined();
+  });
+
+  it("tells the event from its own article, once, and not the march against it", async () => {
+    pages.set("Portal:Current events/2026 December 28", {
+      revid: 20,
+      at: "2026-12-28T20:00:00Z",
+      text: "'''Armed conflicts and attacks'''\n*[[2026 raid on Lisbon port]]\n**Spain launches a raid on the port of [[Lisbon]], [[Portugal]], damaging two warehouses. [https://example.org/raid (Reuters)]\n",
+    });
+    pages.set("2026 raid on Lisbon port", {
+      revid: 21,
+      at: "2026-12-28T21:00:00Z",
+      text: "On 28 December 2026, Spain launched a raid on the port of Lisbon, Portugal.\n\nThe raid followed a year of disputes over fishing rights between the two countries.\n\n== Aftermath ==\nIn response to the raid, Portugal closed its border and recalled its ambassador from Madrid.\n\n== Investigation ==\nThe Security Council is scheduled to meet on the raid on 30 December 2026.\n",
+    });
+    const place = {
+      name: "Portugal",
+      lon: -8,
+      lat: 39.5,
+      country: "PT",
+      basis: "country" as const,
+    };
+    const story = (title: string) =>
+      made(
+        "politics",
+        [
+          ["bbc", title, "2026-12-28T10:00:00Z"],
+          ["dw", title, "2026-12-28T11:00:00Z"],
+        ],
+        { place },
+      );
+    const raid = story("Spain launches raid on Lisbon port in Portugal");
+    const f = await buildPlaceFilm(raid.cluster, raid.byId, [], countries, AT);
+    expect(f?.scene.chapters.map((c) => c.title)).toEqual([
+      "What happened",
+      "How it came to this",
+      "What changed",
+      "What comes next",
+    ]);
+    expect(f && validateBundle(f)).toEqual([]);
+    // The same event under another headline doesn't get the same film again.
+    const again = story("Spanish raid launched on port of Lisbon, Portugal");
+    expect(await buildPlaceFilm(again.cluster, again.byId, [], countries, AT)).toBeUndefined();
+    const march = story("Thousands march in Portugal to condemn raid on Lisbon port");
+    const m = await buildPlaceFilm(march.cluster, march.byId, [], countries, AT);
+    expect(texts(m).join(" ")).not.toMatch(/fishing rights/);
   });
 });
 

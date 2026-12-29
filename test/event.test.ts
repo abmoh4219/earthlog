@@ -2,7 +2,15 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import { deathToll, type Report, reader, sameEvent, tellEvent } from "../scripts/lenses/event";
+import {
+  deathToll,
+  lexicon,
+  type Report,
+  reader,
+  sameEvent,
+  tellEvent,
+  unexplained,
+} from "../scripts/lenses/event";
 import { Country } from "../src/scene/schema";
 
 const read = reader(
@@ -96,6 +104,118 @@ describe("what opens a film", () => {
     ]);
     expect(t?.opening.text).toMatch(/^Trump threatens/);
     expect(t?.rest[0]?.text).toMatch(/^IGAD calls/);
+  });
+});
+
+describe("saying a thing once (headlines of 29 December 2026)", () => {
+  it("drops a second report of the same storm and the same dead", () => {
+    const t = tell("At least three killed as powerful storm batters US east coast", [
+      report(
+        "At least three killed as powerful storm batters US east coast",
+        "2026-12-28T03:00:00Z",
+      ),
+      report(
+        "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+        "2026-12-28T04:00:00Z",
+        "aljazeera",
+      ),
+    ]);
+    expect(t?.rest).toEqual([]);
+  });
+
+  it("drops the leaders' condemnation told again around a quote", () => {
+    const t = tell("World leaders condemn US strike on Cuba", [
+      report("World leaders condemn US strike on Cuba", "2026-12-28T08:00:00Z", "dw"),
+      report(
+        "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+        "2026-12-28T20:00:00Z",
+        "guardian",
+      ),
+    ]);
+    expect(t?.rest).toEqual([]);
+  });
+
+  it.each([
+    [
+      "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes",
+    ],
+    [
+      "Chad says 56 soldiers killed in Boko Haram attack",
+      "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    ],
+  ])("drops the same news from a second outlet: %s", (a, b) => {
+    const t = tell(a, [
+      report(a, "2026-12-28T09:00:00Z", "aljazeera"),
+      report(b, "2026-12-28T15:00:00Z"),
+    ]);
+    expect(t?.rest).toEqual([]);
+  });
+
+  it("keeps a report that adds more than it repeats", () => {
+    const t = tell("Putin admits Russian missile crossed into Finland", [
+      report("Putin admits Russian missile crossed into Finland", "2026-12-28T08:00:00Z", "sky"),
+      report(
+        "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+        "2026-12-28T09:00:00Z",
+        "france24",
+      ),
+    ]);
+    expect(t?.rest).toHaveLength(1);
+  });
+});
+
+describe("a name a stranger can't place", () => {
+  const hour = [
+    [
+      "premiumtimes",
+      "Owerri Plane Crash: Ukrainian pilot, three female crew members killed – Keyamo",
+    ],
+    ["bbc", "Rescuers search the crash site as families mourn victims"],
+    ["dw", "Allies meet Trump in Florida"],
+    ["sky", "Judge rebukes Trump over tariffs"],
+    ["guardian", "Why allies fear Trump"],
+  ].map(([outlet = "", title = ""]) => ({ outlet, title }));
+  const lex = lexicon(hour, [], ["Bethlehem"]);
+  const name = (h: string, explained = "") => unexplained(h, lex, read, explained);
+
+  it.each([
+    ["Nigeria: Atiku Mourns Imo Plane Crash Victims, Prays for Survivor", "Atiku"],
+    ["Nigeria: 2027 - Atiku, ADC Dismiss Claims of Phone Ban At Polling Units", "Atiku"],
+    ["Keyamo releases names of four victims, identifies sole survivor", "Keyamo"],
+    ["Finland downed suspected Russian cruise missile, Stubb says", "Stubb"],
+    ["Manchester United need 'warriors' in January transfer window: Pochettino", "Pochettino"],
+  ])("%s", (headline, who) => expect(name(headline)).toBe(who));
+
+  it.each([
+    "Trump says US military launched strike on Cuba",
+    "Finland's president Stubb says missile was Russian",
+    "Cars torched as unrest grows in border town",
+    "Bethlehem celebrates Christmas with hope of better future",
+    "Escalating Violence Forces Thousands to Flee in Sudan",
+    "NEMA confirms recovery of four bodies near airport",
+  ])("passes: %s", (headline) => expect(name(headline)).toBeUndefined());
+
+  it("passes a name the story itself introduces", () => {
+    expect(name("Keyamo releases names of four victims", "Festus Keyamo")).toBeUndefined();
+  });
+
+  it("is never told: the headline is not used", () => {
+    const t = tellEvent({
+      title: "Four dead as aircraft crashes near Owerri",
+      date: "2026-12-28",
+      attacks: false,
+      read,
+      unclear: (h) => !!name(h),
+      reports: [
+        report("Four dead as aircraft crashes near Owerri", "2026-12-28T05:00:00Z"),
+        report(
+          "Nigeria: Atiku Mourns Owerri Plane Crash Victims, Prays for Survivor",
+          "2026-12-28T06:00:00Z",
+        ),
+      ],
+    });
+    expect(t?.rest).toEqual([]);
   });
 });
 

@@ -30,7 +30,9 @@ const SAME = new Map(
   snow snowfall
   prevent deny denied fail
   enter entered cross crossed incursion
-  storm blizzard`
+  storm blizzard
+  cut sever severed break
+  oust ousted ousting resign resigned resignation`
     .split("\n")
     .flatMap((line) => {
       const group = line.trim().split(/\s+/);
@@ -47,7 +49,7 @@ const GENERIC = new Set(
   include according show find know big major high top old young january february march april may june
   july august september october november december monday tuesday wednesday thursday friday saturday
   sunday morning evening night yesterday statement announce plan leave remain continue follow
-  christmas eve foreign leader confirm confirmed alleged suspected reported toll count region area near around completely totally fully`
+  christmas eve foreign leader confirm confirmed alleged suspected reported toll count region area near around occur occurred completely totally fully`
     .split(/\s+/)
     .map(stem),
 );
@@ -162,6 +164,106 @@ export function isNews(text: Tokens, told: ReadonlySet<string>, share = 0.5): bo
   return fresh >= 2 && fresh / Math.max(1, text.what.size) >= share;
 }
 
+/**
+ * Whether most of a headline was told already: then it says one thing twice. At exactly half,
+ * three new words of any kind are news ("Thousands evacuated as Melbourne bushfire spreads").
+ */
+export function isRepeat(text: Tokens, told: ReadonlySet<string>, fresh: number): boolean {
+  const seen = [...text.what].filter((w) => told.has(w)).length;
+  return seen * 2 > text.what.size || (seen * 2 === text.what.size && fresh < 3);
+}
+
+// ── Names a stranger can't place ─────────────────────────────────────────────────
+
+/** What a news hour's headlines teach about words written with a capital. */
+export interface Lexicon {
+  /** Written small somewhere: an ordinary word. */
+  common: ReadonlySet<string>;
+  /** Named by many outlets: Trump needs no introduction. */
+  known: ReadonlySet<string>;
+  /** Written with a capital in the middle of a sentence: a name. */
+  names: ReadonlySet<string>;
+  /** Something happens "in" it, or the place list has it. */
+  places: ReadonlySet<string>;
+}
+
+const FAMOUS = 3;
+const bare = (w: string) => w.replace(/^[^\p{L}\d]+|(?:['’]s?)?[^\p{L}\d]*$/gu, "");
+
+export function lexicon(
+  headlines: Iterable<{ outlet: string; title: string }>,
+  prose: string[] = [],
+  towns: Iterable<string> = [],
+): Lexicon {
+  const common = new Set<string>();
+  const names = new Set<string>();
+  const places = new Set(towns);
+  const outlets = new Map<string, Set<string>>();
+  const learn = (text: string) => {
+    for (const w of text.split(/[\s–—/-]+/).map(bare)) if (/^\p{Ll}/u.test(w)) common.add(stem(w));
+    for (const m of text.matchAll(/\b(?:in|at|near|from|off) (\p{Lu}[\p{L}'’-]+)/gu))
+      places.add(bare(m[1] ?? ""));
+  };
+  for (const h of headlines) {
+    learn(h.title);
+    // After a small word, or alone after a dash ("… killed – Keyamo"), a capital is a name's.
+    if (!isTitleCase(h.title))
+      for (const m of h.title.matchAll(/(?:\b\p{Ll}[\p{L}'’-]*,? | [–—-] )(\p{Lu}[\p{L}'’-]+)/gu))
+        names.add(bare(m[1] ?? ""));
+    for (const w of h.title.split(/[\s–—/-]+/).map(bare))
+      if (/^\p{Lu}/u.test(w)) outlets.set(w, (outlets.get(w) ?? new Set()).add(h.outlet));
+  }
+  for (const p of prose) learn(p);
+  const known = new Set([...outlets].filter(([, o]) => o.size >= FAMOUS).map(([w]) => w));
+  return { common, known, names, places };
+}
+
+/** Who a person is, said next to the name. */
+const ROLE =
+  /\b(?:president|pm|minister|secretary|senator|general|leader|chief|captain|commander|officer|judge|mayor|ambassador|governor|king|queen|prince|princess|pope|director|chairman|spokes\w+|prosecutor|candidate|player|striker|coach|manager|actor|actress|singer|author|writer|journalist|activist|dissident|scientist|billionaire|founder|ceo)\b/i;
+
+/**
+ * The first name a headline leans on that a stranger can't place: who acts or speaks ("Atiku
+ * mourns …", "… – Keyamo"), without a word on who that is. `explained` holds names the story
+ * itself introduces. Places, countries, capitals like NEMA and people many outlets name pass.
+ */
+export function unexplained(
+  headline: string,
+  lex: Lexicon,
+  read: (text: string) => Tokens,
+  explained = "",
+): string | undefined {
+  const text = tidy(headline);
+  const titled = isTitleCase(headline);
+  const spots = [
+    // Opening the headline or a part of it.
+    ...text.matchAll(
+      /(?:^|[:,;] | [–—-] |\b(?:as|and|after|while) )["'‘“]?(\p{Lu}[\p{L}'’-]+(?: \p{Lu}[\p{L}'’-]+)?)/gu,
+    ),
+    // Speaking: "…, Stubb says".
+    ...text.matchAll(
+      /(\p{Lu}[\p{L}'’-]+(?: \p{Lu}[\p{L}'’-]+)?) (?:says|said|tells|warns|vows)\b/gu,
+    ),
+  ];
+  for (const m of spots) {
+    const end = m.index + m[0].length;
+    if (ROLE.test(text.slice(Math.max(0, end - (m[1]?.length ?? 0) - 40), end))) continue;
+    // In Title Case the word after a name has a capital too: the first word decides.
+    const w = bare((m[1] ?? "").split(" ")[0] ?? "");
+    // Any sentence opens with a capital: without proof that it is a name ("Cars torched"), or
+    // when it has an ordinary word's ending in a Title Case headline, it passes.
+    const speaks =
+      / (?:says|said|tells|warns|vows)$/.test(m[0]) || (/^: /.test(m[0]) && end === text.length);
+    if (!speaks && !titled && !lex.names.has(w)) continue;
+    if (!speaks && titled && /(?:s|ed|ing|ly|ous|al|ive|ble|ment|tion)$/.test(w)) continue;
+    const ordinary = lex.common.has(stem(w.toLowerCase())) || lex.places.has(w) || lex.known.has(w);
+    if (ordinary || w === w.toUpperCase() || explained.includes(w)) continue;
+    if (read(w).where.size || read(m[1] ?? "").where.size) continue;
+    return w;
+  }
+  return undefined;
+}
+
 // ── Death tolls ──────────────────────────────────────────────────────────────────
 
 const NUMBERS =
@@ -212,11 +314,17 @@ export interface Item {
   date: string;
   text: string;
   source: string;
+  /** The running story it is filed under, which can be the event's own article. */
+  topic?: string | undefined;
 }
 
 /** Questions, features, live pages and round-ups report no fact of their own. */
 const NOT_A_REPORT =
   /\?|(?:^|: |[‘“'"])(?:why|how|what|who|where|when|inside|watch|live|opinion|analysis|explained|explainer|in pictures|photos?|pictures|video|replay|seen and heard|tracking|meet|a look|the best|here['’]s|five|first thing)\b|\bbriefing\b|\bkey takeaways\b|\bas it happened\b|\bhere['’]s\b|\bnews briefs\b|\bwhat (?:to|we) know\b|\b(?:I|we|my|our|you|your)\b|\blive:|\bpredictions?\b|\bteam news\b|\bhow to watch\b|\breact(?:s|ed|ions?)? (?:to|from)\b|\bsituation on the ground\b/i;
+
+/** A look back at a year is no event: it gets no film. */
+const YEAR_REVIEW =
+  /: 20\d{2} in |\byear in (?:review|pictures|photos|news)\b|\b(?:best|biggest|top|moments|stories|photos|events|people|books|films) (?:\w+ )?of (?:the year|20\d{2})\b/i;
 
 /** What is still to come: old news once it has come. */
 const AHEAD =
@@ -225,8 +333,12 @@ const AHEAD =
 const ONGOING = /\b(?:ongoing|under ?way|still missing|continues?|missing)\b/i;
 
 /** What others said or did about an event: it follows the event, it never opens its film. */
-const REACTION =
+export const REACTION =
   /\b(?:condemn(?:s|ed)?|urges?|warn(?:s|ed)?|mourns?|hails?|slams?|concerns?|(?<!-)threat(?:s|ens?|ened)?|vows?|backs?|supports?|march(?:es)?|protests?|rall(?:y|ies)|celebrates?|blames?|accuses?|calls? (?:for|on)|defends?)\b/i;
+
+/** Who the dead were: with a country not named yet, "Ukrainian pilot" is a fact of its own. */
+const VICTIM =
+  /\b(?:pilots?|crew|nationals?|citizens?|tourists?|students?|workers?|migrants?|pilgrims?|children|men|women|couple|family)\b/i;
 
 /** "a Embraer" → "an Embraer". */
 const article = (text: string) => text.replace(/\ba (?=(?!eu)[aei][a-z])/gi, "an ");
@@ -260,7 +372,11 @@ const leans = (headline: string) =>
 function caption(r: Report, filmDay: string, timed: boolean): Caption | undefined {
   const when = day(r.t) === filmDay ? "" : `, ${dayMonth(r.t)}`;
   const by = `${outletName(r.outlet)}${when}${timed ? `, ${r.t.slice(11, 16)} UTC` : ""}`;
-  const text = `${statement(r.title)} (${by}).`;
+  // "Owerri Plane Crash - Four Dead As Faan Confirms …" is no sentence a narrator says, and
+  // which of its capitals are names can't be known: it is quoted as the headline it is.
+  const text = isTitleCase(r.title)
+    ? `${by}: “${tidy(r.title).replace(/^[\p{Lu}][\p{L} -]{2,24}: /u, "")}”`
+    : `${statement(r.title)} (${by}).`;
   return text.length <= MAX_CAPTION ? { text, cites: [r.evidence], t: r.t } : undefined;
 }
 
@@ -290,12 +406,15 @@ export interface TellInput {
   place?: { name: string; country?: string | undefined } | undefined;
   read: (text: string) => Tokens;
   max?: number;
+  /** Tells whether a headline leans on a name a stranger can't place. */
+  unclear?: ((headline: string) => boolean) | undefined;
 }
 
 /** The event's facts, or undefined when no report states what happened. */
 export function tellEvent(input: TellInput): Telling | undefined {
-  const { title, date, attacks, reports, items = [], place, read, max = 5 } = input;
+  const { title, date, attacks, reports, items = [], place, read, max = 5, unclear } = input;
   const own = cleanTitle(title);
+  if (YEAR_REVIEW.test(own)) return undefined;
   const base = read(own);
   if (place) {
     for (const w of read(place.name).what) base.what.add(w);
@@ -317,9 +436,17 @@ export function tellEvent(input: TellInput): Telling | undefined {
     }))
     .filter((x) => !NOT_A_REPORT.test(x.r.title) && !leans(x.r.title))
     .filter((x) => !otherOrdinal(x.r.title, own))
+    .filter((x) => !unclear?.(x.r.title))
     .sort((a, b) => a.t - b.t);
   type Fact = (typeof all)[number];
-  const about = all.filter((x) => x.text === own || inStory(x.tokens, base));
+  const dead = deathToll(own);
+  const about = all.filter(
+    (x) =>
+      x.text === own ||
+      inStory(x.tokens, base) ||
+      // The same count of dead is proof too, whoever's nationality it adds.
+      (dead !== undefined && x.toll === dead && sameEvent(x.tokens, base)),
+  );
   // The title may be a question or a feature: then the story is what its reports share.
   const pool = about.length ? about : all;
   const newest = pool.at(-1);
@@ -403,21 +530,35 @@ export function tellEvent(input: TellInput): Telling | undefined {
     for (const w of item.tokens.what) core.what.add(w);
   } else say(first.tokens);
 
+  // "Ukrainian pilot among four killed": the count again, but who died is news.
+  const victim = (x: Fact) =>
+    x.toll !== undefined &&
+    x.toll === last?.toll &&
+    VICTIM.test(x.text) &&
+    [...x.says.where].some((c) => !told.has(c)) &&
+    [...x.says.what].some((w) => !told.has(w));
   const stale = (x: Fact) =>
-    // Another toll is an older count, or the dead of another event.
-    (x.toll !== undefined && !x.several && x.toll !== last?.toll) ||
+    // The opening counts the dead: the same count is a repeat, another one is older or of
+    // another event.
+    (x.toll !== undefined && !x.several && !victim(x)) ||
     // An early report of the injured only, once the dead are counted.
     (last && x.toll === undefined && /\b(?:injur|wound)/i.test(x.text)) ||
     (last && ONGOING.test(x.text) && x.t < last.t && x.toll === undefined) ||
     (AHEAD.test(x.text) && newest.t - x.t > 6 * HOUR) ||
     (attacks && Math.abs(x.t - first.t) > 24 * HOUR);
+  /** Every word of the headlines told so far, for counting a headline's new ones. */
+  const plainWords = (title: string) => words(title).map((w) => SAME.get(w) ?? w);
+  const heard = new Set(plainWords(first.r.title));
+  const again = (x: Fact) =>
+    isRepeat(x.says, told, plainWords(x.text).filter((w) => !heard.has(w)).length);
   // Every report is looked at once: it leaves the pool whether it becomes a caption or not, so
   // this ends whatever the headlines hold.
   const left = new Set(pool.filter((x) => (item || x !== first) && !stale(x)));
   while (chosen.length < max && left.size) {
     const next = [...left]
-      .filter((x) => isNews(x.says, told))
-      .filter((x) => inStory(x.tokens, core))
+      .filter((x) => victim(x) || (isNews(x.says, told) && !again(x)))
+      // The same count of dead is proof too that it is this event.
+      .filter((x) => inStory(x.tokens, core) || (victim(x) && sameEvent(x.tokens, core)))
       .map((x) => ({
         x,
         score:
@@ -435,11 +576,13 @@ export function tellEvent(input: TellInput): Telling | undefined {
     // Both readings: an emoji or invisible character stuck to a word hides it from one of them.
     say(next.tokens);
     say(next.says);
+    for (const w of plainWords(next.r.title)) heard.add(w);
   }
   // "Several still missing" is the state of things when nothing newer has been said.
   if (
     newest !== first &&
     newest.toll === undefined &&
+    !again(newest) &&
     ONGOING.test(newest.text) &&
     newest.t - Date.parse(opening.t) > 6 * HOUR &&
     !chosen.some((c) => c.cites[0] === newest.r.evidence)
