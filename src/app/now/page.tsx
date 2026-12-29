@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { NowView } from "@/components/now/NowView";
 import { loadLive, loadNow, loadRecentStories } from "@/lib/bundles";
+import { OUTLETS } from "@/scene/outlets";
 
 export const metadata: Metadata = {
   title: "Now",
-  description:
-    "The world's news of the last hours from eight outlets, grouped into stories and placed on a live globe. Every headline links to the outlet's own article.",
+  description: `The world's news of the last hours from ${OUTLETS.length} outlets, grouped into stories and placed on a live globe. Every headline links to the outlet's own article.`,
 };
 
 // /now: the outlets' headlines, rendered at build time (complete without JavaScript), then
