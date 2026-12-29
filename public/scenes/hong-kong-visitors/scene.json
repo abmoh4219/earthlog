@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "id": "hong-kong-visitors",
+  "title": "Hong Kong’s visitors are back",
+  "subtitle": "Six Christmases, counted · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:01:02Z"
+  },
+  "focus": "2026-12-28T00:00:06.500Z",
+  "timezone": "Asia/Hong_Kong",
+  "region": {
+    "west": 113.8,
+    "south": 22.1,
+    "east": 114.5,
+    "north": 22.6
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "city",
+      "file": "data/city.json",
+      "from": "2026-12-28T00:00:06.500Z",
+      "until": "2026-12-28T00:00:59Z",
+      "lights": [
+        {
+          "t": "2026-12-28T00:00:08.200Z",
+          "cites": [
+            "immd:visitors-in:2021"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 565,
+          "label": "2021"
+        },
+        {
+          "t": "2026-12-28T00:00:14Z",
+          "cites": [
+            "immd:visitors-in:2022"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 17364,
+          "label": "2022"
+        },
+        {
+          "t": "2026-12-28T00:00:16Z",
+          "cites": [
+            "immd:visitors-in:2023"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 307609,
+          "label": "2023"
+        },
+        {
+          "t": "2026-12-28T00:00:18Z",
+          "cites": [
+            "immd:visitors-in:2024"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 368420,
+          "label": "2024"
+        },
+        {
+          "t": "2026-12-28T00:00:20Z",
+          "cites": [
+            "immd:visitors-in:2025"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 451340,
+          "label": "2025"
+        },
+        {
+          "t": "2026-12-28T00:00:22Z",
+          "cites": [
+            "immd:visitors-in:2026"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 541312,
+          "label": "2026"
+        },
+        {
+          "t": "2026-12-28T00:00:29.500Z",
+          "cites": [
+            "immd:visitors-in:2026",
+            "immd:mainland-in:2026",
+            "immd:other-in:2026"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "number",
+          "value": 541312,
+          "label": "2026",
+          "parts": [
+            {
+              "label": "Mainland China",
+              "value": 385072,
+              "color": "#ffb84d"
+            },
+            {
+              "label": "Elsewhere",
+              "value": 156240,
+              "color": "#8fc4ff"
+            }
+          ]
+        },
+        {
+          "t": "2026-12-28T00:00:34Z",
+          "cites": [
+            "immd:in:airport",
+            "immd:in:express-rail-link-west-kowloon",
+            "immd:in:lok-ma-chau-spur-line",
+            "immd:in:shenzhen-bay",
+            "immd:in:lo-wu",
+            "immd:in:rest"
+          ],
+          "note": "Each light is one trip, not one person.",
+          "show": "columns",
+          "counted": true,
+          "columns": [
+            {
+              "label": "Airport",
+              "value": 121218
+            },
+            {
+              "label": "High-speed rail",
+              "value": 96017
+            },
+            {
+              "label": "Lok Ma Chau Spur Line",
+              "value": 75829
+            },
+            {
+              "label": "Shenzhen Bay",
+              "value": 60872
+            },
+            {
+              "label": "Lo Wu",
+              "value": 55708
+            },
+            {
+              "label": "8 others",
+              "value": 131668,
+              "color": "#a9b0c0",
+              "rest": true
+            }
+          ]
+        },
+        {
+          "t": "2026-12-28T00:00:40.500Z",
+          "cites": [
+            "immd:visitors-in:2026",
+            "immd:residents-out:2026"
+          ],
+          "note": "Columns to scale, lights not counted.",
+          "show": "columns",
+          "counted": false,
+          "columns": [
+            {
+              "label": "Visitors in",
+              "value": 541312,
+              "color": "#ffe2b0"
+            },
+            {
+              "label": "Residents out",
+              "value": 1357939,
+              "color": "#8fc4ff"
+            }
+          ]
+        },
+        {
+          "t": "2026-12-28T00:00:47Z",
+          "note": "Each light is one trip, not one person.",
+          "show": "streets"
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": 96,
+      "lat": 12,
+      "range": 21000000,
+      "heading": 0,
+      "pitch": -88,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:02.200Z",
+      "lon": 114.16065,
+      "lat": 22.2878,
+      "range": 13000000,
+      "heading": 0,
+      "pitch": -84,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:09.500Z",
+      "lon": 114.16065,
+      "lat": 22.2878,
+      "range": 9000,
+      "heading": 180,
+      "pitch": -35,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:13Z",
+      "lon": 114.16065,
+      "lat": 22.2878,
+      "range": 420000,
+      "heading": 120,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:58.800Z",
+      "lon": 114.16065,
+      "lat": 22.2878,
+      "range": 280000,
+      "heading": 40,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:02Z",
+      "lon": 114.16065,
+      "lat": 22.2878,
+      "range": 5200000,
+      "heading": 0,
+      "pitch": -84,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:01.200Z",
+      "text": "Hong Kong counted 541,312 visitor arrivals from 25 to 27 December.",
+      "cites": [
+        "immd:visitors-in:2026"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:07.600Z",
+      "text": "At Christmas 2021 it was 565, in the same three days.",
+      "cites": [
+        "immd:visitors-in:2021"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:11.200Z",
+      "text": "In the pandemic’s first spring, March 2020, it had closed its border to non-residents arriving from overseas.",
+      "cites": [
+        "wiki:covid-hong-kong:border"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "text": "Then, every Christmas, more came back.",
+      "cites": [
+        "immd:visitors-in:2022",
+        "immd:visitors-in:2023",
+        "immd:visitors-in:2024",
+        "immd:visitors-in:2025"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:22Z",
+      "text": "This Christmas: 541,312, a fifth more than on the same dates last year.",
+      "cites": [
+        "immd:visitors-in:2026",
+        "immd:visitors-in:2025"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:25.800Z",
+      "text": "Set against last year’s Friday to Sunday, it is 15% more: the figure Hong Kong Free Press reports.",
+      "cites": [
+        "hkfp:8398ea33dbc9",
+        "immd:visitors-in:2026",
+        "immd:visitors-in:2025-weekend"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:29.500Z",
+      "text": "71% came from mainland China, 29% from elsewhere.",
+      "cites": [
+        "immd:mainland-in:2026",
+        "immd:other-in:2026"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "text": "The airport took in more than any other crossing: 121,218. High-speed rail brought 96,017.",
+      "cites": [
+        "immd:in:airport",
+        "immd:in:express-rail-link-west-kowloon"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:40.500Z",
+      "text": "Hong Kong’s own residents made 1,357,939 trips out: about five for every two visitors in.",
+      "cites": [
+        "immd:residents-out:2026",
+        "immd:visitors-in:2026"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:47.500Z",
+      "text": "So far this year: 54.9 million visitor arrivals, 11% more than in the same days of 2025.",
+      "cites": [
+        "immd:visitors-in:2026-to-date",
+        "immd:visitors-in:2025-to-date"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 114.18,
+    "lat": 22.31,
+    "label": "Hong Kong"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "Hong Kong"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "hand",
+    "at": "2026-12-29T18:24:39Z"
+  }
+}

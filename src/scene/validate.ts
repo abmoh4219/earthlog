@@ -1,6 +1,7 @@
 // The validator: the gate every scene passes, whether a template or Claude wrote it
 // (CLAUDE.md §3.1, §8.2). It never "fixes" a scene; it only reports what is wrong.
 // Schema shape is Zod's job; this checks the rules that span files.
+import { isGrave } from "./flag.ts";
 import { type Evidence, ms, type Scene, type Source } from "./schema.ts";
 
 export interface BundleInput {
@@ -69,6 +70,59 @@ export function validateBundle({ scene, evidence, sources }: BundleInput): strin
     }
   }
 
+  // City flights: a span to fly in, and lights that stand for a number somebody reported.
+  scene.layers.forEach((layer, i) => {
+    const where = `layer ${i + 1} (${layer.kind})`;
+    const { lights } = layer;
+    if (layer.kind !== "city") {
+      if (lights) errors.push(`${where}: only a city layer can have lights`);
+      return;
+    }
+    const from = layer.from ? ms(layer.from) : Number.NaN;
+    const until = layer.until ? ms(layer.until) : Number.NaN;
+    if (!(from < until && inWindow(from) && inWindow(until)))
+      errors.push(`${where}: needs "from" before "until", both inside the scene window`);
+    if (!lights) return;
+    // Glittering points for the dead or the injured would turn them into a spectacle.
+    if (isGrave(scene)) errors.push(`${where}: no lights in a film where people died`);
+    let previous = from;
+    let counted: number | undefined;
+    lights.forEach((step, k) => {
+      const at = `${where}, light step ${k + 1}`;
+      const t = ms(step.t);
+      if (!(t >= previous && t < until)) errors.push(`${at}: out of order or outside the layer`);
+      previous = t;
+      if (step.show === "streets") {
+        if (k !== lights.length - 1) errors.push(`${at}: "streets" must be the last step`);
+        if (!counted) errors.push(`${at}: no counted lights to send to the streets`);
+        return;
+      }
+      const cited: Evidence[] = [];
+      if (step.cites.length === 0) errors.push(`${at}: cites nothing`);
+      for (const id of step.cites) {
+        const e = byId.get(id);
+        if (!e) errors.push(`${at}: cites unknown evidence "${id}"`);
+        else if (!inWindow(ms(e.t))) errors.push(`${at}: cites "${id}", outside the window`);
+        else cited.push(e);
+      }
+      const values =
+        step.show === "number"
+          ? [step.value, ...(step.parts ?? []).map((p) => p.value)]
+          : step.columns.map((c) => c.value);
+      for (const v of values)
+        if (!cited.some((e) => statesNumber(e, v)))
+          errors.push(`${at}: no cited evidence states the number ${v}`);
+      const sum = (list: { value: number }[]) => list.reduce((n, p) => n + p.value, 0);
+      if (step.show === "number") {
+        counted = step.value;
+        if (step.parts && sum(step.parts) !== step.value)
+          errors.push(`${at}: the parts don't add up to ${step.value}`);
+      } else if (!counted) errors.push(`${at}: columns need a number before them`);
+      else if (step.counted && sum(step.columns) !== counted)
+        errors.push(`${at}: the columns don't add up to the ${counted} lights`);
+    });
+  });
+
   // Story films: chapters in order and inside the window.
   scene.chapters.forEach((c, i) => {
     if (!inWindow(ms(c.t))) errors.push(`chapter ${i + 1}: outside the scene window`);
@@ -89,4 +143,11 @@ export function validateBundle({ scene, evidence, sources }: BundleInput): strin
   }
 
   return errors;
+}
+
+/** Does this evidence itself contain the number, as a value or in the quoted words? */
+function statesNumber(e: Evidence, value: number): boolean {
+  if (e.value === value) return true;
+  const numbers = (e.quote ?? "").match(/\d[\d,]*/g) ?? [];
+  return numbers.some((n) => Number(n.replaceAll(",", "")) === value);
 }
