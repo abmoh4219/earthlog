@@ -24,7 +24,9 @@ import {
   ago,
   blindSpot,
   COLLECT_EVERY_MIN,
+  cardsIn,
   isLate,
+  type NowCard,
   type NowFilter,
   type NowStory,
   type NowWindow,
@@ -111,7 +113,7 @@ export function NowView({
   const globeEl = useRef<HTMLDivElement>(null);
   const credits = useRef<HTMLDivElement>(null);
   const globe = useRef<FrontGlobe | undefined>(undefined);
-  const listRef = useRef<HTMLOListElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
 
   // /now?story=<id> (from search, or a shared link): open that story once the list is ready.
   const pending = useRef<string | undefined>(undefined);
@@ -163,39 +165,53 @@ export function NowView({
   );
   const counts = useMemo(() => windowCounts(file, now, filter), [file, now, filter]);
   const stories = useMemo(() => storiesIn(file, win, now, filter), [file, win, now, filter]);
-  // Chip counts: each row counts within the other row's choice.
+  const cards = useMemo(() => cardsIn(file, win, now, filter), [file, win, now, filter]);
+  // Chip counts: each row counts within the other row's choice. Like the tabs they count
+  // stories; a topic or region that only has cards still gets its chip, with a 0.
   const topics = useMemo(() => {
-    const all = storiesIn(file, win, now, { regions: filter.regions ?? [] });
+    const f = { regions: filter.regions ?? [] };
     const n = new Map<Topic, number>();
-    for (const s of all) n.set(s.cluster.topic, (n.get(s.cluster.topic) ?? 0) + 1);
+    for (const s of storiesIn(file, win, now, f))
+      n.set(s.cluster.topic, (n.get(s.cluster.topic) ?? 0) + 1);
+    for (const c of cardsIn(file, win, now, f)) n.set(c.cluster.topic, n.get(c.cluster.topic) ?? 0);
     return [...n.entries()].sort((a, b) => b[1] - a[1]);
   }, [file, win, now, filter.regions]);
   const regionCounts = useMemo(() => {
-    const all = storiesIn(file, win, now, { topics: filter.topics ?? [] });
+    const f = { topics: filter.topics ?? [] };
     const n = new Map<Region, number>();
-    for (const s of all)
+    for (const s of storiesIn(file, win, now, f))
       if (s.cluster.region) n.set(s.cluster.region, (n.get(s.cluster.region) ?? 0) + 1);
+    for (const { cluster } of cardsIn(file, win, now, f))
+      if (cluster.region) n.set(cluster.region, n.get(cluster.region) ?? 0);
     return n;
   }, [file, win, now, filter.topics]);
   const failed = file.outlets.filter((o) => !o.ok).map((o) => name(o.id));
 
   const placed = useMemo<FrontStory[]>(
     () =>
-      stories.flatMap((s) =>
-        s.cluster.place
+      [
+        ...stories.map((s) => ({
+          cluster: s.cluster,
+          title: s.cluster.title,
+          heat: Math.max(8, s.heat),
+        })),
+        // A card's point is the smallest on the globe: quieter than any confirmed story's.
+        ...cards.map((c) => ({ cluster: c.cluster, title: c.headline.title, heat: 1 })),
+      ].flatMap(({ cluster, title, heat }) =>
+        cluster.place
           ? [
               {
-                slug: s.cluster.id,
-                title: s.cluster.title,
+                slug: cluster.id,
+                title,
                 color: "#ffb547",
-                heat: Math.max(8, s.heat),
-                lon: s.cluster.place.lon,
-                lat: s.cluster.place.lat,
+                heat,
+                lon: cluster.place.lon,
+                lat: cluster.place.lat,
               },
             ]
           : [],
       ),
-    [stories],
+    [stories, cards],
   );
   const shown = useMemo(() => (layers.news ? placed : []), [placed, layers.news]);
   const nature = useMemo<NaturePoint[]>(
@@ -409,145 +425,159 @@ export function NowView({
           )}
         </div>
 
-        {stories.length === 0 ? (
-          <div className="px-5 py-10 text-sm leading-relaxed text-dust/55 sm:px-6">
-            {isLate(file.generatedAt, now)
-              ? `No headlines in this window: the news was last collected ${ago(file.generatedAt, now)}, and the next update is late.`
-              : `No headlines in this window yet. Headlines are collected about every ${COLLECT_EVERY_MIN} minutes.`}
-            {win !== "24h" && (
-              <button
-                type="button"
-                onClick={() => setWin("24h")}
-                className="ml-1 text-moon underline decoration-moon/30 underline-offset-4"
-              >
-                Show 24 hours
-              </button>
-            )}
-          </div>
-        ) : (
-          <ol ref={listRef} className="divide-y divide-moon/8 border-t border-moon/8">
-            {stories.map((s) => {
-              const first = lead(s);
-              const others = s.outlets.filter((o) => o !== first?.outlet);
-              const spot = blindSpot(s.outlets);
-              const isOpen = open === s.cluster.id;
-              return (
-                <li key={s.cluster.id} data-id={s.cluster.id}>
-                  <button
-                    type="button"
-                    onClick={() => choose(s.cluster.id)}
-                    aria-expanded={isOpen}
-                    className={`block w-full px-5 py-4 text-left transition-colors sm:px-6 ${isOpen ? "bg-moon/[0.04]" : "hover:bg-moon/[0.03]"}`}
-                  >
-                    <span className="flex flex-wrap items-center gap-x-2 text-xs text-dust/50">
-                      {s.breaking && <span className="font-medium text-sodium">Breaking</span>}
-                      <span>{TOPIC_LABEL[s.cluster.topic]}</span>
-                      {s.cluster.place && <span>· {s.cluster.place.name}</span>}
-                      <span>· {ago(s.headlines[0]?.t ?? file.generatedAt, now)}</span>
-                    </span>
-                    <span className="mt-1.5 block font-serif text-[1.15rem] leading-snug text-moon">
-                      {s.cluster.title}
-                    </span>
-                    <span className="mt-1.5 block text-xs text-dust/45">
-                      {first && <span className="text-dust/70">{name(first.outlet)}</span>}
-                      {others.length > 0 && ` · also ${others.map(name).join(", ")}`}
-                      {spot && <span> · only outlets based in {spot}</span>}
-                      {(s.cluster.nowFilm || s.cluster.film) && (
-                        <span className="font-medium text-sodium"> · Film</span>
+        <div ref={listRef}>
+          {stories.length === 0 && cards.length > 0 ? (
+            <p className="px-5 py-6 text-sm leading-relaxed text-dust/55 sm:px-6">
+              No story here that two outlets have reported yet.
+            </p>
+          ) : stories.length === 0 ? (
+            <div className="px-5 py-10 text-sm leading-relaxed text-dust/55 sm:px-6">
+              {isLate(file.generatedAt, now)
+                ? `No headlines in this window: the news was last collected ${ago(file.generatedAt, now)}, and the next update is late.`
+                : `No headlines in this window yet. Headlines are collected about every ${COLLECT_EVERY_MIN} minutes.`}
+              {win !== "24h" && (
+                <button
+                  type="button"
+                  onClick={() => setWin("24h")}
+                  className="ml-1 text-moon underline decoration-moon/30 underline-offset-4"
+                >
+                  Show 24 hours
+                </button>
+              )}
+            </div>
+          ) : (
+            <ol className="divide-y divide-moon/8 border-t border-moon/8">
+              {stories.map((s) => {
+                const first = lead(s);
+                const others = s.outlets.filter((o) => o !== first?.outlet);
+                const spot = blindSpot(s.outlets);
+                const isOpen = open === s.cluster.id;
+                return (
+                  <li key={s.cluster.id} data-id={s.cluster.id}>
+                    <button
+                      type="button"
+                      onClick={() => choose(s.cluster.id)}
+                      aria-expanded={isOpen}
+                      className={`block w-full px-5 py-4 text-left transition-colors sm:px-6 ${isOpen ? "bg-moon/[0.04]" : "hover:bg-moon/[0.03]"}`}
+                    >
+                      <span className="flex flex-wrap items-center gap-x-2 text-xs text-dust/50">
+                        {s.breaking && <span className="font-medium text-sodium">Breaking</span>}
+                        <span>{TOPIC_LABEL[s.cluster.topic]}</span>
+                        {s.cluster.place && <span>· {s.cluster.place.name}</span>}
+                        <span>· {ago(s.headlines[0]?.t ?? file.generatedAt, now)}</span>
+                      </span>
+                      <span className="mt-1.5 block font-serif text-[1.15rem] leading-snug text-moon">
+                        {s.cluster.title}
+                      </span>
+                      <span className="mt-1.5 block text-xs text-dust/45">
+                        {first && <span className="text-dust/70">{name(first.outlet)}</span>}
+                        {others.length > 0 && ` · also ${others.map(name).join(", ")}`}
+                        {spot && <span> · only outlets based in {spot}</span>}
+                        {(s.cluster.nowFilm || s.cluster.film) && (
+                          <span className="font-medium text-sodium"> · Film</span>
+                        )}
+                      </span>
+                    </button>
+                    {isOpen &&
+                      (s.cluster.context ||
+                        s.cluster.film ||
+                        s.cluster.nowFilm ||
+                        s.cluster.why) && (
+                        <div className="space-y-3 px-5 pb-4 sm:px-6">
+                          <FollowButton
+                            target={{
+                              key: followKey(
+                                s.cluster.context?.title,
+                                `/now?story=${s.cluster.id}`,
+                              ),
+                              title: s.cluster.title,
+                              href: `/now?story=${s.cluster.id}`,
+                            }}
+                          />
+                          {/* Why it is news, measured (ADR-0021). */}
+                          {s.cluster.why && s.cluster.why.length > 0 && (
+                            <p className="text-xs text-dust/55">
+                              <span className="text-dust/75">Why it's here:</span>{" "}
+                              {s.cluster.why.join(" · ")}
+                            </p>
+                          )}
+                          {/* This hour's film first; an edition's earlier film of the story after it. */}
+                          {s.cluster.nowFilm && (
+                            <Link
+                              href={`/now/film?id=${s.cluster.id}`}
+                              className="inline-flex items-center gap-2 rounded-full bg-sodium px-4 py-1.5 text-sm font-medium text-[#1a1206] transition-colors hover:bg-[#ffc46e] active:scale-[0.98]"
+                            >
+                              Watch the film
+                            </Link>
+                          )}
+                          {s.cluster.film && (
+                            <Link
+                              href={`/story/${s.cluster.film.date}/${s.cluster.film.slug}`}
+                              className="group flex items-center gap-2 text-sm text-dust/70 hover:text-moon"
+                            >
+                              {s.cluster.nowFilm ? "Earlier on Earthlog" : "Watch Earthlog's film"}
+                              <span className="truncate text-dust/50 group-hover:text-dust/70">
+                                · {s.cluster.film.title}
+                              </span>
+                            </Link>
+                          )}
+                          {s.cluster.context && (
+                            <div className="rounded-xl border border-moon/8 bg-moon/[0.03] p-3.5">
+                              <p className="text-xs text-dust/45">
+                                Background from{" "}
+                                <a
+                                  href={s.cluster.context.url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="text-dust/70 underline decoration-moon/20 underline-offset-4 hover:text-moon"
+                                >
+                                  Wikipedia: {s.cluster.context.title}
+                                </a>{" "}
+                                · CC BY-SA
+                              </p>
+                              <p className="mt-1.5 text-sm leading-relaxed text-dust/75">
+                                {s.cluster.context.text}
+                              </p>
+                            </div>
+                          )}
+                        </div>
                       )}
-                    </span>
-                  </button>
-                  {isOpen &&
-                    (s.cluster.context || s.cluster.film || s.cluster.nowFilm || s.cluster.why) && (
-                      <div className="space-y-3 px-5 pb-4 sm:px-6">
-                        <FollowButton
-                          target={{
-                            key: followKey(s.cluster.context?.title, `/now?story=${s.cluster.id}`),
-                            title: s.cluster.title,
-                            href: `/now?story=${s.cluster.id}`,
-                          }}
-                        />
-                        {/* Why it is news, measured (ADR-0021). */}
-                        {s.cluster.why && s.cluster.why.length > 0 && (
-                          <p className="text-xs text-dust/55">
-                            <span className="text-dust/75">Why it's here:</span>{" "}
-                            {s.cluster.why.join(" · ")}
-                          </p>
+                    {isOpen && (
+                      <ul className="space-y-3 px-5 pb-5 sm:px-6">
+                        {s.headlines.map((h) => (
+                          <li key={h.id}>
+                            <a
+                              href={h.url}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="group block text-sm"
+                            >
+                              <span className="text-xs text-dust/45">
+                                {name(h.outlet)} · {hhmm(h.t)}
+                              </span>
+                              <span className="mt-0.5 flex items-start gap-1.5 leading-snug text-dust/80 group-hover:text-moon">
+                                {h.title}
+                                <ArrowUpRight size={14} className="mt-0.5 shrink-0 text-dust/40" />
+                              </span>
+                            </a>
+                          </li>
+                        ))}
+                        {s.cluster.place && (
+                          <li className="text-xs text-dust/40">
+                            Placed at {s.cluster.place.name} because the headlines name{" "}
+                            {s.cluster.place.basis === "country" ? "the country" : "the place"}.
+                          </li>
                         )}
-                        {/* This hour's film first; an edition's earlier film of the story after it. */}
-                        {s.cluster.nowFilm && (
-                          <Link
-                            href={`/now/film?id=${s.cluster.id}`}
-                            className="inline-flex items-center gap-2 rounded-full bg-sodium px-4 py-1.5 text-sm font-medium text-[#1a1206] transition-colors hover:bg-[#ffc46e] active:scale-[0.98]"
-                          >
-                            Watch the film
-                          </Link>
-                        )}
-                        {s.cluster.film && (
-                          <Link
-                            href={`/story/${s.cluster.film.date}/${s.cluster.film.slug}`}
-                            className="group flex items-center gap-2 text-sm text-dust/70 hover:text-moon"
-                          >
-                            {s.cluster.nowFilm ? "Earlier on Earthlog" : "Watch Earthlog's film"}
-                            <span className="truncate text-dust/50 group-hover:text-dust/70">
-                              · {s.cluster.film.title}
-                            </span>
-                          </Link>
-                        )}
-                        {s.cluster.context && (
-                          <div className="rounded-xl border border-moon/8 bg-moon/[0.03] p-3.5">
-                            <p className="text-xs text-dust/45">
-                              Background from{" "}
-                              <a
-                                href={s.cluster.context.url}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="text-dust/70 underline decoration-moon/20 underline-offset-4 hover:text-moon"
-                              >
-                                Wikipedia: {s.cluster.context.title}
-                              </a>{" "}
-                              · CC BY-SA
-                            </p>
-                            <p className="mt-1.5 text-sm leading-relaxed text-dust/75">
-                              {s.cluster.context.text}
-                            </p>
-                          </div>
-                        )}
-                      </div>
+                      </ul>
                     )}
-                  {isOpen && (
-                    <ul className="space-y-3 px-5 pb-5 sm:px-6">
-                      {s.headlines.map((h) => (
-                        <li key={h.id}>
-                          <a
-                            href={h.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="group block text-sm"
-                          >
-                            <span className="text-xs text-dust/45">
-                              {name(h.outlet)} · {hhmm(h.t)}
-                            </span>
-                            <span className="mt-0.5 flex items-start gap-1.5 leading-snug text-dust/80 group-hover:text-moon">
-                              {h.title}
-                              <ArrowUpRight size={14} className="mt-0.5 shrink-0 text-dust/40" />
-                            </span>
-                          </a>
-                        </li>
-                      ))}
-                      {s.cluster.place && (
-                        <li className="text-xs text-dust/40">
-                          Placed at {s.cluster.place.name} because the headlines name{" "}
-                          {s.cluster.place.basis === "country" ? "the country" : "the place"}.
-                        </li>
-                      )}
-                    </ul>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
-        )}
+                  </li>
+                );
+              })}
+            </ol>
+          )}
+
+          {cards.length > 0 && <LoneReports cards={cards} now={now} open={open} />}
+        </div>
 
         <p className="px-5 py-6 text-xs leading-relaxed text-dust/40 sm:px-6">
           Headlines and links from{" "}
@@ -588,5 +618,79 @@ export function NowView({
         <LitCaption className="pointer-events-none absolute right-4 bottom-3 hidden text-right sm:block" />
       </div>
     </main>
+  );
+}
+
+/**
+ * Hard news only one outlet has reported so far (ADR-0023). The outlet's headline as published,
+ * linking straight to its article: no film, no background, nothing that makes it look confirmed.
+ */
+function LoneReports({
+  cards,
+  now,
+  open,
+}: {
+  cards: NowCard[];
+  now: number;
+  open: string | undefined;
+}) {
+  return (
+    <section aria-labelledby="lone-reports" className="border-t border-moon/8">
+      <div className="px-5 pt-6 pb-3 sm:px-6">
+        <h2 id="lone-reports" className="text-sm text-dust/70">
+          Waiting for a second outlet{" "}
+          <span className="text-dust/40 tabular-nums">{cards.length}</span>
+        </h2>
+        <p className="mt-1 text-xs leading-relaxed text-dust/45">
+          Headlines as published. When another outlet reports the same event, it becomes a story.
+          The numbers above count stories only.
+        </p>
+      </div>
+      <ul className="divide-y divide-moon/8 border-t border-moon/8">
+        {cards.map(({ cluster, headline, copies }) => (
+          <li
+            key={cluster.id}
+            data-id={cluster.id}
+            className={`px-5 py-3 sm:px-6 ${open === cluster.id ? "bg-moon/[0.04]" : ""}`}
+          >
+            <a href={headline.url} target="_blank" rel="noreferrer" className="group block">
+              <span className="block text-sm leading-snug text-dust/80 group-hover:text-moon">
+                {headline.title}
+              </span>
+              <span className="mt-1 flex flex-wrap items-center gap-x-1 text-xs text-dust/45">
+                <span className="inline-flex items-center gap-0.5 text-dust/70 underline decoration-moon/20 underline-offset-4 group-hover:text-moon">
+                  {name(headline.outlet)}
+                  <ArrowUpRight size={12} className="shrink-0" aria-hidden />
+                </span>
+                <span>· {ago(headline.t, now)}</span>
+                {cluster.place && <span>· {cluster.place.name}</span>}
+              </span>
+            </a>
+            <p className="mt-1 text-xs text-dust/45">
+              {copies.length === 0 ? (
+                "Reported by one outlet so far"
+              ) : (
+                <>
+                  One report, also carried by{" "}
+                  {copies.map((c, i) => (
+                    <span key={c.id}>
+                      {i > 0 && ", "}
+                      <a
+                        href={c.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-dust/70 underline decoration-moon/20 underline-offset-4 hover:text-moon"
+                      >
+                        {name(c.outlet)}
+                      </a>
+                    </span>
+                  ))}
+                </>
+              )}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

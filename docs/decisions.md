@@ -591,6 +591,19 @@ The rule for what is news must not depend on how a feed writes its headlines. Fi
 
 Lone reports about local news, however important there, wait for a second outlet. Preferences don't follow a reader across devices.
 
+### Update (29 December 2026): a card for hard news one outlet has reported so far
+
+With the article matching fixed, the 24 hour view fell from about 64 stories to 37, and real news went with the bogus. The rule above stays: only a confirmed story is listed as a story. A lone report of hard news now gets a **card** below them, chosen by `scripts/news/lone.ts`:
+
+- **What a card is:** the outlet's headline exactly as published, linking straight to its article, its age, the place if known, and "Reported by one outlet so far". No film, no background, no reasons, never "breaking". When a second outlet reports the event, the next run makes it a story by itself.
+- **Which reports:** the headline must say that something happened (deaths, disasters, violence, courts, laws, posts, closures). Left out: questions, explainers, live pages, videos, opinion, features, sport, showbiz, statements and plans ("warns", "urges", "says"), reports whose event another outlet's headline seems to tell already (then "one outlet" would be false), and any headline about crime or death that may name a private person, because we may not reword it. In doubt, out.
+- **How many:** at most 20 in 24 hours and 4 per outlet, preferring fresh, placed and many people affected; shown newest first, because they have no rank.
+- **The tabs and chips count stories only.** A number that mixed both would present unconfirmed reports as stories; the cards have their own count beside their heading. Filters work on both. On the globe a card is the smallest point.
+
+**One agency report is one report** (`src/scene/wire.ts`): outlets whose headlines are the same text, word for word and in order (80%), count once for listing, films, heat, "breaking" and "Reported by N outlets", on Now and in editions. Every link stays visible. A report several outlets carried gets a card even when it is a statement ("SpaceX says it slowed Starlink in Ukraine …", three outlets): its card says who else carried it.
+
+**Cost:** a headline is all the rule can judge by, so some real news is left out, and two outlets that word one event very differently can still leave a card saying "one outlet" until grouping improves.
+
 ## ADR-0024: Reasons to come back: the daily game, following stories, history
 
 Status: accepted (9 November 2026)

@@ -16,11 +16,12 @@
 //   - readers: a small bonus when Wikipedia's most-read list is in, never required.
 import type { Headline } from "./headlines.ts";
 import { outletById } from "./outlets.ts";
+import { independentOutlets } from "./wire.ts";
 
 const HOUR = 3_600_000;
 
 export interface Signals {
-  /** Distinct outlets that reported it. */
+  /** Distinct outlets with a report of their own: one agency's report counts once (wire.ts). */
   outlets: number;
   /** Distinct home regions of those outlets (src/scene/outlets.ts). */
   regions: number;
@@ -55,10 +56,12 @@ export function headlineSignals(headlines: Headline[]): Signals {
   const times = headlines.map((h) => Date.parse(h.t));
   const first = times.length ? Math.min(...times) : 0;
   const last = times.length ? Math.max(...times) : 0;
-  const outlets = new Set(headlines.map((h) => h.outlet));
+  const outlets = new Set(independentOutlets(headlines));
   const regions = new Set([...outlets].map((o) => outletById(o)?.region ?? o));
   const early = new Set(
-    headlines.filter((h) => Date.parse(h.t) - first <= 3 * HOUR).map((h) => h.outlet),
+    headlines
+      .filter((h) => outlets.has(h.outlet) && Date.parse(h.t) - first <= 3 * HOUR)
+      .map((h) => h.outlet),
   );
   return {
     outlets: outlets.size,

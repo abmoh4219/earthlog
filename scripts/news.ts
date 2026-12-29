@@ -10,16 +10,19 @@ import { Edition } from "../src/scene/edition.ts";
 import { nearestCountry } from "../src/scene/geo.ts";
 import { type Cluster, type Headline, NowFile } from "../src/scene/headlines.ts";
 import { heatOf, normalise } from "../src/scene/hot.ts";
+import { worthListing } from "../src/scene/now.ts";
 import { OUTLETS } from "../src/scene/outlets.ts";
 import { regionOf } from "../src/scene/regions.ts";
 import { Country, LayerData, Scene } from "../src/scene/schema.ts";
 import { validateBundle } from "../src/scene/validate.ts";
+import { independentOutlets } from "../src/scene/wire.ts";
 import { ROOT, readJson, USER_AGENT, writeJson } from "./bake/lib.ts";
 import { layerKey } from "./lenses/film.ts";
 import { clusterHeadlines } from "./news/cluster.ts";
 import { findContext, matchFilms } from "./news/context.ts";
 import { parseFeed } from "./news/feeds.ts";
 import { buildLensFilm, buildNowFilm, buildPlaceFilm, type NowFilm } from "./news/film.ts";
+import { commonWords, pickCards } from "./news/lone.ts";
 import { type Gazetteer, makePlacer } from "./news/place.ts";
 import { withoutReprints } from "./news/reprints.ts";
 import { topicOf } from "./news/topic.ts";
@@ -160,6 +163,7 @@ console.log(
 const filmsDir = join(ROOT, "public", "now", "films");
 await rm(filmsDir, { recursive: true, force: true });
 const byId = new Map(headlines.map((h) => [h.id, h]));
+const told = (c: Cluster) => c.headlines.flatMap((id) => byId.get(id) ?? []);
 const since = now - 24 * 3_600_000;
 const kinds = { lens: 0, place: 0, short: 0 };
 let made = 0;
@@ -194,7 +198,7 @@ for (const c of clusters) {
     }
   };
   if (c.context) await attempt("lens", () => buildLensFilm(c, byId, countries, seen, clusters));
-  const agreed = c.outlets.length >= 2;
+  const agreed = independentOutlets(told(c)).length >= 2;
   if (agreed && (c.place?.country || c.place?.basis === "region"))
     await attempt("place", () => buildPlaceFilm(c, byId, clusters, countries, seen));
   if (agreed) await attempt("short", async () => buildNowFilm(c, byId, seen));
@@ -214,10 +218,33 @@ console.log(
   `  films: ${made} made (${kinds.lens} by a lens, ${kinds.place} by place, ${kinds.short} short)`,
 );
 
+// Hard news one outlet has reported so far: a plain card on Now, no film (ADR-0023). Decided
+// last, once it is known which lone reports are stories through their own article.
+// Every candidate is compared with every headline, so each headline is read once.
+const once = <T>(read: (text: string) => T) => {
+  const known = new Map<string, T>();
+  return (text: string): T => {
+    if (!known.has(text)) known.set(text, read(text));
+    return known.get(text) as T;
+  };
+};
+const picked = pickCards(
+  clusters.filter((c) => !worthListing(c, told(c))),
+  headlines,
+  {
+    common: commonWords(headlines.map((h) => h.title)),
+    mask: once((text) => placer.mask(text)),
+    country: once((text) => placer.place([text])?.country),
+  },
+  now,
+);
+for (const c of picked) c.card = true;
+console.log(`  cards: ${picked.length} lone reports shown as cards`);
+
 const file = NowFile.parse({ version: 1, generatedAt: seen, outlets: status, headlines, clusters });
 const bytes = await writeJson(FILE, file, false);
 
-const multi = clusters.filter((c) => c.outlets.length > 1);
+const multi = clusters.filter((c) => independentOutlets(told(c)).length > 1);
 console.log(
   `✓ ${headlines.length} headlines, ${clusters.length} stories (${multi.length} told by 2+ outlets) → public/now/now.json (${(bytes / 1024).toFixed(0)} KB)`,
 );
