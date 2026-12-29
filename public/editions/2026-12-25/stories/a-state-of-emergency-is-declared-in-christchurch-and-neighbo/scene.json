@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-a-state-of-emergency-is-declared-in-christchurch-and-neighbo",
+  "title": "A state of emergency is declared in Christchurch and neighbouring Selwyn…",
+  "subtitle": "Accident · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:00:56Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 162.6361,
+    "south": -51.5311,
+    "east": 182.6361,
+    "north": -35.5311
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-25T00:00:32Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": -149.3639,
+      "lat": -26.53116,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "lon": 172.6361,
+      "lat": -43.5311,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": 172.6361,
+      "lat": -43.5311,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": 172.6361,
+      "lat": -43.5311,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:34Z",
+      "lon": 172.34815730702363,
+      "lat": -43.85391157736328,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:37Z",
+      "lon": 172.34815730702363,
+      "lat": -43.85391157736328,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:40Z",
+      "lon": 172.34815730702363,
+      "lat": -43.85391157736328,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:43Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:46Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 1294920.0747536505,
+      "heading": -18.9,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 1172600,
+      "heading": -27.8,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:52Z",
+      "lon": 172.6361,
+      "lat": -44.2186,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:56Z",
+      "lon": 147.63609999999994,
+      "lat": -44.2186,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens West Melton, burning through 2,300 hectares and destroying homes.",
+      "cites": [
+        "wiki:2026-12-25:8"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:08Z",
+      "text": "Late on the evening of the 24 December 2026 a fire broke out north of the town of West Melton in the Selwyn District.",
+      "cites": [
+        "wiki:rev:1393330667:13"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:16Z",
+      "text": "December 2026 saw multiple wildfires broke out in the Canterbury Region of New Zealand's South Island.",
+      "cites": [
+        "wiki:rev:1393330667:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "text": "On the map: Christchurch, New Zealand, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-25:8"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "text": "Also named in the reports: Selwyn District.",
+      "cites": [
+        "wiki:2026-12-25:8"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "text": "Reported by One News New Zealand.",
+      "cites": [
+        "wiki:2026-12-25:8"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:49Z",
+      "text": "Sources: Wikipedia, Current events and Wikipedia articles. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-25:8",
+        "wiki:rev:1393330667:13"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NZ",
+    "lon": 172.6361,
+    "lat": -43.5311,
+    "label": "Christchurch"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-25T00:00:49Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "One News New Zealand",
+          "text": "Open",
+          "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/",
+          "cites": [
+            "wiki:2026-12-25:8"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:42Z",
+      "until": "2026-12-25T00:00:49Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-25:8"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393330667:13"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:50Z",
+      "until": "2026-12-25T00:00:56Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

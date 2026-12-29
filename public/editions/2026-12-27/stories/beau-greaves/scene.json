@@ -1,0 +1,661 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-beau-greaves",
+  "title": "Beau Greaves",
+  "subtitle": "People · 27 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:01:12Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -12.120000000000001,
+    "south": 46.4,
+    "east": 7.88,
+    "north": 62.4
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-27T00:00:41Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-27T00:00:41Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-27T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 35.879999999999995,
+      "lat": 31.365,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:14Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:23Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:26Z",
+      "lon": -1,
+      "lat": 52.1,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:29Z",
+      "lon": -1,
+      "lat": 52.1,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:31Z",
+      "lon": -1,
+      "lat": 52.1,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:34Z",
+      "lon": -1.5506854068352196,
+      "lat": 53.40130537365296,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:37Z",
+      "lon": -1.5506854068352196,
+      "lat": 53.40130537365296,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:40Z",
+      "lon": -1.5506854068352196,
+      "lat": 53.40130537365296,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:44Z",
+      "lon": 16.557508050193984,
+      "lat": 54.031467310883315,
+      "range": 14000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:54Z",
+      "lon": 16.557508050193984,
+      "lat": 54.031467310883315,
+      "range": 12677539.193392383,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:04Z",
+      "lon": 16.557508050193984,
+      "lat": 54.031467310883315,
+      "range": 11480000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:08Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:01:09Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:12Z",
+      "lon": -27.120000000000005,
+      "lat": 52.275,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "In December 2026, Greaves became the first ever woman to reach the fourth round of the PDC World Darts Championship, previously beating Fallon Sherrock's record of reaching the third round in 2019.",
+      "cites": [
+        "wiki:rev:1393648105:12"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:08Z",
+      "text": "On 27 December 2026, Greaves became the first woman to reach the last 16 of the Darts World Championships, defeating Jack Drayton 4–2 in the round of 32.",
+      "cites": [
+        "wiki:rev:1393648105:102"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:16Z",
+      "text": "Beau Greaves (born 9 January 2004) is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF)…",
+      "cites": [
+        "wiki:rev:1393648105:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "text": "Beau Greaves was born on 9 January 2004 in England.",
+      "cites": [
+        "wd:Q69754002:P569",
+        "wd:Q69754002:P19"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:32Z",
+      "text": "Readers also turned to 2027 PDC World Darts Championship (102,214).",
+      "cites": [
+        "views:en:2027_PDC_World_Darts_Championship:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:41Z",
+      "text": "125,964 people read about it on 27 December 2026: about 267× the usual.",
+      "cites": [
+        "views:en:Beau_Greaves:2026-12-27",
+        "views:en:Beau_Greaves:prior"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:49Z",
+      "text": "Read in 5 languages; after English, most in German (33,500).",
+      "cites": [
+        "views:en:Beau_Greaves:2026-12-27",
+        "views:de:Beau_Greaves:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:57Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Beau_Greaves:2026-12-27",
+        "views:nl:Beau_Greaves:2026-12-27",
+        "views:sv:Beau_Greaves:2026-12-27",
+        "views:uk:Бо_Грівз:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:05Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393648105:12",
+        "views:en:Beau_Greaves:2026-12-27",
+        "wd:Q69754002:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -2.12,
+    "lat": 54.4,
+    "label": "United Kingdom"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-27T00:00:32Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-27T00:00:41Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-27T00:01:05Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Beau Greaves",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-28",
+              "y": 9444
+            },
+            {
+              "x": "11-29",
+              "y": 1397
+            },
+            {
+              "x": "11-30",
+              "y": 1341
+            },
+            {
+              "x": "12-01",
+              "y": 1141
+            },
+            {
+              "x": "12-02",
+              "y": 527
+            },
+            {
+              "x": "12-03",
+              "y": 471
+            },
+            {
+              "x": "12-04",
+              "y": 408
+            },
+            {
+              "x": "12-05",
+              "y": 363
+            },
+            {
+              "x": "12-06",
+              "y": 464
+            },
+            {
+              "x": "12-07",
+              "y": 508
+            },
+            {
+              "x": "12-08",
+              "y": 471
+            },
+            {
+              "x": "12-09",
+              "y": 390
+            },
+            {
+              "x": "12-10",
+              "y": 679
+            },
+            {
+              "x": "12-11",
+              "y": 2139
+            },
+            {
+              "x": "12-12",
+              "y": 53459
+            },
+            {
+              "x": "12-13",
+              "y": 34687
+            },
+            {
+              "x": "12-14",
+              "y": 6860
+            },
+            {
+              "x": "12-15",
+              "y": 3162
+            },
+            {
+              "x": "12-16",
+              "y": 3269
+            },
+            {
+              "x": "12-17",
+              "y": 2272
+            },
+            {
+              "x": "12-18",
+              "y": 4446
+            },
+            {
+              "x": "12-19",
+              "y": 4272
+            },
+            {
+              "x": "12-20",
+              "y": 89076
+            },
+            {
+              "x": "12-21",
+              "y": 43219
+            },
+            {
+              "x": "12-22",
+              "y": 10513
+            },
+            {
+              "x": "12-23",
+              "y": 5717
+            },
+            {
+              "x": "12-24",
+              "y": 3419
+            },
+            {
+              "x": "12-25",
+              "y": 2267
+            },
+            {
+              "x": "12-26",
+              "y": 3303
+            },
+            {
+              "x": "12-27",
+              "y": 125964
+            }
+          ],
+          "cites": [
+            "views:en:Beau_Greaves:30d"
+          ]
+        },
+        {
+          "label": "2027 PDC World Darts Championship",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-28",
+              "y": 5114
+            },
+            {
+              "x": "11-29",
+              "y": 10256
+            },
+            {
+              "x": "11-30",
+              "y": 37339
+            },
+            {
+              "x": "12-01",
+              "y": 18487
+            },
+            {
+              "x": "12-02",
+              "y": 9591
+            },
+            {
+              "x": "12-03",
+              "y": 7681
+            },
+            {
+              "x": "12-04",
+              "y": 6239
+            },
+            {
+              "x": "12-05",
+              "y": 5793
+            },
+            {
+              "x": "12-06",
+              "y": 6430
+            },
+            {
+              "x": "12-07",
+              "y": 7790
+            },
+            {
+              "x": "12-08",
+              "y": 8110
+            },
+            {
+              "x": "12-09",
+              "y": 9107
+            },
+            {
+              "x": "12-10",
+              "y": 13290
+            },
+            {
+              "x": "12-11",
+              "y": 42922
+            },
+            {
+              "x": "12-12",
+              "y": 60375
+            },
+            {
+              "x": "12-13",
+              "y": 67886
+            },
+            {
+              "x": "12-14",
+              "y": 54763
+            },
+            {
+              "x": "12-15",
+              "y": 68057
+            },
+            {
+              "x": "12-16",
+              "y": 71720
+            },
+            {
+              "x": "12-17",
+              "y": 72202
+            },
+            {
+              "x": "12-18",
+              "y": 82442
+            },
+            {
+              "x": "12-19",
+              "y": 75472
+            },
+            {
+              "x": "12-20",
+              "y": 96574
+            },
+            {
+              "x": "12-21",
+              "y": 97065
+            },
+            {
+              "x": "12-22",
+              "y": 96379
+            },
+            {
+              "x": "12-23",
+              "y": 98623
+            },
+            {
+              "x": "12-24",
+              "y": 41722
+            },
+            {
+              "x": "12-25",
+              "y": 20071
+            },
+            {
+              "x": "12-26",
+              "y": 25316
+            },
+            {
+              "x": "12-27",
+              "y": 102214
+            }
+          ],
+          "cites": [
+            "views:en:2027_PDC_World_Darts_Championship:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-27T00:00:42Z",
+      "until": "2026-12-27T00:01:05Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 125964,
+          "text": "125,964",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Beau_Greaves:2026-12-27"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 33500,
+          "text": "33,500",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Beau_Greaves:2026-12-27"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "value": 6541,
+          "text": "6,541",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:Beau_Greaves:2026-12-27"
+          ]
+        },
+        {
+          "label": "Swedish",
+          "value": 816,
+          "text": "816",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:sv:Beau_Greaves:2026-12-27"
+          ]
+        },
+        {
+          "label": "Ukrainian",
+          "value": 13,
+          "text": "13",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:uk:Бо_Грівз:2026-12-27"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:42Z",
+      "until": "2026-12-27T00:01:05Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393648105:12"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Beau_Greaves:2026-12-27"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q69754002:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:06Z",
+      "until": "2026-12-27T00:01:12Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}

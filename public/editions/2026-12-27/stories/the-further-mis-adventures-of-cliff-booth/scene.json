@@ -1,0 +1,963 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-the-further-mis-adventures-of-cliff-booth",
+  "title": "The Further Mis-Adventures of Cliff Booth",
+  "subtitle": "Culture · 27 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:02:01Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -107.48,
+    "south": 31.54,
+    "east": -87.48,
+    "north": 47.54
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-27T00:01:30Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-27T00:01:30Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-27T00:00:24Z",
+      "until": "2026-12-27T00:00:42Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-filming.json",
+      "name": "filming",
+      "from": "2026-12-27T00:00:42Z",
+      "until": "2026-12-27T00:01:03Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-filming.json",
+      "name": "filming",
+      "from": "2026-12-27T00:00:42Z",
+      "until": "2026-12-27T00:01:03Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-27T00:01:03Z",
+      "until": "2026-12-27T00:01:21Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-27T00:01:03Z",
+      "until": "2026-12-27T00:01:21Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": -59.48000000000002,
+      "lat": 22.448999999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:14Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:23Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:27Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:34Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:41Z",
+      "lon": -118.24368,
+      "lat": 31.852230000000002,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:44Z",
+      "lon": -118.42670073986596,
+      "lat": 33.7658047279033,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "lon": -118.42670073986596,
+      "lat": 33.7658047279033,
+      "range": 1358307.7707206125,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:03Z",
+      "lon": -118.42670073986596,
+      "lat": 33.7658047279033,
+      "range": 1230000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:07Z",
+      "lon": -87.30640320209304,
+      "lat": 45.07736314367365,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:01:14Z",
+      "lon": -87.30640320209304,
+      "lat": 45.07736314367365,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:21Z",
+      "lon": -87.30640320209304,
+      "lat": 45.07736314367365,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:25Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:01:27Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:30Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:35Z",
+      "lon": 31.90538740298832,
+      "lat": 44.80754020834057,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:01:44Z",
+      "lon": 31.90538740298832,
+      "lat": 44.80754020834057,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:54Z",
+      "lon": 31.90538740298832,
+      "lat": 44.80754020834057,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:57Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:01:58Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:59Z",
+      "lon": -97.48,
+      "lat": 37.415,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:02:01Z",
+      "lon": -122.48000000000002,
+      "lat": 37.415,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "The Further Mis-Adventures of Cliff Booth had its premiere at the TCL Chinese Theatre in Los Angeles on November 16, 2026, was released exclusively in IMAX on November 25 for a two-week engagement,…",
+      "cites": [
+        "wiki:rev:1393536859:6"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:08Z",
+      "text": "The film was released exclusively in IMAX on November 25, 2026, before its streaming debut by Netflix on December 23, 2026, taking over the release date of Narnia: The Magician's Nephew (2027).",
+      "cites": [
+        "wiki:rev:1393536859:57"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:16Z",
+      "text": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher and written by Quentin Tarantino.",
+      "cites": [
+        "wiki:rev:1393536859:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "text": "The Further Mis-Adventures of Cliff Booth stars Brad Pitt, Elizabeth Debicki, Scott Caan and Yahya Abdul-Mateen II among others; with music by Trent Reznor and Atticus Ross.",
+      "cites": [
+        "wiki:box:1393536859:starring",
+        "wiki:box:1393536859:music"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:33Z",
+      "text": "Released: 16 November 2026 (TCL Chinese Theatre), 25 November 2026 (United States), 23 December 2026 (Netflix). Box office, as Wikipedia records it: $9.9 million.",
+      "cites": [
+        "wiki:box:1393536859:released",
+        "wiki:box:1393536859:box-office"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:42Z",
+      "text": "In a report by the Ventura County Star in October 2025, filming at the Ventura County Fairgrounds took place on October 15, 2025, and included the depiction of a demolition derby competition at the Ventura Raceway.",
+      "cites": [
+        "wiki:film:1393536859:2"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "text": "The article places the filming in southern California, Long Beach, Huntington Beach, Ventura County Fairgrounds, Ventura, Ventura Raceway and 2 more places.",
+      "cites": [
+        "wiki:film:1393536859:0",
+        "wiki:film:1393536859:2",
+        "wiki:film:1393536859:8"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:04Z",
+      "text": "11 of the people credited have a birthplace on record; 8 were born in the United States.",
+      "cites": [
+        "wd:Q131389619:P19",
+        "wd:Q134723541:P19",
+        "wd:Q15229529:P19",
+        "wd:Q184903:P19",
+        "wd:Q228871:P19",
+        "wd:Q282722:P19",
+        "wd:Q28655334:P19",
+        "wd:Q314673:P19",
+        "wd:Q360477:P19",
+        "wd:Q520346:P19",
+        "wd:Q5362676:P19"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:13Z",
+      "text": "Born further afield: Karren Karagulian in Yerevan, Armenia, Atticus Ross in London, United Kingdom and Elizabeth Debicki in Paris, France.",
+      "cites": [
+        "wd:Q131389619:P19",
+        "wd:Q520346:P19",
+        "wd:Q5362676:P19"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:22Z",
+      "text": "Readers also turned to Elizabeth Debicki (99,688).",
+      "cites": [
+        "views:en:Elizabeth_Debicki:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:31Z",
+      "text": "185,452 people read about it on 27 December 2026: about 11× the usual.",
+      "cites": [
+        "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27",
+        "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:prior"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:39Z",
+      "text": "Read in 11 languages; after English, most in German (20,920).",
+      "cites": [
+        "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27",
+        "views:de:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:47Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27",
+        "views:it:Le_nuove_disavventure_di_Cliff_Booth:2026-12-27",
+        "views:fr:Les_Nouvelles_Mésaventures_de_Cliff_Booth:2026-12-27",
+        "views:ru:Новые_похождения_Клиффа_Бута:2026-12-27",
+        "views:es:Las_aventuras_de_Cliff_Booth:2026-12-27",
+        "views:ja:ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース:2026-12-27"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:55Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393536859:6",
+        "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27",
+        "wd:Q134236545:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -97.48,
+    "lat": 39.54,
+    "label": "United States of America"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-27T00:00:42Z",
+      "title": "Where it was filmed"
+    },
+    {
+      "t": "2026-12-27T00:01:03Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-27T00:01:21Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-27T00:01:30Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-27T00:01:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-27).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "David Fincher",
+          "cites": [
+            "wiki:box:1393536859:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II and 6 more",
+          "cites": [
+            "wiki:box:1393536859:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Trent Reznor, Atticus Ross",
+          "cites": [
+            "wiki:box:1393536859:music"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Plan B Entertainment",
+          "cites": [
+            "wiki:box:1393536859:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "16 November 2026 (TCL Chinese Theatre), 25 November 2026 (United States), 23 December 2026 (Netflix)",
+          "cites": [
+            "wiki:box:1393536859:released"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "143 minutes",
+          "cites": [
+            "wiki:box:1393536859:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1393536859:language"
+          ]
+        },
+        {
+          "label": "Budget",
+          "text": "$120–123million",
+          "cites": [
+            "wiki:box:1393536859:budget"
+          ]
+        },
+        {
+          "label": "Box office",
+          "text": "$9.9 million",
+          "cites": [
+            "wiki:box:1393536859:box-office"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:25Z",
+      "until": "2026-12-27T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United States",
+          "value": 8,
+          "text": "8",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q134723541:P19",
+            "wd:Q15229529:P19",
+            "wd:Q184903:P19",
+            "wd:Q228871:P19",
+            "wd:Q282722:P19",
+            "wd:Q28655334:P19",
+            "wd:Q314673:P19",
+            "wd:Q360477:P19"
+          ]
+        },
+        {
+          "label": "Armenia",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q131389619:P19"
+          ]
+        },
+        {
+          "label": "United Kingdom",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q520346:P19"
+          ]
+        },
+        {
+          "label": "France",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q5362676:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:04Z",
+      "until": "2026-12-27T00:01:21Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "The Further Mis-Adventures of Cliff Booth",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-28",
+              "y": 45228
+            },
+            {
+              "x": "11-29",
+              "y": 44129
+            },
+            {
+              "x": "11-30",
+              "y": 43033
+            },
+            {
+              "x": "12-01",
+              "y": 33918
+            },
+            {
+              "x": "12-02",
+              "y": 25103
+            },
+            {
+              "x": "12-03",
+              "y": 22816
+            },
+            {
+              "x": "12-04",
+              "y": 20615
+            },
+            {
+              "x": "12-05",
+              "y": 20948
+            },
+            {
+              "x": "12-06",
+              "y": 22247
+            },
+            {
+              "x": "12-07",
+              "y": 20091
+            },
+            {
+              "x": "12-08",
+              "y": 17005
+            },
+            {
+              "x": "12-09",
+              "y": 16208
+            },
+            {
+              "x": "12-10",
+              "y": 14908
+            },
+            {
+              "x": "12-11",
+              "y": 13296
+            },
+            {
+              "x": "12-12",
+              "y": 13318
+            },
+            {
+              "x": "12-13",
+              "y": 13670
+            },
+            {
+              "x": "12-14",
+              "y": 12910
+            },
+            {
+              "x": "12-15",
+              "y": 12783
+            },
+            {
+              "x": "12-16",
+              "y": 11500
+            },
+            {
+              "x": "12-17",
+              "y": 10685
+            },
+            {
+              "x": "12-18",
+              "y": 11236
+            },
+            {
+              "x": "12-19",
+              "y": 11851
+            },
+            {
+              "x": "12-20",
+              "y": 12299
+            },
+            {
+              "x": "12-21",
+              "y": 14190
+            },
+            {
+              "x": "12-22",
+              "y": 15495
+            },
+            {
+              "x": "12-23",
+              "y": 117022
+            },
+            {
+              "x": "12-24",
+              "y": 207045
+            },
+            {
+              "x": "12-25",
+              "y": 177509
+            },
+            {
+              "x": "12-26",
+              "y": 186628
+            },
+            {
+              "x": "12-27",
+              "y": 185452
+            }
+          ],
+          "cites": [
+            "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:30d"
+          ]
+        },
+        {
+          "label": "Elizabeth Debicki",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-28",
+              "y": 15736
+            },
+            {
+              "x": "11-29",
+              "y": 13853
+            },
+            {
+              "x": "11-30",
+              "y": 11659
+            },
+            {
+              "x": "12-01",
+              "y": 10044
+            },
+            {
+              "x": "12-02",
+              "y": 8176
+            },
+            {
+              "x": "12-03",
+              "y": 7775
+            },
+            {
+              "x": "12-04",
+              "y": 7947
+            },
+            {
+              "x": "12-05",
+              "y": 12243
+            },
+            {
+              "x": "12-06",
+              "y": 10807
+            },
+            {
+              "x": "12-07",
+              "y": 8816
+            },
+            {
+              "x": "12-08",
+              "y": 6601
+            },
+            {
+              "x": "12-09",
+              "y": 5851
+            },
+            {
+              "x": "12-10",
+              "y": 5414
+            },
+            {
+              "x": "12-11",
+              "y": 5086
+            },
+            {
+              "x": "12-12",
+              "y": 5610
+            },
+            {
+              "x": "12-13",
+              "y": 5698
+            },
+            {
+              "x": "12-14",
+              "y": 5197
+            },
+            {
+              "x": "12-15",
+              "y": 6151
+            },
+            {
+              "x": "12-16",
+              "y": 4753
+            },
+            {
+              "x": "12-17",
+              "y": 4162
+            },
+            {
+              "x": "12-18",
+              "y": 4381
+            },
+            {
+              "x": "12-19",
+              "y": 4684
+            },
+            {
+              "x": "12-20",
+              "y": 4814
+            },
+            {
+              "x": "12-21",
+              "y": 5476
+            },
+            {
+              "x": "12-22",
+              "y": 5396
+            },
+            {
+              "x": "12-23",
+              "y": 44855
+            },
+            {
+              "x": "12-24",
+              "y": 98230
+            },
+            {
+              "x": "12-25",
+              "y": 83599
+            },
+            {
+              "x": "12-26",
+              "y": 93380
+            },
+            {
+              "x": "12-27",
+              "y": 99688
+            }
+          ],
+          "cites": [
+            "views:en:Elizabeth_Debicki:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-27T00:01:31Z",
+      "until": "2026-12-27T00:01:54Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 185452,
+          "text": "185,452",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 20920,
+          "text": "20,920",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 16850,
+          "text": "16,850",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Le_nuove_disavventure_di_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 16547,
+          "text": "16,547",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Les_Nouvelles_Mésaventures_de_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 8887,
+          "text": "8,887",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Новые_похождения_Клиффа_Бута:2026-12-27"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 8311,
+          "text": "8,311",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Las_aventuras_de_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "Japanese",
+          "value": 4120,
+          "text": "4,120",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ja:ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース:2026-12-27"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:31Z",
+      "until": "2026-12-27T00:01:54Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393536859:6"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:The_Further_Mis-Adventures_of_Cliff_Booth:2026-12-27"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q134236545:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:55Z",
+      "until": "2026-12-27T00:02:01Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}

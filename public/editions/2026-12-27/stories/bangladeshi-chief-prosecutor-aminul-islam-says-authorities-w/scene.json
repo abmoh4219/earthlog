@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-bangladeshi-chief-prosecutor-aminul-islam-says-authorities-w",
+  "title": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former…",
+  "subtitle": "News · 27 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:01:01Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 79.68,
+    "south": 16.21,
+    "east": 99.68,
+    "north": 32.21
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-27T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-27T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 127.68000000000006,
+      "lat": 13.251,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:10Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:16Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:19Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:22Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 3078830.9469667217,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 2788000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:27Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:30Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:32Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:35Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:44Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:56Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:57Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:01Z",
+      "lon": 64.68000000000006,
+      "lat": 22.085,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India.",
+      "cites": [
+        "wiki:2026-12-27:10"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:09Z",
+      "text": "Hasina and Kamal, who were tried in absentia, were convicted on 17 November 2025 and sentenced to death.",
+      "cites": [
+        "wiki:rev:1393540076:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:17Z",
+      "text": "On the map: Bangladesh, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-27:10"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:25Z",
+      "text": "Reported by AFP.",
+      "cites": [
+        "wiki:2026-12-27:10"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:33Z",
+      "text": "France 24 headlined it: “Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says”",
+      "cites": [
+        "news:france24:3506967a6216"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:40Z",
+      "text": "Al Jazeera headlined it: “Why Sheikh Hasina wants to return to Bangladesh despite a death sentence”",
+      "cites": [
+        "news:aljazeera:b09d8c85e4cd"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:47Z",
+      "text": "The Guardian headlined it: “Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns”",
+      "cites": [
+        "news:guardian:762ab81402f1"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:54Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-27:10",
+        "wiki:rev:1393540076:0",
+        "views:en:Trial_of_Sheikh_Hasina:30d",
+        "wd:Q135720692:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 89.68,
+    "lat": 24.21,
+    "label": "Bangladesh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-27T00:00:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-27T00:00:33Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-27T00:00:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP",
+          "text": "Open",
+          "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
+          "cites": [
+            "wiki:2026-12-27:10"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:26Z",
+      "until": "2026-12-27T00:00:33Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
+          "cites": [
+            "news:france24:3506967a6216"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+          "cites": [
+            "news:aljazeera:b09d8c85e4cd"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "cites": [
+            "news:guardian:762ab81402f1"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:34Z",
+      "until": "2026-12-27T00:00:54Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-27:10"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393540076:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Trial_of_Sheikh_Hasina:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q135720692:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:55Z",
+      "until": "2026-12-27T00:01:01Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina",
+  "title": "Sheikh Hasina",
+  "subtitle": "People · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:01:29Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 79.68,
+    "south": 16.21,
+    "east": 99.68,
+    "north": 32.21
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-25T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 127.68000000000006,
+      "lat": 13.251,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:34Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:38Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1358307.7707206125,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1230000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:44Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1358307.7707206125,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1230000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:54Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:57Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1358307.7707206125,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:00Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1230000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:03Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1500000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:12Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1438749.456993816,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:21Z",
+      "lon": 89.7821566247016,
+      "lat": 23.255033031272234,
+      "range": 1380000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:24Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:25Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 8004960.462113476,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:26Z",
+      "lon": 89.68,
+      "lat": 22.085,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:29Z",
+      "lon": 64.68000000000006,
+      "lat": 22.085,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "Bangladesh braces for possible return of ex-PM Sheikh Hasina, DW reports.",
+      "cites": [
+        "news:dw:81d6a48096ac"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:08Z",
+      "text": "Later that year, in November, Hasina's spokesperson stated that she planned to return on 16 December 2026, Bangladesh's Victory Day, it's 55th anniversary from when it won its independence from Pakistan.",
+      "cites": [
+        "wiki:rev:1393279272:300"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:16Z",
+      "text": "Sheikh Hasina Wazed (born 28 September 1947) is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024.",
+      "cites": [
+        "wiki:rev:1393279272:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "text": "Sheikh Hasina was born on 28 September 1947 in Tungipara Upazila.",
+      "cites": [
+        "wd:Q52183:P569",
+        "wd:Q52183:P19"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "text": "Educated at Eden Mohila College.",
+      "cites": [
+        "wd:Q52183:P69:Q5336855"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:42Z",
+      "text": "10 awards on record, among them Agent of Change Award (2016) and Time 100 (2018).",
+      "cites": [
+        "wd:Q52183:P166:Q1479435",
+        "wd:Q52183:P166:Q1479435"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:01Z",
+      "text": "France 24 headlined it: “What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh”",
+      "cites": [
+        "news:france24:9de6076859d2"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:08Z",
+      "text": "Al Jazeera headlined it: “Sandbags and diplomacy: Bangladesh on alert for possible Hasina return”",
+      "cites": [
+        "news:aljazeera:0c1f993b42f7"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:15Z",
+      "text": "DW headlined it: “Bangladesh braces for possible return of ex-PM Sheikh Hasina”",
+      "cites": [
+        "news:dw:81d6a48096ac"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:22Z",
+      "text": "Sources: France 24, Al Jazeera and DW, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393279272:300",
+        "views:en:Sheikh_Hasina:30d",
+        "wd:Q52183:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 89.68,
+    "lat": 24.21,
+    "label": "Bangladesh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-25T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-25T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-25T00:01:01Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-25T00:01:22Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1947 born",
+          "text": "Tungipara Upazila",
+          "cites": [
+            "wd:Q52183:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Eden Mohila College",
+          "cites": [
+            "wd:Q52183:P69:Q5336855"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:33Z",
+      "until": "2026-12-25T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1998",
+          "text": "Félix Houphouët-Boigny Peace Prize",
+          "cites": [
+            "wd:Q52183:P166:Q1479435"
+          ]
+        },
+        {
+          "label": "1999",
+          "text": "Deshikottam",
+          "cites": [
+            "wd:Q52183:P166:Q62055195"
+          ]
+        },
+        {
+          "label": "2000",
+          "text": "Pearl S. Buck Award",
+          "cites": [
+            "wd:Q52183:P166:Q20879923"
+          ]
+        },
+        {
+          "label": "2000",
+          "text": "honorary doctor of the Peoples' Friendship University of Russia",
+          "cites": [
+            "wd:Q52183:P166:Q98843256"
+          ]
+        },
+        {
+          "label": "2009",
+          "text": "Indira Gandhi Peace Prize",
+          "cites": [
+            "wd:Q52183:P166:Q3241794"
+          ]
+        },
+        {
+          "label": "2015",
+          "text": "Champions of the Earth",
+          "cites": [
+            "wd:Q52183:P166:Q1061450"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:43Z",
+      "until": "2026-12-25T00:00:52Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+          "cites": [
+            "news:france24:9de6076859d2"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+          "cites": [
+            "news:aljazeera:0c1f993b42f7"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
+          "cites": [
+            "news:dw:81d6a48096ac"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:02Z",
+      "until": "2026-12-25T00:01:22Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393279272:300"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Sheikh_Hasina:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q52183:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:23Z",
+      "until": "2026-12-25T00:01:29Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-dr-congo-floods-kill-at-least-115-in-kinshasa",
+  "title": "2026 Kinshasa floods",
+  "subtitle": "News · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:00:55Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 5.3100000000000005,
+    "south": -12.33,
+    "east": 25.310000000000002,
+    "north": 3.67
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-25T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 53.309999999999945,
+      "lat": -3.0105,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:34Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:47Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:50Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": 15.31,
+      "lat": -5.0175,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:55Z",
+      "lon": -9.690000000000055,
+      "lat": -5.0175,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:d88b4422b6aa"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:08Z",
+      "text": "From December 21 to 24, 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo.",
+      "cites": [
+        "wiki:rev:1393346256:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:16Z",
+      "text": "Flooding began on 21 December as heavy rains affected the city, which lasted until 24 December.",
+      "cites": [
+        "wiki:rev:1393346256:1"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "text": "Al Jazeera headlined it: “Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households”",
+      "cites": [
+        "news:aljazeera:d88b4422b6aa"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:40Z",
+      "text": "France 24 headlined it: “At least 115 people killed in DR Congo after days of flooding in Kinshasa”",
+      "cites": [
+        "news:france24:a9cd438e7f17"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "text": "Sources: Al Jazeera and France 24, Wikipedia articles and Wikimedia pageviews. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393346256:0",
+        "views:en:2026_Kinshasa_floods:30d"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CD",
+    "lon": 15.31,
+    "lat": -4.33,
+    "label": "Kinshasa"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+          "cites": [
+            "news:aljazeera:d88b4422b6aa"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+          "cites": [
+            "news:france24:a9cd438e7f17"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:33Z",
+      "until": "2026-12-25T00:00:48Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393346256:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Kinshasa_floods:30d"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:49Z",
+      "until": "2026-12-25T00:00:55Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

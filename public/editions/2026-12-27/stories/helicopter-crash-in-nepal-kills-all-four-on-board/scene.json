@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-helicopter-crash-in-nepal-kills-all-four-on-board",
+  "title": "Helicopter crash in Nepal kills all four on board",
+  "subtitle": "Disasters · 27 December 2026 · headline from Al Jazeera",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:01:23Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 73.64,
+    "south": 20.3,
+    "east": 93.64,
+    "north": 36.3
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-27T00:00:35Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-27T00:00:35Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 121.63999999999999,
+      "lat": 15.705,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:10Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:16Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:20Z",
+      "lon": 83.64,
+      "lat": 20.3,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:27Z",
+      "lon": 83.64,
+      "lat": 20.3,
+      "range": 4346584.866305959,
+      "heading": -26,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:34Z",
+      "lon": 83.64,
+      "lat": 20.3,
+      "range": 3935999.9999999995,
+      "heading": -40,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:38Z",
+      "lon": 83.64,
+      "lat": 27.4002,
+      "range": 3500000,
+      "heading": 180,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:43Z",
+      "lon": 83.64,
+      "lat": 27.4002,
+      "range": 3169384.7983480957,
+      "heading": 193.7,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:48Z",
+      "lon": 83.64,
+      "lat": 27.4002,
+      "range": 2870000,
+      "heading": 207.4,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:51Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 10200000,
+      "heading": 10,
+      "pitch": -62,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:55Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 9236492.840900164,
+      "heading": -1.3000000000000007,
+      "pitch": -59.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:59Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 8363999.999999999,
+      "heading": -12.600000000000001,
+      "pitch": -57,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:02Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 10200000,
+      "heading": -2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:09Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 9783496.307557948,
+      "heading": 0,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:15Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 9384000,
+      "heading": 2,
+      "pitch": -62,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:18Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:19Z",
+      "lon": 83.64,
+      "lat": 26.175,
+      "range": 7248800,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:23Z",
+      "lon": 58.639999999999986,
+      "lat": 26.175,
+      "range": 21746400,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "Helicopter crash in Nepal kills all four on board, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:e925b5f420aa"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:09Z",
+      "text": "Also reported by DW.",
+      "cites": [
+        "news:dw:84f0028171cb"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:17Z",
+      "text": "Inflation in Nepal was 2.7% in 2025, down from 7.7% in 2022.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:NP"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:26Z",
+      "text": "The economy grew 4.4% in 2025; unemployment stood at 10.5%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:NP",
+        "wb:SL.UEM.TOTL.ZS:NP"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:35Z",
+      "text": "Across South Asia, Nepal's 2.7% compares with a median of 2.7%; the highest is Bangladesh at 8.8%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:south-asia"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:49Z",
+      "text": "Nepal is a landlocked country in South Asia.",
+      "cites": [
+        "wiki:rev:1393225103:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:00Z",
+      "text": "DW headlined it: “Four killed in helicopter crash in Nepal”",
+      "cites": [
+        "news:dw:84f0028171cb"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:08Z",
+      "text": "Al Jazeera headlined it: “Helicopter crash in Nepal kills all four on board”",
+      "cites": [
+        "news:aljazeera:e925b5f420aa"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:16Z",
+      "text": "Sources: DW and Al Jazeera, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393225103:0",
+        "views:en:Nepal:30d",
+        "wd:Q837:P571",
+        "wb:FP.CPI.TOTL.ZG:region:south-asia"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "NP",
+    "lon": 83.64,
+    "lat": 28.3,
+    "label": "Nepal"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:17Z",
+      "title": "Nepal in numbers"
+    },
+    {
+      "t": "2026-12-27T00:00:35Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-27T00:00:49Z",
+      "title": "About Nepal"
+    },
+    {
+      "t": "2026-12-27T00:01:00Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-27T00:01:16Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Nepal",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Nepal",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 9.32650410745395
+            },
+            {
+              "x": "2011",
+              "y": 9.2270754612596
+            },
+            {
+              "x": "2012",
+              "y": 9.45980980357124
+            },
+            {
+              "x": "2013",
+              "y": 9.04016311917644
+            },
+            {
+              "x": "2014",
+              "y": 8.36415469659562
+            },
+            {
+              "x": "2015",
+              "y": 7.86890895590891
+            },
+            {
+              "x": "2016",
+              "y": 8.7903433200464
+            },
+            {
+              "x": "2017",
+              "y": 2.7770399830021
+            },
+            {
+              "x": "2018",
+              "y": 4.40659410175714
+            },
+            {
+              "x": "2019",
+              "y": 5.56616035243722
+            },
+            {
+              "x": "2020",
+              "y": 5.05635826238499
+            },
+            {
+              "x": "2021",
+              "y": 4.12676744440695
+            },
+            {
+              "x": "2022",
+              "y": 7.6702057938028
+            },
+            {
+              "x": "2023",
+              "y": 7.11587261530826
+            },
+            {
+              "x": "2024",
+              "y": 4.68509654265769
+            },
+            {
+              "x": "2025",
+              "y": 2.65334269811436
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NP"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-27T00:00:18Z",
+      "until": "2026-12-27T00:00:35Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Nepal",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Nepal",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 4.81641464694573
+            },
+            {
+              "x": "2011",
+              "y": 3.42180870116162
+            },
+            {
+              "x": "2012",
+              "y": 4.67014192446953
+            },
+            {
+              "x": "2013",
+              "y": 3.52515317129149
+            },
+            {
+              "x": "2014",
+              "y": 6.01148284250441
+            },
+            {
+              "x": "2015",
+              "y": 3.97605327162971
+            },
+            {
+              "x": "2016",
+              "y": 0.433113719381524
+            },
+            {
+              "x": "2017",
+              "y": 8.97727935643466
+            },
+            {
+              "x": "2018",
+              "y": 7.62237610397933
+            },
+            {
+              "x": "2019",
+              "y": 6.65705543110468
+            },
+            {
+              "x": "2020",
+              "y": -2.3696206292072
+            },
+            {
+              "x": "2021",
+              "y": 4.838149614115
+            },
+            {
+              "x": "2022",
+              "y": 5.6313145568451
+            },
+            {
+              "x": "2023",
+              "y": 1.98254843461849
+            },
+            {
+              "x": "2024",
+              "y": 3.67787459697703
+            },
+            {
+              "x": "2025",
+              "y": 4.43073194983359
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:NP"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-27T00:00:18Z",
+      "until": "2026-12-27T00:00:35Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Nepal",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Nepal",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 10.563
+            },
+            {
+              "x": "2011",
+              "y": 10.627
+            },
+            {
+              "x": "2012",
+              "y": 10.632
+            },
+            {
+              "x": "2013",
+              "y": 10.666
+            },
+            {
+              "x": "2014",
+              "y": 10.62
+            },
+            {
+              "x": "2015",
+              "y": 10.643
+            },
+            {
+              "x": "2016",
+              "y": 10.714
+            },
+            {
+              "x": "2017",
+              "y": 10.66
+            },
+            {
+              "x": "2018",
+              "y": 10.593
+            },
+            {
+              "x": "2019",
+              "y": 10.477
+            },
+            {
+              "x": "2020",
+              "y": 13.037
+            },
+            {
+              "x": "2021",
+              "y": 12.241
+            },
+            {
+              "x": "2022",
+              "y": 10.661
+            },
+            {
+              "x": "2023",
+              "y": 10.437
+            },
+            {
+              "x": "2024",
+              "y": 10.5
+            },
+            {
+              "x": "2025",
+              "y": 10.465
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:NP"
+          ]
+        }
+      ],
+      "mark": 15,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-27T00:00:18Z",
+      "until": "2026-12-27T00:00:35Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, South Asia",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Bangladesh",
+          "value": 8.7687628116114,
+          "text": "8.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BD"
+          ]
+        },
+        {
+          "label": "Bhutan",
+          "value": 3.55513663074987,
+          "text": "3.6%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:BT"
+          ]
+        },
+        {
+          "label": "Nepal",
+          "value": 2.65334269811436,
+          "text": "2.7%",
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:NP"
+          ]
+        },
+        {
+          "label": "India",
+          "value": 2.39884954182294,
+          "text": "2.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IN"
+          ]
+        },
+        {
+          "label": "Sri Lanka",
+          "value": 0,
+          "text": "-4.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LK"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 2.65334269811436,
+        "label": "median 2.7%"
+      },
+      "t": "2026-12-27T00:00:36Z",
+      "until": "2026-12-27T00:00:49Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941",
+          "cites": [
+            "news:dw:84f0028171cb"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
+          "cites": [
+            "news:aljazeera:e925b5f420aa"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:01Z",
+      "until": "2026-12-27T00:01:16Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393225103:0"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Nepal:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q837:P571"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:south-asia"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:17Z",
+      "until": "2026-12-27T00:01:23Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}

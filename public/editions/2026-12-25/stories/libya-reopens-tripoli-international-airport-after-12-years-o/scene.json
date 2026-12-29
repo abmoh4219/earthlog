@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-libya-reopens-tripoli-international-airport-after-12-years-o",
+  "title": "Tripoli International Airport",
+  "subtitle": "News · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:00:55Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 3.1799999999999997,
+    "south": 24.89,
+    "east": 23.18,
+    "north": 40.89
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-25T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 51.180000000000064,
+      "lat": 19.3215,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:26Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:34Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 1100000,
+      "heading": 0,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 1055082.9351287982,
+      "heading": 2,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:47Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 1012000,
+      "heading": 4,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:50Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": 13.18,
+      "lat": 32.2025,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:55Z",
+      "lon": -11.819999999999936,
+      "lat": 32.2025,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "Libya reopens Tripoli International Airport after 12 years of closure, Al Jazeera reports.",
+      "cites": [
+        "news:aljazeera:88e12cf00a8f"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:08Z",
+      "text": "On 26 December the Airport has been reopened for commercial flights after 12 years of it being closed.",
+      "cites": [
+        "wiki:rev:1393235852:87"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:16Z",
+      "text": "Tripoli International Airport is an international airport built to serve Tripoli, the capital city of Libya.",
+      "cites": [
+        "wiki:rev:1393235852:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "text": "DW headlined it: “Libya reopens Tripoli airport after 12-year closure due to conflict”",
+      "cites": [
+        "news:dw:9ea2bc1b808b"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:40Z",
+      "text": "Al Jazeera headlined it: “Libya reopens Tripoli International Airport after 12 years of closure”",
+      "cites": [
+        "news:aljazeera:88e12cf00a8f"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "text": "Sources: DW and Al Jazeera, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393235852:87",
+        "views:en:Tripoli_International_Airport:30d",
+        "wd:Q44588:P17"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LY",
+    "lon": 13.18,
+    "lat": 32.89,
+    "label": "Tripoli"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-25T00:00:48Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+          "cites": [
+            "news:dw:9ea2bc1b808b"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+          "cites": [
+            "news:aljazeera:88e12cf00a8f"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:33Z",
+      "until": "2026-12-25T00:00:48Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393235852:87"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Tripoli_International_Airport:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q44588:P17"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:49Z",
+      "until": "2026-12-25T00:00:55Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

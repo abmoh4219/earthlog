@@ -1,0 +1,42 @@
+[
+  {
+    "id": "news:aljazeera:986f8c5570c9",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-25T00:00:00Z",
+    "label": "Al Jazeera: Sudan says army clashing with RSF fighters who crossed border from Ethiopia (10:04 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+    "quote": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "precision": "day"
+  },
+  {
+    "id": "news:dw:a29be156d6d9",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-25T00:00:00Z",
+    "label": "DW: Sudan: Rival armies clash near Ethiopian border, both claim victory (20:54 UTC)",
+    "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+    "quote": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1368363983:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"RSF\" (revision of 2026-08-08 16:49 UTC)",
+    "quote": "RSF is commonly abbreviated for the Rapid Support Forces, a Sudanese paramilitary force and rebel group in the ongoing civil war in Sudan.",
+    "url": "https://en.wikipedia.org/w/index.php?title=RSF&oldid=1368363983"
+  },
+  {
+    "id": "views:en:RSF:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-25T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"RSF\", 26 November 2026 to 25 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=RSF&range=latest-30"
+  }
+]

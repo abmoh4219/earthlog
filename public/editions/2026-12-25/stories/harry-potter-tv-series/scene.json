@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-harry-potter-tv-series",
+  "title": "Harry Potter (TV series)",
+  "subtitle": "Culture · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:01:52Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -12.120000000000001,
+    "south": 46.4,
+    "east": 7.88,
+    "north": 62.4
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-25T00:01:21Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-25T00:01:21Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-home.json",
+      "name": "home",
+      "from": "2026-12-25T00:00:24Z",
+      "until": "2026-12-25T00:00:36Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-filming.json",
+      "name": "filming",
+      "from": "2026-12-25T00:00:36Z",
+      "until": "2026-12-25T00:00:54Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-filming.json",
+      "name": "filming",
+      "from": "2026-12-25T00:00:36Z",
+      "until": "2026-12-25T00:00:54Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-25T00:00:54Z",
+      "until": "2026-12-25T00:01:12Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs-people.json",
+      "name": "people",
+      "from": "2026-12-25T00:00:54Z",
+      "until": "2026-12-25T00:01:12Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 35.879999999999995,
+      "lat": 31.365,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:28Z",
+      "lon": -74.00611111111111,
+      "lat": 38.51277777777778,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "lon": -74.00611111111111,
+      "lat": 38.51277777777778,
+      "range": 1629969.324864735,
+      "heading": 3.8999999999999986,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:35Z",
+      "lon": -74.00611111111111,
+      "lat": 38.51277777777778,
+      "range": 1476000,
+      "heading": -8.200000000000003,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:40Z",
+      "lon": -1.0228885659661373,
+      "lat": 50.51291801223474,
+      "range": 2027270.4637239368,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:47Z",
+      "lon": -1.0228885659661373,
+      "lat": 50.51291801223474,
+      "range": 1835771.4828190685,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:53Z",
+      "lon": -1.0228885659661373,
+      "lat": 50.51291801223474,
+      "range": 1662361.780253628,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:57Z",
+      "lon": -7.44625886737269,
+      "lat": 46.08366946949498,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:04Z",
+      "lon": -7.44625886737269,
+      "lat": 46.08366946949498,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:11Z",
+      "lon": -7.44625886737269,
+      "lat": 46.08366946949498,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:15Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6800000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:18Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 6157661.893933443,
+      "heading": 21.7,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:20Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 5576000,
+      "heading": 31.4,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:24Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:34Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:44Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608803,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:48Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:49Z",
+      "lon": -2.12,
+      "lat": 52.275,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:52Z",
+      "lon": -27.120000000000005,
+      "lat": 52.275,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "The first series, Harry Potter and the Philosopher's Stone and based on the first novel, consists of eight episodes, which premiered in the United States on HBO and globally on HBO Max on 25 December 2026.",
+      "cites": [
+        "wiki:rev:1393350353:10"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:12Z",
+      "text": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling.",
+      "cites": [
+        "wiki:rev:1393350353:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "text": "Harry Potter (TV series) stars Dominic McLaughlin, Arabella Stanton, Alastair Stout and Nick Frost among others; directed by Mark Mylod and Jessica Hobbs, with music by Hans Zimmer.",
+      "cites": [
+        "wiki:box:1393350353:starring",
+        "wiki:box:1393350353:directed-by",
+        "wiki:box:1393350353:music"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:36Z",
+      "text": "The article places the filming in Île de Sein, Brittany, London Zoo, Borough High Street, Southwark, London King's Cross railway station and 4 more places.",
+      "cites": [
+        "wiki:film:1393350353:4",
+        "wiki:film:1393350353:6",
+        "wiki:film:1393350353:7",
+        "wiki:film:1393350353:8",
+        "wiki:film:1393350353:9",
+        "wiki:film:1393350353:10"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:54Z",
+      "text": "17 of the people credited have a birthplace on record; 14 were born in the United Kingdom.",
+      "cites": [
+        "wd:Q108270:P19",
+        "wd:Q131389373:P19",
+        "wd:Q1343140:P19",
+        "wd:Q134593275:P19",
+        "wd:Q134836814:P19",
+        "wd:Q135403840:P19",
+        "wd:Q22958724:P19",
+        "wd:Q232292:P19",
+        "wd:Q23882712:P19",
+        "wd:Q265208:P19",
+        "wd:Q311271:P19",
+        "wd:Q363400:P19",
+        "wd:Q3893931:P19",
+        "wd:Q4881743:P19",
+        "wd:Q5218579:P19",
+        "wd:Q6768984:P19",
+        "wd:Q76364:P19"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:03Z",
+      "text": "Born further afield: John Lithgow in Rochester, United States, Johnny Flynn in Cape Town, South Africa and Hans Zimmer in Frankfurt, Germany.",
+      "cites": [
+        "wd:Q311271:P19",
+        "wd:Q3893931:P19",
+        "wd:Q76364:P19"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:12Z",
+      "text": "Readers also turned to Bel Powley (109,227), John Lithgow (86,261), Arabella Stanton (83,967).",
+      "cites": [
+        "views:en:Bel_Powley:2026-12-25",
+        "views:en:John_Lithgow:2026-12-25",
+        "views:en:Arabella_Stanton:2026-12-25"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:21Z",
+      "text": "446,017 people read about it on 25 December 2026: about 50× the usual.",
+      "cites": [
+        "views:en:Harry_Potter_(TV_series):2026-12-25",
+        "views:en:Harry_Potter_(TV_series):prior"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:29Z",
+      "text": "Read in 11 languages; after English, most in French (54,336).",
+      "cites": [
+        "views:en:Harry_Potter_(TV_series):2026-12-25",
+        "views:fr:Harry_Potter_(série_télévisée):2026-12-25"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:37Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:fr:Harry_Potter_(série_télévisée):2026-12-25",
+        "views:it:Harry_Potter_(serie_televisiva):2026-12-25",
+        "views:de:Harry_Potter_(Fernsehserie):2026-12-25",
+        "views:ru:Гарри_Поттер_(сериал):2026-12-25",
+        "views:es:Harry_Potter_(serie_de_televisión):2026-12-25",
+        "views:zh:哈利波特_(電視劇):2026-12-25"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:45Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393350353:10",
+        "views:en:Harry_Potter_(TV_series):2026-12-25",
+        "wd:Q117662601:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -2.12,
+    "lat": 54.4,
+    "label": "United Kingdom"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-25T00:00:36Z",
+      "title": "Where it was filmed"
+    },
+    {
+      "t": "2026-12-25T00:00:54Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-25T00:01:12Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-25T00:01:21Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-25T00:01:45Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-26).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Mark Mylod, Jessica Hobbs and 2 more",
+          "cites": [
+            "wiki:box:1393350353:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Nick Frost and 16 more",
+          "cites": [
+            "wiki:box:1393350353:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Hans Zimmer",
+          "cites": [
+            "wiki:box:1393350353:music"
+          ]
+        },
+        {
+          "label": "Based on",
+          "text": "Harry Potter by J. K. Rowling",
+          "cites": [
+            "wiki:box:1393350353:based-on"
+          ]
+        },
+        {
+          "label": "Network",
+          "text": "HBO (United States), HBO Max (globally)",
+          "cites": [
+            "wiki:box:1393350353:network"
+          ]
+        },
+        {
+          "label": "First aired",
+          "text": "25 December 2026",
+          "cites": [
+            "wiki:box:1393350353:first-aired"
+          ]
+        },
+        {
+          "label": "Episodes",
+          "text": "2",
+          "cites": [
+            "wiki:box:1393350353:episodes"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "61–63 minutes",
+          "cites": [
+            "wiki:box:1393350353:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "English",
+          "cites": [
+            "wiki:box:1393350353:language"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:25Z",
+      "until": "2026-12-25T00:00:36Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "United Kingdom",
+          "value": 14,
+          "text": "14",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q108270:P19",
+            "wd:Q131389373:P19",
+            "wd:Q1343140:P19",
+            "wd:Q134593275:P19",
+            "wd:Q134836814:P19",
+            "wd:Q135403840:P19",
+            "wd:Q22958724:P19",
+            "wd:Q232292:P19",
+            "wd:Q23882712:P19",
+            "wd:Q265208:P19",
+            "wd:Q363400:P19",
+            "wd:Q4881743:P19",
+            "wd:Q5218579:P19",
+            "wd:Q6768984:P19"
+          ]
+        },
+        {
+          "label": "United States",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q311271:P19"
+          ]
+        },
+        {
+          "label": "South Africa",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q3893931:P19"
+          ]
+        },
+        {
+          "label": "Germany",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q76364:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:55Z",
+      "until": "2026-12-25T00:01:12Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Harry Potter (TV series)",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-26",
+              "y": 8164
+            },
+            {
+              "x": "11-27",
+              "y": 8356
+            },
+            {
+              "x": "11-28",
+              "y": 10707
+            },
+            {
+              "x": "11-29",
+              "y": 11840
+            },
+            {
+              "x": "11-30",
+              "y": 10467
+            },
+            {
+              "x": "12-01",
+              "y": 12618
+            },
+            {
+              "x": "12-02",
+              "y": 11817
+            },
+            {
+              "x": "12-03",
+              "y": 9802
+            },
+            {
+              "x": "12-04",
+              "y": 9952
+            },
+            {
+              "x": "12-05",
+              "y": 11473
+            },
+            {
+              "x": "12-06",
+              "y": 12125
+            },
+            {
+              "x": "12-07",
+              "y": 19997
+            },
+            {
+              "x": "12-08",
+              "y": 22895
+            },
+            {
+              "x": "12-09",
+              "y": 25821
+            },
+            {
+              "x": "12-10",
+              "y": 19788
+            },
+            {
+              "x": "12-11",
+              "y": 15422
+            },
+            {
+              "x": "12-12",
+              "y": 15361
+            },
+            {
+              "x": "12-13",
+              "y": 16854
+            },
+            {
+              "x": "12-14",
+              "y": 17568
+            },
+            {
+              "x": "12-15",
+              "y": 18284
+            },
+            {
+              "x": "12-16",
+              "y": 21176
+            },
+            {
+              "x": "12-17",
+              "y": 30011
+            },
+            {
+              "x": "12-18",
+              "y": 23196
+            },
+            {
+              "x": "12-19",
+              "y": 21357
+            },
+            {
+              "x": "12-20",
+              "y": 24254
+            },
+            {
+              "x": "12-21",
+              "y": 23909
+            },
+            {
+              "x": "12-22",
+              "y": 29756
+            },
+            {
+              "x": "12-23",
+              "y": 29911
+            },
+            {
+              "x": "12-24",
+              "y": 50744
+            },
+            {
+              "x": "12-25",
+              "y": 446017
+            }
+          ],
+          "cites": [
+            "views:en:Harry_Potter_(TV_series):30d"
+          ]
+        },
+        {
+          "label": "Bel Powley",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-26",
+              "y": 1120
+            },
+            {
+              "x": "11-27",
+              "y": 1221
+            },
+            {
+              "x": "11-28",
+              "y": 1295
+            },
+            {
+              "x": "11-29",
+              "y": 1492
+            },
+            {
+              "x": "11-30",
+              "y": 1405
+            },
+            {
+              "x": "12-01",
+              "y": 1560
+            },
+            {
+              "x": "12-02",
+              "y": 1760
+            },
+            {
+              "x": "12-03",
+              "y": 1466
+            },
+            {
+              "x": "12-04",
+              "y": 1505
+            },
+            {
+              "x": "12-05",
+              "y": 1609
+            },
+            {
+              "x": "12-06",
+              "y": 1780
+            },
+            {
+              "x": "12-07",
+              "y": 2149
+            },
+            {
+              "x": "12-08",
+              "y": 2595
+            },
+            {
+              "x": "12-09",
+              "y": 2694
+            },
+            {
+              "x": "12-10",
+              "y": 2373
+            },
+            {
+              "x": "12-11",
+              "y": 2162
+            },
+            {
+              "x": "12-12",
+              "y": 2013
+            },
+            {
+              "x": "12-13",
+              "y": 1866
+            },
+            {
+              "x": "12-14",
+              "y": 2248
+            },
+            {
+              "x": "12-15",
+              "y": 2315
+            },
+            {
+              "x": "12-16",
+              "y": 2242
+            },
+            {
+              "x": "12-17",
+              "y": 2776
+            },
+            {
+              "x": "12-18",
+              "y": 1758
+            },
+            {
+              "x": "12-19",
+              "y": 1864
+            },
+            {
+              "x": "12-20",
+              "y": 1903
+            },
+            {
+              "x": "12-21",
+              "y": 1833
+            },
+            {
+              "x": "12-22",
+              "y": 2927
+            },
+            {
+              "x": "12-23",
+              "y": 2344
+            },
+            {
+              "x": "12-24",
+              "y": 3002
+            },
+            {
+              "x": "12-25",
+              "y": 109227
+            }
+          ],
+          "cites": [
+            "views:en:Bel_Powley:30d"
+          ]
+        },
+        {
+          "label": "John Lithgow",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "11-26",
+              "y": 3882
+            },
+            {
+              "x": "11-27",
+              "y": 4139
+            },
+            {
+              "x": "11-28",
+              "y": 4845
+            },
+            {
+              "x": "11-29",
+              "y": 4783
+            },
+            {
+              "x": "11-30",
+              "y": 3849
+            },
+            {
+              "x": "12-01",
+              "y": 4253
+            },
+            {
+              "x": "12-02",
+              "y": 4525
+            },
+            {
+              "x": "12-03",
+              "y": 4311
+            },
+            {
+              "x": "12-04",
+              "y": 5882
+            },
+            {
+              "x": "12-05",
+              "y": 5462
+            },
+            {
+              "x": "12-06",
+              "y": 6094
+            },
+            {
+              "x": "12-07",
+              "y": 8284
+            },
+            {
+              "x": "12-08",
+              "y": 8126
+            },
+            {
+              "x": "12-09",
+              "y": 7419
+            },
+            {
+              "x": "12-10",
+              "y": 6752
+            },
+            {
+              "x": "12-11",
+              "y": 5854
+            },
+            {
+              "x": "12-12",
+              "y": 6367
+            },
+            {
+              "x": "12-13",
+              "y": 6528
+            },
+            {
+              "x": "12-14",
+              "y": 6451
+            },
+            {
+              "x": "12-15",
+              "y": 5791
+            },
+            {
+              "x": "12-16",
+              "y": 6258
+            },
+            {
+              "x": "12-17",
+              "y": 8116
+            },
+            {
+              "x": "12-18",
+              "y": 6432
+            },
+            {
+              "x": "12-19",
+              "y": 6624
+            },
+            {
+              "x": "12-20",
+              "y": 8033
+            },
+            {
+              "x": "12-21",
+              "y": 6764
+            },
+            {
+              "x": "12-22",
+              "y": 7629
+            },
+            {
+              "x": "12-23",
+              "y": 7766
+            },
+            {
+              "x": "12-24",
+              "y": 12792
+            },
+            {
+              "x": "12-25",
+              "y": 86261
+            }
+          ],
+          "cites": [
+            "views:en:John_Lithgow:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-25T00:01:22Z",
+      "until": "2026-12-25T00:01:45Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 446017,
+          "text": "446,017",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Harry_Potter_(TV_series):2026-12-25"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 54336,
+          "text": "54,336",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Harry_Potter_(série_télévisée):2026-12-25"
+          ]
+        },
+        {
+          "label": "Italian",
+          "value": 52347,
+          "text": "52,347",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:it:Harry_Potter_(serie_televisiva):2026-12-25"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 51902,
+          "text": "51,902",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Harry_Potter_(Fernsehserie):2026-12-25"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 40370,
+          "text": "40,370",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Гарри_Поттер_(сериал):2026-12-25"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 18794,
+          "text": "18,794",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Harry_Potter_(serie_de_televisión):2026-12-25"
+          ]
+        },
+        {
+          "label": "Chinese",
+          "value": 7596,
+          "text": "7,596",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:zh:哈利波特_(電視劇):2026-12-25"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:22Z",
+      "until": "2026-12-25T00:01:45Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393350353:10"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Harry_Potter_(TV_series):2026-12-25"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q117662601:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:46Z",
+      "until": "2026-12-25T00:01:52Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

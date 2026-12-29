@@ -1,0 +1,590 @@
+{
+  "version": 1,
+  "id": "story-2026-12-25-pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-a",
+  "title": "Pope Leo XIV",
+  "subtitle": "People · 25 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-25T00:01:36Z"
+  },
+  "focus": "2026-12-25T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 24.450000000000003,
+    "south": 23.5,
+    "east": 44.45,
+    "north": 39.5
+  },
+  "imagery": {
+    "day": "2026-12-25",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-25T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-25T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "lon": 72.45000000000005,
+      "lat": 18.4875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-25T00:00:04Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:14Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:23Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:27Z",
+      "lon": -87.621,
+      "lat": 40.9469,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:29Z",
+      "lon": -87.621,
+      "lat": 40.9469,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:31Z",
+      "lon": -87.621,
+      "lat": 40.9469,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:36Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:00:42Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 19921847.303902317,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:49Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 18040000,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:51Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:55Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 19921847.303902317,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:00:59Z",
+      "lon": -42.48449273366556,
+      "lat": 41.07332728674991,
+      "range": 18040000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:03Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:05Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 19921847.303902317,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:08Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 18040000,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:10Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 22000000,
+      "heading": -12,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:20Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 21101658.702575967,
+      "heading": -10,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:29Z",
+      "lon": -19.64057843199695,
+      "lat": 52.36997556333007,
+      "range": 20240000,
+      "heading": -8,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:32Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-25T00:01:33Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2589840.149507301,
+      "heading": 8.100000000000001,
+      "pitch": -67.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:34Z",
+      "lon": 34.45,
+      "lat": 30.8125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-25T00:01:36Z",
+      "lon": 9.450000000000045,
+      "lat": 30.8125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "text": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message, NPR reports.",
+      "cites": [
+        "news:npr:b7109aef0942"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:08Z",
+      "text": "In November 2026, Leo stated, regarding Traditionis custodes, that \"we will continue to follow it\".",
+      "cites": [
+        "wiki:rev:1393263088:226"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:16Z",
+      "text": "Pope Leo XIV (born Robert Francis Prevost, pronounced; September 14, 1955) is the head of the Catholic Church and sovereign of Vatican City.",
+      "cites": [
+        "wiki:rev:1393263088:0"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "text": "Leo XIV was born on 14 September 1955 in Mercy Hospital and Medical Center.",
+      "cites": [
+        "wd:Q6109517:P569",
+        "wd:Q6109517:P19"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "text": "Educated at St. Augustine Seminary High School, Villanova University, Catholic Theological Union and Pontifical University of Saint Thomas Aquinas.",
+      "cites": [
+        "wd:Q6109517:P69:Q134398367",
+        "wd:Q6109517:P69:Q1466001",
+        "wd:Q6109517:P69:Q5053247",
+        "wd:Q6109517:P69:Q246887",
+        "wd:Q6109517:P69:Q246887"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:41Z",
+      "text": "Worked for Catholic Church, in Chiclayo, Rome and Vatican City.",
+      "cites": [
+        "wd:Q6109517:P108:Q9592",
+        "wd:Q6109517:P937:Q260911",
+        "wd:Q6109517:P937:Q220",
+        "wd:Q6109517:P937:Q237"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:00:50Z",
+      "text": "11 awards on record, among them Order of the Bath (2025) and Time 100 (2026).",
+      "cites": [
+        "wd:Q6109517:P166:Q506369",
+        "wd:Q6109517:P166:Q604370"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:09Z",
+      "text": "Al Jazeera headlined it: “Pope Leo XIV calls for peace around the world at Christmas mass”",
+      "cites": [
+        "news:aljazeera:613ce18fa2d4"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:16Z",
+      "text": "NPR headlined it: “Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message”",
+      "cites": [
+        "news:npr:b7109aef0942"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:23Z",
+      "text": "DW headlined it: “Pope Leo XIV marks Christmas with AI warning, hope for peace”",
+      "cites": [
+        "news:dw:c1a863573782"
+      ]
+    },
+    {
+      "t": "2026-12-25T00:01:30Z",
+      "text": "Sources: Al Jazeera, NPR, DW, The Guardian and BBC News, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393263088:226",
+        "views:en:Pope_Leo_XIV:30d",
+        "wd:Q6109517:P569"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Gaza Strip"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-25T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-25T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-25T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-25T00:00:49Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-25T00:00:59Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-25T00:01:08Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-25T00:01:29Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1955 born",
+          "text": "Mercy Hospital and Medical Center",
+          "cites": [
+            "wd:Q6109517:P19"
+          ]
+        },
+        {
+          "label": "1973",
+          "text": "St. Augustine Seminary High School",
+          "cites": [
+            "wd:Q6109517:P69:Q134398367"
+          ]
+        },
+        {
+          "label": "1977",
+          "text": "Villanova University",
+          "cites": [
+            "wd:Q6109517:P69:Q1466001"
+          ]
+        },
+        {
+          "label": "1982",
+          "text": "Catholic Theological Union",
+          "cites": [
+            "wd:Q6109517:P69:Q5053247"
+          ]
+        },
+        {
+          "label": "1984",
+          "text": "Pontifical University of Saint Thomas Aquinas",
+          "cites": [
+            "wd:Q6109517:P69:Q246887"
+          ]
+        },
+        {
+          "label": "1987",
+          "text": "Pontifical University of Saint Thomas Aquinas",
+          "cites": [
+            "wd:Q6109517:P69:Q246887"
+          ]
+        },
+        {
+          "label": "1955–70",
+          "text": "212 East 141st Place",
+          "cites": [
+            "wd:Q6109517:P551:Q134412325"
+          ]
+        },
+        {
+          "label": "2014–23",
+          "text": "Peru",
+          "cites": [
+            "wd:Q6109517:P551:Q419"
+          ]
+        },
+        {
+          "label": "2025–",
+          "text": "Vatican City",
+          "cites": [
+            "wd:Q6109517:P551:Q237"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:33Z",
+      "until": "2026-12-25T00:00:49Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "2025",
+          "text": "Bailiff Knight Grand Cross of Honour and Devotion of the Order of Saint John",
+          "cites": [
+            "wd:Q6109517:P166:Q122904510"
+          ]
+        },
+        {
+          "label": "2025",
+          "text": "Order of the Bath",
+          "cites": [
+            "wd:Q6109517:P166:Q506369"
+          ]
+        },
+        {
+          "label": "2026",
+          "text": "Time 100",
+          "cites": [
+            "wd:Q6109517:P166:Q604370"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Supreme Order of Christ",
+          "cites": [
+            "wd:Q6109517:P166:Q735298"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of the Golden Spur",
+          "cites": [
+            "wd:Q6109517:P166:Q93716"
+          ]
+        },
+        {
+          "label": "Award",
+          "text": "Order of Pius IX",
+          "cites": [
+            "wd:Q6109517:P166:Q1423841"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:00:50Z",
+      "until": "2026-12-25T00:00:59Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass",
+          "cites": [
+            "news:aljazeera:613ce18fa2d4"
+          ]
+        },
+        {
+          "label": "NPR",
+          "text": "Open",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "cites": [
+            "news:npr:b7109aef0942"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623",
+          "cites": [
+            "news:dw:c1a863573782"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "cites": [
+            "news:guardian:dd88f4d6545e"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "cites": [
+            "news:bbc:953a47d455f0"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:09Z",
+      "until": "2026-12-25T00:01:29Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393263088:226"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Pope_Leo_XIV:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q6109517:P569"
+          ]
+        }
+      ],
+      "t": "2026-12-25T00:01:30Z",
+      "until": "2026-12-25T00:01:36Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-26T06:38:06Z"
+  }
+}

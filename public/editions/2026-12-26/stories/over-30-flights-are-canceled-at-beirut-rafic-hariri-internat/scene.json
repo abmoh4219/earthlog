@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-over-30-flights-are-canceled-at-beirut-rafic-hariri-internat",
+  "title": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as…",
+  "subtitle": "Economy · 26 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:01:37Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 25.488333330000003,
+    "south": 25.821111109999997,
+    "east": 45.48833333,
+    "north": 41.82111111
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-26T00:00:24Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-26T00:00:47Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-inflation.json",
+      "name": "inflation",
+      "from": "2026-12-26T00:00:47Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 73.48833332999993,
+      "lat": 19.880166665999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:14Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:23Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "lon": 35.513055555556,
+      "lat": 33.086944444444,
+      "range": 800000,
+      "heading": 16,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:27Z",
+      "lon": 35.513055555556,
+      "lat": 33.086944444444,
+      "range": 724430.8110509933,
+      "heading": 9.5,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:28Z",
+      "lon": 35.513055555556,
+      "lat": 33.086944444444,
+      "range": 656000,
+      "heading": 3,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:32Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 4800000,
+      "heading": -12,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:39Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 4346584.866305959,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:46Z",
+      "lon": 35.99,
+      "lat": 26.130000000000003,
+      "range": 3935999.9999999995,
+      "heading": 16,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:50Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 3500000,
+      "heading": 131.2150228018554,
+      "pitch": -38,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:55Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 3169384.7983480957,
+      "heading": 117.51502280185541,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:00Z",
+      "lon": 37.422200000000004,
+      "lat": 33.0916,
+      "range": 2870000,
+      "heading": 103.8150228018554,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:03Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:06Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:08Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:11Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:20Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:29Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:32Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:33Z",
+      "lon": 35.48833333,
+      "lat": 33.13361111,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:37Z",
+      "lon": 10.488333329999932,
+      "lat": 33.13361111,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+      "cites": [
+        "wiki:2026-12-26:9"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:08Z",
+      "text": "On 26 December, Hezbollah supporters resumed protests after the Christmas pause and blocked roads to Beirut–Rafic Hariri International Airport with burning tyres, dirt mounds,…",
+      "cites": [
+        "wiki:rev:1393494598:70"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:16Z",
+      "text": "The 2026 Lebanese protests began on 1 December 2026 in Lebanon after Prime Minister Nawaf Salam's cabinet referred a 780-kilogram explosives smuggling case to the Supreme Council, the country's highest security court.",
+      "cites": [
+        "wiki:rev:1393494598:0"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:29Z",
+      "text": "Inflation in Lebanon was 14.6% in 2025, down from 221.3% in 2023.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:LB"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:38Z",
+      "text": "The economy grew -7.1% in 2024; unemployment stood at 11.0%.",
+      "cites": [
+        "wb:NY.GDP.MKTP.KD.ZG:LB",
+        "wb:SL.UEM.TOTL.ZS:LB"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:47Z",
+      "text": "Across Middle East, North Africa, Afghanistan & Pakistan, Lebanon's 14.6% compares with a median of 1.8%; the highest is Iran at 42.2%.",
+      "cites": [
+        "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:01Z",
+      "text": "Reported by Al Jazeera and Reuters.",
+      "cites": [
+        "wiki:2026-12-26:9"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:09Z",
+      "text": "Al Jazeera headlined it: “Hezbollah supporters block Beirut airport road as protests resume”",
+      "cites": [
+        "news:aljazeera:2d9cca69664c"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:16Z",
+      "text": "France 24 headlined it: “Hezbollah supporters keep up Beirut airport roads blockade in fresh protests”",
+      "cites": [
+        "news:france24:5d01e67d8c07"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:23Z",
+      "text": "DW headlined it: “Hezbollah blocks roads to Beirut airport, flights canceled”",
+      "cites": [
+        "news:dw:99f204710576"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:30Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews, Wikidata and World Bank Open Data (World Development Indicators). Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-26:9",
+        "wiki:rev:1393494598:70",
+        "views:en:2026_Lebanese_protests:30d",
+        "wd:Q142407801:P31",
+        "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "LB",
+    "lon": 35.48833333,
+    "lat": 33.82111111,
+    "label": "Beirut–Rafic Hariri International Airport"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "title": "Who decided"
+    },
+    {
+      "t": "2026-12-26T00:00:29Z",
+      "title": "Lebanon in numbers"
+    },
+    {
+      "t": "2026-12-26T00:00:47Z",
+      "title": "The neighbourhood"
+    },
+    {
+      "t": "2026-12-26T00:01:01Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-26T00:01:09Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-26T00:01:30Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "inflation",
+      "kind": "line",
+      "title": "Inflation, consumer prices, Lebanon",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#e3b341",
+          "points": [
+            {
+              "x": "2010",
+              "y": 3.98347941855833
+            },
+            {
+              "x": "2011",
+              "y": 4.97148571692384
+            },
+            {
+              "x": "2012",
+              "y": 6.58147447683677
+            },
+            {
+              "x": "2013",
+              "y": 4.82101956297398
+            },
+            {
+              "x": "2014",
+              "y": 1.85460421340909
+            },
+            {
+              "x": "2015",
+              "y": -3.74914524799628
+            },
+            {
+              "x": "2016",
+              "y": -0.783359624361507
+            },
+            {
+              "x": "2017",
+              "y": 4.3213521830319
+            },
+            {
+              "x": "2018",
+              "y": 6.07698907889606
+            },
+            {
+              "x": "2019",
+              "y": 3.00538949390382
+            },
+            {
+              "x": "2020",
+              "y": 84.864333047204
+            },
+            {
+              "x": "2021",
+              "y": 154.756096023393
+            },
+            {
+              "x": "2022",
+              "y": 171.205491336641
+            },
+            {
+              "x": "2023",
+              "y": 221.341644023365
+            },
+            {
+              "x": "2024",
+              "y": 45.2430422716718
+            },
+            {
+              "x": "2025",
+              "y": 14.597595869611
+            }
+          ],
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LB"
+          ]
+        }
+      ],
+      "mark": 15,
+      "t": "2026-12-26T00:00:30Z",
+      "until": "2026-12-26T00:00:47Z"
+    },
+    {
+      "id": "growth",
+      "kind": "line",
+      "title": "GDP growth, Lebanon",
+      "unit": "% a year",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 7.97513555844932
+            },
+            {
+              "x": "2011",
+              "y": 0.86733987855277
+            },
+            {
+              "x": "2012",
+              "y": 2.56479133680038
+            },
+            {
+              "x": "2013",
+              "y": 3.8278734986016
+            },
+            {
+              "x": "2014",
+              "y": 2.48406010500743
+            },
+            {
+              "x": "2015",
+              "y": 0.462320792597581
+            },
+            {
+              "x": "2016",
+              "y": 1.55454940856943
+            },
+            {
+              "x": "2017",
+              "y": 0.903028464073813
+            },
+            {
+              "x": "2018",
+              "y": -1.88470575631651
+            },
+            {
+              "x": "2019",
+              "y": -6.91492472851026
+            },
+            {
+              "x": "2020",
+              "y": -21.3998996914321
+            },
+            {
+              "x": "2021",
+              "y": -7.00123862514116
+            },
+            {
+              "x": "2022",
+              "y": -0.621678970663112
+            },
+            {
+              "x": "2023",
+              "y": -0.760584470257314
+            },
+            {
+              "x": "2024",
+              "y": -7.07989192861814
+            }
+          ],
+          "cites": [
+            "wb:NY.GDP.MKTP.KD.ZG:LB"
+          ]
+        }
+      ],
+      "mark": 14,
+      "t": "2026-12-26T00:00:30Z",
+      "until": "2026-12-26T00:00:47Z"
+    },
+    {
+      "id": "unemployment",
+      "kind": "line",
+      "title": "Unemployment, Lebanon",
+      "unit": "% of the labour force",
+      "series": [
+        {
+          "label": "Lebanon",
+          "color": "#e8f6ff",
+          "points": [
+            {
+              "x": "2010",
+              "y": 6.768
+            },
+            {
+              "x": "2011",
+              "y": 7.352
+            },
+            {
+              "x": "2012",
+              "y": 7.952
+            },
+            {
+              "x": "2013",
+              "y": 8.477
+            },
+            {
+              "x": "2014",
+              "y": 8.84
+            },
+            {
+              "x": "2015",
+              "y": 9.312
+            },
+            {
+              "x": "2016",
+              "y": 9.794
+            },
+            {
+              "x": "2017",
+              "y": 10.258
+            },
+            {
+              "x": "2018",
+              "y": 10.755
+            },
+            {
+              "x": "2019",
+              "y": 11.301
+            },
+            {
+              "x": "2020",
+              "y": 13.252
+            },
+            {
+              "x": "2021",
+              "y": 12.715
+            },
+            {
+              "x": "2022",
+              "y": 11.105
+            },
+            {
+              "x": "2023",
+              "y": 10.985
+            }
+          ],
+          "cites": [
+            "wb:SL.UEM.TOTL.ZS:LB"
+          ]
+        }
+      ],
+      "mark": 13,
+      "note": "World Bank, World Development Indicators, updated 2026-11-11. Annual figures.",
+      "t": "2026-12-26T00:00:30Z",
+      "until": "2026-12-26T00:00:47Z"
+    },
+    {
+      "id": "region",
+      "kind": "bars",
+      "title": "Inflation, Middle East, North Africa, Afghanistan & Pakistan",
+      "unit": "%",
+      "note": "Latest year on record per country (World Bank). Columns on the globe show the same values.",
+      "items": [
+        {
+          "label": "Iran",
+          "value": 42.1712244965444,
+          "text": "42.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IR"
+          ]
+        },
+        {
+          "label": "Lebanon",
+          "value": 14.597595869611,
+          "text": "14.6%",
+          "color": "#e3b341",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:LB"
+          ]
+        },
+        {
+          "label": "Egypt",
+          "value": 14.0735136645933,
+          "text": "14.1%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:EG"
+          ]
+        },
+        {
+          "label": "Palestine",
+          "value": 9.80840118100493,
+          "text": "9.8%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PS"
+          ]
+        },
+        {
+          "label": "Tunisia",
+          "value": 5.15100197572676,
+          "text": "5.2%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:TN"
+          ]
+        },
+        {
+          "label": "Pakistan",
+          "value": 3.54555214890892,
+          "text": "3.5%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:PK"
+          ]
+        },
+        {
+          "label": "Israel",
+          "value": 3.04141321556539,
+          "text": "3.0%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:IL"
+          ]
+        },
+        {
+          "label": "Kuwait",
+          "value": 2.36195936682045,
+          "text": "2.4%",
+          "color": "#9ad9ff",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:KW"
+          ]
+        }
+      ],
+      "marker": {
+        "value": 1.84166666666702,
+        "label": "median 1.8%"
+      },
+      "t": "2026-12-26T00:00:48Z",
+      "until": "2026-12-26T00:01:01Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+          "cites": [
+            "wiki:2026-12-26:9"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/",
+          "cites": [
+            "wiki:2026-12-26:9"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:02Z",
+      "until": "2026-12-26T00:01:09Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume",
+          "cites": [
+            "news:aljazeera:2d9cca69664c"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+          "cites": [
+            "news:france24:5d01e67d8c07"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510",
+          "cites": [
+            "news:dw:99f204710576"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "cites": [
+            "news:bbc:240a8405289d"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:10Z",
+      "until": "2026-12-26T00:01:30Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-26:9"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393494598:70"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Lebanese_protests:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142407801:P31"
+          ]
+        },
+        {
+          "label": "World Bank Open Data (World Development Indica…",
+          "text": "CC BY 4.0",
+          "url": "https://data.worldbank.org/",
+          "cites": [
+            "wb:FP.CPI.TOTL.ZG:region:middle-east-north-africa-afghanistan-pakistan"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:31Z",
+      "until": "2026-12-26T00:01:37Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}

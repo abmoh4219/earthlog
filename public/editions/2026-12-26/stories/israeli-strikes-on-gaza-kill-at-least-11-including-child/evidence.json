@@ -1,0 +1,99 @@
+[
+  {
+    "id": "news:aljazeera:719f6a792f20",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "Al Jazeera: Israeli attacks on Gaza kill at least 11 Palestinians, including child (13:13 UTC)",
+    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+    "quote": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+    "precision": "day"
+  },
+  {
+    "id": "news:npr:195039d58c2c",
+    "kind": "report",
+    "source": "outlet:npr",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "NPR: Israeli fire kills at least 4 people in Gaza, and other Mideast news (17:13 UTC)",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "quote": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+    "precision": "day"
+  },
+  {
+    "id": "news:france24:85a9099cedff",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-26T00:00:00Z",
+    "label": "France 24: Israeli strikes on Gaza kill at least 11, including child (18:17 UTC)",
+    "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+    "quote": "Israeli strikes on Gaza kill at least 11, including child",
+    "precision": "day"
+  },
+  {
+    "id": "wiki:rev:1392241908:0",
+    "kind": "report",
+    "source": "wikipedia-article",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, \"Gaza Strip\" (revision of 2026-12-18 15:12 UTC)",
+    "quote": "The Gaza Strip, also known simply as Gaza, is the smaller of the two Palestinian territories (the other being the West Bank) that make up the State of Palestine in the Southern Levant region of West Asia.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Gaza_Strip&oldid=1392241908"
+  },
+  {
+    "id": "wiki:2026-12-20:5",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-12-20",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-12-20: Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+    "quote": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_20&oldid=1392636939"
+  },
+  {
+    "id": "wiki:2026-12-23:7",
+    "kind": "report",
+    "source": "wikipedia-ce-2026-12-23",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikipedia, Current events, 2026-12-23: At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
+    "quote": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
+    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_23&oldid=1393084998"
+  },
+  {
+    "id": "views:en:Gaza_Strip:30d",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia daily readers of \"Gaza Strip\", 27 November 2026 to 26 December 2026",
+    "unit": "readers",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Gaza_Strip&range=latest-30"
+  },
+  {
+    "id": "wd:Q39760:P276",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Gaza Strip\": location Southern Levant",
+    "url": "https://www.wikidata.org/wiki/Q39760#P276"
+  },
+  {
+    "id": "wd:Q39760:P571",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Gaza Strip\": founded 1949",
+    "url": "https://www.wikidata.org/wiki/Q39760#P571"
+  },
+  {
+    "id": "wd:Q39760:P17",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-26T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata, \"Gaza Strip\": country Palestine, United Arab Republic",
+    "url": "https://www.wikidata.org/wiki/Q39760#P17"
+  }
+]

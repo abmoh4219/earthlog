@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "id": "story-2026-12-27-2026-serbian-presidential-election",
+  "title": "2026 Serbian presidential election",
+  "subtitle": "Election · 27 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T00:01:14Z"
+  },
+  "focus": "2026-12-27T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 10.79,
+    "south": 36.19,
+    "east": 30.79,
+    "north": 52.19
+  },
+  "imagery": {
+    "day": "2026-12-27",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-result.json",
+      "name": "result",
+      "from": "2026-12-27T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "lon": 58.789999999999964,
+      "lat": 25.238999999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-27T00:00:04Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-27T00:00:14Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:23Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:26Z",
+      "lon": 20.79,
+      "lat": 40.065,
+      "range": 3400000,
+      "heading": 0,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:32Z",
+      "lon": 20.79,
+      "lat": 40.065,
+      "range": 3078830.9469667217,
+      "heading": -13.700000000000001,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:37Z",
+      "lon": 20.79,
+      "lat": 40.065,
+      "range": 2788000,
+      "heading": -27.400000000000002,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:40Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 4420000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:43Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 4002480.231056738,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:45Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 3624400,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:48Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 4420000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:00:57Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 4239515.066608444,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:06Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 4066400,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:09Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:10Z",
+      "lon": 20.79,
+      "lat": 42.065,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-27T00:01:14Z",
+      "lon": -4.210000000000036,
+      "lat": 42.065,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "text": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+      "cites": [
+        "wiki:2026-12-27:13"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:08Z",
+      "text": "The presidential election therefore had to be held between 1 November and 27 December 2026, and called by 27 November.",
+      "cites": [
+        "wiki:rev:1393652165:36"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:16Z",
+      "text": "A presidential election was held in Serbia on 27 December 2026 to elect the President of Serbia.",
+      "cites": [
+        "wiki:rev:1393652165:0"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "text": "Independent led with 86.97% of the vote.",
+      "cites": [
+        "elex:2026-serbian-presidential-election:party1"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:31Z",
+      "text": "Turnout: 33.02%.",
+      "cites": [
+        "elex:2026-serbian-presidential-election:summary"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:38Z",
+      "text": "Reported by AFP via France 24, Reuters and AP.",
+      "cites": [
+        "wiki:2026-12-27:13",
+        "wiki:2026-12-27:14"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:46Z",
+      "text": "France 24 headlined it: “🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election”",
+      "cites": [
+        "news:france24:c5ea8dde176e"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:00:53Z",
+      "text": "Al Jazeera headlined it: “Serbia’s student-backed Saicic declares victory in presidential election”",
+      "cites": [
+        "news:aljazeera:7bca7ad2280f"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:00Z",
+      "text": "DW headlined it: “Serbia's student movement declares victory in presidential election”",
+      "cites": [
+        "news:dw:e59117f79d60"
+      ]
+    },
+    {
+      "t": "2026-12-27T00:01:07Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-27:13",
+        "wiki:rev:1393652165:36",
+        "views:en:2026_Serbian_presidential_election:30d",
+        "wd:Q140133770:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "RS",
+    "lon": 20.79,
+    "lat": 44.19,
+    "label": "Serbia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-27T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-27T00:00:24Z",
+      "title": "The result"
+    },
+    {
+      "t": "2026-12-27T00:00:38Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-27T00:00:46Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-27T00:01:07Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "votes",
+      "kind": "bars",
+      "title": "Share of the vote",
+      "unit": "%",
+      "items": [
+        {
+          "label": "Independent",
+          "value": 86.97,
+          "text": "86.97%",
+          "color": "#dddddd",
+          "cites": [
+            "elex:2026-serbian-presidential-election:party1"
+          ]
+        },
+        {
+          "label": "SPS",
+          "value": 8.73,
+          "text": "8.73%",
+          "color": "#cb727a",
+          "cites": [
+            "elex:2026-serbian-presidential-election:party2"
+          ]
+        },
+        {
+          "label": "PSS",
+          "value": 4.3,
+          "text": "4.3%",
+          "color": "#e3b341",
+          "cites": [
+            "elex:2026-serbian-presidential-election:party3"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:25Z",
+      "until": "2026-12-27T00:00:38Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "AFP via France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "cites": [
+            "wiki:2026-12-27:13"
+          ]
+        },
+        {
+          "label": "Reuters",
+          "text": "Open",
+          "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/",
+          "cites": [
+            "wiki:2026-12-27:13"
+          ]
+        },
+        {
+          "label": "AP",
+          "text": "Open",
+          "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
+          "cites": [
+            "wiki:2026-12-27:14"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:39Z",
+      "until": "2026-12-27T00:00:46Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "cites": [
+            "news:france24:c5ea8dde176e"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+          "cites": [
+            "news:aljazeera:7bca7ad2280f"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
+          "cites": [
+            "news:dw:e59117f79d60"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "cites": [
+            "news:guardian:b33b5d6d167b"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:00:47Z",
+      "until": "2026-12-27T00:01:07Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-27:13"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393652165:36"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Serbian_presidential_election:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q140133770:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-27T00:01:08Z",
+      "until": "2026-12-27T00:01:14Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-28T07:23:14Z"
+  }
+}

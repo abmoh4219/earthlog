@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "id": "story-2026-12-26-the-democratic-republic-of-the-congo-s-health-ministry-repor",
+  "title": "The Democratic Republic of the Congo's health ministry reports that the death…",
+  "subtitle": "Accident · 26 December 2026 · Update, day 4",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-26T00:00:00Z",
+    "end": "2026-12-26T00:01:09Z"
+  },
+  "focus": "2026-12-26T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 13.46,
+    "south": -9.86,
+    "east": 33.46,
+    "north": 6.14
+  },
+  "imagery": {
+    "day": "2026-12-26",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-site.json",
+      "name": "site",
+      "from": "2026-12-26T00:00:24Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "lon": 61.460000000000036,
+      "lat": -1.5285000000000002,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-26T00:00:04Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:14Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:23Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:26Z",
+      "lon": 23.46,
+      "lat": -1.86,
+      "range": 140000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:29Z",
+      "lon": 23.46,
+      "lat": -1.86,
+      "range": 126775.39193392382,
+      "heading": 14.3,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:32Z",
+      "lon": 23.46,
+      "lat": -1.86,
+      "range": 114800,
+      "heading": 4.600000000000001,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:35Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-26T00:00:38Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:40Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:43Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:00:52Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:01Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:04Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:05Z",
+      "lon": 23.46,
+      "lat": -2.5475000000000003,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-26T00:01:09Z",
+      "lon": -1.5399999999999636,
+      "lat": -2.5475000000000003,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "text": "The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people, confirming 7,021 deaths among the 13,946 confirmed cases.",
+      "cites": [
+        "wiki:2026-12-26:12"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:08Z",
+      "text": "There have been 7,021 confirmed deaths in the DRC, 2 in Uganda and 2 in Kenya, as of the 4th week of December.",
+      "cites": [
+        "wiki:rev:1393384668:7"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:16Z",
+      "text": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries.",
+      "cites": [
+        "wiki:rev:1393384668:0"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:33Z",
+      "text": "Reported by Al Jazeera.",
+      "cites": [
+        "wiki:2026-12-26:12"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:41Z",
+      "text": "Al Jazeera headlined it: “Ebola death toll surpasses 7,000 in DR Congo”",
+      "cites": [
+        "news:aljazeera:bcb5c470acf4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:48Z",
+      "text": "France 24 headlined it: “Ebola death toll tops 7,000 in record outbreak, government data shows”",
+      "cites": [
+        "news:france24:0b7747c47496"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:00:55Z",
+      "text": "Sky News headlined it: “More than 7,000 dead in DR Congo Ebola outbreak, government data shows”",
+      "cites": [
+        "news:sky:0ce511e865b4"
+      ]
+    },
+    {
+      "t": "2026-12-26T00:01:02Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-26:12",
+        "wiki:rev:1393384668:7",
+        "views:en:2026_Ebola_epidemic:30d",
+        "wd:Q139821980:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CD",
+    "lon": 23.46,
+    "lat": -1.86,
+    "label": "Democratic Republic of the Congo"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-26T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-26T00:00:24Z",
+      "title": "The site"
+    },
+    {
+      "t": "2026-12-26T00:00:33Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-26T00:00:41Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-26T00:01:02Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+          "cites": [
+            "wiki:2026-12-26:12"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:34Z",
+      "until": "2026-12-26T00:00:41Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+          "cites": [
+            "news:aljazeera:bcb5c470acf4"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+          "cites": [
+            "news:france24:0b7747c47496"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+          "cites": [
+            "news:sky:0ce511e865b4"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+          "cites": [
+            "news:dw:0c0686fd6198"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:00:42Z",
+      "until": "2026-12-26T00:01:02Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-26:12"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393384668:7"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2026_Ebola_epidemic:30d"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q139821980:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-26T00:01:03Z",
+      "until": "2026-12-26T00:01:09Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-27T06:32:30Z"
+  }
+}
