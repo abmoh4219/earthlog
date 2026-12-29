@@ -1,6 +1,6 @@
 # Earthlog identity
 
-Proposal, 29 December 2026. **Waiting for Abdelah to choose A, B or C.** The composition stays design B ("Horizon"). If A wins, this page replaces the type, tokens and accent in `art-direction.md`; its rules on honesty, deaths and motion stay.
+**Decided by Abdelah, 29 December 2026: A "Full measure", with the ranked headline sizes of C in the list of all stories.** The composition stays design B ("Horizon"). This page replaces the type, tokens and accent in `art-direction.md`; its rules on honesty, deaths and motion stay.
 
 Look first: `.cache/design/identity/sheet-phone.png`, `sheet-desk.png`, then `sheet-awkward-phone.png` and `sheet-awkward-desk.png`. Live mockups: `a.html`, `b.html`, `c.html` in the same folder, with `?v=home`, `film`, `list`, `long`, `nowhere` or `names`.
 
@@ -102,7 +102,7 @@ Text on the button is `void`. The other film colours keep their meaning inside c
 - The country's name is beside it, or is its alt text.
 - **Set:** [hampusborgos/country-flags](https://github.com/hampusborgos/country-flags): SVGs from Wikimedia Commons in true proportions. Its README and package file say public domain; there is no separate licence file. `flag-icons` is MIT but redraws every flag at 4:3 or 1:1, so it breaks our rule. A few files are very heavy (Bolivia 235 KB, Peru 117 KB): use the plain civil flag there, as the mockups do, or shrink them.
 
-**Disputed places, a proposal for Abdelah to decide:** *where the ground itself is disputed, show the place's name and no flag, for every side alike.*
+**Disputed places, decided by Abdelah on 29 December 2026:** *where the ground itself is disputed, show the place's name and no flag, for every side alike.*
 
 - To start: Gaza, the West Bank and Jerusalem, Taiwan, Kosovo, Western Sahara, Crimea and other occupied parts of Ukraine, the Golan Heights, Kashmir, Northern Cyprus, Somaliland, Abkhazia, South Ossetia, Transnistria and the disputed islands of the South China Sea.
 - Undisputed ground keeps its flag: Kyiv has Ukraine's, Tel Aviv has Israel's.
