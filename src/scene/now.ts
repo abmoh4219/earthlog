@@ -133,7 +133,7 @@ export function cardsIn(
 
 /**
  * How many stories each window holds (for the tabs). Cards aren't
- * stories yet, so they are counted apart, beside their own heading..
+ * stories yet, so they are counted apart, beside their own heading.
  */
 export function windowCounts(
   file: NowFile,

@@ -441,6 +441,17 @@ Wikipedia alone was one source: slower than the news and missing whole regions. 
 - **Measured on 29 December 2026** (same code and starting data, old list against new): stories told by two or more outlets in the 72 hours kept rose from 42 to 53; the last 24 hours list 37 stories instead of 32, 28 of them told by two or more outlets instead of 20.
 - **Cost:** the free outlets that allow this are smaller, and publish mostly about their own country: on that day they confirmed Caribbean, Latin American and Nigerian stories, but no more Asian ones. Agency copy (AFP, AP) appears in several of them, so two outlets can still rest on one agency's report.
 
+### Update (29 December 2026): the place shown is where it happened, or none
+
+Now showed news from Papua New Guinea in the United Kingdom, a Manipur killing in the Philippines and Trump blaming Cuba in Cuba: any place a headline named could be the story's place.
+
+- **Two questions, two answers** (`scripts/news/place.ts`). `place` is still what a story is *about*: it tells stories apart and helps match articles, and is never shown. **`where` is what Now shows**: only a place the headlines tie to the event ("in Taiz", "strikes on Kyiv", "Peru landslide", "Kenya declares…", a feed's "Nigeria:"). Who acts, who is blamed, topics, borders, plans, reactions and names with a place in them ("Monroe Doctrine", "Man City") don't count.
+- **In doubt, none.** The headlines must agree on the country (60% of what they say) and enough of them must say it; a feed's country that contradicts the headline voids it; a name shared by two places (Punjab, Georgia) needs its country named; live pages are not read; sport needs "in …".
+- **Towns and states:** 2,821 states and provinces and 1,603 towns were added, read by `where` only, so grouping, article matching and the daily game don't meet them. Three towns in one headline give the country.
+- **Towns in disputed areas** (Srinagar, Sevastopol, Bethlehem, Jerusalem…) are shown without a country, as regions already were.
+- **Measured** on 301 stories placed by hand (`test/fixtures/headline-places-2026-12.json`). On the 70 set aside: wrong 12 → 1, missing 2 → 11 when first scored; on 82 more from 8 November: wrong 11 → 1, missing 0 → 9.
+- **Cost:** fewer stories have a point, and those told by two outlets get the short film instead of the place film. The rules read English headlines only.
+
 ---
 
 ## ADR-0018: "Now": the outlets' stories, live while the page is open

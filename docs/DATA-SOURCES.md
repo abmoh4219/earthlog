@@ -86,8 +86,10 @@ Not usable: Reuters (feeds closed in 2020), AP (no public feed, 403), CNN (feed 
 
 | Gazetteer | Source | Licence |
 | --- | --- | --- |
-| Cities (3,089 with 100k+ people or a capital) | Natural Earth 10m populated places v5.1.2 | Public domain |
-| Regions (130: Gaza Strip, Darfur, US states…) | Wikipedia article coordinates (`prop=coordinates`) | Facts |
+| Cities (3,088 with 100k+ people or a capital) | Natural Earth 10m populated places v5.1.2 | Public domain |
+| Regions (131: Gaza Strip, Darfur, US states…) | Wikipedia article coordinates (`prop=coordinates`) | Facts |
+| States and provinces (2,821) | Natural Earth 10m admin-1 v5.1.2 | Public domain |
+| Towns of 100k+ people that Natural Earth lacks (1,603, e.g. Leverkusen) | Wikidata (`query.wikidata.org/sparql`: name, coordinates, country, population) | CC0 (https://www.wikidata.org/wiki/Wikidata:Licensing) |
 
 ## The living Earth on Now (verified 2026-11-09, ADR-0022)
 

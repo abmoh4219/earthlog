@@ -666,7 +666,7 @@ function LoneReports({
                 {cluster.place && <span>· {cluster.place.name}</span>}
               </span>
             </a>
-            <p className="mt-1 text-xs text-dust/45">
+            <p className="mt-1 text-[13px] text-dust/70">
               {copies.length === 0 ? (
                 "Reported by one outlet so far"
               ) : (

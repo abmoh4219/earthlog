@@ -85,7 +85,12 @@ const clusters: Cluster[] = groups
   .map((g, i): Cluster => {
     const oldest = [...g.headlines].sort((a, b) => a.t.localeCompare(b.t));
     const outlets = [...new Set(oldest.map((h) => h.outlet))];
-    const place = placer.place(g.headlines.map((h) => h.title));
+    const topic = topicOf(g.headlines);
+    // Where it happened, or nothing: a wrong place costs more than a missing one.
+    const place = placer.where(
+      g.headlines.map((h) => h.title),
+      topic,
+    );
     // The reader's region (ADR-0023): the country's; for a region without one (the Gaza Strip,
     // the Strait of Hormuz), the nearest country's.
     const country = place
@@ -101,7 +106,7 @@ const clusters: Cluster[] = groups
       outlets,
       first: oldest[0]?.t ?? seen,
       last: g.headlines[0]?.t ?? seen,
-      topic: topicOf(g.headlines),
+      topic,
       ...(place ? { place } : {}),
       ...(region ? { region } : {}),
       heat: heat[i] ?? 0,
