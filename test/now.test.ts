@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Cluster, Headline, NowFile } from "../src/scene/headlines";
-import { ago, blindSpot, nextCollection, storiesIn, windowCounts } from "../src/scene/now";
+import { ago, blindSpot, isLate, storiesIn, windowCounts } from "../src/scene/now";
 
 const NOW = Date.parse("2026-11-08T12:00:00Z");
 const iso = (minutesAgo: number) =>
@@ -112,10 +112,10 @@ describe("time words", () => {
     expect(ago(iso(3 * 24 * 60), NOW)).toBe("3 days ago");
   });
 
-  it("knows when the next collection is due (minute 15 of every hour, UTC)", () => {
-    expect(nextCollection("2026-11-08T12:16:00Z")).toBe("2026-11-08T13:15:00Z");
-    expect(nextCollection("2026-11-08T12:14:00Z")).toBe("2026-11-08T12:15:00Z");
-    expect(nextCollection("2026-11-08T23:30:00Z")).toBe("2026-11-09T00:15:00Z");
+  it("knows when the news is late: two collections missed", () => {
+    expect(isLate(iso(5), NOW)).toBe(false);
+    expect(isLate(iso(60), NOW)).toBe(false);
+    expect(isLate(iso(61), NOW)).toBe(true);
   });
 });
 

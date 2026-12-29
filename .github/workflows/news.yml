@@ -1,4 +1,5 @@
-# Outlets' headlines, every hour (ADR-0017, ADR-0018).
+# Outlets' headlines, every 30 minutes (ADR-0017, ADR-0018). A free timer on cron-job.org starts
+# each run, because GitHub starts scheduled runs hours late; the schedule below is the backup.
 # Reads each outlet's official RSS feed, keeps 72 hours of headlines (headline, link, time:
 # never the article), groups them into stories and films the hottest five (ADR-0020). The
 # result, now.json and films/, is force-pushed to the `now-data` branch as a single commit: the branch never grows,
@@ -14,6 +15,8 @@ on:
 
 permissions:
   contents: write
+  # To remove old download caches (last step).
+  actions: write
 
 concurrency:
   group: now-data
@@ -71,3 +74,15 @@ jobs:
           git add -A
           git commit -q -m "data: news $(date -u +%FT%H:%MZ)"
           git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" now-data
+
+      # Every run saves a new copy of the downloads (about 850 MB) and GitHub keeps 10 GB in all,
+      # dropping the least recently used. At 48 runs a day that would push out the nightly
+      # edition's copy within hours, and downloading it all again gets us rate-limited by
+      # Wikipedia (ADR-0028). So keep only the newest; this run's copy is saved after this step.
+      - name: Remove older download caches
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh cache list --key news-cache- --sort created_at --order desc --limit 100 --json id -q '.[1:][].id' |
+            while read -r id; do gh cache delete "$id" || echo "::warning::cache $id not removed"; done

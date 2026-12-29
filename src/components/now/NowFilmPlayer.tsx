@@ -47,8 +47,8 @@ export function NowFilmPlayer() {
         <div className="max-w-sm">
           <p className="font-serif text-3xl font-light text-moon">This film has moved on.</p>
           <p className="mt-3 text-sm leading-relaxed text-dust/60">
-            Films of the news are made every hour for the stories reported most, and replaced the
-            next hour.
+            Films of the news are made all day for the stories reported most, and replaced as the
+            news changes.
           </p>
           <Link
             href="/now"
