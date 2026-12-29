@@ -76,6 +76,8 @@ Abdelah has a small budget. Beautiful work comes from small clear tasks and hone
 
 Do one phase at a time. Stop at the end of each phase and wait for Abdelah.
 
+**Order since 29 December 2026 (Abdelah):** the one-minute home page comes before Story Worlds, and nothing is posted on X until the launch list is met. The eight steps, the launch list and the research behind them are in `docs/team/research/2026-12-29-before-launch.md`. Where the order below differs, that file wins. The details of each phase below still hold.
+
 **Phase 0: see the truth.** No app code changes.
 1. `news-dev` measures how fresh the news really is: the time of the last ten news runs, how old `now.json` is right now, and how many stories the 3 hour and 24 hour views hold.
 2. `reviewer` screenshots every route and one film of each kind available, at 390x844 and 1440x900, and writes the ten worst problems, worst first.
