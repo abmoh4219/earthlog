@@ -758,3 +758,26 @@ The hourly job becomes the heart of the product, and it is not reliable yet: Git
 
 - **Stay with yesterday only:** calmer and easier to get right, but nothing to come back for during the day.
 - **Drop the editions:** simpler, but loses the archive, which is the long-term value (ADR-0009).
+
+## ADR-0030: A Now film holds only what is about its own event
+
+Status: accepted (29 December 2026; asked for by Abdelah, first part of the storytelling work)
+
+### Context
+
+The Now films (ADR-0020) filled up with whatever was at hand. A film about a plane crash near Owerri went on to Nigeria's inflation, its unemployment, other Nigerian news and a sentence saying Nigeria is a country in West Africa. Abdelah saw it: "it talks about plane crash and suddenly it talks about Nigeria inflation". In the hour measured (29 December, 09:01 UTC), 37 films had 347 captions, and most were about the country, the readers or the coverage.
+
+### Decision
+
+- **A caption is about the event or it is not there.** A Now film is built from its own cluster's headlines, the Current events item about the same event, and the event's own article. Sharing a country is never enough.
+- **Each new fact once.** Headlines that repeat what was said are left out; every report stays in the film's evidence and sources, one tap away.
+- **The newest death toll comes first**, with its source and time. Older, lower tolls are dropped.
+- **No filler:** no country introductions, country statistics, other news from the country, reader counts, or lists of who reported it. Country figures appear only in a story that is itself about the economy.
+- **At least two facts.** With only one, the story keeps its headline and links and has no film.
+- **What happened opens the film,** in the Current events item's full sentence when it is about the same event, else in an outlet's words. A reaction ("Iran condemns …") never opens it when a report of the event exists.
+- A person's article may add one sentence saying who they are. It does not count as a fact.
+- The code is `scripts/lenses/event.ts` (choosing and ordering the facts, pure) and `scripts/news/film.ts`. The validator is unchanged.
+
+### Cost
+
+Far fewer and shorter films. On the news of 29 December, 12:27 UTC: 22 films with 57 captions; the live site had 40 with 379 at 12:01. Stories without a film are listed as headlines. The captions are still the outlets' own headline wording, and the rules compare words, so they can miss a repeat written differently or drop a true report. Editions' own lenses are not changed yet.

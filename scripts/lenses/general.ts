@@ -40,6 +40,12 @@ export interface LensContext {
   background?: string;
   /** Chapters the caller adds after "Where" (e.g. other stories from the same country). */
   extraChapters?: ChapterDraft[];
+  /**
+   * The caller chooses what the film holds (a film of Now tells its event and nothing else):
+   * it gets the lens's chapters and layers and returns the film's. Readers are then not
+   * fetched, and the film doesn't end on a sources chapter.
+   */
+  finish?: (chapters: ChapterDraft[], layers: LayerData[]) => ChapterDraft[];
 }
 
 /**
@@ -427,7 +433,7 @@ export async function generalLens(ctx: LensContext, hooks: LensHooks = {}): Prom
   }
 
   // 3. Readers: a 30-day line for the lead article and up to two related ones.
-  const titles = [story.article?.title, ...story.related]
+  const titles = (ctx.finish ? [] : [story.article?.title, ...story.related])
     .filter((t): t is string => !!t)
     .slice(0, 3);
   const series: Extract<Panel, { kind: "line" }>["series"] = [];
@@ -684,6 +690,7 @@ export async function generalLens(ctx: LensContext, hooks: LensHooks = {}): Prom
   ];
   chapters.sort((a, b) => ORDER.indexOf(a.title) - ORDER.indexOf(b.title));
   await hooks.shape?.({ chapters, layers, add, use, home });
+  if (ctx.finish) chapters.splice(0, chapters.length, ...ctx.finish([...chapters], layers));
   if (!chapters.length) throw new Error(`${story.slug}: nothing citable to film`);
 
   // The sources, known now that every chapter has added its evidence.
@@ -733,7 +740,7 @@ export async function generalLens(ctx: LensContext, hooks: LensHooks = {}): Prom
     const first = shipped.find((e) => e.source === src.id);
     return first ? [{ src, id: first.id }] : [];
   });
-  if (cited.length) {
+  if (cited.length && !ctx.finish) {
     const names = [...new Set(cited.map((c) => c.src.name))];
     chapters.push({
       title: "Sources",
