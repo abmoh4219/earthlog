@@ -812,3 +812,23 @@ A visitor should know where the news happened in one second, without reading.
 ### Cost
 
 6.75 MB in the repository; a visitor loads only the country on screen, under 60 KB, and some NASA tiles (speed not measured yet). Some readers will take a missing flag as a position. The word rule removes some flags wrongly. Belize has no flag, because we have no trusted line for Guatemala's claim.
+
+## ADR-0032: three.js draws the city inside a film
+
+Status: accepted (29 December 2026; asked for by Abdelah)
+
+### Context
+
+Abdelah wants the news to happen inside a real 3D city, in the film itself. Cesium draws the planet. Free 3D buildings for it come through Cesium ion or Google tiles, which we don't use. A mirrored harbour, windows lit one by one and half a million moving lights would mean working against its renderer.
+
+### Decision
+
+- A film may have a `city` layer. three.js (MIT) draws it on its own canvas over the globe, from a static model file. It replaces nothing; Cesium still draws every globe.
+- It loads by dynamic import only for a film with a city, and only after the globe is up. The player clock drives everything. A cloud hides the change, and Cesium rests while the city covers it. On any error the film stays on the globe.
+- **Counted lights are claims:** every value cites evidence that states it, sums must add up, and films where people died can't have them.
+- A city film needs a real story: at least five cited facts, shown by the picture itself.
+- Heights that aren't mapped stay low. The screen always says it is a model.
+
+### Cost
+
+About 151 KB of compressed code and up to 400 KB per city, only for films that have one. A second 3D library to keep up to date. Slow computers get a softer picture.

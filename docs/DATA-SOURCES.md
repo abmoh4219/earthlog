@@ -150,3 +150,9 @@ Collected every hour with the headlines (`scripts/live.ts` → `live.json` on th
 | Outages (alt) | Cloudflare Radar | API data CC BY-NC 4.0 | Free token; non-commercial (fine for us), attribution |
 | Grid (EU) | ENTSO-E Transparency | Only the "free re-use" list | Token; the Iberian blackout timeline is in their factual report |
 | Conflict | UCDP GED | CC BY 4.0 (verify) | ACLED's terms forbid redistribution: don't use it |
+
+## City films (ADR-0032)
+
+- **Hong Kong Immigration Department, Statistics on Daily Passenger Traffic.** CSV https://www.immd.gov.hk/opendata/eng/transport/immigration_clearance/statistics_on_daily_passenger_traffic.csv, dataset https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic. Passenger trips (not people) per day, control point and direction since 2021. Terms https://data.gov.hk/en/terms-and-conditions (read 29 December 2026): free reuse, also commercial, with attribution. Credit: "Immigration Department, the Government of the Hong Kong SAR, DATA.GOV.HK".
+- **OpenStreetMap through OpenFreeMap (city models).** Vector tiles, zoom 14; the current address is read from https://tiles.openfreemap.org/planet. Data ODbL 1.0, so a baked model that is a derived database is shared under ODbL too. Tile schema OpenMapTiles (code BSD 3-Clause, design CC BY 4.0). Credit asked for at https://openfreemap.org/: "OpenFreeMap © OpenMapTiles Data from OpenStreetMap". Free, no key. Only the baker downloads; visitors never contact it.
+- **Terrain Tiles (Tilezen joerd, AWS), also for city models.** 247 of 46,225 Hong Kong ground heights were holes in the source, filled from neighbours. The heights are lowered to approximate bare ground.

@@ -53,6 +53,62 @@ export const LayerKind = z.enum([
   "columns",
   "terrain",
   "lines",
+  "city",
+]);
+
+/** At most a million: each light is a point the visitor's graphics card has to move. */
+const LightCount = z.number().int().positive().max(1_000_000);
+const HexColor = z.string().regex(/^#[0-9a-f]{6}$/i);
+const LightStepBase = {
+  /** When the lights set off for this picture. */
+  t: IsoUtc,
+  cites: z.array(EvidenceId).min(1, "every counted picture must cite its evidence"),
+  /** The line on screen that says what one light, or one column, stands for. */
+  note: z.string().max(120).optional(),
+};
+
+/**
+ * One picture made of counted lights. A number on screen is a claim, so every value cites
+ * evidence that states it, like a caption does (checked in validate.ts).
+ */
+export const LightStep = z.discriminatedUnion("show", [
+  /** Exactly `value` lights in the shape of that number. */
+  z.object({
+    ...LightStepBase,
+    show: z.literal("number"),
+    value: LightCount,
+    /** Above the number, e.g. "2022". */
+    label: z.string().max(40).optional(),
+    /** The same lights coloured by group, with a key; together they are the whole number. */
+    parts: z
+      .array(z.object({ label: z.string().min(1), value: LightCount, color: HexColor }))
+      .max(4)
+      .optional(),
+  }),
+  /** Columns side by side, their heights to one scale. */
+  z.object({
+    ...LightStepBase,
+    show: z.literal("columns"),
+    /**
+     * True: every light is still one of the things counted, so the columns add up to the number
+     * before them. False: the lights only fill the columns to scale, and the note says so.
+     */
+    counted: z.boolean(),
+    columns: z
+      .array(
+        z.object({
+          label: z.string().min(1).max(40),
+          value: z.number().int().positive(),
+          color: HexColor.optional(),
+          /** The sum of everything not named; on a phone the smallest named ones join it. */
+          rest: z.boolean().optional(),
+        }),
+      )
+      .min(2)
+      .max(8),
+  }),
+  /** Every light goes to a street of the city, and the camera flies. Always the last step. */
+  z.object({ t: IsoUtc, note: LightStepBase.note, show: z.literal("streets") }),
 ]);
 
 export const LayerRef = z.object({
@@ -67,6 +123,8 @@ export const LayerRef = z.object({
   /** Optional span in which the layer is shown (story films reveal layers chapter by chapter). */
   from: IsoUtc.optional(),
   until: IsoUtc.optional(),
+  /** Only for kind "city". */
+  lights: z.array(LightStep).min(1).max(20).optional(),
 });
 
 /** A story film's chapter: everything from `t` until the next chapter. */
@@ -464,6 +522,31 @@ export const TerrainLayer = z.object({
   grids: z.array(TerrainGrid).min(1),
 });
 
+/**
+ * A flight through a real place in 3D, drawn over the globe while the layer is shown
+ * (src/world/). This file is only the direction: the model is big, so the browser fetches it by
+ * itself, and only for a film that has a city.
+ */
+export const CityLayer = z.object({
+  kind: z.literal("city"),
+  place: z.string().min(1),
+  lon: z.number(),
+  lat: z.number(),
+  /** The day whose evening sky is drawn: it sets where the sun goes down. */
+  date: z.iso.date(),
+  /** The model's address on this site (src/world/model.ts), never another server. */
+  model: z.string().regex(/^\/scenes\/[a-z0-9-]+\/data\/[a-z0-9-]+\.json$/),
+  /** The first view: from the water, looking at the lights in front of the city. */
+  opening: z.object({
+    /** Metres east and south of the model's centre. */
+    eye: z.tuple([z.number(), z.number()]),
+    /** Degrees, 0 = north. */
+    heading: z.number(),
+    /** Metres from the eye to the number. */
+    distance: z.number().positive(),
+  }),
+});
+
 export const LayerData = z.discriminatedUnion("kind", [
   ColumnsLayer,
   SignalLayer,
@@ -475,6 +558,7 @@ export const LayerData = z.discriminatedUnion("kind", [
   RegionsLayer,
   TerrainLayer,
   LinesLayer,
+  CityLayer,
 ]);
 
 /** Natural Earth outlines, shared by all scenes (public/geo/countries.json). */
@@ -508,6 +592,8 @@ export type ColumnsLayer = z.infer<typeof ColumnsLayer>;
 export type TerrainGrid = z.infer<typeof TerrainGrid>;
 export type TerrainLayer = z.infer<typeof TerrainLayer>;
 export type LinesLayer = z.infer<typeof LinesLayer>;
+export type CityLayer = z.infer<typeof CityLayer>;
+export type LightStep = z.infer<typeof LightStep>;
 export type NewsStory = z.infer<typeof NewsStory>;
 export type NewsLayer = z.infer<typeof NewsLayer>;
 export type Storm = z.infer<typeof Storm>;
