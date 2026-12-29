@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { type BuildInput, buildEdition, storyKey } from "../scripts/edition/build.ts";
+import {
+  type BuildInput,
+  buildEdition,
+  leftoverFilms,
+  storyKey,
+} from "../scripts/edition/build.ts";
 import { isEventPage, isEvergreen, lensFromTypes } from "../scripts/edition/lens.ts";
 import type { MostRead, WdEntity } from "../scripts/edition/sources.ts";
 import type { EditionStory } from "../src/scene/edition.ts";
@@ -172,5 +177,17 @@ describe("cleaner picks", () => {
     expect(story("Hungary")?.lens).toBe("general");
     expect(lensFromTypes(["satellite state"])).toBeUndefined();
     expect(lensFromTypes(["artificial satellite"])).toBe("science");
+  });
+});
+
+describe("a rebuilt edition's films", () => {
+  it("drops the films of stories the rebuild left out, and only those", () => {
+    const stories = [{ slug: "nauru" }, { slug: "2026-gambian-presidential-election" }];
+    // 17 November 2026: one leftover film made the validator refuse the whole night's work.
+    expect(
+      leftoverFilms(["nauru", "cape-verde-president-neves-wins-second-term"], stories),
+    ).toEqual(["cape-verde-president-neves-wins-second-term"]);
+    expect(leftoverFilms(["nauru"], stories)).toEqual([]);
+    expect(leftoverFilms([], stories)).toEqual([]);
   });
 });

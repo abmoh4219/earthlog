@@ -822,6 +822,16 @@ export function corrected(story: EditionStory, placer: Placer, date: string): Ed
   return { ...rest, title, lens: (story.topic && TOPIC_LENS[story.topic]) ?? "general" };
 }
 
+/**
+ * The film folders whose story is no longer in the edition. A rebuild (with Wikipedia's most-read
+ * list, or later headlines) can drop, merge or retitle a story; its old film would stay behind,
+ * and the validator rightly refuses a film without a story.
+ */
+export function leftoverFilms(folders: string[], stories: { slug: string }[]): string[] {
+  const slugs = new Set(stories.map((s) => s.slug));
+  return folders.filter((f) => !slugs.has(f)).sort();
+}
+
 export function slugify(title: string): string {
   return (
     title

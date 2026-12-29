@@ -3,7 +3,7 @@
 //   most-read list is published (exit 3 otherwise), to rebuild an edition made without it.
 // Finds the day's stories, types each into a lens and ranks them.
 // Writes public/editions/<date>/{edition,evidence,sources}.json. Downloads are cached.
-import { readdir } from "node:fs/promises";
+import { readdir, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { z } from "zod";
 import { Edition } from "../src/scene/edition.ts";
@@ -12,7 +12,13 @@ import { Country } from "../src/scene/schema.ts";
 import { validateBundle } from "../src/scene/validate.ts";
 import { ROOT, readJson, writeJson } from "./bake/lib.ts";
 import { fetchCoordinates, fetchPortal, parsePortal, toStories } from "./bake/wikinews.ts";
-import { buildEdition, type OutletStory, REPEAT_DAYS, secondRoundIds } from "./edition/build.ts";
+import {
+  buildEdition,
+  leftoverFilms,
+  type OutletStory,
+  REPEAT_DAYS,
+  secondRoundIds,
+} from "./edition/build.ts";
 import { makeCoverage } from "./edition/coverage.ts";
 import {
   fetchEntities,
@@ -228,6 +234,14 @@ if (!dry) {
   await writeJson(join(dir, "edition.json"), edition);
   await writeJson(join(dir, "evidence.json"), evidence);
   await writeJson(join(dir, "sources.json"), sources);
+  // Films of stories this rebuild dropped go with them, or the whole edition is refused.
+  const films = join(dir, "stories");
+  const leftover = leftoverFilms(await readdir(films).catch(() => []), edition.stories);
+  for (const slug of leftover) await rm(join(films, slug), { recursive: true, force: true });
+  if (leftover.length) {
+    console.log(`  films removed (story no longer in the edition): ${leftover.join(", ")}`);
+    report(`- Edition ${date}: films removed, story no longer in it: ${leftover.join(", ")}`);
+  }
 } else console.log("  (dry run: nothing written)");
 
 console.log(
