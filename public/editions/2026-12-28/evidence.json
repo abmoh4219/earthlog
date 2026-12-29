@@ -72,38 +72,20 @@
     ]
   },
   {
-    "id": "wiki:2026-12-28:5",
+    "id": "wiki:2026-12-28:8",
     "kind": "report",
     "source": "wikipedia",
     "t": "2026-12-28T00:00:00Z",
     "precision": "day",
-    "lon": 44.7,
-    "lat": 23.81,
-    "label": "Conflict: Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
-    "quote": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
+    "lon": 34.45,
+    "lat": 31.5,
+    "label": "Conflict: The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+    "quote": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
     "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_28&oldid=1393771220",
     "links": [
       {
-        "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-        "name": "Al Jazeera"
-      }
-    ]
-  },
-  {
-    "id": "wiki:2026-12-28:6",
-    "kind": "report",
-    "source": "wikipedia",
-    "t": "2026-12-28T00:00:00Z",
-    "precision": "day",
-    "lon": 43.25,
-    "lat": 13.32027778,
-    "label": "Conflict: The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
-    "quote": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
-    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_28&oldid=1393771220",
-    "links": [
-      {
-        "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/",
-        "name": "Reuters"
+        "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry",
+        "name": "Gulf Times"
       }
     ]
   },
@@ -140,24 +122,6 @@
       {
         "url": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/",
         "name": "ThePrint"
-      }
-    ]
-  },
-  {
-    "id": "wiki:2026-12-28:15",
-    "kind": "report",
-    "source": "wikipedia",
-    "t": "2026-12-28T00:00:00Z",
-    "precision": "day",
-    "lon": 139.36666667,
-    "lat": 35.56666667,
-    "label": "Law & crime: Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992. [https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556 (AP))",
-    "quote": "Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992. [https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556 (AP))",
-    "url": "https://en.wikipedia.org/w/index.php?title=Portal%3ACurrent_events%2F2026_December_28&oldid=1393771220",
-    "links": [
-      {
-        "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer",
-        "name": "AFP via France 24"
       }
     ]
   },
@@ -210,13 +174,114 @@
     ]
   },
   {
-    "id": "news:dw:82b94d4f70ef",
-    "kind": "report",
-    "source": "outlet:dw",
-    "t": "2026-12-28T07:36:00Z",
-    "label": "DW: Trump says US military launched strike on Cuba",
-    "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
-    "quote": "Trump says US military launched strike on Cuba"
+    "id": "views:en:Cuba:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 288,592 readers of \"Cuba\" on 28 Dec 2026",
+    "value": 288592,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Cuba"
+  },
+  {
+    "id": "views:en:Cuba:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Cuba\": normally a median of 3,860 readers a day (8 to 60 days before)",
+    "value": 3860,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Cuba"
+  },
+  {
+    "id": "views:en:Miguel_Díaz-Canel:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 136,104 readers of \"Miguel Díaz-Canel\" on 28 Dec 2026",
+    "value": 136104,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+  },
+  {
+    "id": "views:en:Miguel_Díaz-Canel:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Miguel Díaz-Canel\": normally a median of 1,232 readers a day (8 to 60 days before)",
+    "value": 1232,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+  },
+  {
+    "id": "views:en:Fidel_Castro:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 121,038 readers of \"Fidel Castro\" on 28 Dec 2026",
+    "value": 121038,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+  },
+  {
+    "id": "views:en:Fidel_Castro:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Fidel Castro\": normally a median of 4,199 readers a day (8 to 60 days before)",
+    "value": 4199,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+  },
+  {
+    "id": "views:en:Raúl_Castro:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 96,979 readers of \"Raúl Castro\" on 28 Dec 2026",
+    "value": 96979,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+  },
+  {
+    "id": "views:en:Raúl_Castro:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Raúl Castro\": normally a median of 1,233 readers a day (8 to 60 days before)",
+    "value": 1233,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+  },
+  {
+    "id": "views:en:Bay_of_Pigs_Invasion:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 90,445 readers of \"Bay of Pigs Invasion\" on 28 Dec 2026",
+    "value": 90445,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+  },
+  {
+    "id": "views:en:Bay_of_Pigs_Invasion:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Bay of Pigs Invasion\": normally a median of 1,761 readers a day (8 to 60 days before)",
+    "value": 1761,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
   },
   {
     "id": "news:bbc:9d4664d1af0e",
@@ -228,13 +293,75 @@
     "quote": "Why has the US launched an attack on Cuba?"
   },
   {
-    "id": "news:aljazeera:700bf1ba4e10",
+    "id": "news:aljazeera:87711db4aa64",
     "kind": "report",
     "source": "outlet:aljazeera",
-    "t": "2026-12-28T15:22:57Z",
-    "label": "Al Jazeera: US launches strike on Cuba: What we know",
-    "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
-    "quote": "US launches strike on Cuba: What we know"
+    "t": "2026-12-28T17:12:17Z",
+    "label": "Al Jazeera: Major airlines halt flights to Cuba after US air strikes",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+    "quote": "Major airlines halt flights to Cuba after US air strikes"
+  },
+  {
+    "id": "wd:Q241:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata: \"Cuba\" is an instance of island country, sovereign state, unitary state, communist state, country",
+    "url": "https://www.wikidata.org/wiki/Q241"
+  },
+  {
+    "id": "views:en:2026_United_States_attack_on_Cuba:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 239,004 readers of \"2026 United States attack on Cuba\" on 28 Dec 2026",
+    "value": 239004,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+  },
+  {
+    "id": "views:en:2026_United_States_attack_on_Cuba:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"2026 United States attack on Cuba\": no readers 8 to 60 days before (a new article)",
+    "value": 0,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+  },
+  {
+    "id": "views:en:Marco_Rubio:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 116,300 readers of \"Marco Rubio\" on 28 Dec 2026",
+    "value": 116300,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+  },
+  {
+    "id": "views:en:Marco_Rubio:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Marco Rubio\": normally a median of 10,598 readers a day (8 to 60 days before)",
+    "value": 10598,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+  },
+  {
+    "id": "news:aljazeera:05399f0b60aa",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-28T18:40:56Z",
+    "label": "Al Jazeera: ‘Treacherous attack’: Cuba severs diplomatic ties with US",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us",
+    "quote": "‘Treacherous attack’: Cuba severs diplomatic ties with US"
   },
   {
     "id": "wd:Q143198398:P31",
@@ -246,22 +373,26 @@
     "url": "https://www.wikidata.org/wiki/Q143198398"
   },
   {
-    "id": "wd:Q20896823:P31",
+    "id": "views:en:Sheikh_Hasina:2026-12-28",
     "kind": "sensor",
-    "source": "wikidata",
+    "source": "wikimedia",
     "t": "2026-12-28T00:00:00Z",
     "precision": "day",
-    "label": "Wikidata: \"Houthi–Saudi Arabian conflict\" is an instance of border conflict",
-    "url": "https://www.wikidata.org/wiki/Q20896823"
+    "label": "English Wikipedia: 76,690 readers of \"Sheikh Hasina\" on 28 Dec 2026",
+    "value": 76690,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
   },
   {
-    "id": "wd:Q2195495:P31",
-    "kind": "sensor",
-    "source": "wikidata",
+    "id": "views:en:Sheikh_Hasina:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
     "t": "2026-12-28T00:00:00Z",
     "precision": "day",
-    "label": "Wikidata: \"capital punishment in Japan\" is an instance of aspect in a geographic region",
-    "url": "https://www.wikidata.org/wiki/Q2195495"
+    "label": "\"Sheikh Hasina\": normally a median of 1,640 readers a day (8 to 60 days before)",
+    "value": 1640,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
   },
   {
     "id": "news:aljazeera:15fdfe49e47e",
@@ -300,31 +431,151 @@
     "quote": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh"
   },
   {
-    "id": "wd:Q129322778:P31",
+    "id": "wd:Q52183:P31",
     "kind": "sensor",
     "source": "wikidata",
     "t": "2026-12-28T00:00:00Z",
     "precision": "day",
-    "label": "Wikidata: \"July massacre\" is an instance of massacre",
-    "url": "https://www.wikidata.org/wiki/Q129322778"
+    "label": "Wikidata: \"Sheikh Hasina\" is an instance of human",
+    "url": "https://www.wikidata.org/wiki/Q52183"
+  },
+  {
+    "id": "views:en:Jarman_Impey:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 146,666 readers of \"Jarman Impey\" on 28 Dec 2026",
+    "value": 146666,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
+  },
+  {
+    "id": "views:en:Jarman_Impey:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Jarman Impey\": normally a median of 14 readers a day (8 to 60 days before)",
+    "value": 14,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
+  },
+  {
+    "id": "wd:Q16236787:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata: \"Jarman Impey\" is an instance of human",
+    "url": "https://www.wikidata.org/wiki/Q16236787"
+  },
+  {
+    "id": "views:en:2027_PDC_World_Darts_Championship:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 124,201 readers of \"2027 PDC World Darts Championship\" on 28 Dec 2026",
+    "value": 124201,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+    "id": "views:en:2027_PDC_World_Darts_Championship:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"2027 PDC World Darts Championship\": normally a median of 3,000 readers a day (8 to 60 days before)",
+    "value": 3000,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+    "id": "views:en:Beau_Greaves:2026-12-28",
+    "kind": "sensor",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "English Wikipedia: 70,139 readers of \"Beau Greaves\" on 28 Dec 2026",
+    "value": 70139,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+  },
+  {
+    "id": "views:en:Beau_Greaves:prior",
+    "kind": "baseline",
+    "source": "wikimedia",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "\"Beau Greaves\": normally a median of 471 readers a day (8 to 60 days before)",
+    "value": 471,
+    "unit": "readers",
+    "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+  },
+  {
+    "id": "wd:Q139379985:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata: \"2027 PDC World Darts Championship\" is an instance of sports season",
+    "url": "https://www.wikidata.org/wiki/Q139379985"
+  },
+  {
+    "id": "news:aljazeera:6e7ca21babb9",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-28T21:59:32Z",
+    "label": "Al Jazeera: 75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza",
+    "quote": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+  },
+  {
+    "id": "wd:Q122962941:P31",
+    "kind": "sensor",
+    "source": "wikidata",
+    "t": "2026-12-28T00:00:00Z",
+    "precision": "day",
+    "label": "Wikidata: \"Gaza War\" is an instance of war",
+    "url": "https://www.wikidata.org/wiki/Q122962941"
+  },
+  {
+    "id": "news:france24:e64ee6464c60",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-28T00:31:23Z",
+    "label": "France 24: US lawmakers warn against military action in Cuba as fears of attack grow",
+    "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+    "quote": "US lawmakers warn against military action in Cuba as fears of attack grow"
+  },
+  {
+    "id": "news:dw:82b94d4f70ef",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-28T07:36:00Z",
+    "label": "DW: Trump says US military launched strike on Cuba",
+    "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+    "quote": "Trump says US military launched strike on Cuba"
   },
   {
     "id": "news:npr:99911ea666d5",
     "kind": "report",
     "source": "outlet:npr",
     "t": "2026-12-28T08:20:42Z",
-    "label": "NPR: U.S. launches 'precision strikes' on Cuba and says more action is possible",
+    "label": "NPR: Trump says 'we're not finished' after U.S. strikes Cuba",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-    "quote": "U.S. launches 'precision strikes' on Cuba and says more action is possible"
+    "quote": "Trump says 'we're not finished' after U.S. strikes Cuba"
   },
   {
-    "id": "news:france24:85584c2af466",
+    "id": "news:guardian:a2356fe583d6",
     "kind": "report",
-    "source": "outlet:france24",
-    "t": "2026-12-28T13:51:24Z",
-    "label": "France 24: Here's what to know about the US military strikes on Cuba",
-    "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-    "quote": "Here's what to know about the US military strikes on Cuba"
+    "source": "outlet:guardian",
+    "t": "2026-12-28T14:01:21Z",
+    "label": "The Guardian: First Thing: Trump says US has attacked Cuba",
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+    "quote": "First Thing: Trump says US has attacked Cuba"
   },
   {
     "id": "news:sky:f9cca62d07bf",
@@ -343,6 +594,51 @@
     "label": "BBC News: Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
     "quote": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+  },
+  {
+    "id": "news:france24:239315d79808",
+    "kind": "report",
+    "source": "outlet:france24",
+    "t": "2026-12-28T16:27:24Z",
+    "label": "France 24: Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "quote": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland"
+  },
+  {
+    "id": "news:aljazeera:bce09c59cbf6",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-28T18:15:48Z",
+    "label": "Al Jazeera: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+    "quote": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland"
+  },
+  {
+    "id": "news:sky:50f9a86dabc9",
+    "kind": "report",
+    "source": "outlet:sky",
+    "t": "2026-12-28T18:39:00Z",
+    "label": "Sky News: Putin admits Russian missile crossed into Finland",
+    "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+    "quote": "Putin admits Russian missile crossed into Finland"
+  },
+  {
+    "id": "news:dw:7a494f6a6c72",
+    "kind": "report",
+    "source": "outlet:dw",
+    "t": "2026-12-28T19:26:00Z",
+    "label": "DW: Putin 'apologizes' to Finland for Russian missile incursion",
+    "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+    "quote": "Putin 'apologizes' to Finland for Russian missile incursion"
+  },
+  {
+    "id": "news:bbc:cced1adc8068",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-28T20:03:17Z",
+    "label": "BBC News: Putin admits Russian cruise missile entered Finnish airspace",
+    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+    "quote": "Putin admits Russian cruise missile entered Finnish airspace"
   },
   {
     "id": "news:aljazeera:363774ddd7ff",
@@ -372,6 +668,24 @@
     "quote": "Serbia election: Who is Radomir Saicic, the declared winner?"
   },
   {
+    "id": "news:aljazeera:3477ae4fdcff",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-28T01:29:16Z",
+    "label": "Al Jazeera: Third Christmas stampede in Nigeria kills 12",
+    "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
+    "quote": "Third Christmas stampede in Nigeria kills 12"
+  },
+  {
+    "id": "news:allafrica:dc14c538ac12",
+    "kind": "report",
+    "source": "outlet:allafrica",
+    "t": "2026-12-28T05:26:42Z",
+    "label": "AllAfrica: Nigeria: 12 Killed During Stampede As Ebonyi Residents Struggle for Christmas Rice",
+    "url": "https://allafrica.com/stories/202612280098.html",
+    "quote": "Nigeria: 12 Killed During Stampede As Ebonyi Residents Struggle for Christmas Rice"
+  },
+  {
     "id": "news:aljazeera:5ec80b5ebbff",
     "kind": "report",
     "source": "outlet:aljazeera",
@@ -399,60 +713,6 @@
     "quote": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
   },
   {
-    "id": "news:bbc:f8ab1e1b9f52",
-    "kind": "report",
-    "source": "outlet:bbc",
-    "t": "2026-12-28T01:13:42Z",
-    "label": "BBC News: Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-    "quote": "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
-  },
-  {
-    "id": "news:allafrica:a504a33d3a35",
-    "kind": "report",
-    "source": "outlet:allafrica",
-    "t": "2026-12-28T06:21:23Z",
-    "label": "AllAfrica: Cameroon: Many Killed in Tiakola Concert Crush",
-    "url": "https://allafrica.com/stories/202612280120.html",
-    "quote": "Cameroon: Many Killed in Tiakola Concert Crush"
-  },
-  {
-    "id": "news:aljazeera:7b51906f3e84",
-    "kind": "report",
-    "source": "outlet:aljazeera",
-    "t": "2026-12-28T00:09:28Z",
-    "label": "Al Jazeera: Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-    "quote": "Trump refuses to sign US Congress’s effort to restrict chip sales to China"
-  },
-  {
-    "id": "news:sky:9f373fc12877",
-    "kind": "report",
-    "source": "outlet:sky",
-    "t": "2026-12-28T00:24:00Z",
-    "label": "Sky News: Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-    "quote": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China"
-  },
-  {
-    "id": "news:dw:e69f21a86b54",
-    "kind": "report",
-    "source": "outlet:dw",
-    "t": "2026-12-28T04:52:00Z",
-    "label": "DW: US: Trump rejects export controls bill on AI chips, but allows passage",
-    "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566",
-    "quote": "US: Trump rejects export controls bill on AI chips, but allows passage"
-  },
-  {
-    "id": "news:bbc:205ba10eaacf",
-    "kind": "report",
-    "source": "outlet:bbc",
-    "t": "2026-12-28T08:29:23Z",
-    "label": "BBC News: Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-    "quote": "Trump says he will not sign bill that puts tight limits on AI chip exports"
-  },
-  {
     "id": "news:aljazeera:9a1a778f845a",
     "kind": "report",
     "source": "outlet:aljazeera",
@@ -478,5 +738,23 @@
     "label": "NPR: Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
     "quote": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips"
+  },
+  {
+    "id": "news:aljazeera:295b3c4b82d1",
+    "kind": "report",
+    "source": "outlet:aljazeera",
+    "t": "2026-12-28T03:41:31Z",
+    "label": "Al Jazeera: Japan executes two death-row inmates, local media report",
+    "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+    "quote": "Japan executes two death-row inmates, local media report"
+  },
+  {
+    "id": "news:bbc:1e536ae31bac",
+    "kind": "report",
+    "source": "outlet:bbc",
+    "t": "2026-12-28T07:15:27Z",
+    "label": "BBC News: Japan executes man who stabbed 19 people to death in a care home",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+    "quote": "Japan executes man who stabbed 19 people to death in a care home"
   }
 ]

@@ -1,18 +1,123 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "generatedAt": "2026-12-29T01:13:46Z",
-  "candidates": 20,
-  "mostRead": false,
+  "generatedAt": "2026-12-29T07:39:39Z",
+  "candidates": 41,
+  "mostRead": true,
   "stories": [
     {
-      "slug": "former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-t",
+      "slug": "cuba",
       "lens": "conflict",
-      "title": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole…",
-      "summary": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+      "title": "Cuba",
+      "summary": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+      "about": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.",
       "article": {
-        "title": "Trial of Sheikh Hasina, Bangladesh–India relations",
-        "url": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina%2C_Bangladesh%E2%80%93India_relations"
+        "title": "Cuba",
+        "url": "https://en.wikipedia.org/wiki/Cuba",
+        "qid": "Q241"
+      },
+      "place": {
+        "name": "Havana Harbor",
+        "lon": -82.34177222,
+        "lat": 23.13301944,
+        "country": "CU",
+        "role": "Where it was reported",
+        "evidence": "wiki:2026-12-28:1"
+      },
+      "continent": "North America",
+      "heat": 100,
+      "why": [
+        "Reported by 6 outlets from 3 regions",
+        "Listed on Wikipedia's Current events",
+        "13 headlines over 21 hours",
+        "Read by 733,000 on Wikipedia that day"
+      ],
+      "readers": 733158,
+      "spike": 74.8,
+      "sources": 2,
+      "coverage": [
+        {
+          "outlet": "bbc",
+          "title": "Why has the US launched an attack on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "t": "2026-12-28T14:19:07Z",
+          "evidence": "news:bbc:9d4664d1af0e"
+        },
+        {
+          "outlet": "aljazeera",
+          "title": "Major airlines halt flights to Cuba after US air strikes",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+          "t": "2026-12-28T17:12:17Z",
+          "evidence": "news:aljazeera:87711db4aa64"
+        },
+        {
+          "outlet": "france24",
+          "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+          "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+          "t": "2026-12-28T00:31:23Z",
+          "evidence": "news:france24:e64ee6464c60"
+        },
+        {
+          "outlet": "dw",
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+          "t": "2026-12-28T07:36:00Z",
+          "evidence": "news:dw:82b94d4f70ef"
+        },
+        {
+          "outlet": "npr",
+          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "t": "2026-12-28T08:20:42Z",
+          "evidence": "news:npr:99911ea666d5"
+        },
+        {
+          "outlet": "guardian",
+          "title": "First Thing: Trump says US has attacked Cuba",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+          "t": "2026-12-28T14:01:21Z",
+          "evidence": "news:guardian:a2356fe583d6"
+        }
+      ],
+      "related": [
+        "Miguel Díaz-Canel",
+        "Fidel Castro",
+        "Raúl Castro",
+        "Bay of Pigs Invasion"
+      ],
+      "evidence": [
+        "wiki:2026-12-28:1",
+        "wiki:2026-12-28:3",
+        "views:en:Cuba:2026-12-28",
+        "views:en:Cuba:prior",
+        "views:en:Miguel_Díaz-Canel:2026-12-28",
+        "views:en:Miguel_Díaz-Canel:prior",
+        "views:en:Fidel_Castro:2026-12-28",
+        "views:en:Fidel_Castro:prior",
+        "views:en:Raúl_Castro:2026-12-28",
+        "views:en:Raúl_Castro:prior",
+        "views:en:Bay_of_Pigs_Invasion:2026-12-28",
+        "views:en:Bay_of_Pigs_Invasion:prior",
+        "news:bbc:9d4664d1af0e",
+        "news:aljazeera:87711db4aa64",
+        "wd:Q241:P31",
+        "news:france24:e64ee6464c60",
+        "news:dw:82b94d4f70ef",
+        "news:npr:99911ea666d5",
+        "news:guardian:a2356fe583d6"
+      ],
+      "headline": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes."
+    },
+    {
+      "slug": "sheikh-hasina",
+      "lens": "person",
+      "title": "Sheikh Hasina",
+      "summary": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+      "about": "Sheikh Hasina Wazed is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024. She is Bangladesh's longest-serving prime minister and the longest-serving female head of government in history. A daughter of Sheikh Mujibur Rahman, the first President of Bangladesh, she has also served as president of the Awami League since 1981.",
+      "article": {
+        "title": "Sheikh Hasina",
+        "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "qid": "Q52183"
       },
       "place": {
         "name": "Petrapole",
@@ -23,13 +128,16 @@
         "evidence": "wiki:2026-12-28:16"
       },
       "continent": "Asia",
-      "heat": 100,
+      "heat": 88,
       "why": [
         "Reported by 6 outlets from 2 regions",
         "Listed on Wikipedia's Current events",
-        "10 headlines over 12 hours"
+        "11 headlines over 18 hours",
+        "Read by 77,000 on Wikipedia that day"
       ],
-      "sources": 5,
+      "readers": 76690,
+      "spike": 46.8,
+      "sources": 3,
       "coverage": [
         {
           "outlet": "aljazeera",
@@ -77,94 +185,161 @@
       "related": [],
       "evidence": [
         "wiki:2026-12-28:16",
-        "wiki:2026-12-28:17",
+        "views:en:Sheikh_Hasina:2026-12-28",
+        "views:en:Sheikh_Hasina:prior",
         "news:aljazeera:15fdfe49e47e",
         "news:dw:824f711cbca2",
         "news:france24:a3bd1aaf46c0",
         "news:guardian:dfc291330556",
-        "wd:Q129322778:P31",
+        "wd:Q52183:P31",
         "news:sky:f9cca62d07bf",
         "news:bbc:4be68de150d7"
       ],
+      "update": {
+        "day": 5,
+        "previous": [
+          {
+            "date": "2026-12-25",
+            "slug": "bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina",
+            "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
+          },
+          {
+            "date": "2026-12-24",
+            "slug": "why-sheikh-hasina-s-vow-to-return-is-dividing-bangladesh",
+            "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh"
+          }
+        ]
+      },
       "headline": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting,…"
+    },
+    {
+      "slug": "putin-admits-russian-missile-crossed-into-finland",
+      "lens": "person",
+      "title": "Putin admits Russian missile crossed into Finland",
+      "summary": "Putin admits Russian missile crossed into Finland",
+      "about": "Vladimir Vladimirovich Putin (born 7 October 1952) is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012.",
+      "article": {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+        "qid": "Q7747"
+      },
+      "place": {
+        "name": "Finland",
+        "lon": 27.28,
+        "lat": 63.25,
+        "country": "FI",
+        "role": "Named in the headlines"
+      },
+      "continent": "Europe",
+      "heat": 59,
+      "why": [
+        "Reported by 5 outlets from 2 regions",
+        "4 outlets within 3 hours",
+        "8 people involved, per the headlines"
+      ],
+      "topic": "conflict",
+      "foundBy": "outlets",
+      "sources": 0,
+      "coverage": [
+        {
+          "outlet": "france24",
+          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "t": "2026-12-28T16:27:24Z",
+          "evidence": "news:france24:239315d79808"
+        },
+        {
+          "outlet": "aljazeera",
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+          "t": "2026-12-28T18:15:48Z",
+          "evidence": "news:aljazeera:bce09c59cbf6"
+        },
+        {
+          "outlet": "sky",
+          "title": "Putin admits Russian missile crossed into Finland",
+          "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+          "t": "2026-12-28T18:39:00Z",
+          "evidence": "news:sky:50f9a86dabc9"
+        },
+        {
+          "outlet": "dw",
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+          "t": "2026-12-28T19:26:00Z",
+          "evidence": "news:dw:7a494f6a6c72"
+        },
+        {
+          "outlet": "bbc",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "t": "2026-12-28T20:03:17Z",
+          "evidence": "news:bbc:cced1adc8068"
+        }
+      ],
+      "related": [],
+      "evidence": [
+        "news:france24:239315d79808",
+        "news:aljazeera:bce09c59cbf6",
+        "news:sky:50f9a86dabc9",
+        "news:dw:7a494f6a6c72",
+        "news:bbc:cced1adc8068"
+      ],
+      "headline": "Putin admits Russian missile crossed into Finland, Sky News reports."
     },
     {
       "slug": "2026-united-states-attack-on-cuba",
       "lens": "conflict",
       "title": "2026 United States attack on Cuba",
-      "summary": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+      "summary": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
+      "about": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed a year-long fuel blockade of Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts interviewed by the Associated Press described the attacks as having \"almost certainly violated international law\".",
       "article": {
         "title": "2026 United States attack on Cuba",
         "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
         "qid": "Q143198398"
       },
       "place": {
-        "name": "Havana Harbor",
-        "lon": -82.34177222,
-        "lat": 23.13301944,
-        "country": "CU",
+        "name": "Federal Aviation Administration",
+        "lon": -77.02277778,
+        "lat": 38.88694444,
+        "country": "US",
         "role": "Where it was reported",
-        "evidence": "wiki:2026-12-28:1"
+        "evidence": "wiki:2026-12-28:2"
       },
       "continent": "North America",
-      "heat": 100,
+      "heat": 56,
       "why": [
-        "Reported by 5 outlets from 3 regions",
+        "Reported by 1 outlet",
         "Listed on Wikipedia's Current events",
-        "8 headlines over 10 hours"
+        "Has its own Wikipedia article as an event",
+        "Read by 355,000 on Wikipedia that day"
       ],
-      "sources": 4,
+      "readers": 355304,
+      "spike": 239004,
+      "sources": 2,
       "coverage": [
         {
-          "outlet": "dw",
-          "title": "Trump says US military launched strike on Cuba",
-          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
-          "t": "2026-12-28T07:36:00Z",
-          "evidence": "news:dw:82b94d4f70ef"
-        },
-        {
-          "outlet": "bbc",
-          "title": "Why has the US launched an attack on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
-          "t": "2026-12-28T14:19:07Z",
-          "evidence": "news:bbc:9d4664d1af0e"
-        },
-        {
           "outlet": "aljazeera",
-          "title": "US launches strike on Cuba: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
-          "t": "2026-12-28T15:22:57Z",
-          "evidence": "news:aljazeera:700bf1ba4e10"
-        },
-        {
-          "outlet": "npr",
-          "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "t": "2026-12-28T08:20:42Z",
-          "evidence": "news:npr:99911ea666d5"
-        },
-        {
-          "outlet": "france24",
-          "title": "Here's what to know about the US military strikes on Cuba",
-          "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-          "t": "2026-12-28T13:51:24Z",
-          "evidence": "news:france24:85584c2af466"
+          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us",
+          "t": "2026-12-28T18:40:56Z",
+          "evidence": "news:aljazeera:05399f0b60aa"
         }
       ],
-      "related": [],
-      "evidence": [
-        "wiki:2026-12-28:1",
-        "wiki:2026-12-28:2",
-        "wiki:2026-12-28:3",
-        "wiki:2026-12-28:4",
-        "news:dw:82b94d4f70ef",
-        "news:bbc:9d4664d1af0e",
-        "news:aljazeera:700bf1ba4e10",
-        "wd:Q143198398:P31",
-        "news:npr:99911ea666d5",
-        "news:france24:85584c2af466"
+      "related": [
+        "Marco Rubio"
       ],
-      "headline": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes."
+      "evidence": [
+        "wiki:2026-12-28:2",
+        "wiki:2026-12-28:4",
+        "views:en:2026_United_States_attack_on_Cuba:2026-12-28",
+        "views:en:2026_United_States_attack_on_Cuba:prior",
+        "views:en:Marco_Rubio:2026-12-28",
+        "views:en:Marco_Rubio:prior",
+        "news:aljazeera:05399f0b60aa",
+        "wd:Q143198398:P31"
+      ],
+      "headline": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes."
     },
     {
       "slug": "singapore-charges-megaspeed-over-alleged-illegal-transfers-o",
@@ -184,7 +359,7 @@
         "country": "SG",
         "role": "Named in the headlines"
       },
-      "heat": 64,
+      "heat": 52,
       "why": [
         "Reported by 3 outlets from 3 regions",
         "3 outlets within 3 hours"
@@ -234,6 +409,140 @@
       "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips, NPR reports."
     },
     {
+      "slug": "gaza-war",
+      "lens": "conflict",
+      "title": "Gaza war",
+      "summary": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+      "article": {
+        "title": "Gaza war",
+        "url": "https://en.wikipedia.org/wiki/Gaza_war",
+        "qid": "Q122962941"
+      },
+      "place": {
+        "name": "Gaza Strip",
+        "lon": 34.45,
+        "lat": 31.5,
+        "role": "Where it was reported",
+        "evidence": "wiki:2026-12-28:8"
+      },
+      "continent": "Asia",
+      "heat": 51,
+      "why": [
+        "Reported by 1 outlet",
+        "Listed on Wikipedia's Current events",
+        "75,000 people involved, per the headlines"
+      ],
+      "sources": 1,
+      "coverage": [
+        {
+          "outlet": "aljazeera",
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza",
+          "t": "2026-12-28T21:59:32Z",
+          "evidence": "news:aljazeera:6e7ca21babb9"
+        }
+      ],
+      "related": [],
+      "evidence": [
+        "wiki:2026-12-28:8",
+        "news:aljazeera:6e7ca21babb9",
+        "wd:Q122962941:P31"
+      ],
+      "headline": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people."
+    },
+    {
+      "slug": "third-christmas-stampede-in-nigeria-kills-12",
+      "lens": "disaster",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "summary": "Third Christmas stampede in Nigeria kills 12",
+      "place": {
+        "name": "Bauchi",
+        "lon": 9.84,
+        "lat": 10.31,
+        "country": "NG",
+        "role": "Named in the headlines"
+      },
+      "continent": "Africa",
+      "heat": 47,
+      "why": [
+        "Reported by 2 outlets from 2 regions",
+        "12 people involved, per the headlines"
+      ],
+      "topic": "disaster",
+      "foundBy": "outlets",
+      "sources": 0,
+      "coverage": [
+        {
+          "outlet": "aljazeera",
+          "title": "Third Christmas stampede in Nigeria kills 12",
+          "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
+          "t": "2026-12-28T01:29:16Z",
+          "evidence": "news:aljazeera:3477ae4fdcff"
+        },
+        {
+          "outlet": "allafrica",
+          "title": "Nigeria: 12 Killed During Stampede As Ebonyi Residents Struggle for Christmas Rice",
+          "url": "https://allafrica.com/stories/202612280098.html",
+          "t": "2026-12-28T05:26:42Z",
+          "evidence": "news:allafrica:dc14c538ac12"
+        }
+      ],
+      "related": [],
+      "evidence": [
+        "news:aljazeera:3477ae4fdcff",
+        "news:allafrica:dc14c538ac12"
+      ],
+      "headline": "Third Christmas stampede in Nigeria kills 12, Al Jazeera reports."
+    },
+    {
+      "slug": "west-bengal-police-arrest-three-men-with-two-pistols-and-15",
+      "lens": "general",
+      "title": "West Bengal Police arrest three men with two pistols and 15 rounds of…",
+      "summary": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her planned return through the border crossing.",
+      "article": {
+        "title": "Trial of Sheikh Hasina, Bangladesh–India relations",
+        "url": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina%2C_Bangladesh%E2%80%93India_relations"
+      },
+      "place": {
+        "name": "Bongaon",
+        "lon": 88.82,
+        "lat": 23.07,
+        "country": "BD",
+        "role": "Where it was reported",
+        "evidence": "wiki:2026-12-28:17"
+      },
+      "continent": "Asia",
+      "heat": 46,
+      "why": [
+        "Reported by 2 outlets from 2 regions",
+        "Listed on Wikipedia's Current events"
+      ],
+      "sources": 2,
+      "coverage": [
+        {
+          "outlet": "aljazeera",
+          "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+          "t": "2026-12-28T02:00:39Z",
+          "evidence": "news:aljazeera:15fdfe49e47e"
+        },
+        {
+          "outlet": "dw",
+          "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
+          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475",
+          "t": "2026-12-28T02:53:00Z",
+          "evidence": "news:dw:824f711cbca2"
+        }
+      ],
+      "related": [],
+      "evidence": [
+        "wiki:2026-12-28:17",
+        "news:aljazeera:15fdfe49e47e",
+        "news:dw:824f711cbca2"
+      ],
+      "headline": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her…"
+    },
+    {
       "slug": "cubans-in-miami-celebrate-us-strikes-on-cuba",
       "lens": "person",
       "title": "Cubans in Miami celebrate US strikes on Cuba",
@@ -252,7 +561,7 @@
         "role": "Named in the headlines"
       },
       "continent": "North America",
-      "heat": 54,
+      "heat": 44,
       "why": [
         "Reported by 3 outlets from 2 regions",
         "3 outlets within 3 hours"
@@ -317,96 +626,6 @@
       "headline": "Cubans in Miami celebrate US strikes on Cuba, Al Jazeera reports."
     },
     {
-      "slug": "trump-refuses-to-sign-ai-chip-export-bill-as-he-calls-taiwan",
-      "lens": "person",
-      "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-      "summary": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-      "about": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
-      "article": {
-        "title": "Donald Trump",
-        "url": "https://en.wikipedia.org/wiki/Donald_Trump",
-        "qid": "Q22686"
-      },
-      "place": {
-        "name": "China",
-        "lon": 106.34,
-        "lat": 32.5,
-        "country": "CN",
-        "role": "Named in the headlines"
-      },
-      "continent": "Asia",
-      "heat": 53,
-      "why": [
-        "Reported by 4 outlets from 2 regions"
-      ],
-      "topic": "tech",
-      "foundBy": "outlets",
-      "sources": 0,
-      "coverage": [
-        {
-          "outlet": "aljazeera",
-          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-          "t": "2026-12-28T00:09:28Z",
-          "evidence": "news:aljazeera:7b51906f3e84"
-        },
-        {
-          "outlet": "sky",
-          "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-          "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-          "t": "2026-12-28T00:24:00Z",
-          "evidence": "news:sky:9f373fc12877"
-        },
-        {
-          "outlet": "dw",
-          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566",
-          "t": "2026-12-28T04:52:00Z",
-          "evidence": "news:dw:e69f21a86b54"
-        },
-        {
-          "outlet": "bbc",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-          "t": "2026-12-28T08:29:23Z",
-          "evidence": "news:bbc:205ba10eaacf"
-        }
-      ],
-      "related": [],
-      "evidence": [
-        "news:aljazeera:7b51906f3e84",
-        "news:sky:9f373fc12877",
-        "news:dw:e69f21a86b54",
-        "news:bbc:205ba10eaacf"
-      ],
-      "update": {
-        "day": 6,
-        "previous": [
-          {
-            "date": "2026-12-27",
-            "slug": "us-lawmakers-warn-against-military-action-in-cuba-as-fears-o",
-            "title": "US lawmakers warn against military action in Cuba as fears of attack grow"
-          },
-          {
-            "date": "2026-12-24",
-            "slug": "trump-signs-sweeping-farm-bill-into-law-as-snap-cuts-delayed",
-            "title": "Trump signs sweeping farm bill into law as Snap cuts delayed"
-          },
-          {
-            "date": "2026-12-23",
-            "slug": "us-homeland-security-orders-somali-refugees-to-leave-country",
-            "title": "US homeland security orders Somali refugees to leave country or be deported"
-          },
-          {
-            "date": "2026-12-23",
-            "slug": "inside-trump-s-25m-deal-to-buy-american-red-cross-building",
-            "title": "Inside Trump's $25m deal to buy American Red Cross building"
-          }
-        ]
-      },
-      "headline": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China, Sky News reports."
-    },
-    {
       "slug": "serbia-s-student-movement-declares-victory-in-presidential-e",
       "lens": "general",
       "title": "Serbia's student movement declares victory in presidential election",
@@ -425,7 +644,7 @@
         "role": "Named in the headlines"
       },
       "continent": "Europe",
-      "heat": 51,
+      "heat": 41,
       "why": [
         "Reported by 3 outlets from 2 regions"
       ],
@@ -474,95 +693,84 @@
       "headline": "Serbia’s Saicic set to win presidential vote, Al Jazeera reports."
     },
     {
-      "slug": "crowd-crush-kills-at-least-21-before-rapper-tiakola-s-concer",
-      "lens": "person",
-      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-      "summary": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-      "about": "William Mundala, known professionally as Tiakola, is a French rapper and singer, and a former member of the group 4Keus before his solo career.",
-      "article": {
-        "title": "Tiakola",
-        "url": "https://en.wikipedia.org/wiki/Tiakola",
-        "qid": "Q110409381"
-      },
+      "slug": "japan-executes-man-who-stabbed-19-people-to-death-in-a-care",
+      "lens": "general",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
+      "summary": "Japan executes man who stabbed 19 people to death in a care home",
       "place": {
-        "name": "Cameroon",
-        "lon": 12.47,
-        "lat": 4.59,
-        "country": "CM",
+        "name": "Japan",
+        "lon": 138.44,
+        "lat": 36.14,
+        "country": "JP",
         "role": "Named in the headlines"
       },
-      "continent": "Africa",
-      "heat": 39,
+      "continent": "Asia",
+      "heat": 38,
       "why": [
-        "Reported by 2 outlets from 2 regions"
+        "Reported by 2 outlets from 2 regions",
+        "19 people involved, per the headlines"
       ],
-      "topic": "culture",
+      "topic": "world",
       "foundBy": "outlets",
       "sources": 0,
       "coverage": [
         {
-          "outlet": "bbc",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-          "t": "2026-12-28T01:13:42Z",
-          "evidence": "news:bbc:f8ab1e1b9f52"
+          "outlet": "aljazeera",
+          "title": "Japan executes two death-row inmates, local media report",
+          "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+          "t": "2026-12-28T03:41:31Z",
+          "evidence": "news:aljazeera:295b3c4b82d1"
         },
         {
-          "outlet": "allafrica",
-          "title": "Cameroon: Many Killed in Tiakola Concert Crush",
-          "url": "https://allafrica.com/stories/202612280120.html",
-          "t": "2026-12-28T06:21:23Z",
-          "evidence": "news:allafrica:a504a33d3a35"
+          "outlet": "bbc",
+          "title": "Japan executes man who stabbed 19 people to death in a care home",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "t": "2026-12-28T07:15:27Z",
+          "evidence": "news:bbc:1e536ae31bac"
         }
       ],
       "related": [],
       "evidence": [
-        "news:bbc:f8ab1e1b9f52",
-        "news:allafrica:a504a33d3a35"
+        "news:aljazeera:295b3c4b82d1",
+        "news:bbc:1e536ae31bac"
       ],
-      "update": {
-        "day": 2,
-        "previous": [
-          {
-            "date": "2026-12-27",
-            "slug": "crowd-crush-kills-at-least-21-before-rapper-tiakola-s-concer",
-            "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon"
-          }
-        ]
-      },
-      "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon, BBC News reports."
+      "headline": "Japan executes man who stabbed 19 people to death in a care home, BBC News reports."
     },
     {
-      "slug": "saudi-arabia-intercepts-three-drones-over-its-airspace-fired",
-      "lens": "conflict",
-      "title": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis…",
-      "summary": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
+      "slug": "jarman-impey",
+      "lens": "person",
+      "title": "Jarman Impey",
+      "summary": "Australian rules footballer (1995–2026)",
+      "about": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
       "article": {
-        "title": "Houthi–Saudi conflict",
-        "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict",
-        "qid": "Q20896823"
+        "title": "Jarman Impey",
+        "url": "https://en.wikipedia.org/wiki/Jarman_Impey",
+        "qid": "Q16236787"
       },
       "place": {
-        "name": "Saudi Arabia",
-        "lon": 44.7,
-        "lat": 23.81,
-        "country": "SA",
-        "role": "Where it was reported",
-        "evidence": "wiki:2026-12-28:5"
+        "name": "Murray River",
+        "lon": 148.1944,
+        "lat": -36.7961,
+        "country": "AU",
+        "role": "Place of death",
+        "evidence": "wd:Q16236787:P20"
       },
-      "continent": "Asia",
-      "heat": 20,
+      "continent": "Oceania",
+      "heat": 19,
       "why": [
-        "Listed on Wikipedia's Current events"
+        "Died this week",
+        "Read by 147,000 on Wikipedia that day"
       ],
-      "sources": 2,
+      "readers": 146666,
+      "spike": 10476.1,
+      "sources": 0,
       "related": [],
       "evidence": [
-        "wiki:2026-12-28:5",
-        "wiki:2026-12-28:6",
-        "wd:Q20896823:P31"
+        "views:en:Jarman_Impey:2026-12-28",
+        "views:en:Jarman_Impey:prior",
+        "wd:Q16236787:P31"
       ],
-      "headline": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen."
+      "headline": "On 28 December 2026, a boating accident occurred in the Murray River, near Moama."
     },
     {
       "slug": "two-people-are-killed-and-at-least-ten-others-are-missing-fo",
@@ -578,7 +786,7 @@
         "evidence": "wiki:2026-12-28:13"
       },
       "continent": "Europe",
-      "heat": 19,
+      "heat": 15,
       "why": [
         "Listed on Wikipedia's Current events"
       ],
@@ -603,7 +811,7 @@
         "evidence": "wiki:2026-12-28:14"
       },
       "continent": "Asia",
-      "heat": 19,
+      "heat": 15,
       "why": [
         "Listed on Wikipedia's Current events"
       ],
@@ -615,35 +823,43 @@
       "headline": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India."
     },
     {
-      "slug": "japan-executes-satoshi-uematsu",
-      "lens": "general",
-      "title": "Japan executes Satoshi Uematsu",
-      "summary": "Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992. [https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556 (AP))",
+      "slug": "2027-pdc-world-darts-championship",
+      "lens": "culture",
+      "title": "2027 PDC World Darts Championship",
+      "summary": "Darts tournament",
+      "about": "The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship organised by the Professional Darts Corporation (PDC), it is the 20th to be staged at Alexandra Palace, where it is being held in the venue's Great Hall for the first time ever. The tournament's total prize fund is £5,000,000, of which the winner will receive £1,000,000.",
       "article": {
-        "title": "Capital punishment in Japan",
-        "url": "https://en.wikipedia.org/wiki/Capital_punishment_in_Japan",
-        "qid": "Q2195495"
+        "title": "2027 PDC World Darts Championship",
+        "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+        "qid": "Q139379985"
       },
       "place": {
-        "name": "Sagamihara",
-        "lon": 139.36666667,
-        "lat": 35.56666667,
-        "country": "JP",
-        "role": "Where it was reported",
-        "evidence": "wiki:2026-12-28:15"
+        "name": "Alexandra Palace",
+        "lon": -0.13083333333333333,
+        "lat": 51.594166666666666,
+        "country": "GB",
+        "role": "Location",
+        "evidence": "wd:Q139379985:P276"
       },
-      "continent": "Asia",
-      "heat": 19,
+      "continent": "Europe",
+      "heat": 11,
       "why": [
-        "Listed on Wikipedia's Current events"
+        "Read by 194,000 on Wikipedia that day"
       ],
-      "sources": 1,
-      "related": [],
+      "readers": 194340,
+      "spike": 41.4,
+      "sources": 0,
+      "related": [
+        "Beau Greaves"
+      ],
       "evidence": [
-        "wiki:2026-12-28:15",
-        "wd:Q2195495:P31"
+        "views:en:2027_PDC_World_Darts_Championship:2026-12-28",
+        "views:en:2027_PDC_World_Darts_Championship:prior",
+        "views:en:Beau_Greaves:2026-12-28",
+        "views:en:Beau_Greaves:prior",
+        "wd:Q139379985:P31"
       ],
-      "headline": "Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama…"
+      "headline": "The second round (best of five sets) took place from 20 to 23 December 2026."
     }
   ]
 }

@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-2027-pdc-world-darts-championship",
+  "title": "2027 PDC World Darts Championship",
+  "subtitle": "Culture · 28 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:01:04Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -10.130833333333333,
+    "south": 43.594166666666666,
+    "east": 9.869166666666667,
+    "north": 59.594166666666666
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:33Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:00:33Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": 37.869166666666615,
+      "lat": 30.543999999999997,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 2200000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 1992184.7303902316,
+      "heading": 2.3000000000000007,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 1804000,
+      "heading": -7.399999999999999,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:36Z",
+      "lon": 5.851175653450531,
+      "lat": 49.63658828242495,
+      "range": 14000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:46Z",
+      "lon": 5.851175653450531,
+      "lat": 49.63658828242495,
+      "range": 12677539.193392383,
+      "heading": 14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:56Z",
+      "lon": 5.851175653450531,
+      "lat": 49.63658828242495,
+      "range": 11480000,
+      "heading": 28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:00Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:01:01Z",
+      "lon": -0.13083333333333333,
+      "lat": 50.906666666666666,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:04Z",
+      "lon": -25.130833333333385,
+      "lat": 50.906666666666666,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "The second round (best of five sets) took place from 20 to 23 December 2026.",
+      "cites": [
+        "wiki:rev:1393762714:125"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:08Z",
+      "text": "The third round (best of seven sets) is taking place from 27 to 29 December 2026.",
+      "cites": [
+        "wiki:rev:1393762714:169"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:16Z",
+      "text": "The 2027 PDC World Darts Championship (known for sponsorship reasons as the 2026/27 Paddy Power World Darts Championship) is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3…",
+      "cites": [
+        "wiki:rev:1393762714:0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "text": "Readers also turned to Beau Greaves (70,139).",
+      "cites": [
+        "views:en:Beau_Greaves:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:33Z",
+      "text": "124,201 people read about it on 28 December 2026: about 41× the usual.",
+      "cites": [
+        "views:en:2027_PDC_World_Darts_Championship:2026-12-28",
+        "views:en:2027_PDC_World_Darts_Championship:prior"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "text": "Read in 4 languages; after English, most in German (38,311).",
+      "cites": [
+        "views:en:2027_PDC_World_Darts_Championship:2026-12-28",
+        "views:de:PDC_World_Darts_Championship_2027:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:49Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:PDC_World_Darts_Championship_2027:2026-12-28",
+        "views:fr:Championnat_du_monde_de_fléchettes_de_la_PDC_2027:2026-12-28",
+        "views:nl:PDC_World_Darts_Championship_2027:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:57Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393762714:125",
+        "views:en:2027_PDC_World_Darts_Championship:2026-12-28",
+        "wd:Q139379985:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "GB",
+    "lon": -0.13083333333333333,
+    "lat": 51.594166666666666,
+    "label": "Alexandra Palace"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-28T00:00:33Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-28T00:00:57Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "2027 PDC World Darts Championship",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 10256
+            },
+            {
+              "x": "11-30",
+              "y": 37339
+            },
+            {
+              "x": "12-01",
+              "y": 18487
+            },
+            {
+              "x": "12-02",
+              "y": 9591
+            },
+            {
+              "x": "12-03",
+              "y": 7681
+            },
+            {
+              "x": "12-04",
+              "y": 6239
+            },
+            {
+              "x": "12-05",
+              "y": 5793
+            },
+            {
+              "x": "12-06",
+              "y": 6430
+            },
+            {
+              "x": "12-07",
+              "y": 7790
+            },
+            {
+              "x": "12-08",
+              "y": 8110
+            },
+            {
+              "x": "12-09",
+              "y": 9107
+            },
+            {
+              "x": "12-10",
+              "y": 13290
+            },
+            {
+              "x": "12-11",
+              "y": 42922
+            },
+            {
+              "x": "12-12",
+              "y": 60375
+            },
+            {
+              "x": "12-13",
+              "y": 67886
+            },
+            {
+              "x": "12-14",
+              "y": 54763
+            },
+            {
+              "x": "12-15",
+              "y": 68057
+            },
+            {
+              "x": "12-16",
+              "y": 71720
+            },
+            {
+              "x": "12-17",
+              "y": 72202
+            },
+            {
+              "x": "12-18",
+              "y": 82442
+            },
+            {
+              "x": "12-19",
+              "y": 75472
+            },
+            {
+              "x": "12-20",
+              "y": 96574
+            },
+            {
+              "x": "12-21",
+              "y": 97065
+            },
+            {
+              "x": "12-22",
+              "y": 96379
+            },
+            {
+              "x": "12-23",
+              "y": 98623
+            },
+            {
+              "x": "12-24",
+              "y": 41722
+            },
+            {
+              "x": "12-25",
+              "y": 20071
+            },
+            {
+              "x": "12-26",
+              "y": 25316
+            },
+            {
+              "x": "12-27",
+              "y": 102214
+            },
+            {
+              "x": "12-28",
+              "y": 124201
+            }
+          ],
+          "cites": [
+            "views:en:2027_PDC_World_Darts_Championship:30d"
+          ]
+        },
+        {
+          "label": "Beau Greaves",
+          "color": "#9ad9ff",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 1397
+            },
+            {
+              "x": "11-30",
+              "y": 1341
+            },
+            {
+              "x": "12-01",
+              "y": 1141
+            },
+            {
+              "x": "12-02",
+              "y": 527
+            },
+            {
+              "x": "12-03",
+              "y": 471
+            },
+            {
+              "x": "12-04",
+              "y": 408
+            },
+            {
+              "x": "12-05",
+              "y": 363
+            },
+            {
+              "x": "12-06",
+              "y": 464
+            },
+            {
+              "x": "12-07",
+              "y": 508
+            },
+            {
+              "x": "12-08",
+              "y": 471
+            },
+            {
+              "x": "12-09",
+              "y": 390
+            },
+            {
+              "x": "12-10",
+              "y": 679
+            },
+            {
+              "x": "12-11",
+              "y": 2139
+            },
+            {
+              "x": "12-12",
+              "y": 53459
+            },
+            {
+              "x": "12-13",
+              "y": 34687
+            },
+            {
+              "x": "12-14",
+              "y": 6860
+            },
+            {
+              "x": "12-15",
+              "y": 3162
+            },
+            {
+              "x": "12-16",
+              "y": 3269
+            },
+            {
+              "x": "12-17",
+              "y": 2272
+            },
+            {
+              "x": "12-18",
+              "y": 4446
+            },
+            {
+              "x": "12-19",
+              "y": 4272
+            },
+            {
+              "x": "12-20",
+              "y": 89076
+            },
+            {
+              "x": "12-21",
+              "y": 43219
+            },
+            {
+              "x": "12-22",
+              "y": 10513
+            },
+            {
+              "x": "12-23",
+              "y": 5717
+            },
+            {
+              "x": "12-24",
+              "y": 3419
+            },
+            {
+              "x": "12-25",
+              "y": 2267
+            },
+            {
+              "x": "12-26",
+              "y": 3303
+            },
+            {
+              "x": "12-27",
+              "y": 125964
+            },
+            {
+              "x": "12-28",
+              "y": 70139
+            }
+          ],
+          "cites": [
+            "views:en:Beau_Greaves:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-28T00:00:34Z",
+      "until": "2026-12-28T00:00:57Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 124201,
+          "text": "124,201",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:2027_PDC_World_Darts_Championship:2026-12-28"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 38311,
+          "text": "38,311",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:PDC_World_Darts_Championship_2027:2026-12-28"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 3685,
+          "text": "3,685",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Championnat_du_monde_de_fléchettes_de_la_PDC_2027:2026-12-28"
+          ]
+        },
+        {
+          "label": "Dutch",
+          "value": 3264,
+          "text": "3,264",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:nl:PDC_World_Darts_Championship_2027:2026-12-28"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:34Z",
+      "until": "2026-12-28T00:00:57Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393762714:125"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:2027_PDC_World_Darts_Championship:2026-12-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q139379985:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:58Z",
+      "until": "2026-12-28T00:01:04Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T07:40:16Z"
+  }
+}

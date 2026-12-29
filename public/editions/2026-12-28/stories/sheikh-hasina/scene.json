@@ -1,0 +1,901 @@
+{
+  "version": 1,
+  "id": "story-2026-12-28-sheikh-hasina",
+  "title": "Sheikh Hasina",
+  "subtitle": "People · 28 December 2026 · Update, day 5",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:02:01Z"
+  },
+  "focus": "2026-12-28T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 78.83,
+    "south": 15,
+    "east": 98.83,
+    "north": 31
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:01:01Z"
+    },
+    {
+      "kind": "columns",
+      "file": "data/columns-curiosity.json",
+      "name": "curiosity",
+      "from": "2026-12-28T00:01:01Z"
+    },
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-28T00:00:24Z"
+    },
+    {
+      "kind": "arcs",
+      "file": "data/arcs.json",
+      "from": "2026-12-28T00:00:32Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": 126.82999999999993,
+      "lat": 13.3875,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-28T00:00:04Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:23Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:26Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 900000,
+      "heading": 14,
+      "pitch": -36,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:29Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 814984.6624323674,
+      "heading": 5.1,
+      "pitch": -33.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:31Z",
+      "lon": 89.8833,
+      "lat": 22,
+      "range": 738000,
+      "heading": -3.8000000000000007,
+      "pitch": -31,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:34Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:38Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1358307.7707206125,
+      "heading": 10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:41Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1230000,
+      "heading": 21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:44Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1500000,
+      "heading": 0,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:48Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1358307.7707206125,
+      "heading": -10.5,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:51Z",
+      "lon": 90.13461456630532,
+      "lat": 23.01440157906143,
+      "range": 1230000,
+      "heading": -21,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:55Z",
+      "lon": 86.18716687862981,
+      "lat": 23.386029481217324,
+      "range": 4843514.029789843,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:57Z",
+      "lon": 86.18716687862981,
+      "lat": 23.386029481217324,
+      "range": 4385988.496171901,
+      "heading": 9.7,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:00Z",
+      "lon": 86.18716687862981,
+      "lat": 23.386029481217324,
+      "range": 3971681.504427671,
+      "heading": 19.4,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:05Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:01:15Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 19921847.303902317,
+      "heading": -14,
+      "pitch": -57.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:24Z",
+      "lon": 26.173057887419542,
+      "lat": 46.99474461608802,
+      "range": 18040000,
+      "heading": -28,
+      "pitch": -55,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:28Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:01:30Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:32Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:35Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:44Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:53Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:56Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:57Z",
+      "lon": 88.83,
+      "lat": 22.3125,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:02:01Z",
+      "lon": 63.82999999999993,
+      "lat": 22.3125,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "text": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting,…",
+      "cites": [
+        "wiki:2026-12-28:16"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:08Z",
+      "text": "Following two and a half years in hiding, she made her first public appearance in Petrapole on 28 December 2026 during an unsuccessful attempt to return to Bangladesh.",
+      "cites": [
+        "wiki:rev:1393696859:15"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:16Z",
+      "text": "Sheikh Hasina Wazed (born 28 September 1947) is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024.",
+      "cites": [
+        "wiki:rev:1393696859:0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "text": "Sheikh Hasina was born on 28 September 1947 in Tungipara Upazila.",
+      "cites": [
+        "wd:Q52183:P569",
+        "wd:Q52183:P19"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "text": "Educated at Eden Mohila College.",
+      "cites": [
+        "wd:Q52183:P69:Q5336855"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:42Z",
+      "text": "10 awards on record, among them Agent of Change Award (2016) and Time 100 (2018).",
+      "cites": [
+        "wd:Q52183:P166:Q1479435",
+        "wd:Q52183:P166:Q1479435"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:52Z",
+      "text": "Also named in the reports: West Bengal, New Delhi, Tungipara Upazila.",
+      "cites": [
+        "wiki:2026-12-28:16"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:01Z",
+      "text": "76,690 people read about it on 28 December 2026: about 47× the usual.",
+      "cites": [
+        "views:en:Sheikh_Hasina:2026-12-28",
+        "views:en:Sheikh_Hasina:prior"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:09Z",
+      "text": "Read in 11 languages; after English, most in German (2,340).",
+      "cites": [
+        "views:en:Sheikh_Hasina:2026-12-28",
+        "views:de:Hasina_Wajed:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:17Z",
+      "text": "Each language glows where it is mainly spoken, brighter for more readers. A language is not a country.",
+      "cites": [
+        "views:de:Hasina_Wajed:2026-12-28",
+        "views:ar:شيخة_حسينة:2026-12-28",
+        "views:fr:Sheikh_Hasina:2026-12-28",
+        "views:es:Sheikh_Hasina:2026-12-28",
+        "views:ru:Хасина,_Шейх:2026-12-28",
+        "views:pt:Sheikh_Hasina:2026-12-28"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:25Z",
+      "text": "Reported by The Hindu, Al Jazeera and The New York Times.",
+      "cites": [
+        "wiki:2026-12-28:16"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:33Z",
+      "text": "Al Jazeera headlined it: “LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return”",
+      "cites": [
+        "news:aljazeera:15fdfe49e47e"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:40Z",
+      "text": "DW headlined it: “Sheikh Hasina arrives at Bangladesh border ahead of planned return”",
+      "cites": [
+        "news:dw:824f711cbca2"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:47Z",
+      "text": "France 24 headlined it: “Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home”",
+      "cites": [
+        "news:france24:a3bd1aaf46c0"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:54Z",
+      "text": "Sources: Wikipedia, Current events, Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-28:16",
+        "wiki:rev:1393696859:15",
+        "views:en:Sheikh_Hasina:2026-12-28",
+        "wd:Q52183:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 88.83,
+    "lat": 23,
+    "label": "Petrapole"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-28T00:00:24Z",
+      "title": "Born"
+    },
+    {
+      "t": "2026-12-28T00:00:32Z",
+      "title": "A life across the globe"
+    },
+    {
+      "t": "2026-12-28T00:00:42Z",
+      "title": "Recognition"
+    },
+    {
+      "t": "2026-12-28T00:00:52Z",
+      "title": "Connected"
+    },
+    {
+      "t": "2026-12-28T00:01:01Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-28T00:01:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-28T00:01:33Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-28T00:01:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "life",
+      "kind": "facts",
+      "title": "A life on record",
+      "note": "As recorded in Wikidata (CC0). Organisations are placed at their home ground or headquarters.",
+      "items": [
+        {
+          "label": "1947 born",
+          "text": "Tungipara Upazila",
+          "cites": [
+            "wd:Q52183:P19"
+          ]
+        },
+        {
+          "label": "educated at",
+          "text": "Eden Mohila College",
+          "cites": [
+            "wd:Q52183:P69:Q5336855"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:33Z",
+      "until": "2026-12-28T00:00:42Z"
+    },
+    {
+      "id": "recognition",
+      "kind": "facts",
+      "title": "Recognition",
+      "note": "As recorded in Wikidata.",
+      "items": [
+        {
+          "label": "1998",
+          "text": "Félix Houphouët-Boigny Peace Prize",
+          "cites": [
+            "wd:Q52183:P166:Q1479435"
+          ]
+        },
+        {
+          "label": "1999",
+          "text": "Deshikottam",
+          "cites": [
+            "wd:Q52183:P166:Q62055195"
+          ]
+        },
+        {
+          "label": "2000",
+          "text": "Pearl S. Buck Award",
+          "cites": [
+            "wd:Q52183:P166:Q20879923"
+          ]
+        },
+        {
+          "label": "2000",
+          "text": "honorary doctor of the Peoples' Friendship University of Russia",
+          "cites": [
+            "wd:Q52183:P166:Q98843256"
+          ]
+        },
+        {
+          "label": "2009",
+          "text": "Indira Gandhi Peace Prize",
+          "cites": [
+            "wd:Q52183:P166:Q3241794"
+          ]
+        },
+        {
+          "label": "2015",
+          "text": "Champions of the Earth",
+          "cites": [
+            "wd:Q52183:P166:Q1061450"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:00:43Z",
+      "until": "2026-12-28T00:00:52Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Sheikh Hasina",
+          "color": "#e6b98f",
+          "points": [
+            {
+              "x": "11-29",
+              "y": 3223
+            },
+            {
+              "x": "11-30",
+              "y": 2757
+            },
+            {
+              "x": "12-01",
+              "y": 2391
+            },
+            {
+              "x": "12-02",
+              "y": 1672
+            },
+            {
+              "x": "12-03",
+              "y": 3699
+            },
+            {
+              "x": "12-04",
+              "y": 4027
+            },
+            {
+              "x": "12-05",
+              "y": 2437
+            },
+            {
+              "x": "12-06",
+              "y": 1850
+            },
+            {
+              "x": "12-07",
+              "y": 1728
+            },
+            {
+              "x": "12-08",
+              "y": 1503
+            },
+            {
+              "x": "12-09",
+              "y": 1438
+            },
+            {
+              "x": "12-10",
+              "y": 1504
+            },
+            {
+              "x": "12-11",
+              "y": 1449
+            },
+            {
+              "x": "12-12",
+              "y": 1265
+            },
+            {
+              "x": "12-13",
+              "y": 1289
+            },
+            {
+              "x": "12-14",
+              "y": 1541
+            },
+            {
+              "x": "12-15",
+              "y": 1594
+            },
+            {
+              "x": "12-16",
+              "y": 1906
+            },
+            {
+              "x": "12-17",
+              "y": 1802
+            },
+            {
+              "x": "12-18",
+              "y": 1441
+            },
+            {
+              "x": "12-19",
+              "y": 1475
+            },
+            {
+              "x": "12-20",
+              "y": 2236
+            },
+            {
+              "x": "12-21",
+              "y": 2022
+            },
+            {
+              "x": "12-22",
+              "y": 2689
+            },
+            {
+              "x": "12-23",
+              "y": 3598
+            },
+            {
+              "x": "12-24",
+              "y": 4572
+            },
+            {
+              "x": "12-25",
+              "y": 6762
+            },
+            {
+              "x": "12-26",
+              "y": 10304
+            },
+            {
+              "x": "12-27",
+              "y": 15679
+            },
+            {
+              "x": "12-28",
+              "y": 76690
+            }
+          ],
+          "cites": [
+            "views:en:Sheikh_Hasina:30d"
+          ]
+        }
+      ],
+      "mark": 29,
+      "t": "2026-12-28T00:01:02Z",
+      "until": "2026-12-28T00:01:25Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 76690,
+          "text": "76,690",
+          "color": "#e6b98f",
+          "cites": [
+            "views:en:Sheikh_Hasina:2026-12-28"
+          ]
+        },
+        {
+          "label": "German",
+          "value": 2340,
+          "text": "2,340",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:de:Hasina_Wajed:2026-12-28"
+          ]
+        },
+        {
+          "label": "Arabic",
+          "value": 2261,
+          "text": "2,261",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ar:شيخة_حسينة:2026-12-28"
+          ]
+        },
+        {
+          "label": "French",
+          "value": 1285,
+          "text": "1,285",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:fr:Sheikh_Hasina:2026-12-28"
+          ]
+        },
+        {
+          "label": "Spanish",
+          "value": 1175,
+          "text": "1,175",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:es:Sheikh_Hasina:2026-12-28"
+          ]
+        },
+        {
+          "label": "Russian",
+          "value": 755,
+          "text": "755",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ru:Хасина,_Шейх:2026-12-28"
+          ]
+        },
+        {
+          "label": "Portuguese",
+          "value": 674,
+          "text": "674",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:pt:Sheikh_Hasina:2026-12-28"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:02Z",
+      "until": "2026-12-28T00:01:25Z"
+    },
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "The Hindu",
+          "text": "Open",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+          "cites": [
+            "wiki:2026-12-28:16"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+          "cites": [
+            "wiki:2026-12-28:16"
+          ]
+        },
+        {
+          "label": "The New York Times",
+          "text": "Open",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "cites": [
+            "wiki:2026-12-28:16"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:26Z",
+      "until": "2026-12-28T00:01:33Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+          "cites": [
+            "news:aljazeera:15fdfe49e47e"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475",
+          "cites": [
+            "news:dw:824f711cbca2"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+          "cites": [
+            "news:france24:a3bd1aaf46c0"
+          ]
+        },
+        {
+          "label": "The Guardian",
+          "text": "Open",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "cites": [
+            "news:guardian:dfc291330556"
+          ]
+        },
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+          "cites": [
+            "news:sky:f9cca62d07bf"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "cites": [
+            "news:bbc:4be68de150d7"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:34Z",
+      "until": "2026-12-28T00:01:54Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-28:16"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393696859:15"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Sheikh_Hasina:2026-12-28"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q52183:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-28T00:01:55Z",
+      "until": "2026-12-28T00:02:01Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-29T07:40:16Z"
+  }
+}
