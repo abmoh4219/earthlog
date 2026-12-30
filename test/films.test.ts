@@ -6,6 +6,7 @@ import { placeLabel } from "../src/films/labels.ts";
 import { GroundData } from "../src/films/match/data.ts";
 import { buildWalls } from "../src/films/match/walls.ts";
 import { must } from "../src/films/math.ts";
+import { linkedScene, momentLink, sceneLink } from "../src/films/moment-link.ts";
 import { FILMS, filmById } from "../src/films/scripts.ts";
 import {
   filmPacePlan,
@@ -247,13 +248,75 @@ describe("the world answers: the countries", () => {
   it("has all 102 spoken when the film says so, and unpacks its land", () => {
     const scenes = timeScenes(film);
     const plan = direct(scenes, data.said);
-    const count = must(scenes.find((s) => s.id === "count"));
+    const map = must(scenes.find((s) => s.id === "map"));
     expect(plan.order).toHaveLength(102);
-    expect(plan.order.at(-1)).toBeLessThan(count.t + 1);
+    expect(plan.order.at(-1)).toBeLessThan(map.t);
     const land = unpackLand(data);
     expect(land.count).toBe(data.n);
     // On the globe every point is one radius from the middle.
     expect(Math.hypot(...bend(1, 0.5, 0, { k: 1, m: 0, l0: 0.3 }))).toBeCloseTo(1, 5);
+  });
+});
+
+describe("the world answers: length and sorting", () => {
+  const film = must(filmById("the-world-answers"));
+  it("is at most 2:30 at the normal pace", () => {
+    expect(must(filmPacePlan(timeScenes(film), "normal").wall.at(-1))).toBeLessThanOrEqual(150e3);
+  });
+  it("never repeats the drone claim without the experts who dispute it, right after", () => {
+    const claim = film.scenes.findIndex((s) => /drone program/i.test(sceneText(s)));
+    const answer = film.scenes[claim + 1];
+    expect(claim).toBeGreaterThanOrEqual(0);
+    expect(answer?.main).toMatch(/disputed/i);
+    expect(answer?.more).toMatch(/experts said/i);
+    expect(evidence(answer?.cites ?? []).join(" ")).toMatch(/experts described the drones/);
+  });
+  it("says who sorted the countries, in the line of every scene with groups", () => {
+    const groups = film.scenes.filter((s) => s.key);
+    expect(groups.length).toBeGreaterThan(0);
+    for (const s of groups) expect(s.main).toMatch(/sorted by Earthlog/i);
+  });
+});
+
+describe("links to a moment", () => {
+  const t = Date.UTC(2026, 11, 30, 8, 5, 9, 120);
+  const site = "https://example.org";
+  const read = (link: string) => {
+    const url = new URL(link);
+    return { path: url.pathname, ...Object.fromEntries(url.searchParams) };
+  };
+  const moment = { t: "2026-12-30T08:05:09Z", play: "" };
+
+  it("keeps the ?id= that a film of Now is found by", () => {
+    expect(read(momentLink(`${site}/now/film?id=abc-1`, t))).toEqual({
+      path: "/now/film",
+      id: "abc-1",
+      ...moment,
+    });
+  });
+  it("opens an archive story, and replaces an older moment", () => {
+    const old = `${site}/story/2026-12-29/a-story?t=2026-12-29T00:00:00Z&play#sources`;
+    const link = momentLink(old, t);
+    expect(read(link)).toEqual({ path: "/story/2026-12-29/a-story", ...moment });
+    expect(link).not.toContain("#");
+  });
+  it("opens a replay", () => {
+    expect(read(momentLink(`${site}/replay/kilauea-59`, t))).toEqual({
+      path: "/replay/kilauea-59",
+      ...moment,
+    });
+  });
+  it("opens every scene of a hand-made film by its name, and old numbers still work", () => {
+    for (const film of FILMS)
+      film.scenes.forEach((s, i) => {
+        const link = sceneLink(`${site}/film/${film.id}?scene=0`, s.id);
+        expect(linkedScene(link, film.scenes)).toBe(i);
+      });
+    const { scenes } = must(filmById("the-world-answers"));
+    expect(linkedScene(`${site}/film/x?scene=2`, scenes)).toBe(2);
+    expect(linkedScene(`${site}/film/x?scene=99`, scenes)).toBe(scenes.length - 1);
+    expect(linkedScene(`${site}/film/x?scene=gone`, scenes)).toBe(0);
+    expect(linkedScene(`${site}/film/x`, scenes)).toBe(0);
   });
 });
 

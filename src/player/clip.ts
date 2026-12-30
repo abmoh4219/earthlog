@@ -1,6 +1,6 @@
 // Video clip export: record a story film in the browser, free, no server.
 // Each globe frame is drawn onto a recording canvas with the film's title, chapter, caption,
-// citation count and source credits burned in, so a clip shared anywhere still says where
+// who says it (the same line as on screen) and source credits burned in, so a clip shared anywhere still says where
 // its facts come from. MediaRecorder captures the canvas in real time while the film plays
 // from the start; landscape (16:9) or vertical (9:16, the globe cropped to the centre).
 import { SITE_URL } from "@/config";
@@ -8,6 +8,8 @@ import { onGlobeFrame } from "@/globe/frames";
 import { activeBeatIndex } from "@/scene/beats";
 import { planLength, planPace, sceneAt } from "@/scene/pace";
 import { type LayerData, ms, type Panel } from "@/scene/schema";
+import { AI_LABEL } from "./ai-label";
+import { sourceLine, sourceText } from "./source-line";
 import { usePlayer } from "./store";
 
 export type ClipFormat = "16:9" | "9:16";
@@ -295,9 +297,14 @@ export function recordClip(
     const lh = vertical ? 42 : 36;
     const captionFont = `500 ${vertical ? 32 : 28}px ${font}`;
     const beat = scene.beats[activeBeatIndex(clock.t, scene.beats)];
+    const said = beat && sourceLine(beat, bundle.evidence, sources);
     ctx.font = captionFont;
-    const lines = beat ? wrap(ctx, beat.text, W - pad * 2 - (vertical ? 0 : 160)) : [];
-    const y0 = H - pad - 70 - lines.length * lh;
+    const lines = said ? wrap(ctx, said.text, W - pad * 2 - (vertical ? 0 : 160)) : [];
+    const namesFont = `500 ${vertical ? 20 : 17}px ${font}`;
+    const namesLh = vertical ? 27 : 23;
+    ctx.font = namesFont;
+    const names = said ? wrap(ctx, sourceText(said), W - pad * 2) : [];
+    const y0 = H - pad - 52 - names.length * namesLh - lines.length * lh;
     const fade = beat ? y0 - 90 : H * 0.6;
     const bottom = ctx.createLinearGradient(0, fade, 0, H);
     bottom.addColorStop(0, "rgba(0,0,0,0)");
@@ -321,7 +328,17 @@ export function recordClip(
     });
     ctx.fillStyle = "rgba(154,217,255,0.75)";
     ctx.font = `400 ${vertical ? 20 : 17}px ${font}`;
-    ctx.fillText(scene.subtitle, pad, pad + 32 + titleLines.length * (vertical ? 46 : 40));
+    const subtitleY = pad + 32 + titleLines.length * (vertical ? 46 : 40);
+    ctx.fillText(scene.subtitle, pad, subtitleY);
+    // CLAUDE.md, section 3: AI narration is always labelled, in a clip shared anywhere too.
+    if (scene.generatedBy.method === "claude") {
+      ctx.fillStyle = "rgba(242,249,255,0.85)";
+      ctx.font = `400 ${vertical ? 18 : 15}px ${font}`;
+      ctx.shadowColor = "rgba(0,0,0,0.9)";
+      ctx.shadowBlur = 6;
+      ctx.fillText(AI_LABEL, pad, subtitleY + (vertical ? 28 : 24));
+      ctx.shadowBlur = 0;
+    }
 
     // Chapter title.
     let chapter = scene.chapters[0]?.title ?? "";
@@ -358,7 +375,7 @@ export function recordClip(
     });
     if (!vertical) drawLegend(ctx, bundle.layers[legendIndex], pad, H - pad - 150, font);
 
-    // The caption, with its citation count.
+    // The caption, with who says it.
     if (beat) {
       ctx.font = captionFont;
       ctx.fillStyle = "#ffffff";
@@ -368,12 +385,13 @@ export function recordClip(
         const lw = ctx.measureText(l).width;
         ctx.fillText(l, (W - lw) / 2, y0 + i * lh);
       });
+      ctx.font = namesFont;
+      ctx.fillStyle = INK.frost;
+      names.forEach((l, i) => {
+        const lw = ctx.measureText(l).width;
+        ctx.fillText(l, (W - lw) / 2, y0 + lines.length * lh + 6 + i * namesLh);
+      });
       ctx.shadowBlur = 0;
-      ctx.font = `500 ${vertical ? 16 : 14}px ${font}`;
-      ctx.fillStyle = "rgba(154,217,255,0.9)";
-      const cites = `${beat.cites.length} cited source${beat.cites.length === 1 ? "" : "s"}`;
-      const cw = ctx.measureText(cites).width;
-      ctx.fillText(cites, (W - cw) / 2, y0 + lines.length * lh + 8);
     }
 
     // Credits and where to watch.

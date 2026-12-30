@@ -184,3 +184,51 @@ describe("where: mistakes seen on Now, December 2026", () => {
     ).toMatchObject({ basis: "country", country: "NG" });
   });
 });
+
+describe("whose country it is (headlines of 28 to 30 December 2026)", () => {
+  it("is not the country of the paper that wrote it", () => {
+    expect(
+      where([
+        "Nigeria: Canada, Brazil, Mexico Express 'Deep Concern' About U.S. Strikes On Cuba",
+        "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
+        "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+      ]),
+    ).toBeUndefined();
+    // Its own affairs keep the label.
+    expect(where("Nigeria: Tinubu Presents N69.38 Trillion 2027 Appropriation Bill")?.country).toBe(
+      "NG",
+    );
+    expect(where("Somalia: IGAD Calls for U.S.-Somalia Talks Over Remittances")?.country).toBe(
+      "SO",
+    );
+  });
+
+  it("is none when it happens all over the world", () => {
+    expect(
+      where([
+        "Protests erupt across US against attack on Cuba",
+        "Thousands protest worldwide against US strikes on Cuba",
+        "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+      ]),
+    ).toBeUndefined();
+  });
+
+  it("is an island a fire burns on", () => {
+    expect(where("Brush fire on Hawaii’s Big Island threatens homes")?.name).toBe("Hawaii");
+  });
+});
+
+describe("the topic (headlines of 28 to 30 December 2026)", () => {
+  it.each<[string, Topic[]]>([
+    ["US and Cuba trade verbal blows in tense UN security council meeting", ["politics"]],
+    ["U.N. Security Council members condemn U.S. strikes on Cuba", ["conflict", "politics"]],
+    ["US strikes Havana port, Trump says Cuban drone programme destroyed", ["conflict"]],
+    ["Two F-16 fighter jets collide on tarmac at US airport in Arizona", ["disaster"]],
+    ["UK house price growth flatlined in 2026 as Iran war drove up borrowing costs", ["business"]],
+    ["Dune to show in China after premiere cancelled over Dalai Lama row", ["culture"]],
+  ])("%s", (title, topics) => expect(topics).toContain(topicOf([{ title }])));
+
+  it("is not war when a temple is attacked", () => {
+    expect(topicOf([{ title: "One dead in attack on a Sikh temple" }])).not.toBe("conflict");
+  });
+});

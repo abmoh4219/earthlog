@@ -18,7 +18,7 @@ export function cleanTitle(headline: string): string {
     // Emoji, bullets and spaces before the first letter, number, quote or currency sign.
     .replace(/^[^\p{L}\p{N}"'“‘$£€¥(]+/u, "")
     .replace(/\s+LIVE(?=:)/, "")
-    .replace(/^[^:]{2,32}:\s+(?=\S)/, (m) =>
+    .replace(/^[^:]{2,32}:\s+(?=\S)(?!(?:Part|Chapter|Season|Episode)\b)/, (m) =>
       m.trim().split(/\s+/).length <= 4 && !/ vs? /.test(m) ? "" : m,
     )
     .replace(/\.\s+(And|Also|Plus),?\s.*$/, "")

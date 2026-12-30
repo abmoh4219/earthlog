@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { FollowButton } from "@/components/FollowButton";
+import { AI_LABEL } from "@/player/ai-label";
 import { usePlayer } from "@/player/store";
 import type { FollowTarget } from "@/scene/follow";
 import { clockText, dateText, zoneText } from "@/scene/format";
@@ -154,9 +155,7 @@ function StoryHud({
         {follow && <FollowButton target={follow} className="pointer-events-auto mt-2" />}
         {/* CLAUDE.md §3.3: AI narration is always labelled. */}
         {scene.generatedBy.method === "claude" && (
-          <p className="mt-1 text-[11px] text-dust/55">
-            AI-written narration, every sentence checked against cited data
-          </p>
+          <p className="mt-1 text-xs text-dust/85">{AI_LABEL}</p>
         )}
       </div>
       {/* Phones: the chapter card announces each chapter; this column would crowd the title. */}

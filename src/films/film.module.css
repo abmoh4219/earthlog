@@ -220,7 +220,8 @@
 
 .links {
   display: flex;
-  gap: 18px;
+  flex-wrap: wrap;
+  gap: 0 18px;
   margin-top: -10px;
   font-size: 15px;
   color: #dedbd4;
@@ -284,6 +285,7 @@
 
 .key {
   display: grid;
+  margin-top: 8px;
   gap: 8px 40px;
   grid-template-columns: repeat(auto-fit, minmax(min(300px, 86vw), 1fr));
 }

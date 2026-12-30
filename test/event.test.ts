@@ -27,7 +27,7 @@ const report = (title: string, t: string, outlet = "bbc"): Report => ({
   evidence: `news:${outlet}:${t}`,
 });
 const tell = (title: string, reports: Report[], attacks = false) =>
-  tellEvent({ title, date: "2026-12-28", attacks, reports, read });
+  tellEvent({ title, attacks, reports, read });
 
 describe("the number of dead a headline gives", () => {
   it.each([
@@ -49,7 +49,7 @@ describe("text from outside", () => {
 
   it("tells a report once when invisible characters are stuck to its words", () => {
     const t = tell("Ferry sinks off Greece", [ferry, report(hidden, "2026-12-28T02:00:00Z", "dw")]);
-    expect(t?.rest.map((c) => c.text)).toEqual(["Egypt and Turkey join Greece ferry search (DW)."]);
+    expect(t?.rest.map((c) => c.text)).toEqual(["Egypt and Turkey join Greece ferry search."]);
   });
 
   it("ends when such a report is too long to be a caption, and does not count it as told", () => {
@@ -60,7 +60,7 @@ describe("text from outside", () => {
       report("Coast guard finds ferry survivors on Greece shore", "2026-12-28T02:00:00Z"),
     ]);
     expect(t?.rest.map((c) => c.text)).toEqual([
-      "Coast guard finds ferry survivors on Greece shore (BBC News).",
+      "Coast guard finds ferry survivors on Greece shore.",
     ]);
   });
 
@@ -203,7 +203,6 @@ describe("a name a stranger can't place", () => {
   it("is never told: the headline is not used", () => {
     const t = tellEvent({
       title: "Four dead as aircraft crashes near Owerri",
-      date: "2026-12-28",
       attacks: false,
       read,
       unclear: (h) => !!name(h),
@@ -230,7 +229,6 @@ describe("one event", () => {
     const film = (title: string, name: string) =>
       tellEvent({
         title,
-        date: "2026-12-28",
         attacks: false,
         place: { name, country: "CU" },
         read,
@@ -257,7 +255,6 @@ describe("one event", () => {
   it("does not count naming the place again as a second fact", () => {
     const t = tellEvent({
       title: "Pakistan bans Al Jazeera from operating in country",
-      date: "2026-12-28",
       attacks: false,
       place: { name: "Pakistan", country: "PK" },
       read,
@@ -301,7 +298,7 @@ describe("one event", () => {
       ],
       true,
     );
-    expect(t?.opening.text).toMatch(/kill 4 .*17:00 UTC/);
+    expect(t?.opening.text).toMatch(/kill 4 and cut power/);
     expect(t?.rest).toEqual([]);
   });
 });
@@ -313,9 +310,9 @@ describe("the telling", () => {
       report("Peru bus crash death toll rises to 9 in Lima", "2026-12-28T09:00:00Z", "dw"),
       report("Lima bus crash: driver in Peru had worked 20 hours", "2026-12-28T10:00:00Z"),
     ]);
-    expect(t?.opening.text).toBe("Peru bus crash death toll rises to 9 in Lima (DW, 09:00 UTC).");
+    expect(t?.opening.text).toBe("Peru bus crash death toll rises to 9 in Lima.");
     expect(t?.title).toMatch(/rises to 9/);
-    expect(t?.rest.map((c) => c.text)).toEqual(["Driver in Peru had worked 20 hours (BBC News)."]);
+    expect(t?.rest.map((c) => c.text)).toEqual(["Driver in Peru had worked 20 hours."]);
   });
 
   it("leaves out questions, features and headlines that lean on a dropped label", () => {
@@ -329,5 +326,108 @@ describe("the telling", () => {
       report("Five key takeaways from the US strikes on Cuba", "2026-12-28T05:00:00Z"),
     ]);
     expect(t?.rest).toEqual([]);
+  });
+});
+
+describe("a second outlet is a second source (headlines of 30 December 2026)", () => {
+  const cites = (c?: { cites: string[] }) => c?.cites.map((x) => x.split(":")[1]);
+
+  it("stands beside the first one when it says the same", () => {
+    const t = tell("Putin admits Russian missile crossed into Finland", [
+      report("Putin admits Russian missile crossed into Finland", "2026-12-28T18:39:00Z", "sky"),
+      report(
+        "Putin admits Russian cruise missile entered Finnish airspace",
+        "2026-12-28T20:03:00Z",
+        "bbc",
+      ),
+      report(
+        "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+        "2026-12-29T06:29:00Z",
+        "npr",
+      ),
+    ]);
+    expect(t?.rest).toEqual([]);
+    expect(cites(t?.opening)?.sort()).toEqual(["bbc", "npr", "sky"]);
+  });
+
+  it("reads 'eleven' and '11' as one number", () => {
+    const t = tell("Mongolia names 11-year-old boy as its highest Buddhist leader", [
+      report(
+        "Mongolia names 11-year-old boy as its highest Buddhist leader",
+        "2026-12-30T09:00:00Z",
+        "aljazeera",
+      ),
+      report(
+        "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "2026-12-30T02:07:00Z",
+        "bbc",
+      ),
+    ]);
+    expect(t?.rest).toEqual([]);
+    expect(cites(t?.opening)).toEqual(["aljazeera", "bbc"]);
+  });
+
+  it.each([
+    // Another number, another speaker, the opposite.
+    ["Russian strikes kill at least 12 in Ukraine", "Russian strikes kill at least 4 in Ukraine"],
+    [
+      "Cuba warns UN Security Council that US strikes threaten regional security",
+      "China, Russia slam US attack on Cuba at UN Security Council",
+    ],
+    [
+      "Peru court lets ex-leader Castillo leave Lima prison",
+      "Peru court does not let ex-leader Castillo leave Lima prison",
+    ],
+  ])("is never named for what it doesn't say: %s", (a, b) => {
+    const t = tell(a, [
+      report(a, "2026-12-28T10:00:00Z", "bbc"),
+      report(b, "2026-12-28T09:00:00Z", "dw"),
+    ]);
+    const own = [t?.opening, ...(t?.rest ?? [])].find((c) => cites(c)?.includes("bbc"));
+    expect(cites(own)).toEqual(["bbc"]);
+  });
+
+  it.each([
+    [
+      "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "Adoption rights campaigner Philomena Lee dies",
+    ],
+    [
+      "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+    ],
+    [
+      "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "For first time in decades, South Korea's foreign adoptions are at zero",
+    ],
+  ])("is no second caption: %s", (a, b) => {
+    const t = tell(a, [
+      report(a, "2026-12-30T10:00:00Z", "guardian"),
+      report(b, "2026-12-30T09:00:00Z", "bbc"),
+    ]);
+    expect(t?.rest).toEqual([]);
+  });
+});
+
+describe("when the last survivor dies", () => {
+  it("opens on that, and tells no count or rescue from before", () => {
+    const t = tell("Only survivor of Imo aircraft crash is dead – Minister", [
+      report("Four dead, one injured as aircraft crashes in Imo", "2026-12-29T04:44:00Z"),
+      report(
+        "NEMA confirms recovery of four bodies, rescue of survivor in Imo aircraft crash",
+        "2026-12-29T11:44:00Z",
+        "dw",
+      ),
+      report(
+        "Only survivor of Imo aircraft crash is dead – Minister",
+        "2026-12-30T08:49:00Z",
+        "premiumtimes",
+      ),
+    ]);
+    expect(t?.opening.text).toBe(
+      "Only survivor of Imo aircraft crash is dead, according to the minister.",
+    );
+    expect(t?.rest).toEqual([]);
+    expect(t?.counted && t.noneLeft).toBe(true);
   });
 });

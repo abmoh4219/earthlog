@@ -53,7 +53,7 @@ const LEANS =
 
 /** Opinion, polling and argument: about the event, but not what happened. */
 const OPINION =
-  /\b(?:analysts?|experts?|professor|researcher|scholar|historian|editor|poll(?:ing)?|YouGov|argued|wrote|suggest(?:ed|s)|speculat\w+|sources? (?:say|said)|may have|might have|not aware|political scientists?|observers|rated|ranked|reportedly|anonym\w+)\b/i;
+  /\b(?:analysts?|experts?|professor|researcher|scholar|historian|editor|poll(?:ing)?|YouGov|argued|wrote|suggest(?:ed|s)|speculat\w+|sources? (?:say|said)|may have|might have|could potentially|as early as|not aware|political scientists?|observers|rated|ranked|reportedly|anonym\w+)\b/i;
 
 /** What is still to come, as a source states it. "Would" and "planned to" are the past's future. */
 const NEXT =

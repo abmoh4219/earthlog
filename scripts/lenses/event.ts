@@ -20,7 +20,7 @@ const SAME = new Map(
   ban banned bar barred halt halted block blocked
   truce ceasefire
   blast explosion bomb bomber bombing
-  attack attacked strike struck raid assault hit
+  attack attacked strike struck raid assault hit pummel pummels pound pounds batter batters
   injure injured wound wounded hurt
   crash crashed crashes
   stampede stampedes crush
@@ -38,11 +38,16 @@ const SAME = new Map(
   level square
   raise raises raised hike hikes hiked increase increases increased
   split divide divides rift widen widens
-  celebrate celebrates hail hails cheer cheers
+  celebrate celebrates hail hails cheer cheers support supports
   evacuate evacuated evacuation evacuations
   repair repairs fix fixes restore restores
   iss space station
   exile hiding
+  top highest
+  held hold holds
+  show shows screen screens release premiere
+  row dispute feud
+  cancel cancelled delay delayed postpone postponed
   fighting violence battle battles clash clashes
   pope leo xiv
   enthrone enthrones throne`
@@ -62,7 +67,7 @@ const GENERIC = new Set(
   include according show find know big major high top old young january february march april may june
   july august september october november december monday tuesday wednesday thursday friday saturday
   sunday morning evening night yesterday statement announce plan leave remain continue follow
-  long target become highest 2nd 3rd named get tag island neighborhood neighbourhood conduct
+  while ahead issue long target carry despite due decade tells told become highest 2nd 3rd named get tag island neighborhood neighbourhood conduct
   christmas eve foreign leader confirm confirmed alleged suspected reported toll count region area near around occur occurred completely totally fully`
     .split(/\s+/)
     .map(stem),
@@ -112,7 +117,8 @@ export function reader(countries: Country[]): (text: string) => Tokens {
     const what = new Set(
       words(rest.join(" "))
         .map((w) => SAME.get(w) ?? w)
-        .filter((w) => !GENERIC.has(w)),
+        // A year is in every other headline of a December.
+        .filter((w) => !GENERIC.has(w) && !/^20\d\d$/.test(w)),
     );
     return { what, where };
   };
@@ -351,6 +357,10 @@ const ONGOING = /\b(?:ongoing|under ?way|still missing|continues?|missing)\b/i;
 export const REACTION =
   /\b(?:condemn(?:s|ed)?|urges?|warn(?:s|ed)?|mourns?|hails?|slams?|concerns?|(?<!-)threat(?:s|ens?|ened)?|vows?|backs?|supports?|march(?:es)?|protests?|rall(?:y|ies)|celebrates?|blames?|accuses?|calls? (?:for|on)|defends?)\b/i;
 
+/** "Only survivor of the crash is dead": every earlier count of the dead is out of date. */
+const LAST_SURVIVOR =
+  /\b(?:only|sole|last|lone)(?: remaining)? survivor\b.*\b(?:dies|died|dead|death)\b|\b(?:death of|dies?:?) (?:the )?(?:only|sole|last|lone) survivor\b/i;
+
 /** Who the dead were: with a country not named yet, "Ukrainian pilot" is a fact of its own. */
 const VICTIM =
   /\b(?:pilots?|crew|nationals?|citizens?|tourists?|students?|workers?|migrants?|pilgrims?|children|men|women|couple|family)\b/i;
@@ -359,18 +369,15 @@ const VICTIM =
 const article = (text: string) => text.replace(/\ba (?=(?!eu)[aei][a-z])/gi, "an ");
 
 const HOUR = 3_600_000;
-const day = (t: string) => t.slice(0, 10);
-const dayMonth = (t: string) =>
-  new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
 const outletName = (id: string) => outletById(id)?.name ?? id;
 
 /** "Ukrainian pilot killed – Keyamo" → "…, according to Keyamo": who said it, in words. */
 export function statement(headline: string): string {
   return tidy(cleanTitle(headline))
     .replace(
-      /\s+[–—-]\s+(Police|(?:[a-z]+ )?(?:minister|president|mayor|officials?))$/,
+      /\s+[–—-]\s+(Police|(?:[a-z]+ )?(?:[Mm]inister|president|mayor|[Oo]fficials?))$/,
       (_, who) =>
-        `, according to ${who === "Police" ? "police" : /s$/.test(who) ? who : `the ${who}`}`,
+        `, according to ${who === "Police" ? "police" : `${/s$/.test(who) ? "" : "the "}${who.toLowerCase()}`}`,
     )
     .replace(/\s+[–—-]\s+((?:[a-z]+-)?\p{Lu}[\p{L}'’.-]*(?: [\p{L}'’.-]+){0,3})$/u, (m, who) =>
       /\b(?:is|are|was|kills?|dies?|dead|reports?|live)\b/i.test(who) ? m : `, according to ${who}`,
@@ -383,18 +390,20 @@ const leans = (headline: string) =>
   statement(headline).length < tidy(headline).length - 2 &&
   /\b(?:it|its|he|she|they|them|their|his|her)\b/i.test(statement(headline));
 
-/** A headline as a caption: what it says, and which outlet said it when. */
-function caption(r: Report, filmDay: string, timed: boolean): Caption | undefined {
-  const when = day(r.t) === filmDay ? "" : `, ${dayMonth(r.t)}`;
-  const by = `${outletName(r.outlet)}${when}${timed ? `, ${r.t.slice(11, 16)} UTC` : ""}`;
+/**
+ * A headline as a caption: what it says. Who said it, and when, is the line under it on screen,
+ * made from what it cites (src/player/source-line.ts).
+ */
+function caption(r: Report): Caption | undefined {
   // "Owerri Plane Crash - Four Dead As Faan Confirms …" is no sentence a narrator says, and
-  // which of its capitals are names can't be known: it is quoted as the headline it is. So is
-  // one that passes a judgement: it is the outlet's, not ours (neutral.ts).
+  // which of its capitals are names can't be known: it is quoted as the headline it is. One
+  // that passes a judgement is quoted too, and says whose it is in the sentence itself
+  // (neutral.ts).
   const text = isLoaded(r.title)
-    ? `${by}: ${quoted(tidy(cleanTitle(r.title)))}`
+    ? `${outletName(r.outlet)}: ${quoted(tidy(cleanTitle(r.title)))}`
     : isTitleCase(r.title)
-      ? `${by}: “${tidy(r.title).replace(/^[\p{Lu}][\p{L} -]{2,24}: /u, "")}”`
-      : `${statement(r.title)} (${by}).`;
+      ? `“${tidy(r.title).replace(/^[\p{Lu}][\p{L} -]{2,24}: /u, "")}”`
+      : `${statement(r.title)}.`;
   return text.length <= MAX_CAPTION ? { text, cites: [r.evidence], t: r.t } : undefined;
 }
 
@@ -410,12 +419,14 @@ export interface Telling {
   /** What the event is, for checking that another text is about it. */
   core: Tokens;
   told: Set<string>;
+  /** The opening tells how many died, or that the last survivor did: no other source may. */
+  counted: boolean;
+  /** The last survivor has died: what is written about a survivor is out of date. */
+  noneLeft: boolean;
 }
 
 export interface TellInput {
   title: string;
-  /** The film's day (YYYY-MM-DD). */
-  date: string;
   /** Strikes on two days are two events; a flood or a trial runs for days. */
   attacks: boolean;
   reports: Report[];
@@ -428,9 +439,50 @@ export interface TellInput {
   unclear?: ((headline: string) => boolean) | undefined;
 }
 
+const NUMBER = new RegExp(String.raw`\b(?:\d[\d,.]*|${NUMBERS.join("|")})\b`, "gi");
+/** The numbers a text gives, "three" and "3" alike. */
+const numbersIn = (text: string) =>
+  new Set(
+    (text.match(NUMBER) ?? []).map((n) => {
+      const word = NUMBERS.indexOf(n.toLowerCase()) + 1;
+      return word ? String(word) : n.replace(/[,.]+$|,/g, "");
+    }),
+  );
+const DENIES = /\b(?:not|no|never|without|den(?:y|ies|ied)|rejects?|can['’]t|cannot)\b/i;
+
+/** Every word of a headline, everyday ones too, with words for one thing folded. */
+const plainWords = (title: string) => words(title).map((w) => SAME.get(w) ?? w);
+
+/** The names in a headline: "Rubio", "Dalai", "Lama". Countries are compared by code. */
+const named = (f: { text: string; says: Tokens }) =>
+  isTitleCase(f.text)
+    ? []
+    : [...f.text.matchAll(/(?<=[\p{L}\d,'’”] )["'‘“]?(\p{Lu}[\p{L}]{2,})/gu)]
+        .map((m) => stem((m[1] ?? "").toLowerCase()))
+        .filter((w) => f.says.what.has(w));
+
+/**
+ * Whether a report says what a caption says, so it can stand beside its source: three quarters
+ * of the caption's words, every name, country and number in it, and the same yes or no.
+ */
+function backs(x: { text: string; says: Tokens }, f: { text: string; says: Tokens }): boolean {
+  const theirs = new Set(plainWords(x.text));
+  const mine = [...new Set(plainWords(f.text))];
+  const same = mine.filter((w) => theirs.has(w)).length;
+  const numbers = numbersIn(x.text);
+  return (
+    same >= 3 &&
+    same * 4 >= mine.length * 3 &&
+    named(f).every((w) => theirs.has(w)) &&
+    [...f.says.where].every((c) => x.says.where.has(c)) &&
+    [...numbersIn(f.text)].every((n) => numbers.has(n)) &&
+    DENIES.test(x.text) === DENIES.test(f.text)
+  );
+}
+
 /** The event's facts, or undefined when no report states what happened. */
 export function tellEvent(input: TellInput): Telling | undefined {
-  const { title, date, attacks, reports, items = [], place, read, max = 5, unclear } = input;
+  const { title, attacks, reports, items = [], place, read, max = 5, unclear } = input;
   const own = cleanTitle(title);
   if (YEAR_REVIEW.test(own)) return undefined;
   const base = read(own);
@@ -473,7 +525,9 @@ export function tellEvent(input: TellInput): Telling | undefined {
   // The newest toll is the current one: a count of the dead is told once, never an old one.
   const tolls = pool.filter((x) => x.toll !== undefined && !x.several);
   const deadly = tolls.length * 3 >= pool.length || deathToll(own) !== undefined;
-  const last = deadly ? tolls.at(-1) : undefined;
+  // Once the last survivor has died, that report opens the film and no older count is told.
+  const gone = pool.filter((x) => LAST_SURVIVOR.test(x.text));
+  const last = deadly && !gone.length ? tolls.at(-1) : undefined;
   const weight = (x: Fact) =>
     pool.reduce((n, y) => n + (y === x ? 0 : shared(x.tokens, y.tokens)), 0) /
     Math.max(4, x.tokens.what.size);
@@ -492,12 +546,13 @@ export function tellEvent(input: TellInput): Telling | undefined {
   // Only reactions lately: the story's own title is what they are about, when it is a report.
   const titled = pool.findLast((x) => x.text === own && !AHEAD.test(x.text));
   const first =
+    best(gone) ??
     (last && best(tolls.filter((x) => x.toll === last.toll))) ??
     best(events) ??
     titled ??
     best(done.length ? done : recent) ??
     newest;
-  const opened = caption(first.r, date, !!last);
+  const opened = caption(first.r);
   if (!opened) return undefined;
 
   const core: Tokens = {
@@ -517,7 +572,7 @@ export function tellEvent(input: TellInput): Telling | undefined {
       ? 1
       : 0;
   const item = items
-    .filter((i) => !isLoaded(i.text))
+    .filter((i) => !isLoaded(i.text) && !(gone.length && /\b(?:surviv|injur|killed)/i.test(i.text)))
     .filter((i) => i.text.length <= MAX_CAPTION - 40 && !otherOrdinal(i.text, own))
     .map((i) => ({ i, tokens: read(i.text) }))
     .filter((x) => !attacks || Math.abs(Date.parse(x.i.date) + 12 * HOUR - first.t) <= 36 * HOUR)
@@ -541,9 +596,8 @@ export function tellEvent(input: TellInput): Telling | undefined {
   let opening: Caption = { ...opened, t: since };
   const chosen: Caption[] = [];
   if (item) {
-    const by = `${item.i.source}, ${dayMonth(item.i.date)}`;
     opening = {
-      text: `${article(tidy(item.i.text)).replace(/\.$/, "")} (${by}).`,
+      text: `${article(tidy(item.i.text)).replace(/\.$/, "")}.`,
       cites: [item.i.id],
       t: since,
     };
@@ -564,14 +618,24 @@ export function tellEvent(input: TellInput): Telling | undefined {
     (x.toll !== undefined && !x.several && !victim(x)) ||
     // An early report of the injured only, once the dead are counted.
     (last && x.toll === undefined && /\b(?:injur|wound)/i.test(x.text)) ||
+    (gone.length > 0 && /\bsurviv|\bresc?u/i.test(x.text)) ||
     (last && ONGOING.test(x.text) && x.t < last.t && x.toll === undefined) ||
     (AHEAD.test(x.text) && newest.t - x.t > 6 * HOUR) ||
     (attacks && Math.abs(x.t - first.t) > 24 * HOUR);
-  /** Every word of the headlines told so far, for counting a headline's new ones. */
-  const plainWords = (title: string) => words(title).map((w) => SAME.get(w) ?? w);
   const heard = new Set(plainWords(first.r.title));
+  /** What each caption so far tells, to know which one a later report repeats. */
+  const facts: { caption: Caption; outlet: string; text: string; says: Tokens }[] = [];
   const again = (x: Fact) =>
-    isRepeat(x.says, told, plainWords(x.text).filter((w) => !heard.has(w)).length);
+    isRepeat(x.says, told, plainWords(x.text).filter((w) => !heard.has(w)).length) ||
+    // Somebody dies once: "Philomena Lee dies" adds nothing to how another outlet said it.
+    (x.says.what.has("die") &&
+      facts.some((f) => f.says.what.has("die") && shared(f.says, x.says) >= 2.5));
+  facts.push({
+    caption: opening,
+    outlet: item ? "" : first.r.outlet,
+    text: item ? item.i.text : first.text,
+    says: item ? item.tokens : first.says,
+  });
   // Every report is looked at once: it leaves the pool whether it becomes a caption or not, so
   // this ends whatever the headlines hold.
   const left = new Set(pool.filter((x) => (item || x !== first) && !stale(x)));
@@ -592,9 +656,10 @@ export function tellEvent(input: TellInput): Telling | undefined {
       .sort((a, b) => b.score - a.score || b.x.t - a.x.t)[0]?.x;
     if (!next) break;
     left.delete(next);
-    const c = caption(next.r, date, next.toll !== undefined);
+    const c = caption(next.r);
     if (!c) continue;
     chosen.push(c);
+    facts.push({ caption: c, outlet: next.r.outlet, text: next.text, says: next.says });
     // Both readings: an emoji or invisible character stuck to a word hides it from one of them.
     say(next.tokens);
     say(next.says);
@@ -609,8 +674,16 @@ export function tellEvent(input: TellInput): Telling | undefined {
     newest.t - Date.parse(opening.t) > 6 * HOUR &&
     !chosen.some((c) => c.cites[0] === newest.r.evidence)
   ) {
-    const c = caption(newest.r, date, true);
+    const c = caption(newest.r);
     if (c) chosen.push(c);
+  }
+  // Another outlet that says the same is a second source of the caption, not another caption.
+  for (const x of [...pool].reverse()) {
+    if (x === first && !item) continue;
+    if (facts.some((f) => f.caption.cites.includes(x.r.evidence))) continue;
+    const f = facts.find((f) => f.outlet !== x.r.outlet && backs(x, f));
+    const outlets = f && new Set(f.caption.cites.map((c) => c.split(":").slice(0, 2).join(":")));
+    if (f && !outlets?.has(`news:${x.r.outlet}`)) f.caption.cites.push(x.r.evidence);
   }
   chosen.sort((a, b) => a.t.localeCompare(b.t));
   const count = deathToll(own);
@@ -626,5 +699,7 @@ export function tellEvent(input: TellInput): Telling | undefined {
     title: isLoaded(plain) ? quoted(plain) : plain,
     core,
     told,
+    counted: !!last || gone.length > 0,
+    noneLeft: gone.length > 0,
   };
 }
