@@ -3,7 +3,7 @@
 Goal: a stranger sees what just happened in the world, understands it in ten seconds, watches a film to the end, and comes back a few hours later.
 
 **Phase:** 1, fresh and correct news. Phase 0 ended 25 December
-**Paused:** 29 December, 18:53 UTC, at the end of the hour Abdelah set. When he says continue:
+**Working since 30 December, 09:33 local.** news-dev: films stay 72 hours (cause of "moved on" confirmed: each run deleted all earlier films). site-dev: clicks before the globe, fast film opening. globe-dev: Hong Kong always moving, then the volcano. pm: new kinds of film, first "the world answers" (docs/team/design/film-voices.md). His PC: heavy jobs one at a time through a lock.
 
 **First, broken on the live site (Abdelah, 29 December, 22:00 local):**
 - A Now film loads forever, then says "This film has moved on" (/now/film?id=471c7d2ae5da). Cause not confirmed; suspect links to films a later run removed, perhaps more since the new rules make fewer films. No story may link to a film that isn't there.
