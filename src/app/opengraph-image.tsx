@@ -5,15 +5,15 @@ import { CARD, card } from "@/lib/og";
 
 export const size = CARD;
 export const contentType = "image/png";
-export const alt = "Earthlog: yesterday's world, explained in 3D";
+export const alt = "Earthlog: the news, where it happened, in 3D";
 
 export default async function Image() {
   const date = (await listEditions())[0];
   const e = date ? await loadEdition(date) : undefined;
   return card({
-    eyebrow: "A new edition every morning",
-    title: "Yesterday's world, explained in 3D.",
-    note: "Each story gets the analysis its kind deserves.",
+    eyebrow: "New stories every half hour",
+    title: "The news, where it happened, in 3D.",
+    note: "Every sentence links to its source.",
     points: (e?.stories ?? []).flatMap((s) =>
       s.place ? [{ lon: s.place.lon, lat: s.place.lat }] : [],
     ),

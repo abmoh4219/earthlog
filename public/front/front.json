@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "newyork",
+      "model": "newyork.json",
+      "still": "newyork.webp",
+      "place": "New York",
+      "spot": "United Nations headquarters",
+      "zone": "America/New_York",
+      "flag": null,
+      "grave": false,
+      "headline": "UN Security Council members condemn US strikes on Cuba",
+      "sentence": "Most did so at an emergency meeting on Tuesday, held at Cuba’s request. The US ambassador said Trump was right to order the strikes.",
+      "at": "2026-12-29T20:05:00Z",
+      "action": {
+        "label": "Watch how the world answered",
+        "href": "/film/the-world-answers"
+      },
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "quote": "speaks during an emergency meeting of the United Nations Security Council at United Nations headquarters on Tuesday. … Members of the United Nations Security Council largely condemned U.S. strikes on Cuba during an emergency meeting Tuesday held at Cuba's request. … Mike Waltz, the U.S. Ambassador to the U.N., insisted that President Trump \"was damn right\" to order the precision strikes"
+      },
+      "now": ["1bd3d3f11364"],
+      "shot": {
+        "eye": [930, 250, 420],
+        "target": [-260, 95, -60],
+        "look": {
+          "land": "#8c887e",
+          "green": "#5f7446",
+          "wood": "#4b5d3a",
+          "water": "#34454a",
+          "road": "#55575a",
+          "edge": "#a7a297",
+          "tints": ["#8d6250", "#b3a48f", "#9a9a97", "#c2bbae"],
+          "roofs": ["#5f5f60", "#8c8a85", "#74675d"]
+        },
+        "typicalHeight": 14
+      }
+    },
+    {
+      "id": "ulaanbaatar",
+      "model": "ulaanbaatar.json",
+      "still": "ulaanbaatar.webp",
+      "place": "Ulaanbaatar",
+      "spot": "Gandantegchinlen monastery, Mongolia",
+      "zone": "Asia/Ulaanbaatar",
+      "flag": "MN",
+      "grave": false,
+      "headline": "An 11-year-old boy becomes Mongolia’s highest Buddhist leader",
+      "sentence": "He was enthroned on Tuesday at a monastery in the capital. China urged Mongolia to “resist interference”.",
+      "at": "2026-12-30T02:07:07Z",
+      "action": {
+        "label": "Watch the film",
+        "href": "/now/film?id=a5ab4f6865fe"
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+        "quote": "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar. … He was enthroned on Tuesday … In a warning on Tuesday, Beijing urged Mongolia to respect China's position and \"resist interference\". … During the ceremony at the Gandantegchinlen monastery"
+      },
+      "now": ["a5ab4f6865fe"],
+      "shot": {
+        "eye": [760, 250, 1000],
+        "target": [-120, 60, -40],
+        "look": {
+          "land": "#a39c90",
+          "green": "#8f8a6d",
+          "wood": "#6d6a4e",
+          "water": "#34454a",
+          "road": "#55575a",
+          "edge": "#a7a297",
+          "tints": ["#c9c0b0", "#a98b72", "#b7b4ae", "#8f7565"],
+          "roofs": ["#d9dadb", "#b9b6b0", "#7c5a4c"]
+        },
+        "typicalHeight": 6
+      }
+    },
+    {
+      "id": "kyiv",
+      "model": "kyiv.json",
+      "still": "kyiv.webp",
+      "place": "Kyiv",
+      "spot": "Ukraine",
+      "zone": "Europe/Kyiv",
+      "flag": null,
+      "grave": true,
+      "headline": "Russia attacks Kyiv hours before a New Year ceasefire",
+      "sentence": "The city’s military administration says three people were injured. In neighbouring Boryspil one person was killed, the region’s administration says.",
+      "at": "2026-12-30T10:42:59Z",
+      "action": {
+        "label": "Watch the film",
+        "href": "/now/film?id=441bf0b2e098"
+      },
+      "source": {
+        "name": "DW",
+        "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087",
+        "quote": "Russia launched a new air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. … The city's military administration said three people were injured. … One person was killed and another injured in the neighboring city of Boryspil, according to the Kyiv region military administration."
+      },
+      "now": ["441bf0b2e098"],
+      "shot": {
+        "eye": [780, 250, 560],
+        "target": [-80, 40, -40],
+        "look": {
+          "land": "#8c887e",
+          "green": "#5f7446",
+          "wood": "#4b5d3a",
+          "water": "#34454a",
+          "road": "#55575a",
+          "edge": "#a7a297",
+          "tints": ["#c5b48e", "#b9a58a", "#a9a59b", "#cbbfa6"],
+          "roofs": ["#6b7a6c", "#77716a", "#8a5b4a"]
+        },
+        "typicalHeight": 15
+      }
+    },
+    {
+      "id": "tucson",
+      "model": "tucson.json",
+      "still": "tucson.webp",
+      "place": "Tucson",
+      "spot": "International Airport, Arizona",
+      "zone": "America/Phoenix",
+      "flag": "US",
+      "grave": false,
+      "headline": "Two F-16 fighter jets collide while taxiing",
+      "sentence": "The first had been told to stop and the second hit its tail, the American aviation authority says. The jets are Taiwan’s; its air force says both pilots are unhurt.",
+      "at": "2026-12-30T04:37:12Z",
+      "action": {
+        "label": "Read the report",
+        "href": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757"
+      },
+      "source": {
+        "name": "DW",
+        "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757",
+        "quote": "Two Taiwanese F-16 fighter jets collided on the ground at Tucson International Airport during a training exercise on Tuesday. … Taiwan's Air Force said the pilots, who were undergoing training in the US air base at the time of the incident, escaped uninjured. … The Federal Aviation Administration (FAA) said the collision occurred while the two aircraft were taxiing. … \"An air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail,\" the FAA said."
+      },
+      "now": ["28c5f93e9a87"],
+      "shot": {
+        "eye": [760, 210, -860],
+        "target": [60, 0, 40],
+        "look": {
+          "land": "#a8937a",
+          "green": "#87875f",
+          "wood": "#6f7250",
+          "water": "#34454a",
+          "road": "#55575a",
+          "edge": "#a7a297",
+          "tints": ["#c9b496", "#b99f82", "#d0c6b5", "#a8a29a"],
+          "roofs": ["#d5d0c6", "#bdb5a8", "#9a8f82"]
+        },
+        "typicalHeight": 6
+      }
+    },
+    {
+      "id": "havana",
+      "model": "havana.json",
+      "still": "havana.webp",
+      "place": "Havana",
+      "spot": "Cuba",
+      "zone": "America/Havana",
+      "flag": null,
+      "grave": true,
+      "headline": "US and Cuba are in daily talks, Trump says",
+      "sentence": "He gave no details. American strikes hit a shipyard in Havana two days ago, and the UN chief says they broke international law.",
+      "at": "2026-12-30T07:34:28Z",
+      "action": {
+        "label": "Watch the film",
+        "href": "/film/the-world-answers"
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+        "quote": "Donald Trump has said the US is communicating regularly with Cuban officials, two days after American strikes on the island which have drawn fierce international criticism. … Trump said Secretary of State Marco Rubio was discussing US terms with Cuban figures, without giving details. He said Rubio was holding \"extremely good talks\" on a \"daily basis, an hourly basis\" … UN chief Guterres said the strikes were in \"violation of international law\". … US forces had launched \"a precision strike\" on a shipyard in Havana"
+      },
+      "now": ["b2e6a1207636"],
+      "shot": {
+        "eye": [900, 250, -640],
+        "target": [-220, 20, 60],
+        "look": {
+          "land": "#8c887e",
+          "green": "#5f7446",
+          "wood": "#4b5d3a",
+          "water": "#34454a",
+          "road": "#55575a",
+          "edge": "#a7a297",
+          "tints": ["#cdb48f", "#b98f78", "#9fb0ab", "#d3c7b0"],
+          "roofs": ["#a78f7b", "#94897c", "#b5a896"]
+        },
+        "typicalHeight": 11
+      }
+    }
+  ]
+}

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const film = filmById((await params).id);
   if (!film) return {};
   // Unlisted for now: reachable by its address only.
-  return { title: film.title, description: film.summary, robots: { index: false } };
+  return { title: film.title, description: film.summary };
 }
 
 export default async function FilmPage({ params }: Props) {

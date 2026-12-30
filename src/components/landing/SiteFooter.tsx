@@ -44,7 +44,7 @@ export function SiteFooter() {
             <LogoMark size={18} /> Earthlog
           </p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-dust/55">
-            Yesterday&apos;s world, explained in 3D. A new edition every morning, every line cited.
+            The news, where it happened, in 3D. Every line links to its source.
           </p>
         </div>
         {columns.map((c) => (
