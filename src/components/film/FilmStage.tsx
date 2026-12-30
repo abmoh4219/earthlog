@@ -38,6 +38,9 @@ export interface FilmCover {
   title: string;
   /** Kind, place, time, outlets: what is known before the film is here. */
   line?: string;
+  /** The film's first caption and how it was made, so the page opens with them. */
+  first?: Beat;
+  made?: Scene["generatedBy"];
 }
 
 type Phase = "waiting" | "live" | "late" | "impossible";
@@ -174,7 +177,8 @@ export function FilmStage({
   }, [phase, uncovered, reading, listing, wantPlay, start]);
 
   const showText = reading || phase === "impossible";
-  const shown = story?.beats[Math.min(line, beats - 1)];
+  const shown = story ? story.beats[Math.min(line, beats - 1)] : cover.first;
+  const made = story?.generatedBy ?? cover.made;
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-void">
@@ -214,10 +218,10 @@ export function FilmStage({
               <p className="mt-1.5 text-sm text-dust/70 md:text-base">
                 {story?.subtitle ?? cover.line}
               </p>
-              {story && (
+              {made && (
                 <p className="mt-1 text-xs font-medium text-dust/70">
-                  Made {dayTime(story.generatedBy.at)}
-                  {story.generatedBy.method === "claude" && ` · ${AI_LABEL}`}
+                  Made {dayTime(made.at)}
+                  {made.method === "claude" && ` · ${AI_LABEL}`}
                 </p>
               )}
             </header>

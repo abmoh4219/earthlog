@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArchiveFilm } from "@/components/film/ArchiveFilm";
-import { FilmStage } from "@/components/film/FilmStage";
+import { LoadedFilm } from "@/components/film/LoadedFilm";
 import {
   listEditions,
   listLocalFilms,
@@ -10,7 +9,9 @@ import {
   loadEdition,
   loadStoryBundle,
 } from "@/lib/bundles";
+import { coverOf } from "@/player/cover";
 import { archivedFilmUrl } from "@/scene/archive";
+import { siteFilmUrl } from "@/scene/embed";
 import { followKey } from "@/scene/follow";
 
 // Every story film is pre-rendered at build time; unknown ones are a 404.
@@ -60,7 +61,8 @@ export default async function StoryPage({ params }: Props) {
     const archive = await loadArchive(date);
     if (!archive) notFound();
     return (
-      <ArchiveFilm
+      <LoadedFilm
+        archived
         url={archivedFilmUrl(archive.base, date, slug)}
         cover={cover}
         back={back}
@@ -68,6 +70,15 @@ export default async function StoryPage({ params }: Props) {
       />
     );
   }
-  const bundle = await loadStoryBundle(date, slug);
-  return <FilmStage cover={cover} bundle={bundle} back={back} follow={follow} />;
+  // Read here too, so a malformed film fails the build and not the visitor.
+  const { scene } = await loadStoryBundle(date, slug);
+  return (
+    <LoadedFilm
+      url={siteFilmUrl({ date, slug })}
+      layers={scene.layers.map((l) => l.file)}
+      cover={coverOf(scene)}
+      back={back}
+      follow={follow}
+    />
+  );
 }

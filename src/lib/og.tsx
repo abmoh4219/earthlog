@@ -3,7 +3,9 @@
 // (OFL), because Satori reads TTF and the serif ships only as WOFF2. The map is drawn from
 // Earthlog's own country outlines (Natural Earth, public domain).
 import "server-only";
+import { realpathSync } from "node:fs";
 import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { z } from "zod";
@@ -81,11 +83,34 @@ export interface CardInput {
   points: { lon: number; lat: number }[];
 }
 
-export async function card(input: CardInput): Promise<ImageResponse> {
+/** What card() answers with: pages declare it in their link preview tags. */
+export const CARD_TYPE = "image/jpeg";
+
+// sharp comes with Next itself, so it is found from there and not listed as our own dependency.
+const NextSharp = z.custom<(input: Uint8Array) => Sharp>((v) => typeof v === "function");
+interface Sharp {
+  jpeg(options: { quality: number; mozjpeg: boolean; chromaSubsampling: string }): Sharp;
+  toBuffer(): Promise<Buffer>;
+}
+let sharp: ((input: Uint8Array) => Sharp) | undefined;
+
+/** The card as a JPEG: a third of the PNG that next/og draws. Full colour detail keeps the
+ * small letters clean. */
+async function shrink(image: ImageResponse): Promise<Response> {
+  sharp ??= NextSharp.parse(
+    createRequire(realpathSync(join(process.cwd(), "node_modules/next/package.json")))("sharp"),
+  );
+  const jpeg = await sharp(new Uint8Array(await image.arrayBuffer()))
+    .jpeg({ quality: 75, mozjpeg: true, chromaSubsampling: "4:4:4" })
+    .toBuffer();
+  return new Response(new Uint8Array(jpeg), { headers: { "content-type": CARD_TYPE } });
+}
+
+export async function card(input: CardInput): Promise<Response> {
   const [path, fontList] = await Promise.all([world(), loadFonts()]);
   const title = input.title.length > 110 ? `${input.title.slice(0, 107)}…` : input.title;
   const size = title.length > 70 ? 54 : title.length > 40 ? 64 : 76;
-  return new ImageResponse(
+  const image = new ImageResponse(
     <div
       style={{
         width: "100%",
@@ -207,4 +232,5 @@ export async function card(input: CardInput): Promise<ImageResponse> {
     </div>,
     { ...CARD, fonts: fontList },
   );
+  return shrink(image);
 }

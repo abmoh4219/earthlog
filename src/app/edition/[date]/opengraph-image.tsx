@@ -1,9 +1,9 @@
 // An edition's share card (ADR-0026): the day, its lead story, every placed story on the map.
 import { listEditions, loadEdition } from "@/lib/bundles";
-import { CARD, card } from "@/lib/og";
+import { CARD, CARD_TYPE, card } from "@/lib/og";
 
 export const size = CARD;
-export const contentType = "image/png";
+export const contentType = CARD_TYPE;
 export const alt = "An Earthlog edition";
 export const dynamicParams = false;
 

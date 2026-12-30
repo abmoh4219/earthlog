@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { FilmStage } from "@/components/film/FilmStage";
+import { LoadedFilm } from "@/components/film/LoadedFilm";
 import { loadBundle, loadIndex } from "@/lib/bundles";
+import { coverOf } from "@/player/cover";
 
 // Every replay is pre-rendered at build time; unknown IDs are a 404.
 export const dynamicParams = false;
@@ -28,12 +29,13 @@ export default async function ReplayPage({ params }: Props) {
   const { id } = await params;
   const index = await loadIndex();
   if (!index.some((e) => e.id === id)) notFound();
-  const bundle = await loadBundle(id);
+  // Read here too, so a malformed replay fails the build and not the visitor.
+  const { scene } = await loadBundle(id);
   return (
-    <FilmStage
-      cover={{ title: bundle.scene.title, line: bundle.scene.subtitle }}
-      bundle={bundle}
-      back={undefined}
+    <LoadedFilm
+      url={`/scenes/${id}/`}
+      layers={scene.layers.map((l) => l.file)}
+      cover={coverOf(scene)}
     />
   );
 }

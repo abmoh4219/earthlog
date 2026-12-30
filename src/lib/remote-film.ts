@@ -80,9 +80,3 @@ export async function openRemoteFilm(
   }
   return { failed: "network" };
 }
-
-/** The film, or nothing: for callers that treat every failure alike. */
-export async function loadRemoteFilm(bases: string[]): Promise<SceneBundle | undefined> {
-  const result = await openRemoteFilm(bases);
-  return "bundle" in result ? result.bundle : undefined;
-}

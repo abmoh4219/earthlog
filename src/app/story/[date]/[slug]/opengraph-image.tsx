@@ -1,10 +1,10 @@
 // The story film's share card (ADR-0026), made at build time.
 import { listEditions, listStoryFilms, loadEdition } from "@/lib/bundles";
-import { CARD, card } from "@/lib/og";
+import { CARD, CARD_TYPE, card } from "@/lib/og";
 import { LENS_INFO } from "@/scene/edition";
 
 export const size = CARD;
-export const contentType = "image/png";
+export const contentType = CARD_TYPE;
 export const alt = "An Earthlog story film";
 export const dynamicParams = false;
 

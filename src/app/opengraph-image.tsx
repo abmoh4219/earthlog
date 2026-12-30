@@ -1,10 +1,10 @@
 // The site's share card (ADR-0026), also used by pages without their own: the latest
 // edition's stories on the map.
 import { listEditions, loadEdition } from "@/lib/bundles";
-import { CARD, card } from "@/lib/og";
+import { CARD, CARD_TYPE, card } from "@/lib/og";
 
 export const size = CARD;
-export const contentType = "image/png";
+export const contentType = CARD_TYPE;
 export const alt = "Earthlog: the news, where it happened, in 3D";
 
 export default async function Image() {
