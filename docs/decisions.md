@@ -857,3 +857,23 @@ The old front page explained Earthlog in nine sections and showed a globe. Abdel
 ### Cost
 
 Up to 700 KB per place, loaded after the text. Weak devices keep a still picture. Cesium is no longer on the front page.
+
+## ADR-0034: Two small open models help the news job connect and check
+
+Status: accepted (30 December 2026; approved by Abdelah)
+
+### Context
+
+The news job matches words. It splits one event into several stories, repeats a headline as if it were a second fact, and can't tell whether a caption follows from its source. Paid AI is out (no money, no key). Measurements and plan: `docs/team/design/story-machine.md`.
+
+### Decision
+
+- Two open models run inside the news job on GitHub's free computers: `all-MiniLM-L6-v2` (compares meaning) and `nli-deberta-v3-xsmall` (does this source support this sentence?). Both Apache-2.0. Never in the site, never for a visitor.
+- **They propose and they stop; they never write and never approve.** Grouping needs our own rules of place, time and numbers as well. The judge starts in report-only mode. Later it may refuse a sentence, never let one through that the validator refuses.
+- The models are optional: if one is missing or fails, the job runs as before.
+- Their code and dependency live in `scripts/brain/` with its own `package.json`, so the site's install and Vercel's build don't grow. Models are pinned to an exact revision and checked by hash.
+- When a model changes what visitors see, "How it works" says so.
+
+### Cost
+
+487 MB installed and 110 MB of models, kept in the job's cache. Some seconds per run. Small models make mistakes both ways, so every step goes live only after it beats today's result on stories labelled by hand.

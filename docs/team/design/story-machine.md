@@ -1,6 +1,6 @@
 # The story machine
 
-Status: **proposal, waiting for Abdelah** (30 December 2026). He asked for story engineering as impressive as the 3D. It extends docs/team/design/story-engine.md (official numbers) and docs/team/design/analysis.md (the six questions).
+Status: accepted, ADR-0034 (30 December 2026). He asked for story engineering as impressive as the 3D. It extends docs/team/design/story-engine.md (official numbers) and docs/team/design/analysis.md (the six questions).
 
 **The idea:** today our code matches words. Small open models, free to download, compare meaning. They run in the news job on GitHub's computers (4 processors, 16 GB, free and unlimited for public repositories: https://docs.github.com/en/actions/reference/runners/github-hosted-runners). No key, no bill, nothing runs for visitors.
 
