@@ -63,3 +63,12 @@ Protomaps' daily OpenStreetMap build, by cutting out the area with range request
 ## After that
 
 The news job picks the stories and bakes their places itself, writing both to the `now-data` branch. Until it does, `front.json` is hand-made and the page falls back to Now when it is a day old.
+
+Not started yet (paused by Abdelah, 30 December, 16:50 local). The brief:
+
+- **Choose:** a pure, tested function takes at most 5 stories from Now, in Now's order, never two about one event or place. Only a city or spot the headlines support as where it happened; never the outlet's city, never a country's centre or a guessed capital. Fewer stories beat a wrong place.
+- **Words:** an outlet's own headline word for word, with the quote it rests on. The second sentence is another outlet's different headline, or nothing. The button opens the story's film, else its report.
+- **Care:** deaths, attacks and war are grave and get no flag; no names of private people tied to crime or death, never a minor's.
+- **Places:** Protomaps discourages hotlinking its builds (https://docs.protomaps.com/basemaps/downloads, read 30 December) and names a mirror on Source Cooperative, whose terms and range requests still need checking. Bake each place once, keep it on `now-data`, reuse it, at most 2 new ones per run, drop the oldest above a size limit. A failed bake never fails the news.
+- **Shot:** computed for any city, never starting inside a building or hill.
+- **Page:** fresh hand-made stories first, then the job's, at most 5. The first paint must not get slower.

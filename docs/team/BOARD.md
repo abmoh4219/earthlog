@@ -3,7 +3,9 @@
 Goal: a stranger sees what just happened in the world, understands it in ten seconds, watches a film to the end, and comes back a few hours later.
 
 **Phase:** 1, fresh and correct news. Phase 0 ended 25 December
-**Working since 30 December, 09:33 local.** news-dev: films stay 72 hours (cause of "moved on" confirmed: each run deleted all earlier films). site-dev: clicks before the globe, fast film opening. globe-dev: Hong Kong always moving, then the volcano. pm: new kinds of film, first "the world answers" (docs/team/design/film-voices.md). His PC: heavy jobs one at a time through a lock.
+**Paused by Abdelah, 30 December, 16:50 local.** Nothing is unfinished in the code; no agents run. Live since 13:47 UTC (45b74d4): the new front page with five real cities, source lines, and the caption judge in the news job (report only, first run: 79 captions, none flagged).
+**Resume here, one agent at a time:** (1) the news job chooses the front stories and bakes their cities (docs/team/design/front-page.md, "After that"). The five hand-picked ones leave the page 24 hours after their reports, from 20:05 UTC on 30 December; after that the page falls back to Now without 3D. (2) Connect reports by meaning (notes: .cache/engine/brain/step3.md). (3) The Somalia analysis film (docs/team/design/analysis.md).
+**Earlier today:** news-dev: films stay 72 hours (cause of "moved on" confirmed: each run deleted all earlier films). site-dev: clicks before the globe, fast film opening. globe-dev: Hong Kong always moving, then the volcano. pm: new kinds of film, first "the world answers" (docs/team/design/film-voices.md). His PC: heavy jobs one at a time through a lock.
 
 **First, broken on the live site (Abdelah, 29 December, 22:00 local):**
 - A Now film loads forever, then says "This film has moved on" (/now/film?id=471c7d2ae5da). Cause not confirmed; suspect links to films a later run removed, perhaps more since the new rules make fewer films. No story may link to a film that isn't there.
