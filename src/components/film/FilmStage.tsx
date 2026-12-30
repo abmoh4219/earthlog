@@ -4,19 +4,21 @@
 // the whole text to read are on screen at once, while the 3D player starts behind them. When
 // the player runs, this cover fades and the film is there. If the 3D never starts, the story
 // is still told.
-import { ArrowUpRight, Play, X } from "lucide-react";
+import { Play, X } from "lucide-react";
 import Link from "next/link";
 import { lazy, type ReactNode, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { cameByClick } from "@/components/Going";
 import { EarthStill } from "@/components/globe/EarthStill";
+import { SourceList, SourceNames } from "@/components/player/Sources";
 import { onGlobeFrame } from "@/globe/frames";
 import { dayTime } from "@/lib/dates";
 import { whenQuiet } from "@/lib/quiet";
 import { loadCesium, warmUp } from "@/lib/start-globe";
+import { AI_LABEL } from "@/player/ai-label";
+import { earlyLine, sourceLine } from "@/player/source-line";
 import { type SceneBundle, usePlayer } from "@/player/store";
 import type { FollowTarget } from "@/scene/follow";
-import { outletById } from "@/scene/outlets";
-import type { Beat, Evidence, Scene, Source } from "@/scene/schema";
+import type { Beat, Scene } from "@/scene/schema";
 import { ms } from "@/scene/schema";
 
 const player = () => import("@/components/player/Player").then((m) => ({ default: m.Player }));
@@ -69,6 +71,8 @@ export function FilmStage({
   const [phase, setPhase] = useState<Phase>("waiting");
   const [mounted, setMounted] = useState(false);
   const [reading, setReading] = useState(false);
+  /** Someone is looking at a caption's sources: neither the next one nor the film may come. */
+  const [listing, setListing] = useState(false);
   const [uncovered, setUncovered] = useState(false);
   // A press on "Watch the film" was the wish to play it; an address opened by itself was not.
   const [wantPlay, setWantPlay] = useState(cameByClick);
@@ -84,12 +88,12 @@ export function FilmStage({
   const text = story?.beats[line]?.text;
   const told = beats > 0 && line >= beats;
   useEffect(() => {
-    if (!wantPlay || uncovered || reading || text === undefined) return;
+    if (!wantPlay || uncovered || reading || listing || text === undefined) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     // A calm reader's pace: about 15 characters a second, plus a moment to find the line.
     const t = setTimeout(() => setLine((n) => n + 1), 1800 + text.length * 65);
     return () => clearTimeout(t);
-  }, [wantPlay, uncovered, reading, text]);
+  }, [wantPlay, uncovered, reading, listing, text]);
   const lineRef = useRef(0);
   lineRef.current = told ? 0 : line;
 
@@ -165,9 +169,9 @@ export function FilmStage({
 
   // Ready: the film takes over, unless someone is in the middle of reading.
   useEffect(() => {
-    if (phase === "live" && !uncovered && !reading)
+    if (phase === "live" && !uncovered && !reading && !listing)
       start(wantPlay && !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  }, [phase, uncovered, reading, wantPlay, start]);
+  }, [phase, uncovered, reading, listing, wantPlay, start]);
 
   const showText = reading || phase === "impossible";
   const shown = story?.beats[Math.min(line, beats - 1)];
@@ -213,8 +217,7 @@ export function FilmStage({
               {story && (
                 <p className="mt-1 text-xs font-medium text-dust/70">
                   Made {dayTime(story.generatedBy.at)}
-                  {story.generatedBy.method === "claude" &&
-                    " · AI-written narration, every sentence checked against cited data"}
+                  {story.generatedBy.method === "claude" && ` · ${AI_LABEL}`}
                 </p>
               )}
             </header>
@@ -226,7 +229,7 @@ export function FilmStage({
             ) : (
               <div className="mx-auto mt-auto w-full max-w-3xl pb-6 text-center">
                 {shown ? (
-                  <Line key={shown.t} beat={shown} bundle={bundle} large />
+                  <Line key={shown.t} beat={shown} bundle={bundle} large onList={setListing} />
                 ) : (
                   <p className="text-sm text-dust/75">Getting the story…</p>
                 )}
@@ -316,58 +319,34 @@ function Line({
   beat,
   bundle,
   large = false,
+  onList,
 }: {
   beat: Beat;
   bundle: SceneBundle | undefined;
   large?: boolean;
+  /** The list of all sources was opened or closed. */
+  onList?: (open: boolean) => void;
 }) {
-  const sources = sourcesOf(beat, bundle?.evidence, bundle?.sources);
+  const [open, setOpen] = useState(false);
+  const line = bundle ? sourceLine(beat, bundle.evidence, bundle.sources) : earlyLine(beat);
+  const list = (on: boolean) => {
+    setOpen(on);
+    onList?.(on);
+  };
   return (
     <>
       <p
-        className={`text-moon ${large ? "caption-in" : ""} ${large ? "text-[1.4rem] leading-snug font-medium text-balance md:text-3xl" : "text-lg leading-snug"}`}
+        className={`text-moon ${large ? "caption-in text-[1.4rem] leading-snug font-medium text-balance md:text-3xl" : "text-lg leading-snug"}`}
       >
-        {beat.text}
+        {line.text}
       </p>
-      {/* Its height is kept before the links are known, so the caption doesn't move. */}
+      {/* On the cover its height is kept, so the caption doesn't move when the dates arrive. */}
       <p
-        className={`mt-2 flex min-h-6 flex-wrap gap-x-4 text-sm text-dust/80 ${large ? "justify-center" : ""}`}
+        className={`mt-2 text-sm leading-5 text-dust [&_a]:py-1 ${large ? "min-h-10 md:min-h-5" : "min-h-5"}`}
       >
-        {sources.map((s) =>
-          s.url ? (
-            <a
-              key={s.name}
-              href={s.url}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 underline decoration-moon/30 underline-offset-4 hover:text-moon"
-            >
-              {s.name}
-              <ArrowUpRight size={13} aria-hidden />
-            </a>
-          ) : (
-            <span key={s.name}>{s.name}</span>
-          ),
-        )}
+        <SourceNames line={line} onMore={() => list(true)} />
       </p>
+      {open && <SourceList line={line} onClose={() => list(false)} />}
     </>
   );
-}
-
-/** Who says so: one link per source of a caption, at most four. */
-function sourcesOf(
-  beat: Beat,
-  evidence: Evidence[] | undefined,
-  sources: Source[] | undefined,
-): { name: string; url?: string }[] {
-  const out = new Map<string, { name: string; url?: string }>();
-  for (const id of beat.cites) {
-    const e = evidence?.find((x) => x.id === id);
-    const source = sources?.find((x) => x.id === e?.source);
-    // Before the evidence is here, a report's id already names its outlet.
-    const name = source?.name ?? outletById(/^news:([^:]+):/.exec(id)?.[1] ?? "")?.name;
-    const url = e?.url ?? source?.url;
-    if (name && !out.has(name)) out.set(name, { name, ...(url ? { url } : {}) });
-  }
-  return [...out.values()].slice(0, 4);
 }

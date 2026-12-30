@@ -8,7 +8,7 @@ import { buildWalls } from "../src/films/match/walls.ts";
 import { must } from "../src/films/math.ts";
 import { linkedScene, momentLink, sceneLink } from "../src/films/moment-link.ts";
 import { FILMS, filmById } from "../src/films/scripts.ts";
-import { filmSourceLine } from "../src/films/source-line.ts";
+import { filmSource, filmSourceLine } from "../src/films/source-line.ts";
 import {
   filmPacePlan,
   restingTime,
@@ -64,7 +64,7 @@ const PAGES: Record<string, Record<string, Page>> = {
 /** The short passages quoted from reports and statements we opened ourselves. */
 const ORIGINALS = json("test/fixtures/films/originals.json") as Record<
   string,
-  { url: string; title: string; dated: string; read: string; passages: string[] }
+  { url: string; title: string; dated: string | null; read: string; passages: string[] }
 >;
 const original = (url: string | undefined) => Object.values(ORIGINALS).find((o) => o.url === url);
 const teams = json("test/fixtures/films/first-test-teams.json") as {
@@ -218,9 +218,10 @@ describe.each(FILMS)("$title", (film) => {
     for (const [id, s] of Object.entries(film.sources)) {
       if (s.license !== "short quotation") continue;
       const o = must(original(s.url), id);
-      const day = `${Number(o.dated.slice(8))} December`;
-      expect(s.when, id).toBe(day);
-      expect(s.version, id).toBe(`${day} 2026, read 30 December 2026`);
+      const day = o.dated && `${Number(o.dated.slice(8))} December`;
+      expect(o.dated ?? "2026-12", id).toMatch(/^2026-12/);
+      expect(filmSource(s).when, id).toBe(day ?? "read 30 December");
+      expect(s.version, id).toBe(`${day ? `${day} 2026, ` : ""}read 30 December 2026`);
     }
   });
 
@@ -407,6 +408,17 @@ describe("links to a moment", () => {
     expect(linkedScene(`${site}/film/x?scene=99`, scenes)).toBe(scenes.length - 1);
     expect(linkedScene(`${site}/film/x?scene=gone`, scenes)).toBe(0);
     expect(linkedScene(`${site}/film/x`, scenes)).toBe(0);
+  });
+});
+
+describe("the unfinished flag: who says it", () => {
+  it("names Sky Sports first under every line, and Wikipedia only as background", () => {
+    const film = must(filmById("the-unfinished-flag"));
+    for (const s of film.scenes) {
+      const { shown } = filmSourceLine(s.cites, film.sources);
+      expect(shown[0]?.name, s.id).toBe("Sky Sports");
+      expect(shown[0]?.when, s.id).toBeTruthy();
+    }
   });
 });
 
