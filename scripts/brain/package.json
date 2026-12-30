@@ -1,0 +1,9 @@
+{
+  "name": "earthlog-brain",
+  "private": true,
+  "type": "module",
+  "description": "The news job's small open models (ADR-0034). Installed by the news job only: npm ci --ignore-scripts",
+  "dependencies": {
+    "@huggingface/transformers": "4.4.0"
+  }
+}

@@ -57,6 +57,10 @@ jobs:
           for try in 1 2 3; do
             if git fetch --depth=1 origin now-data; then
               git show FETCH_HEAD:now.json > public/now/now.json
+              # What the judge read in the last week, so it reads each caption once.
+              if git cat-file -e FETCH_HEAD:judge.json 2>/dev/null; then
+                git show FETCH_HEAD:judge.json > public/now/judge.json
+              fi
               if git cat-file -e FETCH_HEAD:films 2>/dev/null; then
                 git archive FETCH_HEAD films | tar -x -C public/now
               fi
@@ -77,13 +81,56 @@ jobs:
       - name: Read the living Earth
         run: pnpm live || echo "::warning::earthquakes and natural events not collected this hour"
 
+      # The judge (ADR-0034): a small open model reads every caption against the words it cites
+      # and writes judge.json. Report only: it changes no film, and whatever goes wrong in these
+      # four steps, the news is published as before. The cache is saved only after a good
+      # install, because a saved cache is never replaced under the same key.
+      - name: Restore the judge
+        id: brain
+        continue-on-error: true
+        timeout-minutes: 2
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            scripts/brain/node_modules
+            scripts/brain/models
+          key: brain-${{ hashFiles('scripts/brain/package-lock.json', 'scripts/brain/models.ts') }}
+
+      # No install scripts: one of them downloads software for graphics cards we don't have. The
+      # runtime for other systems (about 250 MB) goes, so the cache is quick to restore.
+      - name: Install the judge
+        id: install
+        if: steps.brain.outputs.cache-hit != 'true'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --prefix scripts/brain
+          rm -rf scripts/brain/node_modules/onnxruntime-node/bin/napi-v*/{darwin,win32,linux/arm64}
+          node scripts/brain/models.ts
+
+      - name: Keep the judge for the next run
+        if: steps.install.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            scripts/brain/node_modules
+            scripts/brain/models
+          key: ${{ steps.brain.outputs.cache-primary-key }}
+
+      # It stops by itself after 55 seconds; `timeout` is for a process that hangs.
+      - name: Judge the captions
+        continue-on-error: true
+        run: timeout -k 5 60 node scripts/brain/judge.ts public/now || echo "::warning::no judge this run"
+
       - name: Publish to the now-data branch
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           dir="$(mktemp -d)"
-          # now.json, now-24h.json, live.json, films/index.json and the films of the last 72 hours
+          # now.json, now-24h.json, live.json, judge.json, films/index.json and the films of the last 72 hours
           # (films/<story>/scene.json, evidence.json, sources.json, data/).
           cp -r public/now/. "$dir/"
           printf '{\n  "git": { "deploymentEnabled": false }\n}\n' > "$dir/vercel.json"
