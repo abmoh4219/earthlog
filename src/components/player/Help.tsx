@@ -64,9 +64,8 @@ export function Help() {
               ))}
             </ul>
             <p className="mt-5 border-t border-dust/10 pt-3 text-xs leading-relaxed text-dust/55">
-              Every caption cites the measurements behind it: hover a numbered chip to see the
-              reading. Colours show each country against its own normal, not against other
-              countries.
+              Under every caption stands who says it and when; each name opens that exact page.
+              Colours show each country against its own normal, not against other countries.
             </p>
           </motion.div>
         </motion.div>

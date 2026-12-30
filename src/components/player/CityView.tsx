@@ -374,8 +374,8 @@ const VOLCANO_NOTE = {
 
 /**
  * What a light stands for, what is real and what is drawn, and whose map it is: on screen for as
- * long as the city is. Wide screens: one line above the controls. Phones: what matters first
- * under the title, the rest in the black bar under the controls.
+ * long as the city is. Wide screens: one line in the black bar, over the credits. Phones: what
+ * matters first under the title and who wrote the words, the rest in the black bar.
  */
 function WorldNote({
   counted,
@@ -390,15 +390,13 @@ function WorldNote({
   const shadow = "[text-shadow:0_1px_8px_rgb(0_0_0/0.95)]";
   return (
     <>
-      <p className={`${text} ${shadow} top-32 text-moon/90 sm:px-6 md:hidden`}>
+      <p className={`${text} ${shadow} top-44 text-moon/90 sm:px-6 md:hidden`}>
         {counted} A model, not footage.
       </p>
       <p className={`${text} ${shadow} bottom-7 text-center text-balance text-moon/75 md:hidden`}>
         {drawn} {map}
       </p>
-      <p
-        className={`${text} ${shadow} bottom-[calc(9vh+5.1rem)] hidden text-center text-moon/90 md:block`}
-      >
+      <p className={`${text} ${shadow} bottom-11 hidden text-center text-moon/90 md:block`}>
         {counted} Model from map data, not footage. {drawn} {map}
       </p>
     </>

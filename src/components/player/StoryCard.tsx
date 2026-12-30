@@ -1,7 +1,7 @@
 "use client";
 
-import { ExternalLink } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
+import { sourceLine } from "@/player/source-line";
 import { usePlayer } from "@/player/store";
 import { activeBeatIndex } from "@/scene/beats";
 import { categoryByKey } from "@/scene/news";
@@ -9,7 +9,7 @@ import type { NewsLayer } from "@/scene/schema";
 
 /**
  * The full story behind a news caption: complete text (captions may be shortened), the
- * outlets it rests on, and an honest note that the digest records the date, not the time.
+ * outlets it rests on, Wikipedia after them, and an honest note that the digest records the date, not the time.
  */
 export function StoryCard() {
   const bundle = usePlayer((s) => s.bundle);
@@ -20,6 +20,11 @@ export function StoryCard() {
   const beat = bundle && index >= 0 ? bundle.scene.beats[index] : undefined;
   const story = news?.stories.find((s) => beat?.cites.includes(s.evidence));
   const evidence = story ? bundle?.evidence.find((e) => e.id === story.evidence) : undefined;
+  // Who reported it first, Wikipedia's page last.
+  const from =
+    bundle && evidence
+      ? sourceLine({ text: "", cites: [evidence.id] }, bundle.evidence, bundle.sources).all
+      : [];
   const cat = story ? categoryByKey(story.category) : undefined;
   const day = news
     ? new Date(`${news.date}T00:00:00Z`).toLocaleDateString("en-GB", {
@@ -55,38 +60,28 @@ export function StoryCard() {
           </div>
           {story.topic && <p className="mt-2 text-[11px] text-dust/55">{story.topic}</p>}
           <p className="mt-1.5 text-sm leading-relaxed text-moon">{story.text}</p>
-          {evidence?.links && evidence.links.length > 0 && (
-            <ul className="mt-3 flex flex-wrap gap-1.5">
-              {evidence.links.map((l) => (
-                <li key={l.url}>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-moon/90">
+            {from.map((s) => (
+              <li key={s.url ?? s.name}>
+                {s.background && "Background: "}
+                {s.url ? (
                   <a
-                    href={l.url}
+                    href={s.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1 rounded-md border border-dust/20 bg-dust/5 px-2 py-0.5 text-[11px] text-dust transition hover:border-dust/50 hover:bg-dust/10"
+                    className="underline decoration-moon/40 underline-offset-4 hover:decoration-moon"
                   >
-                    {l.name}
-                    <ExternalLink size={10} />
+                    {s.name}
                   </a>
-                </li>
-              ))}
-            </ul>
-          )}
-          <p className="mt-3 border-t border-dust/10 pt-2 font-mono text-[10px] leading-snug text-dust/45">
-            {day} · time of day not recorded ·{" "}
-            {evidence?.url ? (
-              <a
-                href={evidence.url}
-                target="_blank"
-                rel="noreferrer"
-                className="underline hover:text-dust"
-              >
-                Wikipedia, Current events
-              </a>
-            ) : (
-              "Wikipedia, Current events"
-            )}{" "}
-            (CC BY-SA)
+                ) : (
+                  s.name
+                )}
+                {s.when && `, ${s.when}`}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 border-t border-dust/10 pt-2 text-xs leading-snug text-dust/70">
+            {day}, time of day not recorded. Text: Wikipedia, CC BY-SA.
           </p>
         </motion.article>
       )}

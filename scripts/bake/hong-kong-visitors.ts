@@ -393,7 +393,7 @@ async function main() {
     time: "story",
     spotlight: { lon: 114.18, lat: 22.31, label: "Hong Kong" },
     chapters: [{ t: DAY, title: "Hong Kong" }],
-    generatedBy: { method: "hand", at: retrievedAt },
+    generatedBy: { method: "claude", at: retrievedAt },
   });
 
   const sources: Source[] = [

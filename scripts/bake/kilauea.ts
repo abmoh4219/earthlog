@@ -309,7 +309,7 @@ async function main() {
     time: "story",
     spotlight: { country: "US", lon, lat, label: "Kīlauea" },
     chapters: [{ t: DAY, title: "Hawaii" }],
-    generatedBy: { method: "hand", at: "2026-12-30T07:30:00Z" },
+    generatedBy: { method: "claude", at: "2026-12-30T07:30:00Z" },
   });
   const sources: Source[] = [
     {
