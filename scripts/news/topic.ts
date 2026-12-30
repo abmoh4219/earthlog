@@ -68,6 +68,7 @@ const RULES: [Topic, string[]][] = [
       "eruption",
       "crash",
       "collision",
+      "collid",
       "derail",
       "capsiz",
       "shipwreck",
@@ -257,6 +258,8 @@ const RULES: [Topic, string[]][] = [
       "economic",
       "inflation",
       "interest rate",
+      "house price",
+      "borrowing cost",
       "central bank",
       "stock",
       "market",
@@ -319,6 +322,8 @@ const RULES: [Topic, string[]][] = [
       "polls",
       "trump",
       "press secretary",
+      "security council",
+      "u.n. ",
       "cabinet",
     ],
   ],
@@ -326,6 +331,7 @@ const RULES: [Topic, string[]][] = [
     "culture",
     [
       "film",
+      "premiere",
       "movie",
       "music",
       "album",
@@ -353,6 +359,13 @@ const RULES: [Topic, string[]][] = [
   ],
 ];
 
+/** Attacks by armed forces, not a train strike or an attack on a temple. */
+const ARMED =
+  /\b(?:(?:us|u\.s\.|russian|israeli|iranian|american|ukrainian|military|air) (?:air)?(?:strikes?|attacks?)|(?:trump['’]s|us|u\.s\.) (?:strikes?|attacks?) on|strikes? on (?=\p{Lu})(?!Mon|Tue|Wed|Thu|Fri|Sat|Sun|New Year|Christmas)|(?:us|u\.s\.|trump) (?:attack(?:s|ed)?|str(?:ikes?|uck)) (?=\p{Lu}))/iu;
+/** "Trade verbal blows": nobody buys or sells anything. */
+const TRADE_BLOWS =
+  /\btrad(?:e|es|ed|ing) (?:\w+ )?(?:blows|barbs|insults|accusations|fire|places|blame|threats)\b/gi;
+
 /** Feed sections that settle the topic outright (DW's dc:subject, AllAfrica's categories). */
 const SECTIONS: [RegExp, Topic][] = [
   [/^sport|football|soccer/i, "sports"],
@@ -366,7 +379,7 @@ const SECTIONS: [RegExp, Topic][] = [
 ];
 
 function votes(title: string): Map<Topic, number> {
-  const text = ` ${title.toLowerCase().replace(/[’']/g, "'")} `;
+  const text = ` ${title.replace(TRADE_BLOWS, "").toLowerCase().replace(/[’']/g, "'")} `;
   const out = new Map<Topic, number>();
   for (const [topic, phrases] of RULES) {
     let n = 0;
@@ -385,6 +398,7 @@ function votes(title: string): Map<Topic, number> {
         break;
       }
     }
+    if (topic === "conflict" && ARMED.test(title)) n++;
     if (n) out.set(topic, n);
   }
   return out;

@@ -67,6 +67,14 @@ const set = (words: string) => new Set(words.split(/\s+/).filter(Boolean));
 const LIVE_PAGE =
   /^\W*[\p{L} ]+ (Daily|Briefing|Newsletter):|\blive\s*:|^\W*live\b|\bLIVE\b|[–-]\s*live$|as it happened$/iu;
 
+/** Told of many countries at once. */
+const EVERYWHERE = /\b(?:worldwide|world-wide|(?:around|across) the (?:world|globe))\b/i;
+
+/** What happens "on" them happens there. */
+const ISLANDS = set(
+  "Hawaii Maui Crete Sicily Sardinia Corsica Bali Lesbos Rhodes Tasmania Zanzibar",
+);
+
 /** What comes before the scene. */
 const AT = set(
   "in at near off outside inside across throughout around within into visits enters entered hometown",
@@ -429,6 +437,7 @@ export function makePlacer(gaz: Gazetteer, countries: Country[]): Placer {
     return undefined;
   };
 
+  const african = new Set(countries.filter((c) => c.continent === "Africa").map((c) => c.code));
   // Every name `where` knows, with all the places that share it.
   const atlas = new Map<string, Candidate[]>();
   const know = (name: string, c: Candidate) => {
@@ -578,7 +587,8 @@ export function makePlacer(gaz: Gazetteer, countries: Country[]): Placer {
       const word = stops(j) ? "" : (low[j] ?? "");
       const said = ws.slice(Math.max(0, j - 6), j + 1).join(" ");
       const placed =
-        AT.has(word) &&
+        (AT.has(word) ||
+          (word === "on" && ISLANDS.has(c.name) && !LANDS_ON.has(low[j - 1] ?? ""))) &&
         // "lashing out at Iraq", "alarm at US plans": "at" places a country only by its ground.
         !(word === "at" && country && ![next, after].some((w) => GROUND.has(w))) &&
         !NOT_A_SCENE.has(low[j - 1] ?? "") &&
@@ -670,6 +680,8 @@ export function makePlacer(gaz: Gazetteer, countries: Country[]): Placer {
 
   const where = (titles: string[], topic?: Topic): ClusterPlace | undefined => {
     const told = titles.filter((t) => !LIVE_PAGE.test(t));
+    // "Thousands protest worldwide": no one country is the scene, whichever is named once.
+    if (told.filter((t) => EVERYWHERE.test(t)).length * 2 > told.length) return undefined;
     // The countries the story names at all: they tell one Santiago or Punjab from another.
     const near = new Set<string>();
     const reports = told.map((title) => {
@@ -694,6 +706,15 @@ export function makePlacer(gaz: Gazetteer, countries: Country[]): Placer {
         !!named &&
         towns.length > 0 &&
         towns.every((m) => m.found.every((f) => f.country && f.country !== named));
+      // AllAfrica's label is the country of the paper that wrote it: "Nigeria: Canada, Brazil,
+      // Mexico Express 'Deep Concern' About U.S. Strikes On Cuba" is not about Nigeria.
+      const lands = new Set(
+        namesIn(body.split(/\s+/).map(clean)).flatMap((m) =>
+          m.found.every((f) => f.kind === "country") ? (m.found[0]?.country ?? []) : [],
+        ),
+      );
+      if (named && african.has(named) && lands.size && !lands.has(named) && !towns.length)
+        return { named: undefined, roundup: undefined, clues: [], clash: false };
       if (clash) return { named, roundup, clues: [], clash };
       // "Bethlehem: Christians fear …"
       const scene = roundup ? undefined : atlas.get(tag)?.filter((f) => f.kind !== "country");

@@ -259,14 +259,17 @@ async function fromStory(
     const key = `${run.at} ${revision.title}`;
     if (own && (taken.get(key) ?? run.cluster) !== run.cluster) continue;
     // The dead are counted by the reports, with their source and time, never by the article.
-    const counted = deathToll(telling.opening.text) !== undefined;
+    const counted = telling.counted || deathToll(telling.opening.text) !== undefined;
     const lead = own && !counted && !isLoaded(first.text) && trimmed(first.text);
     const captions = tellStory({
       article: revision.title,
       revid: revision.revid,
       own,
       sentences: all.filter(
-        (s) => !isLoaded(s.text) && !privatePeople([s.text], telling.title).length,
+        (s) =>
+          !isLoaded(s.text) &&
+          !(telling.noneLeft && /\bsurviv/i.test(s.text)) &&
+          !privatePeople([s.text], telling.title).length,
       ),
       date,
       read,
@@ -295,7 +298,11 @@ async function fromArticle(
 ) {
   const found = await fetchNews(context.title, date);
   if (!found) return undefined;
-  const own = isOwnArticle(found.revision.title, found, date);
+  // An article about another event the headline only names ("as Iran war drove up borrowing
+  // costs") is background: its first sentence is no fact of this story.
+  const own =
+    isOwnArticle(found.revision.title, found, date) &&
+    sameEvent(read(`${found.revision.title} . ${found.context?.text ?? ""}`), telling.core, 2);
   const subject = plainName(found.revision.title);
   const about = new Set([...read(subject).what]);
   const usable = (s: Sentence) => {
@@ -378,7 +385,6 @@ export async function buildEventFilm(
   );
   const telling = tellEvent({
     title: cluster.title,
-    date,
     attacks: cluster.topic === "conflict",
     reports,
     place: cluster.place,
@@ -574,7 +580,10 @@ export async function buildEventFilm(
     for (const job of JOBS) {
       const beats = documentary.captions
         .filter((c) => c.job === job)
-        .map((c) => ({ text: c.text, cites: [c.cite] }));
+        .map((c) => ({
+          text: c.text,
+          cites: c.text === telling.opening.text ? telling.opening.cites : [c.cite],
+        }));
       if (beats.length) chapters.push(chapter(JOB_TITLE[job], beats, views[job]));
     }
   } else {

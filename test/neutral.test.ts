@@ -24,7 +24,7 @@ const report = (outlet: string, title: string, t: string): Report => ({
   evidence: `news:${outlet}:${t}`,
 });
 const tell = (title: string, reports: Report[]) =>
-  tellEvent({ title, date: "2026-12-29", attacks: false, reports, read });
+  tellEvent({ title, attacks: false, reports, read });
 
 const LOADED = "75,000 Palestinians killed in Israel’s genocidal war on Gaza";
 const PLAIN = "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim";
@@ -78,7 +78,7 @@ describe("a film", () => {
     for (const title of [LOADED, PLAIN]) {
       const t = tell(title, gaza);
       expect(t?.title).toBe(PLAIN);
-      expect(t?.opening.text).toBe(`${PLAIN} (The Guardian, 21:16 UTC).`);
+      expect(t?.opening.text).toBe(`${PLAIN}.`);
       // One fact: no film is made of it.
       expect(t?.rest).toEqual([]);
     }
@@ -86,7 +86,7 @@ describe("a film", () => {
 
   it("shows it as the outlet's quotation, credited, when nothing else reports it", () => {
     const t = tell(LOADED, gaza.slice(0, 1));
-    expect(t?.opening.text).toBe(`Al Jazeera, 28 December, 21:59 UTC: “${LOADED}”`);
+    expect(t?.opening.text).toBe(`Al Jazeera: “${LOADED}”`);
     expect(t?.title).toBe(`“${LOADED}”`);
     expect(titleCredit(t?.title ?? "", gaza)).toBe(" · headline from Al Jazeera");
   });

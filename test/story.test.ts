@@ -162,6 +162,6 @@ describe("what gets no film", () => {
   it("a look back at the year", () => {
     const title = "Choking fires, deadly heat and devastating floods: 2026 in extreme weather";
     const reports = [{ outlet: "guardian", title, t: "2026-12-28T08:00:00Z", evidence: "a" }];
-    expect(tellEvent({ title, date: "2026-12-28", attacks: false, reports, read })).toBeUndefined();
+    expect(tellEvent({ title, attacks: false, reports, read })).toBeUndefined();
   });
 });

@@ -138,14 +138,14 @@ describe("the Owerri plane crash (recorded, 29 December 2026)", () => {
   it("opens on what happened with the newest toll, never an old one", async () => {
     const f = await film();
     expect(texts(f)[0]).toBe(
-      "Four occupants are killed and the remaining survivor is injured after an Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria (The Punch, 28 December).",
+      "Four occupants are killed and the remaining survivor is injured after an Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
     );
     expect(texts(f).join(" ")).not.toMatch(/One Dead|Three Missing|Ongoing/i);
   });
 
-  it("without the Current events page, opens on an outlet's toll with its time", async () => {
+  it("without the Current events page, opens on an outlet's toll", async () => {
     const f = await buildPlaceFilm(owerri.cluster, byId, [], countries, AT);
-    expect(texts(f)[0]).toMatch(/\b(?:four|Four)\b.*\([^)]*\d\d:\d\d UTC\)\.$/);
+    expect(texts(f)[0]).toMatch(/\bfour\b.*[^)]\.$/i);
     expect(f && validateBundle(f)).toEqual([]);
   });
 
@@ -280,7 +280,7 @@ describe("what a film of Now holds", () => {
     );
     const f = await buildLensFilm(cluster, ids, countries, AT);
     expect(texts(f)).toEqual([
-      "Spain denies entry to Ana Silva at border crossing (BBC News).",
+      "Spain denies entry to Ana Silva at border crossing.",
       "Ana Silva is a Portuguese politician who led the city of Porto until 2025.",
       "On 27 December 2026, she was denied entry to Spain at the Badajoz border crossing and returned to Lisbon by train.",
     ]);
