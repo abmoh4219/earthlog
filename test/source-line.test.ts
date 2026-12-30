@@ -1,7 +1,7 @@
 // The line under a caption: names, order and dates, on evidence as the bakers write it.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { countsTheDead, sourceLine, sourceText } from "../src/player/source-line.ts";
+import { countsTheDead, earlyLine, sourceLine, sourceText } from "../src/player/source-line.ts";
 import type { Evidence, Scene, Source } from "../src/scene/schema.ts";
 
 const source = (id: string, name: string): Source => ({
@@ -154,6 +154,21 @@ describe("a caption that already names its outlet", () => {
       "Founded long ago (1990).",
     ])
       expect(text(t)[0]).toBe(t);
+  });
+});
+
+describe("the cover of a film", () => {
+  it("names the outlets before the evidence is there, and Wikipedia only with it", () => {
+    const early = (cites: string[]) => sourceText(earlyLine({ text: "A caption.", cites }));
+    expect(early(["news:aljazeera:1", "news:aljazeera:2", "news:npr:1"])).toBe(
+      "Al Jazeera and NPR",
+    );
+    expect(early(["wiki:rev:1:0"])).toBe("");
+  });
+  it("reads its sources from this line, in the caption and in the text version", () => {
+    const cover = readFileSync("src/components/film/FilmStage.tsx", "utf8");
+    expect(cover).toMatch(/sourceLine\(beat, bundle\.evidence, bundle\.sources\)/);
+    expect(cover.match(/<Line /g)).toHaveLength(2);
   });
 });
 

@@ -205,6 +205,14 @@ export function sourceLine(
   };
 }
 
+/** Before the evidence is here: the outlets that the caption's own citations name, undated. */
+export function earlyLine(beat: Pick<Beat, "text" | "cites">): SourceLine {
+  const names = beat.cites.map((id) => outletById(/^news:([^:]+):/.exec(id)?.[1] ?? "")?.name);
+  const all = [...new Set(names)].flatMap((name): NamedSource[] => (name ? [{ name }] : []));
+  // Nothing to open yet, so nothing is counted either.
+  return { text: beat.text, shown: all.slice(0, 2), more: 0, all };
+}
+
 /** "Background: " before the first of Wikipedia and Wikidata. */
 export function beforeName(shown: readonly NamedSource[], i: number): string {
   if (!shown[i]?.background || shown[i - 1]?.background) return "";
