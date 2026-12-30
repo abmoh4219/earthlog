@@ -1,0 +1,311 @@
+// The proof of the hand-made films. The pages they rest on are recorded in test/fixtures/films
+// at the exact version the films link to; every quote, number and sum is looked up there.
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { placeLabel } from "../src/films/labels.ts";
+import { GroundData } from "../src/films/match/data.ts";
+import { buildWalls } from "../src/films/match/walls.ts";
+import { must } from "../src/films/math.ts";
+import { FILMS, filmById } from "../src/films/scripts.ts";
+import {
+  filmPacePlan,
+  restingTime,
+  sceneAtTime,
+  sceneText,
+  timeScenes,
+} from "../src/films/timing.ts";
+import type { Cite, FilmScript, SceneScript } from "../src/films/types.ts";
+import { VoicesData } from "../src/films/voices/data.ts";
+import { direct } from "../src/films/voices/direction.ts";
+import { bend, unpackLand } from "../src/films/voices/geometry.ts";
+import { captionSeconds, wallAt } from "../src/scene/pace.ts";
+
+const json = (path: string): unknown => JSON.parse(readFileSync(path, "utf8"));
+
+/** Wikitext as a reader sees it: no comments, references, link or bold markup. */
+function plain(wikitext: string): string {
+  let s = wikitext
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<ref[^>]*\/>/g, "")
+    .replace(/<ref[\s\S]*?<\/ref>/g, "")
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1")
+    .replace(/'''?/g, "");
+  for (let i = 0; i < 3; i++)
+    s = s
+      .replace(/\{\{(?:nowrap|lang\|[a-z]+|transl?\|[a-z]+)\|([^{}]*)\}\}/g, "$1")
+      .replace(/\{\{[^{}]*\}\}/g, "");
+  return s;
+}
+
+/** Only typography may differ: curly or straight quotes, kinds of space. Never a word. */
+const words = (s: string) =>
+  s
+    .replace(/[\u200b\u200c\u2060]/g, "")
+    .replace(/[“”]/g, '"')
+    .replace(/[‘’]/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+
+interface Page {
+  title: string;
+  revid: number;
+  wikitext: string;
+}
+const page = (name: string) => json(`test/fixtures/films/${name}.json`) as Page;
+const attack = page("attack");
+const reactions = page("reactions");
+const tour = page("tour");
+const PAGES: Record<string, Record<string, Page>> = {
+  "the-world-answers": { attack, reactions },
+  "the-unfinished-flag": { tour },
+};
+const teams = json("test/fixtures/films/first-test-teams.json") as {
+  players: Record<string, string[]>;
+};
+
+/** A field such as "2nd Test/score-team1-inns1" on the tour page. */
+function tourField(key: string): string {
+  const [section, name] = key.split("/");
+  const text = must(plainFields.split(`===${section}===`)[1], key).split("\n==")[0] ?? "";
+  const line = text.split("\n").find((l) => l.startsWith(`| ${name} `));
+  return must(line, key).replace(/^[^=]*=\s*/, "");
+}
+const plainFields = tour.wikitext
+  .replace(/<ref[\s\S]*?<\/ref>/g, "")
+  .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1");
+
+/** What the source holds at a figure's key. */
+function lookUp(key: string): string {
+  if (key === "countries") return String(statements().length);
+  if (key.startsWith("teams/")) return must(teams.players[key.slice(6)], key).join(", ");
+  return tourField(key);
+}
+
+/** The entries under "Countries" on the reactions page: name and statement. */
+function statements(): { name: string; text: string }[] {
+  // References first: some run over several lines.
+  const w = reactions.wikitext.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, "");
+  const part = w.slice(w.search(/==\s*Countries/), w.search(/==\s*International organizations/));
+  return [...part.matchAll(/^\*\s*\{\{\s*flag\s*\|\s*([^}|]+)\}\}(.*)$/gim)].map((m) => ({
+    name: must(m[1]).trim(),
+    text: words(plain(must(m[2]))).replace(/^:\s*/, ""),
+  }));
+}
+
+/** Numbers written with digits, without thousands marks or the zero of "02:57". */
+const numbers = (s: string) =>
+  (s.match(/\d+(?:[.,]\d+)*/g) ?? []).map((n) => n.replace(/,/g, "").replace(/^0(?=\d)/, ""));
+
+const evidence = (cites: readonly Cite[]) =>
+  cites.flatMap((c) => [
+    ...(c.quotes ?? []),
+    ...(c.figures ?? []).map((f) => f.value),
+    ...(c.sums ?? []),
+  ]);
+
+/** What is wrong with a scene's proof. Empty when nothing is. */
+function problems(film: FilmScript, s: SceneScript): string[] {
+  const out: string[] = [];
+  if (s.cites.length === 0) out.push("no citation");
+  for (const c of s.cites) {
+    if (!film.sources[c.source]) out.push(`unknown source ${c.source}`);
+    if (!c.quotes?.length && !c.figures?.length) out.push(`${c.source}: nothing quoted`);
+    const source = PAGES[film.id]?.[c.source];
+    for (const q of c.quotes ?? [])
+      if (!source || !words(plain(source.wikitext)).includes(words(q)))
+        out.push(`not on the page: ${q}`);
+    for (const f of c.figures ?? [])
+      if (!new RegExp(`^${f.value.replace(/[()/]/g, "\\$&")}(?![\\d])`).test(lookUp(f.key)))
+        out.push(`${f.key} is ${lookUp(f.key)}, not ${f.value}`);
+    const known = new Set([
+      ...numbers([...(c.quotes ?? []), ...(c.figures ?? []).map((f) => f.value)].join(" ; ")),
+      ...(s.key ?? []).map((k) => String(k.count)),
+      "1", // "one more to win"
+    ]);
+    for (const sum of c.sums ?? []) {
+      const [work = "", result = ""] = sum.split(" = ");
+      let total = 0;
+      let op = "+";
+      for (const token of work.split(" ")) {
+        if (/^[+\-/]$/.test(token)) {
+          op = token;
+          continue;
+        }
+        if (!known.has(token)) out.push(`${sum}: where is ${token} from?`);
+        const n = Number(token);
+        total = op === "+" ? total + n : op === "-" ? total - n : total / n;
+      }
+      if (Math.abs(total - Number(result)) > 0.005) out.push(`${sum} is wrong`);
+      known.add(result);
+    }
+  }
+  const proof = new Set(evidence(s.cites).flatMap(numbers));
+  for (const n of numbers(sceneText(s)))
+    if (!proof.has(n) && !(s.id === "total" && (n === "4" || n === "10")))
+      out.push(`${n} is not in the evidence`);
+  // Words between quotation marks are someone's own words.
+  const said = words(evidence(s.cites).join(" ")).toLowerCase();
+  for (const [, q = ""] of `${s.main} ${s.more}`.matchAll(/“([^”]+)”/g))
+    if (
+      !said.includes(
+        words(q)
+          .toLowerCase()
+          .replace(/[.…\s]+$/, ""),
+      )
+    )
+      out.push(`“${q}” is not in the evidence`);
+  return out;
+}
+
+describe.each(FILMS)("$title", (film) => {
+  it("proves every line, number and quote from the recorded page", () => {
+    const wrong = film.scenes.flatMap((s) => problems(film, s).map((p) => `${s.id}: ${p}`));
+    expect(wrong).toEqual([]);
+  });
+
+  it("links to the exact version that was read, with its licence", () => {
+    for (const [id, p] of Object.entries(PAGES[film.id] ?? {})) {
+      expect(film.sources[id]?.url).toBe(`https://en.wikipedia.org/w/index.php?oldid=${p.revid}`);
+      expect(film.sources[id]?.license).toBe("CC BY-SA 4.0");
+    }
+  });
+
+  it("gives every scene its reading time, at every pace, by the site's rule", () => {
+    const scenes = timeScenes(film);
+    for (const pace of ["slow", "normal", "fast"] as const) {
+      const plan = filmPacePlan(scenes, pace);
+      for (const s of scenes) {
+        const wall = (wallAt(plan, (s.t + s.d) * 1000) - wallAt(plan, s.t * 1000)) / 1000;
+        expect(wall + 1e-6).toBeGreaterThanOrEqual(captionSeconds(sceneText(s), pace));
+      }
+    }
+  });
+
+  it("names no day that moves", () => {
+    for (const s of film.scenes)
+      expect(sceneText(s)).not.toMatch(/\b(today|tonight|yesterday|tomorrow|last night)\b/i);
+  });
+
+  it("rests inside the scene it shows as a still", () => {
+    const scenes = timeScenes(film);
+    scenes.forEach((s, i) => {
+      expect(sceneAtTime(scenes, restingTime(s))).toBe(i);
+    });
+  });
+});
+
+describe("the proof itself", () => {
+  const film = must(filmById("the-world-answers"));
+  const good = must(film.scenes.find((s) => s.id === "home"));
+  const cite = must(good.cites[0]);
+  it("refuses a scene without a citation", () => {
+    expect(problems(film, { ...good, cites: [] })).toContain("no citation");
+  });
+  it("refuses a number the evidence doesn't have", () => {
+    expect(problems(film, { ...good, more: "53% disapproved." })).toContain(
+      "53 is not in the evidence",
+    );
+  });
+  it("refuses a quote that is not on the page word for word", () => {
+    const quotes = ["A YouGov poll found that 52% of adults disapproved, 26% and 22%"];
+    expect(problems(film, { ...good, cites: [{ ...cite, quotes }] })[0]).toMatch(/not on the page/);
+  });
+  it("refuses words in quotation marks nobody said, and a wrong sum", () => {
+    expect(problems(film, { ...good, main: "“A crime.”" })[0]).toMatch(/not in the evidence/);
+    expect(problems(film, { ...good, cites: [{ ...cite, sums: ["52 + 26 = 79"] }] })[0]).toMatch(
+      /is wrong/,
+    );
+  });
+});
+
+describe("the world answers: the countries", () => {
+  const data = VoicesData.parse(json("public/films/the-world-answers/data.json"));
+  const film = must(filmById("the-world-answers"));
+
+  it("has every country of the page once, with its statement word for word", () => {
+    const onPage = new Map(statements().map((s) => [s.name, s.text]));
+    expect(data.said).toHaveLength(102);
+    expect(new Set(data.said.map((s) => s.code)).size).toBe(102);
+    const wrong = data.said.filter((s) => onPage.get(s.name) !== words(s.text)).map((s) => s.name);
+    expect(wrong).toEqual([]);
+  });
+
+  it("counts on the key what is sorted in the data", () => {
+    const key = must(film.scenes.find((s) => s.key)?.key);
+    expect(key.map((k) => k.count)).toEqual(
+      [1, 2, 3, 4].map((g) => data.said.filter((s) => s.group === g).length),
+    );
+  });
+
+  it("puts the countries a scene names on the side the scene gives them", () => {
+    const group = (name: string) => data.said.find((s) => s.name === name)?.group;
+    for (const n of ["Colombia", "Argentina", "El Salvador"]) expect(group(n), n).toBe(3);
+    for (const n of ["Brazil", "Mexico", "Uruguay", "France", "Spain", "Norway"])
+      expect(group(n), n).toBe(1);
+  });
+
+  it("has all 102 spoken when the film says so, and unpacks its land", () => {
+    const scenes = timeScenes(film);
+    const plan = direct(scenes, data.said);
+    const count = must(scenes.find((s) => s.id === "count"));
+    expect(plan.order).toHaveLength(102);
+    expect(plan.order.at(-1)).toBeLessThan(count.t + 1);
+    const land = unpackLand(data);
+    expect(land.count).toBe(data.n);
+    // On the globe every point is one radius from the middle.
+    expect(Math.hypot(...bend(1, 0.5, 0, { k: 1, m: 0, l0: 0.3 }))).toBeCloseTo(1, 5);
+  });
+});
+
+describe("the unfinished flag: the lights", () => {
+  const film = must(filmById("the-unfinished-flag"));
+  const { walls, tags } = buildWalls(timeScenes(film));
+
+  it("lights exactly the number each label says", () => {
+    for (const w of walls) expect(w.position).toHaveLength(w.places * 3);
+    const lit = (scene: string) => walls.filter((w) => w.scene === scene).map((w) => w.lit);
+    expect(lit("result")).toEqual([675, 484]);
+    expect(lit("defeat")).toEqual([482, 700]);
+    expect(lit("behind")).toEqual([247, 267]);
+    expect(lit("bedingham")).toEqual([182]);
+    expect(lit("total")).toEqual([428]);
+    expect(lit("unfinished")).toEqual([217]);
+    expect(lit("nortje")).toEqual([9, 8]);
+    expect(walls.find((w) => w.scene === "unfinished")?.places).toBe(409);
+    const shown = tags.map((t) => String(t.value));
+    for (const n of [675, 484, 482, 700, 247, 267, 182, 428, 409, 217, 9, 8])
+      expect(shown).toContain(String(n));
+  });
+
+  it("found no Bedingham in the first Test's team, and no higher total", () => {
+    expect(teams.players["South Africa"]?.join()).not.toMatch(/Bedingham/);
+    const totals = ["1st", "2nd"].flatMap((m) =>
+      [1, 2].flatMap((t) =>
+        [1, 2].map((i) => Number.parseInt(tourField(`${m} Test/score-team${t}-inns${i}`), 10)),
+      ),
+    );
+    expect(Math.max(...totals)).toBe(428);
+  });
+
+  it("has a valid map of the ground", () => {
+    expect(GroundData.safeParse(json("public/films/the-unfinished-flag/data.json")).success).toBe(
+      true,
+    );
+  });
+});
+
+describe("placeLabel", () => {
+  const screen = { w: 390, floor: 500 };
+  const size = { w: 120, h: 50 };
+  it("stands above its point", () => {
+    expect(placeLabel([200, 300], size, screen, [])).toEqual({ x: 140, y: 242, ...size });
+  });
+  it("moves off the chapter name and off other labels, and stays on screen", () => {
+    const chapter = { x: 250, y: 50, w: 120, h: 25 };
+    const a = placeLabel([380, 90], size, screen, [chapter]);
+    const b = placeLabel([380, 95], size, screen, [chapter, a]);
+    expect(a.y).toBeGreaterThanOrEqual(chapter.y + chapter.h);
+    expect(b.y).toBeGreaterThanOrEqual(a.y + a.h);
+    for (const l of [a, b]) expect(l.x + l.w).toBeLessThanOrEqual(390);
+  });
+});

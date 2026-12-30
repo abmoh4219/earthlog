@@ -45,7 +45,7 @@ float floorOn = step(.82, fl) * tall;
 float lit = max(step(1. - busy, r), floorOn * .75);
 float on = step(mix(fract(r * 57.), fl, .4), uWindows * 1.02);
 // Far away the windows melt into their average, or they would flicker.
-float far = smoothstep(.4, 1.2, max(fw.x, fw.y));
+float far = smoothstep(.6, 1.6, max(fw.x, fw.y));
 gLit = mix(win * lit * on * (.45 + .75 * f.y) * (.25 + 1.1 * fract(r * 31.)),
   (.30 * busy + .07 * floorOn) * uWindows, far) * (1. - vRoof);
 vec3 warm = mix(vec3(1., .56, .24), vec3(1., .78, .50), fract(r * 17.));
@@ -140,6 +140,9 @@ export const STREETS = 3;
 export const PARTS = 8;
 
 /**
+ * With ON_STREETS defined, for the last picture only: it needs a place and a way for every
+ * light, eight times the data of the others.
+ *
  * Every light knows its index. Its place in a picture follows from that: its share of the
  * digits from left to right, its column, or its street. `s` is 0 for the picture the lights
  * leave and 1 for the one they form.
@@ -147,6 +150,10 @@ export const PARTS = 8;
 export const lightsVertex = (spread: number, move: number) => /* glsl */ `
 #define PARTS ${PARTS}
 attribute float aSeed;
+#ifdef ON_STREETS
+attribute vec3 aBend, aFar;
+#endif
+uniform float uFlow, uGone, uLift[2], uMost[2];
 uniform float uTime, uWide, uMove, uPixel, uStride; uniform vec3 uAt, uRight;
 uniform int uKind[2]; uniform float uTotal[2], uSize[2], uBright[2];
 uniform highp sampler2D uDigitsA, uDigitsB; uniform float uInk[2];
@@ -167,10 +174,16 @@ vec3 place(int s, float i, vec3 r, vec3 ahead, out vec3 tint) {
     return vec3(uAt.x, 3., uAt.z) + uRight * (b.x + (r.x - .5) * b.y)
       + ahead * (r.y - .5) * b.y + vec3(0., r.z * b.z, 0.);
   }
-  if (uKind[s] == ${STREETS}) return position;
+#ifdef ON_STREETS
+  if (uKind[s] == ${STREETS}) {
+    vec3 unit = vec3(.5, .1, .5);
+    float w = uFlow * (.45 + .9 * r.x);
+    return w < 1. ? mix(position, aBend * unit, w) : mix(aBend, aFar, min(w - 1., 1.)) * unit;
+  }
+#endif
   vec2 d = digit(s, min(floor((i + r.x) / max(uTotal[s], 1.) * uInk[s]), uInk[s] - 1.));
   d += (r.yz - .5) / 1800.;
-  return uAt + uRight * d.x * uWide + vec3(0., d.y * uWide, 0.) + ahead * (r.y - .5) * 14.;
+  return uAt + uRight * d.x * uWide + vec3(0., uLift[s] + d.y * uWide, 0.) + ahead * (r.y - .5) * 12.;
 }
 void main() {
   float i = float(gl_VertexID) * uStride;
@@ -190,8 +203,13 @@ void main() {
   // Settled, or new: no other place to work out. Half the work for half a million lights.
   if (uMove < 1. && hadA > 0.) a = place(0, i, r, ahead, tintA);
   // Near streets first; anywhere else, at random.
-  bool out3 = uKind[1] == ${STREETS};
-  float order = out3 ? .7 * clamp(dot(position - uAt, ahead) / 2400., 0., 1.) + .3 * s3 : s3;
+  float order = s3;
+#ifdef ON_STREETS
+  const bool out3 = true;
+  order = .7 * clamp(dot(position - uAt, ahead) / 2400., 0., 1.) + .3 * s3;
+#else
+  const bool out3 = false;
+#endif
   // lightProgress() in timeline.ts is the same sum.
   float g = clamp((uMove - order * ${spread.toFixed(3)}) / ${move.toFixed(3)}, 0., 1.);
   g = g * g * (3. - 2. * g);
@@ -201,14 +219,19 @@ void main() {
   vec3 mid = mix(a, b, .45) + lift;
   // A light that joins comes from the sky; the others bend from one picture to the next.
   vec3 q = hadA > 0. ? mix(mix(a, mid, g), mix(mid, b, g), g) : mix(high, b, 1. - pow(1. - g, 3.));
-  if (uKind[1] != ${STREETS}) q += vec3(sin(uTime * 1.3 + aSeed * 60.), cos(uTime * 1.1 + s3 * 50.), 0.) * .8;
+  if (!out3) q += vec3(sin(uTime * 1.3 + aSeed * 60.), cos(uTime * 1.1 + s3 * 50.), 0.) * .8;
   vec4 mv = viewMatrix * vec4(q, 1.);
   gl_Position = projectionMatrix * mv;
   float d = -mv.z, size = mix(hadA > 0. ? uSize[0] : uSize[1], uSize[1], g) * uPixel * 900. / d;
-  gl_PointSize = clamp(size, 1., 12. * uPixel);
-  vBright = min(1., size * size) * mix(hadA > 0. ? uBright[0] : .13, uBright[1], out3 ? smoothstep(0., .35, g) : g)
+  // Close to half a million lights, bigger ones would only blur into a wall and cost a slow
+  // computer its frames. They stay small and shine more instead, so one sees single lights.
+  float drawn = clamp(size, 1., mix(hadA > 0. ? uMost[0] : uMost[1], uMost[1], g) * uPixel);
+  gl_PointSize = drawn;
+  vBright = (size < 1. ? size * size : min(size * size / (drawn * drawn), 1.7)) * mix(hadA > 0. ? uBright[0] : .13, uBright[1], out3 ? smoothstep(0., .35, g) : g)
     * mix(hadA, hasB, hadA > 0. ? g : smoothstep(0., .15, g))
     * smoothstep(25., 140., d) * exp(-pow(d * .00036, 2.));
+  // Nobody counted where the trips went on to: the lights drive off and go out.
+  if (out3) vBright *= 1. - smoothstep(.55, 1., uGone * (.62 + .5 * s4));
   vec3 tint = mix(hadA > 0. ? tintA : tintB, tintB, g);
   vColor = tint * (.8 + .35 * s2) * (.55 + 1.6 * pow(.5 + .5 * sin(uTime * (1.5 + s3 * 2.) + aSeed * 400.), 6.));
 }`;

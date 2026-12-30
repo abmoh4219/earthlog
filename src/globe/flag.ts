@@ -10,13 +10,20 @@
 import type * as CesiumNS from "cesium";
 import {
   arrivalTime,
+  type BorderPath,
+  borderPaths,
   dataSpans,
+  drawnBorder,
   FlagShape,
   fitDistance,
   flagLook,
   isGrave,
+  openingTime,
+  POUR_EDGE,
+  POUR_OVERRUN,
   partFor,
   placeInShape,
+  pourReach,
   type TileGrid,
   tilesFor,
 } from "@/scene/flag";
@@ -46,6 +53,8 @@ uniform sampler2D mean;
 uniform vec4 box;
 uniform vec4 tiles;
 uniform float strength;
+uniform float pour;    // how far the flag has run, 0..1
+uniform vec3 origin;   // the story's place: lon, lat, and the farthest land in degrees
 
 // Average of four points in the pixel, weighted by coverage so the empty outside adds no black.
 vec4 paint(sampler2D tex, vec2 st, vec2 du, vec2 dv) {
@@ -82,10 +91,17 @@ czm_material czm_getMaterial(czm_materialInput m) {
   // The air: thicker toward the Earth's edge, as on the ground around the flag.
   c = mix(c, vec3(.16, .34, .62) * (.35 + .65 * sun), .72 * pow(1. - max(up, 0.), 4.));
 
+  // Poured out from the place (poured() in src/scene/flag.ts); hills and valleys fray its edge.
+  vec2 way = vec2((lon - origin.x) * cos(radians(origin.y)), mix(box.y, box.w, st.t) - origin.y);
+  float far = length(way) / origin.z + (hills - .95) * .1 * (1. - pour);
+  float wet = 1. - smoothstep(-EDGE, 0., far - pour * OVERRUN);
+
   o.diffuse = c;
-  o.alpha = f.a * strength * smoothstep(0., .06, up);
+  o.alpha = f.a * strength * wet * smoothstep(0., .06, up);
   return o;
-}`;
+}`
+  .replace("EDGE", POUR_EDGE.toFixed(3))
+  .replace("OVERRUN", POUR_OVERRUN.toFixed(3));
 
 const canvasOf = (width: number, height: number) => {
   const canvas = document.createElement("canvas");
@@ -168,13 +184,23 @@ export function createFlag(
   const labels = scene.primitives.add(new C.LabelCollection());
   const grave = isGrave(film);
 
-  let border: { line: CesiumNS.Polyline; color: CesiumNS.Color; edge: CesiumNS.Color }[] = [];
+  let border: {
+    line: CesiumNS.Polyline;
+    path: BorderPath;
+    /** How much of it the line holds now, so its points change only while it is being drawn. */
+    drawn: number;
+    color: CesiumNS.Color;
+    edge: CesiumNS.Color;
+  }[] = [];
   let point: { dot: CesiumNS.PointPrimitive; name: CesiumNS.Label | undefined } | undefined;
   let state: "loading" | "drawn" | "none" = "loading";
   let sheet: { primitive: CesiumNS.Primitive; material: CesiumNS.Material } | undefined;
   let done = false;
   let names: string[] = [];
   let main: FlagShape["main"];
+
+  const onGround = (flat: number[]) =>
+    C.Cartesian3.fromDegreesArrayHeights(flat.flatMap((v, i) => (i % 2 ? [v, 2_000] : [v])));
 
   const load = async () => {
     let shape = await shapeOf(code, abort.signal);
@@ -191,12 +217,11 @@ export function createFlag(
     names = [shape.name, ...(known ? [known.name, countryName(known), ...known.aliases] : [])];
     main = shape.main;
 
-    border = shape.rings.map((ring) => {
-      const flat = ring.flatMap((v, i) => (i % 2 ? [v, 2_000] : [v]));
+    border = borderPaths(shape.rings, spot).map((path) => {
       const color = C.Color.fromCssColorString(MOON);
       const edge = C.Color.fromCssColorString(VOID);
       const line = lines.add({
-        positions: C.Cartesian3.fromDegreesArrayHeights(flat),
+        positions: onGround(path.points),
         width: grave ? 3.8 : 3.5,
         material: C.Material.fromType("PolylineOutline", {
           color,
@@ -205,7 +230,7 @@ export function createFlag(
         }),
         show: false,
       });
-      return { line, color, edge };
+      return { line, path, drawn: 1, color, edge };
     });
     // A story about the whole country has no point: its "place" is only where the name goes.
     const whole =
@@ -260,6 +285,12 @@ export function createFlag(
           box: new C.Cartesian4(...box),
           tiles: new C.Cartesian4(...tilesFor(box).rect),
           strength: 0,
+          pour: 0,
+          origin: new C.Cartesian3(
+            spot.lon + Math.round(((box[0] + box[2]) / 2 - spot.lon) / 360) * 360,
+            spot.lat,
+            Math.max(0.01, pourReach(shape.rings, spot)),
+          ),
         },
         source: GROUND,
       },
@@ -328,6 +359,7 @@ export function createFlag(
   let fit = 0;
   let aspect = 0;
   let arrival = 0;
+  let opening = 0;
   let busy: ReturnType<typeof dataSpans> = [];
   return {
     marks: () => state !== "none",
@@ -340,14 +372,22 @@ export function createFlag(
         fit = fitDistance(main, aspect);
         arrival = arrivalTime(film, fit);
         busy = dataSpans(layers, film.layers, names);
+        opening = openingTime(film, arrival, fit, busy);
       }
       const distance = C.Cartesian3.distance(scene.camera.positionWC, place);
-      const look = flagLook({ t, arrival, distance, fit, busy, grave, still });
+      const look = flagLook({ t, arrival, opening, distance, fit, busy, grave, still });
       // Seen from far away the country is a few dozen pixels: a thick line would eat it.
       const thin = Math.min(1, Math.max(0.55, (3.5 * fit) / distance));
+      // While it is drawn the line is a little stronger: light, settling into a border.
+      const light = 1 + 0.6 * (1 - look.pour) * (grave ? 0 : 1);
       for (const b of border) {
-        b.line.width = (grave ? 3.8 : 3.5) * thin;
-        b.line.show = look.border > 0;
+        if (look.draw !== b.drawn && look.border > 0) {
+          const flat = drawnBorder(b.path, look.draw);
+          if (flat.length >= 4) b.line.positions = onGround(flat);
+          b.drawn = look.draw;
+        }
+        b.line.width = (grave ? 3.8 : 3.5) * thin * light;
+        b.line.show = look.border > 0 && look.draw > (look.draw < 1 ? b.path.start : 0);
         b.color.alpha = 0.92 * look.border;
         b.edge.alpha = 0.5 * look.border;
         b.line.material.uniforms.color = b.color;
@@ -355,17 +395,18 @@ export function createFlag(
       }
       if (point) {
         const { dot, name } = point;
-        dot.show = look.border > 0;
-        dot.color = C.Color.fromAlpha(dot.color, look.border);
-        dot.outlineColor = C.Color.fromAlpha(dot.outlineColor, 0.9 * look.border);
+        dot.show = look.point > 0;
+        dot.color = C.Color.fromAlpha(dot.color, look.point);
+        dot.outlineColor = C.Color.fromAlpha(dot.outlineColor, 0.9 * look.point);
         if (name) {
-          name.show = look.border > 0 && !pinned.some((p) => t >= p.from && t < p.until);
-          name.fillColor = C.Color.fromAlpha(name.fillColor, look.border);
-          name.backgroundColor = C.Color.fromAlpha(name.backgroundColor, look.border);
+          name.show = look.point > 0 && !pinned.some((p) => t >= p.from && t < p.until);
+          name.fillColor = C.Color.fromAlpha(name.fillColor, look.point);
+          name.backgroundColor = C.Color.fromAlpha(name.backgroundColor, look.point);
         }
       }
       if (sheet) {
         sheet.material.uniforms.strength = 0.9 * look.flag;
+        sheet.material.uniforms.pour = look.pour;
         // One invisible frame first, so the shader is ready before the flag is needed.
         sheet.primitive.show = look.flag > 0 || !sheet.primitive.ready;
       }

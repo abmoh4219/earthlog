@@ -3,8 +3,8 @@
 // The controls and cards over the Now globe (ADR-0022): which layers show, "Surprise me", and
 // what was clicked: an earthquake, a natural event, or a country's pulse.
 import { ArrowUpRight, Shuffle, X } from "lucide-react";
-import Link from "next/link";
 import type { ReactNode } from "react";
+import { FilmLink } from "@/components/FilmLink";
 import { NATURE_COLOR } from "@/globe/front";
 import { countryName } from "@/scene/geo";
 import { KIND_LABEL, type LiveEvent, type LiveFile, type LiveQuake, quakeLine } from "@/scene/live";
@@ -248,9 +248,9 @@ export function SelectionCard({
           <ul className="mt-1 space-y-1 text-[13px]">
             {p.films.map((f) => (
               <li key={`${f.date}/${f.slug}`}>
-                <Link href={`/story/${f.date}/${f.slug}`} className="hover:text-moon">
+                <FilmLink href={`/story/${f.date}/${f.slug}`} className="hover:text-moon">
                   {day(f.date)} · {f.title}
-                </Link>
+                </FilmLink>
               </li>
             ))}
           </ul>

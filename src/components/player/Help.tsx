@@ -9,6 +9,7 @@ export const SHORTCUTS: [keys: string[], action: string][] = [
   [["/"], "Search Earthlog"],
   [["←", "→"], "Jump back / forward"],
   [["A"], "Auto pacing: the director slows down at key moments"],
+  [["P"], "Reading pace: slow, normal or fast"],
   [["Drag", "Scroll"], "Fly the camera yourself"],
   [["R"], "Give the camera back to the director"],
   [["D"], "Show / hide the live data panel"],

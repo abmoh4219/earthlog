@@ -17,7 +17,7 @@ export default async function BriefPage() {
     ? briefOf(await loadEdition(date), new Set(await listStoryFilms(date)))
     : undefined;
   return (
-    <div className="h-dvh overflow-y-auto bg-void">
+    <div data-page className="h-dvh overflow-y-auto bg-void">
       <SiteNav />
       {brief ? (
         <Brief brief={brief} />

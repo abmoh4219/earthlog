@@ -9,6 +9,7 @@ import { ArchiveManifest } from "@/scene/archive";
 import { Edition } from "@/scene/edition";
 import { NowFile } from "@/scene/headlines";
 import { LiveFile } from "@/scene/live";
+import { storiesIn } from "@/scene/now";
 import { Evidence, LayerData, Scene, SceneIndexEntry, Source } from "@/scene/schema";
 
 const PUBLIC = join(process.cwd(), "public");
@@ -91,6 +92,20 @@ export async function loadNow(): Promise<NowFile | undefined> {
     await readJson(join(PUBLIC, "now", "now.json")).catch(() => null),
   );
   return parsed.success ? parsed.data : undefined;
+}
+
+/**
+ * The first `n` stories of the last day, for pages that show only those. The whole file is
+ * 370 KB, and everything handed to a page is downloaded with it, twice.
+ */
+export function topOfNow(file: NowFile, n: number): NowFile {
+  const top = storiesIn(file, "24h", Date.parse(file.generatedAt)).slice(0, n);
+  const used = new Set(top.flatMap((s) => s.cluster.headlines));
+  return {
+    ...file,
+    clusters: top.map((s) => s.cluster),
+    headlines: file.headlines.filter((h) => used.has(h.id)),
+  };
 }
 
 /** The living Earth collected with the headlines (pnpm live, ADR-0022), if collected. */

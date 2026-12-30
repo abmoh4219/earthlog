@@ -2,9 +2,12 @@
 
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { z } from "zod";
+import { FilmLink } from "@/components/FilmLink";
 import { FollowButton } from "@/components/FollowButton";
+import { EarthStill } from "@/components/globe/EarthStill";
 import { LitCaption } from "@/components/landing/HeroGlobe";
 import {
   EarthControls,
@@ -16,6 +19,9 @@ import { ForYouChooser, RegionChips, TopicChips } from "@/components/now/Filters
 import type { FrontGlobe, FrontStory, NaturePoint } from "@/globe/front";
 import { type ForYou, hasPrefs, useForYou } from "@/lib/for-you";
 import { fresherLive, fresherNow } from "@/lib/live-now";
+import { introOf, loadNowFilm, rememberIntro } from "@/lib/now-films";
+import { savesData, slowConnection, whenQuiet } from "@/lib/quiet";
+import { loadCesium, startGlobe } from "@/lib/start-globe";
 import { followKey } from "@/scene/follow";
 import { countryAt } from "@/scene/geo";
 import type { Headline, NowFile } from "@/scene/headlines";
@@ -76,6 +82,7 @@ export function NowView({
   initialLive?: LiveFile | undefined;
   recent?: PulseStory[];
 }) {
+  const router = useRouter();
   const [file, setFile] = useState(initial);
   const [live, setLive] = useState(initialLive);
   const liveRef = useRef(live);
@@ -115,39 +122,51 @@ export function NowView({
   const globe = useRef<FrontGlobe | undefined>(undefined);
   const listRef = useRef<HTMLDivElement>(null);
 
-  // /now?story=<id> (from search, or a shared link): open that story once the list is ready.
+  // /now?story=<id> (from search, the ticker or a shared link): open that story as soon as a
+  // list that has it is here. It may be newer than the page, or asked for while on this page.
+  const [asked, setAsked] = useState<string>();
+  const [checked, setChecked] = useState(false);
   const pending = useRef<string | undefined>(undefined);
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get("story") ?? undefined;
-    if (id && initial.clusters.some((c) => c.id === id)) {
-      pending.current = id;
-      setWin("24h");
-      setOpen(id);
-      requestAnimationFrame(() =>
-        listRef.current
-          ?.querySelector(`[data-id="${id}"]`)
-          ?.scrollIntoView({ block: "center", behavior: "smooth" }),
-      );
-    }
-  }, [initial]);
+    if (!asked || !file.clusters.some((c) => c.id === asked)) return;
+    pending.current = asked;
+    setAsked(undefined);
+    setTopicOnly(undefined);
+    setRegion(undefined);
+    setForYouOn(false);
+    setSelection(undefined);
+    setWin("24h");
+    setOpen(asked);
+    globe.current?.focus(asked);
+    requestAnimationFrame(() =>
+      listRef.current
+        ?.querySelector(`[data-id="${asked}"]`)
+        ?.scrollIntoView({ block: "center", behavior: "smooth" }),
+    );
+  }, [asked, file]);
 
   useEffect(() => {
     setNow(Date.now());
     const tick = setInterval(() => setNow(Date.now()), 60_000);
     // Fresh headlines while the page is open: the hourly file, read at once and every 10 min.
+    let stopped = false;
     const poll = async () => {
       const [next, nextLive] = await Promise.all([
         fresherNow(fileRef.current),
         fresherLive(liveRef.current),
       ]);
       if (next) setFile(next);
+      if (stopped) return;
       if (nextLive) setLive(nextLive);
+      setChecked(true);
     };
-    poll();
+    // Drawing a new list takes a moment: not while the visitor is opening something.
+    whenQuiet(400).then(() => (stopped ? undefined : poll()));
     const every = setInterval(poll, POLL_MS);
     const onVisible = () => document.visibilityState === "visible" && poll();
     document.addEventListener("visibilitychange", onVisible);
     return () => {
+      stopped = true;
       clearInterval(tick);
       clearInterval(every);
       document.removeEventListener("visibilitychange", onVisible);
@@ -313,38 +332,45 @@ export function NowView({
   }, [filmed, open, choose]);
 
   // The globe is built once; story changes go through update().
+  const [globeState, setGlobeState] = useState<"starting" | "slow" | "live" | "failed">("starting");
+  const [globeAsked, setGlobeAsked] = useState(false);
   useEffect(() => {
     const el = globeEl.current;
     const cr = credits.current;
     if (!el || !cr) return;
-    let cancelled = false;
-    let made: FrontGlobe | undefined;
-    import("@/globe/front")
-      .then(({ createFrontGlobe }) =>
-        createFrontGlobe(el, cr, placedRef.current, (id) => pick(id), {
+    if (!globeAsked && slowConnection()) {
+      setGlobeState("slow");
+      return;
+    }
+    setGlobeState("starting");
+    const stop = startGlobe<FrontGlobe>(
+      el,
+      async () => {
+        const { createFrontGlobe } = await import("@/globe/front");
+        return createFrontGlobe(el, cr, placedRef.current, (id) => pick(id), {
           zoom: true,
           night: true,
           face: "stories",
           onGround: (lon, lat) => groundRef.current(lon, lat),
-        }),
-      )
-      .then((g) => {
-        if (cancelled) g.destroy();
-        else {
-          made = g;
+        });
+      },
+      {
+        made: (g) => {
           globe.current = g;
           g.update(placedRef.current);
           g.setNature(natureRef.current);
           if (pending.current) g.focus(pending.current);
-        }
-      })
-      .catch(() => {});
+        },
+        ready: () => setGlobeState("live"),
+        failed: () => setGlobeState("failed"),
+      },
+      globeAsked ? 150 : 700,
+    );
     return () => {
-      cancelled = true;
-      made?.destroy();
+      stop();
       globe.current = undefined;
     };
-  }, [pick]);
+  }, [pick, globeAsked]);
   useEffect(() => {
     globe.current?.update(shown);
   }, [shown]);
@@ -352,9 +378,33 @@ export function NowView({
     globe.current?.setNature(nature);
   }, [nature]);
 
+  // The film page opens on what the list already knows; the film itself is fetched when its
+  // story is opened, so "Watch the film" has it at hand.
+  useEffect(() => {
+    for (const s of day) if (s.cluster.nowFilm) rememberIntro(introOf(s));
+  }, [day]);
+  useEffect(() => {
+    if (!open || !day.some((s) => s.cluster.id === open && s.cluster.nowFilm)) return;
+    loadNowFilm(open);
+    // Next.js fetches a page when its link is on screen; on a phone the link is still below.
+    router.prefetch(`/now/film?id=${open}`);
+    // Someone reading a story with a film may watch it: the 3D code is what they'd wait for.
+    let stopped = false;
+    if (!savesData()) whenQuiet(1500).then(() => (stopped ? undefined : loadCesium()));
+    return () => {
+      stopped = true;
+    };
+  }, [open, day, router]);
+
   return (
     <main className="grid min-h-0 flex-1 grid-rows-[40vh_1fr] lg:grid-cols-[minmax(380px,460px)_1fr] lg:grid-rows-1">
-      <aside className="panel-stack order-2 min-h-0 overflow-y-auto border-moon/8 lg:order-1 lg:border-r">
+      <Suspense>
+        <AskedStory onAsk={setAsked} />
+      </Suspense>
+      <aside
+        data-page
+        className="panel-stack order-2 min-h-0 overflow-y-auto border-moon/8 lg:order-1 lg:border-r"
+      >
         <div className="px-5 pt-5 pb-4 sm:px-6 sm:pt-8">
           <h1 className="font-serif text-3xl font-light tracking-[-0.02em] text-moon sm:text-4xl">
             Now
@@ -370,6 +420,12 @@ export function NowView({
               : `updated about every ${COLLECT_EVERY_MIN} minutes`}
             {failed.length > 0 && ` · not reached this time: ${failed.join(", ")}`}
           </p>
+
+          {asked && checked && (
+            <p className="mt-3 text-sm text-dust/75">
+              The story you opened has left the last 24 hours. These are the newest.
+            </p>
+          )}
 
           <div
             className="mt-5 grid grid-cols-3 rounded-full border border-moon/10 p-1 text-sm"
@@ -505,13 +561,14 @@ export function NowView({
                           {s.cluster.nowFilm && (
                             <Link
                               href={`/now/film?id=${s.cluster.id}`}
+                              onPointerEnter={() => loadNowFilm(s.cluster.id)}
                               className="inline-flex items-center gap-2 rounded-full bg-sodium px-4 py-1.5 text-sm font-medium text-[#1a1206] transition-colors hover:bg-[#ffc46e] active:scale-[0.98]"
                             >
                               Watch the film
                             </Link>
                           )}
                           {s.cluster.film && (
-                            <Link
+                            <FilmLink
                               href={`/story/${s.cluster.film.date}/${s.cluster.film.slug}`}
                               className="group flex items-center gap-2 text-sm text-dust/70 hover:text-moon"
                             >
@@ -519,7 +576,7 @@ export function NowView({
                               <span className="truncate text-dust/50 group-hover:text-dust/70">
                                 · {s.cluster.film.title}
                               </span>
-                            </Link>
+                            </FilmLink>
                           )}
                           {s.cluster.context && (
                             <div className="rounded-xl border border-moon/8 bg-moon/[0.03] p-3.5">
@@ -594,7 +651,15 @@ export function NowView({
       </aside>
 
       <div className="relative order-1 min-h-0 lg:order-2">
-        <div ref={globeEl} className="earthlog-globe absolute inset-0" />
+        <div className="absolute inset-0 overflow-hidden" aria-hidden>
+          {/* As large as the 3D globe, which is measured by the height of this panel. */}
+          <EarthStill
+            className={`absolute top-1/2 left-1/2 h-[135%] w-auto max-w-none -translate-1/2 transition-opacity duration-1000 lg:h-[104%] ${globeState === "live" ? "opacity-0" : "opacity-80"}`}
+          />
+        </div>
+        <div className="globe-in absolute inset-0" data-ready={globeState === "live" || undefined}>
+          <div ref={globeEl} className="earthlog-globe absolute inset-0" />
+        </div>
         <div ref={credits} className="hidden" aria-hidden />
         <EarthControls
           live={live}
@@ -611,13 +676,55 @@ export function NowView({
             onStory={(id) => choose(id, true)}
           />
         ) : (
-          <p className="pointer-events-none absolute bottom-3 left-4 hidden font-mono text-[11px] text-dust/45 sm:block">
-            Click a country for its pulse
-          </p>
+          <GlobeNote state={globeState} onLoad={() => setGlobeAsked(true)} />
         )}
         <LitCaption className="pointer-events-none absolute right-4 bottom-3 hidden text-right sm:block" />
       </div>
     </main>
+  );
+}
+
+/** Reads ?story= from the address, also when it changes while this page is open. */
+function AskedStory({ onAsk }: { onAsk: (id: string) => void }) {
+  const id = useSearchParams().get("story");
+  useEffect(() => {
+    if (id) onAsk(id);
+  }, [id, onAsk]);
+  return null;
+}
+
+/** What the globe can do now, or why it is a still picture. */
+function GlobeNote({
+  state,
+  onLoad,
+}: {
+  state: "starting" | "slow" | "live" | "failed";
+  onLoad: () => void;
+}) {
+  const place = "absolute bottom-3 left-4 text-xs text-dust/70";
+  if (state === "live")
+    return (
+      <p className={`${place} pointer-events-none hidden sm:block`}>
+        Click a country to see its news
+      </p>
+    );
+  if (state === "slow")
+    return (
+      <p className={place}>
+        Still picture: slow connection.{" "}
+        <button
+          type="button"
+          onClick={onLoad}
+          className="py-2 text-moon underline decoration-moon/40 underline-offset-4"
+        >
+          Load the 3D globe
+        </button>
+      </p>
+    );
+  return (
+    <p className={`${place} pointer-events-none`}>
+      {state === "starting" ? "The 3D globe is loading…" : "The 3D globe can't run on this device."}
+    </p>
   );
 }
 

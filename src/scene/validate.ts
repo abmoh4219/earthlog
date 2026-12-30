@@ -2,7 +2,7 @@
 // (CLAUDE.md §3.1, §8.2). It never "fixes" a scene; it only reports what is wrong.
 // Schema shape is Zod's job; this checks the rules that span files.
 import { isGrave } from "./flag.ts";
-import { type Evidence, ms, type Scene, type Source } from "./schema.ts";
+import { type Evidence, type Fountains, ms, type Scene, type Source } from "./schema.ts";
 
 export interface BundleInput {
   scene: Scene;
@@ -73,15 +73,22 @@ export function validateBundle({ scene, evidence, sources }: BundleInput): strin
   // City flights: a span to fly in, and lights that stand for a number somebody reported.
   scene.layers.forEach((layer, i) => {
     const where = `layer ${i + 1} (${layer.kind})`;
-    const { lights } = layer;
-    if (layer.kind !== "city") {
-      if (lights) errors.push(`${where}: only a city layer can have lights`);
-      return;
-    }
+    const { lights, fountains } = layer;
+    if (lights && layer.kind !== "city") errors.push(`${where}: only a city layer can have lights`);
+    if (fountains && layer.kind !== "fountains")
+      errors.push(`${where}: only a fountains layer can have fountains`);
+    if (layer.kind !== "city" && layer.kind !== "fountains") return;
     const from = layer.from ? ms(layer.from) : Number.NaN;
     const until = layer.until ? ms(layer.until) : Number.NaN;
     if (!(from < until && inWindow(from) && inWindow(until)))
       errors.push(`${where}: needs "from" before "until", both inside the scene window`);
+    if (layer.kind === "fountains") {
+      if (!fountains) errors.push(`${where}: has no fountains`);
+      else
+        errors.push(
+          ...checkFountains(fountains, from, until, scene, byId).map((e) => `${where}: ${e}`),
+        );
+    }
     if (!lights) return;
     // Glittering points for the dead or the injured would turn them into a spectacle.
     if (isGrave(scene)) errors.push(`${where}: no lights in a film where people died`);
@@ -150,4 +157,44 @@ function statesNumber(e: Evidence, value: number): boolean {
   if (e.value === value) return true;
   const numbers = (e.quote ?? "").match(/\d[\d,]*/g) ?? [];
   return numbers.some((n) => Number(n.replaceAll(",", "")) === value);
+}
+
+/** A row of measured heights: each one cited, in order, and no show over people who died. */
+function checkFountains(
+  { row, steps }: Fountains,
+  from: number,
+  until: number,
+  scene: Scene,
+  byId: ReadonlyMap<string, Evidence>,
+): string[] {
+  const errors: string[] = [];
+  if (isGrave(scene)) errors.push("no fountains in a film where people died");
+  const states = (cites: readonly string[], metres: number) =>
+    cites.some((id) => {
+      const e = byId.get(id);
+      const t = e ? ms(e.t) : Number.NaN;
+      const inside = t >= ms(scene.window.start) && t <= ms(scene.window.end);
+      return e !== undefined && inside && statesNumber(e, metres);
+    });
+  row.forEach((f, i) => {
+    if (!states(f.cites, f.metres))
+      errors.push(`no cited evidence states ${f.metres} metres for number ${f.n}`);
+    const before = row[i - 1];
+    if (before && (f.n <= before.n || f.day < before.day)) errors.push(`${f.n} is out of order`);
+  });
+  const known = new Set(row.map((f) => f.n));
+  let previous = from;
+  steps.forEach((step, k) => {
+    const at = `step ${k + 1}`;
+    const t = ms(step.t);
+    if (!(t >= previous && t < until)) errors.push(`${at}: out of order or outside the layer`);
+    previous = t;
+    if ("until" in step && !(ms(step.until) >= t && ms(step.until) <= until))
+      errors.push(`${at}: ends before it begins, or after the layer`);
+    const named = step.show === "play" ? [step.first, step.last] : "n" in step ? [step.n] : [];
+    for (const n of named) if (!known.has(n)) errors.push(`${at}: there is no number ${n}`);
+    if (step.show === "measure" && step.line && !states(step.line.cites, step.line.metres))
+      errors.push(`${at}: no cited evidence states ${step.line.metres} metres`);
+  });
+  return errors;
 }

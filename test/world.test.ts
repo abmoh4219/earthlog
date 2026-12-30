@@ -4,11 +4,12 @@ import { gzipSync } from "node:zlib";
 import { PerspectiveCamera, Vector3 } from "three";
 import { describe, expect, it } from "vitest";
 import { countTrips, parseTraffic } from "../scripts/bake/hong-kong-visitors.ts";
+import { filmPlan, planLength, planPace } from "../src/scene/pace.ts";
 import { type Evidence, LayerData, ms, Scene, type Source } from "../src/scene/schema.ts";
 import { validateBundle } from "../src/scene/validate.ts";
 import { buildingTiles } from "../src/world/buildings.ts";
-import { createFlight } from "../src/world/flight.ts";
-import { layoutColumns, placeOnStreets } from "../src/world/lights.ts";
+import { createDirection, frameFor, ROW } from "../src/world/direction.ts";
+import { along, layoutColumns, placeOnStreets } from "../src/world/lights.ts";
 import { CityModel, groundAt } from "../src/world/model.ts";
 import {
   coverAt,
@@ -28,6 +29,7 @@ const sources = read("sources.json") as Source[];
 const model = CityModel.parse(read("data/city-model.json"));
 const layer = LayerData.parse(read("data/city.json"));
 if (layer.kind !== "city") throw new Error("not a city");
+const { opening } = layer;
 
 type Step = NonNullable<Scene["layers"][number]["lights"]>[number];
 const [cityRef] = scene.layers;
@@ -104,8 +106,8 @@ const timed = steps.map((s) => ({ at: (ms(s.t) - start) / 1000, show: s.show }))
 const plan: Plan = {
   length: (ms(cityRef?.until ?? "") - start) / 1000,
   leave: timed.at(-1)?.at ?? 0,
-  dark: 5,
-  awake: 15,
+  dark: timed[1]?.at ?? 0,
+  awake: timed.findLast((s, i) => s.show === "number" && i < splitAt)?.at ?? 0,
 };
 
 describe("the city's clock", () => {
@@ -129,7 +131,7 @@ describe("the city's clock", () => {
   it("has no cloud and no movement for people who asked for less motion", () => {
     expect(coverAt(1001, 1000, 9000, true)).toEqual({ globe: false, city: true, veil: 0 });
     expect(shotAt(2, plan, true)).toEqual(shotAt(50, plan, true));
-    expect(shotAt(2, plan, true)).toMatchObject({ night: 1, dive: 0, join: 0, climb: 0 });
+    expect(shotAt(2, plan, true)).toMatchObject({ night: 1, flow: 0, gone: 0 });
     expect(moveAt(plan.leave + 0.01, timed, plan, true).u).toBe(1);
   });
 
@@ -149,32 +151,103 @@ describe("the city's clock", () => {
   });
 });
 
-describe("the number on screen", () => {
-  const flight = createFlight(model.path, layer.opening);
-  for (const [name, aspect] of [
-    ["390x844", 390 / 844],
-    ["1440x900", 1440 / 900],
-  ] as const)
-    it(`stays whole until its lights have left, at ${name}`, () => {
-      const camera = new PerspectiveCamera(50, aspect, 3, 70_000);
-      for (let t = 3.2; t < plan.length; t += 0.05) {
-        // The very last light to leave: once it is on its way there is no number left to cut.
-        const { to, u } = moveAt(t, timed, plan);
-        if (to === timed.length - 1 && lightProgress(u, 1) > 0.1) return;
-        const shot = shotAt(t, plan);
-        flight.pose(camera, shot);
-        const { at, width } = flight.number(camera);
-        for (const side of [-0.5, 0.5]) {
-          const x = at
-            .clone()
-            .addScaledVector(flight.right, side * width)
-            .project(camera).x;
-          expect(Math.abs(x), `at ${t.toFixed(2)} s`).toBeLessThan(1);
-        }
+const timedSteps = steps.map((s, i) => ({ ...s, at: timed[i]?.at ?? 0 }));
+const SCREENS = [
+  ["390x844", 390 / 844],
+  ["1440x900", 1440 / 900],
+] as const;
+
+/** A camera that follows the direction, as city.ts drives it. */
+function filmed(aspect: number) {
+  const frame = frameFor(aspect);
+  const direction = createDirection(model.path, opening, timedSteps, plan, frame);
+  const camera = new PerspectiveCamera(frame.fov, aspect, 3, 70_000);
+  return {
+    direction,
+    camera,
+    at(t: number) {
+      const { eye, look, lean } = direction.pose(t);
+      camera.position.copy(eye);
+      camera.lookAt(look);
+      camera.rotateZ(lean);
+      camera.updateMatrixWorld();
+      return camera;
+    },
+    /** A point of the row on screen: -1..1 both ways. */
+    see(right: number, up: number) {
+      return direction.middle
+        .clone()
+        .addScaledVector(direction.right, right)
+        .setY(up)
+        .project(camera);
+    },
+  };
+}
+
+describe("the camera", () => {
+  for (const [name, aspect] of SCREENS) {
+    const film = filmed(aspect);
+
+    it(`never stands still, and never jumps, at ${name}`, () => {
+      // How fast a point 500 m ahead crosses the picture, in picture heights a second.
+      const speeds: number[] = [];
+      for (let t = 0.5; t < plan.length - 0.2; t += 0.1) {
+        film.at(t);
+        const ahead = new Vector3(0, 0, -500).applyMatrix4(film.camera.matrixWorld);
+        film.at(t + 0.1);
+        const p = ahead.clone().project(film.camera);
+        const closer = Math.abs(1 - 500 / ahead.distanceTo(film.camera.position));
+        speeds.push((Math.hypot((p.x * aspect) / 2, p.y / 2) + closer) / 0.1);
       }
-      throw new Error("the number never left");
+      // Averaged over a second, so a turning point is allowed but a halt is not.
+      for (let i = 0; i + 10 <= speeds.length; i++) {
+        const second = speeds.slice(i, i + 10).reduce((a, b) => a + b) / 10;
+        expect(second, `second from ${(0.5 + i / 10).toFixed(1)} s`).toBeGreaterThan(0.03);
+      }
+      expect(Math.max(...speeds), "hectic").toBeLessThan(1.45);
     });
 
+    it(`keeps each number whole while it is named, at ${name}`, () => {
+      timedSteps.forEach((step, i) => {
+        if (step.show !== "number") return;
+        const end = timedSteps[i + 1]?.at ?? plan.length;
+        const digits = step.value < 1000 ? 0.42 : 1;
+        for (let u = 0.45; u <= 0.97; u += 0.04) {
+          const t = step.at + (end - step.at) * u;
+          film.at(t);
+          const { width, lift } = film.direction.stage;
+          for (const side of [-0.5, 0.5]) {
+            const p = film.see(side * width * digits, lift(i));
+            expect(Math.abs(p.x), `step ${i} at ${t.toFixed(1)} s`).toBeLessThan(1);
+            expect(Math.abs(p.y), `step ${i} at ${t.toFixed(1)} s`).toBeLessThan(0.75);
+          }
+        }
+      });
+    });
+
+    it(`shows the crossing that is being named, at ${name}`, () => {
+      const step = timedSteps[columnsAt];
+      if (step?.show !== "columns") throw new Error("film changed");
+      const { width, tallest } = film.direction.stage;
+      const list = layoutColumns(step, 1, width * ROW, aspect < 1, tallest(columnsAt));
+      const end = timedSteps[columnsAt + 1]?.at ?? 0;
+      for (const [i, u] of [
+        [0, 0.2],
+        [0, 0.36],
+        [1, 0.48],
+        [1, 0.55],
+      ] as const) {
+        film.at(step.at + (end - step.at) * u);
+        const p = film.see(list[i]?.x ?? 0, list[i]?.height ?? 0);
+        expect(Math.abs(p.x), `column ${i} at ${u}`).toBeLessThan(0.85);
+        expect(p.y, `column ${i} at ${u}`).toBeLessThan(0.7);
+        expect(p.y, `column ${i} at ${u}`).toBeGreaterThan(-0.3);
+      }
+    });
+  }
+});
+
+describe("the lights", () => {
   it("spreads the departures over the time the shader is told", () => {
     expect(lightProgress(SPREAD, 1)).toBe(0);
     expect(lightProgress(1, 1)).toBe(1);
@@ -186,9 +259,8 @@ describe("the committed model", () => {
     expect(gzipSync(readFileSync(`${DIR}/data/city-model.json`)).length).toBeLessThan(400_000);
   });
 
-  it("never flies through a building", () => {
-    const flight = createFlight(model.path, layer.opening);
-    const camera = new PerspectiveCamera(50, 1.6, 3, 70_000);
+  it("never flies through a building, or under the water", () => {
+    const films = SCREENS.map(([, aspect]) => filmed(aspect));
     const hits: string[] = [];
     const boxes = model.buildings.map(([height, , [outline = []]]) => {
       const xs = outline.filter((_, i) => i % 2 === 0).map((v) => v / 2);
@@ -198,19 +270,34 @@ describe("the committed model", () => {
       return { height, outline, has: (x: number, z: number) => x > w && x < e && z > n && z < so };
     });
     for (let t = 0; t <= plan.length; t += 0.05) {
-      flight.pose(camera, shotAt(t, plan));
-      const { x, y, z } = camera.position;
-      for (const { height, outline, has } of boxes)
-        if (has(x, z) && inside(outline, x, z) && y < groundAt(model, x, z) + height + 6)
-          hits.push(`${t.toFixed(2)} s: ${height} m`);
+      for (const film of films) {
+        const { x, y, z } = film.at(t).position;
+        // Over water the grid still holds the harbour's edges: there only the sea counts.
+        const wet = model.water.some((w) => inside(w[0] ?? [], x, z));
+        if (y < (wet ? 12 : groundAt(model, x, z) + 12)) hits.push(`${t.toFixed(2)} s: ground`);
+        for (const { height, outline, has } of boxes)
+          if (has(x, z) && inside(outline, x, z) && y < groundAt(model, x, z) + height + 6)
+            hits.push(`${t.toFixed(2)} s: ${height} m, at ${Math.round(y)}`);
+      }
     }
     expect(hits).toEqual([]);
   });
 
   it("has a street on the ground of the model for every light", () => {
-    const { street, seed } = placeOnStreets(model, 541_312);
+    const { street, drive, seed } = placeOnStreets(model, 541_312);
+    expect(drive).toHaveLength(541_312 * 8);
     expect(seed).toHaveLength(541_312);
     expect(street.every((v) => Math.abs(v) < model.S / 2 + 10)).toBe(true);
+  });
+
+  it("drives along a street and stops at its end", () => {
+    // 100 m east, then 50 m south, in half metres.
+    const line = [0, 0, 200, 0, 200, 100];
+    expect(along(line, 0, 10, 0, 0)).toEqual([10, 0]);
+    expect(along(line, 0, 90, 30, 0)).toEqual([100, 20]);
+    expect(along(line, 2, 10, -30, 0)).toEqual([80, 0]);
+    expect(along(line, 0, 0, 999, 0)).toEqual([100, 50]);
+    expect(along(line, 2, 0, -999, 0)).toEqual([0, 0]);
   });
 
   it("keeps a building without a mapped height low", () => {
@@ -228,7 +315,7 @@ describe("columns", () => {
   if (step?.show !== "columns") throw new Error("film changed");
 
   it("draws heights to one scale and gives every counted light a place", () => {
-    const wide = layoutColumns(step, 541_312, 600, false);
+    const wide = layoutColumns(step, 541_312, 600, false, 150);
     expect(wide).toHaveLength(step.columns.length);
     expect(wide.at(-1)?.end).toBe(541_312);
     const perTrip = wide.map((c) => c.height / c.value);
@@ -241,7 +328,7 @@ describe("columns", () => {
   });
 
   it("joins the smallest on a phone without losing anyone", () => {
-    const narrow = layoutColumns(step, 541_312, 300, true);
+    const narrow = layoutColumns(step, 541_312, 300, true, 150);
     expect(narrow.map((c) => c.label).at(-1)).toBe("Others");
     expect(narrow).toHaveLength(5);
     expect(narrow.reduce((n, c) => n + c.value, 0)).toBe(541_312);
@@ -272,9 +359,15 @@ describe("the traffic counts", () => {
 });
 
 describe("the film's words", () => {
+  it("stay on screen long enough to read, so the player never slows the film", () => {
+    const own = planLength(filmPlan(scene));
+    expect(planLength(planPace(scene, "normal"))).toBeCloseTo(own, -1);
+    expect(own).toBeLessThan(65_000);
+  });
+
   it("say only numbers that their own evidence states, or that follow from it", () => {
     // Worked out by the baker from the cited counts, which stops if one no longer holds.
-    const derived = ["71", "29", "15", "11", "54.9", "2021", "2020", "2025", "25", "27"];
+    const derived = ["71", "29", "11", "54.9", "2021", "2020"];
     for (const beat of scene.beats) {
       const cited = evidence.filter((e) => beat.cites.includes(e.id));
       expect(cited).toHaveLength(beat.cites.length);

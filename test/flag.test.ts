@@ -3,7 +3,9 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   arrivalTime,
+  borderPaths,
   dataSpans,
+  drawnBorder,
   type FlagMoment,
   type FlagShape,
   fitDistance,
@@ -12,8 +14,11 @@ import {
   isGrave,
   isLocator,
   mercator,
+  openingTime,
   partFor,
   placeInShape,
+  poured,
+  pourReach,
   tilesFor,
 } from "../src/scene/flag.ts";
 import { LayerData, Scene } from "../src/scene/schema.ts";
@@ -156,20 +161,35 @@ describe("how strong", () => {
       still: false,
       ...m,
     });
-  it("is nothing before arriving, and full 0.6 s after", () => {
-    expect(at({ t: 3_999 })).toEqual({ flag: 0, border: 0 });
-    expect(at({ t: 4_300 }).flag).toBeCloseTo(0.5);
-    expect(at({ t: 4_600 })).toEqual({ flag: 1, border: 1 });
+  const full = { flag: 1, pour: 1, border: 1, draw: 1, point: 1 };
+  it("draws the border, then pours the flag, then shows the place", () => {
+    expect(at({ t: 3_999 })).toEqual({ flag: 0, pour: 0, border: 0, draw: 0, point: 0 });
+    expect(at({ t: 4_600 })).toMatchObject({ draw: 0.5, border: 1, flag: 0, pour: 0, point: 0 });
+    expect(at({ t: 5_200 })).toMatchObject({ draw: 1, pour: 0, point: 0 });
+    expect(at({ t: 5_650 }).pour).toBeCloseTo(0.75);
+    expect(at({ t: 6_100 })).toEqual({ ...full, point: 0 });
+    expect(at({ t: 6_400 })).toEqual(full);
+  });
+  it("can be shortened as a whole", () => {
+    expect(at({ t: 4_700, opening: 700 })).toEqual({ ...full, point: 0 });
   });
   it("fades as the camera comes down, and is gone at 40% of the fitting distance", () => {
     expect(at({ distance: 2.5e6 }).flag).toBe(1);
     const half = at({ distance: 1.75e6 }).flag;
     expect(half).toBeGreaterThan(0.3);
     expect(half).toBeLessThan(0.7);
-    expect(at({ distance: 1e6 })).toEqual({ flag: 0, border: 1 });
+    expect(at({ distance: 1e6 })).toMatchObject({ flag: 0, border: 1 });
   });
   it("shows only the border when people died", () => {
-    expect(at({ grave: true })).toEqual({ flag: 0, border: 1 });
+    expect(at({ grave: true })).toMatchObject({ flag: 0, border: 1, draw: 1 });
+    // Simply fading in: nothing is drawn, nothing pours.
+    expect(at({ grave: true, t: 4_150 })).toEqual({
+      flag: 0,
+      pour: 0,
+      border: 0.5,
+      draw: 1,
+      point: 0.5,
+    });
   });
   it("leaves just before data colours the ground", () => {
     const busy = [{ from: 9_000, until: 20_000 }];
@@ -185,10 +205,56 @@ describe("how strong", () => {
         expect([0, 1]).toContain(
           at({ t, distance, still: true, busy: [{ from: 9_000, until: 9_500 }] }).flag,
         );
-    expect(at({ t: 4_000, still: true })).toEqual({ flag: 1, border: 1 });
+    expect(at({ t: 4_000, still: true })).toEqual(full);
   });
   it("gives the same picture for the same moment, whatever came before", () => {
     expect(at({ t: 4_321 })).toEqual(at({ t: 4_321 }));
+  });
+});
+
+describe("the opening", () => {
+  const near = [...square(0, 0, 10, 10), 0, 0];
+  const island = [...square(20, 0, 21, 1), 20, 0];
+  const place = { lon: 5, lat: 0.5 };
+  it("starts at the point nearest to the place and closes the whole ring", () => {
+    const ring = [0, 0, 5, 0, 10, 0, 10, 10, 0, 10, 0, 0];
+    const [path] = borderPaths([ring], place);
+    if (!path) throw new Error("no path");
+    // It opens at a corner, so on a ring this coarse the middle is only roughly half.
+    expect(Math.abs(path.middle - 0.5)).toBeLessThan(0.2);
+    expect(drawnBorder(path, 0)).toEqual([]);
+    const early = drawnBorder(path, 0.2);
+    for (let i = 0; i < early.length; i += 2) {
+      expect(early[i + 1]).toBeCloseTo(0);
+      expect(Math.abs((early[i] ?? 0) - 5)).toBeLessThan(5);
+    }
+    const all = drawnBorder(path, 1);
+    expect(all.slice(0, 2)).toEqual(all.slice(-2));
+    expect(all.length).toBe(ring.length);
+  });
+  it("starts far islands later and closes everything together", () => {
+    const [home, away] = borderPaths([near, island], place);
+    if (!home || !away) throw new Error("no path");
+    expect(home.start).toBe(0);
+    expect(away.start).toBeGreaterThan(0.5);
+    expect(drawnBorder(away, 0.4)).toEqual([]);
+    for (const p of [home, away]) expect(drawnBorder(p, 1)).toEqual(p.points);
+  });
+  it("pours from the place outward until all of it is covered", () => {
+    expect(poured(0, 0)).toBe(0);
+    expect(poured(0, 0.3)).toBe(1);
+    expect(poured(0.9, 0.3)).toBe(0);
+    for (const far of [0, 0.5, 1]) expect(poured(far, 1)).toBe(1);
+    expect(pourReach([near], { lon: 0, lat: 0 })).toBeCloseTo(Math.hypot(10, 10));
+    expect(pourReach([square(178, 0, 182, 1)], { lon: -179, lat: 0 })).toBeLessThan(4);
+  });
+  it("is shortened when the camera leaves early or data comes, never below half a second", () => {
+    const cuba = film("cuba");
+    const arrival = arrivalTime(cuba, 1.5e6);
+    expect(openingTime(cuba, arrival, 1.5e6, [])).toBe(2_100);
+    const data = [{ from: arrival + 1_250, until: Number.POSITIVE_INFINITY }];
+    expect(openingTime(cuba, arrival, 1.5e6, data)).toBe(1_000);
+    expect(openingTime(cuba, arrival, 9e6, [])).toBe(500);
   });
 });
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArchivedFilm } from "@/components/player/ArchivedFilm";
-import { Player } from "@/components/player/Player";
+import { ArchiveFilm } from "@/components/film/ArchiveFilm";
+import { FilmStage } from "@/components/film/FilmStage";
 import {
   listEditions,
   listLocalFilms,
@@ -51,14 +51,23 @@ export default async function StoryPage({ params }: Props) {
     title: story?.title ?? slug,
     href,
   };
+  const cover = {
+    title: follow.title,
+    ...(story ? { line: story.headline ?? story.summary } : {}),
+  };
   // Older than two weeks: the film plays from the archive (ADR-0027).
   if (!(await listLocalFilms(date)).includes(slug)) {
     const archive = await loadArchive(date);
     if (!archive) notFound();
     return (
-      <ArchivedFilm url={archivedFilmUrl(archive.base, date, slug)} back={back} follow={follow} />
+      <ArchiveFilm
+        url={archivedFilmUrl(archive.base, date, slug)}
+        cover={cover}
+        back={back}
+        follow={follow}
+      />
     );
   }
   const bundle = await loadStoryBundle(date, slug);
-  return <Player bundle={bundle} back={back} follow={follow} />;
+  return <FilmStage cover={cover} bundle={bundle} back={back} follow={follow} />;
 }

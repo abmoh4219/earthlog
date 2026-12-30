@@ -195,19 +195,6 @@
     "url": "https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic"
   },
   {
-    "id": "immd:visitors-in:2025-weekend",
-    "kind": "sensor",
-    "source": "immd",
-    "t": "2026-12-28T00:00:00Z",
-    "precision": "day",
-    "lon": 114.18,
-    "lat": 22.31,
-    "label": "Visitor arrivals, Friday to Sunday, 26 to 28 December 2025: 469,429 passenger trips (added up from the Immigration Department's daily counts)",
-    "value": 469429,
-    "unit": "passenger trips",
-    "url": "https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic"
-  },
-  {
     "id": "immd:visitors-in:2025-to-date",
     "kind": "sensor",
     "source": "immd",
@@ -232,18 +219,6 @@
     "value": 54926417,
     "unit": "passenger trips",
     "url": "https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic"
-  },
-  {
-    "id": "hkfp:8398ea33dbc9",
-    "kind": "report",
-    "source": "hkfp",
-    "t": "2026-12-28T00:00:00Z",
-    "precision": "day",
-    "lon": 114.18,
-    "lat": 22.31,
-    "label": "Hong Kong Free Press, 28 December 2026: Hong Kong records more than 540,000 visitor arrivals over Christmas weekend, up 15 per cent",
-    "url": "https://hongkongfp.com/2026/12/28/hong-kong-records-more-than-540000-visitor-arrivals-over-christmas-weekend-up-15-per-cent/",
-    "quote": "Hong Kong records more than 540,000 visitor arrivals over Christmas weekend, up 15 per cent"
   },
   {
     "id": "wiki:covid-hong-kong:border",

@@ -3,6 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import type { Metadata, Viewport } from "next";
 import { Newsreader } from "next/font/google";
 import type { ReactNode } from "react";
+import { Going } from "@/components/Going";
 import { SearchDialog } from "@/components/Search";
 import { DESCRIPTION, SITE_NAME, SITE_URL, TAGLINE } from "@/config";
 import "cesium/Build/Cesium/Widgets/widgets.css";
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="font-sans">
         {children}
         <SearchDialog />
+        <Going />
       </body>
     </html>
   );

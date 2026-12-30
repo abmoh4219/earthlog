@@ -4,6 +4,7 @@
 // It counts passenger TRIPS, not people. Terms: https://data.gov.hk/en/terms-and-conditions
 // (free reuse with attribution, checked 2026-12-29). The city model is baked by place.ts.
 import { z } from "zod";
+import { captionSeconds } from "../../src/scene/pace.ts";
 import { type Evidence, Scene, SceneIndexEntry, type Source } from "../../src/scene/schema.ts";
 import { validateBundle } from "../../src/scene/validate.ts";
 import { fetchBytes, ROOT, readJson, writeJson } from "./lib.ts";
@@ -12,8 +13,6 @@ const CSV =
   "https://www.immd.gov.hk/opendata/eng/transport/immigration_clearance/statistics_on_daily_passenger_traffic.csv";
 const DATASET =
   "https://data.gov.hk/en-data/dataset/hk-immd-set5-statistics-daily-passenger-traffic";
-const HEADLINE =
-  "Hong Kong records more than 540,000 visitor arrivals over Christmas weekend, up 15 per cent";
 const DIR = `${ROOT}/public/scenes/hong-kong-visitors`;
 
 export interface Row {
@@ -185,11 +184,6 @@ async function main() {
     n.residentsOut,
     "Departures of Hong Kong residents, 25 to 27 December 2026",
   );
-  const weekend = count(
-    "visitors-in:2025-weekend",
-    n.weekend2025,
-    "Visitor arrivals, Friday to Sunday, 26 to 28 December 2025",
-  );
   const ytd25 = count(
     "visitors-in:2025-to-date",
     n.toDate2025,
@@ -200,20 +194,6 @@ async function main() {
     n.toDate2026,
     "Visitor arrivals, 1 January to 28 December 2026",
   );
-  const hkfp = "hkfp:8398ea33dbc9";
-  evidence.push({
-    id: hkfp,
-    kind: "report",
-    source: "hkfp",
-    t: DAY,
-    precision: "day",
-    lon: 114.18,
-    lat: 22.31,
-    label: `Hong Kong Free Press, 28 December 2026: ${HEADLINE}`,
-    url: "https://hongkongfp.com/2026/12/28/hong-kong-records-more-than-540000-visitor-arrivals-over-christmas-weekend-up-15-per-cent/",
-    quote: HEADLINE,
-  });
-
   // Why there were so few in 2021. Only what the article says: when the border closed.
   const border = "wiki:covid-hong-kong:border";
   evidence.push({
@@ -240,18 +220,72 @@ async function main() {
   if (first?.[0] !== "Airport" || !second?.[0].startsWith("Express Rail"))
     throw new Error("the order of the crossings changed");
 
-  const T = {
-    city: 6.5,
-    empty: 8.2,
-    years: 14,
-    now: 22,
-    parts: 29.5,
-    columns: 34,
-    trips: 40.5,
-    streets: 47,
-    until: 59,
-    end: 62,
+  /**
+   * The captions, in order, each for as long as it takes to read (src/scene/pace.ts). The film
+   * is cut to them, so the player never has to slow it down.
+   */
+  const lines = {
+    open: {
+      text: `In three days, Hong Kong counted ${num(now.value)} visitor arrivals.`,
+      cites: [now.id],
+    },
+    empty: {
+      text: `At Christmas 2021 it was ${num(of(2021).value)}.`,
+      cites: [of(2021).id],
+    },
+    border: {
+      text: "In March 2020 the border had closed to overseas visitors.",
+      cites: [border],
+    },
+    years: {
+      text: "Then, every Christmas, more came back.",
+      cites: [2022, 2023, 2024, 2025].map((y) => of(y).id),
+    },
+    now: {
+      text: `This Christmas: ${num(now.value)}, a fifth more than last year.`,
+      cites: [now.id, of(2025).id],
+    },
+    parts: {
+      text: `${half}% came from mainland China, ${100 - half}% from elsewhere.`,
+      cites: [mainland, other],
+    },
+    columns: {
+      text: `The airport took in ${num(first[1])}, more than any other crossing.`,
+      cites: points.slice(0, 1),
+    },
+    trips: {
+      text: `Residents made ${num(n.residentsOut)} trips out: about five for every two in.`,
+      cites: [out, now.id],
+    },
+    streets: {
+      text: `This year so far: ${(n.toDate2026 / 1e6).toFixed(1)} million visitor arrivals, ${percent(n.toDate2026, n.toDate2025)}% more.`,
+      cites: [ytd26, ytd25],
+    },
   };
+  /** Seconds in the film: when each caption begins, and when the city does. */
+  const T = {
+    open: 0.6,
+    empty: 0,
+    border: 0,
+    years: 0,
+    now: 0,
+    parts: 0,
+    columns: 0,
+    trips: 0,
+    streets: 0,
+  };
+  /** Some pictures need longer than their words. */
+  const LEAST = { open: 6.2, years: 6, now: 7, columns: 7.2, trips: 8.4, streets: 8.6 };
+  let clock = 0.6;
+  for (const k of Object.keys(lines) as (keyof typeof lines)[]) {
+    T[k] = clock;
+    const least = k in LEAST ? LEAST[k as keyof typeof LEAST] : 0;
+    // Whole tenths, with a little to spare for the rounding of film time to milliseconds.
+    clock += Math.ceil(Math.max(least, captionSeconds(lines[k].text)) * 10 + 0.5) / 10;
+  }
+  const city = T.empty - 0.8;
+  const until = clock;
+  const end = until + 1.8;
   const trip = "Each light is one trip, not one person.";
   const lon = 114.16065;
   const lat = 22.2878;
@@ -278,8 +312,8 @@ async function main() {
     title: "Hong Kong’s visitors are back",
     subtitle: "Six Christmases, counted · 28 December 2026",
     category: "daily",
-    window: { start: DAY, end: at(T.end) },
-    focus: at(T.city),
+    window: { start: DAY, end: at(end) },
+    focus: at(city),
     timezone: "Asia/Hong_Kong",
     region: { west: 113.8, south: 22.1, east: 114.5, north: 22.6 },
     imagery: { day: "2026-12-26", nights: [] },
@@ -287,11 +321,17 @@ async function main() {
       {
         kind: "city",
         file: "data/city.json",
-        from: at(T.city),
-        until: at(T.until),
+        from: at(city),
+        until: at(until),
         lights: [
           ...[2021, 2022, 2023, 2024, 2025, 2026].map((y, i) => ({
-            t: at(y === 2021 ? T.empty : y === 2026 ? T.now : T.years + (i - 1) * 2),
+            t: at(
+              y === 2021
+                ? T.empty + 0.4
+                : y === 2026
+                  ? T.now
+                  : T.years + ((i - 1) * (T.now - T.years)) / 4,
+            ),
             show: "number",
             value: of(y).value,
             label: `${y}`,
@@ -326,8 +366,8 @@ async function main() {
             show: "columns",
             counted: false,
             columns: [
-              { label: "Visitors in", value: now.value, color: "#ffe2b0" },
               { label: "Residents out", value: n.residentsOut, color: "#8fc4ff" },
+              { label: "Visitors in", value: now.value, color: "#ffe2b0" },
             ],
             cites: [now.id, out],
             note: "Columns to scale, lights not counted.",
@@ -342,62 +382,14 @@ async function main() {
       key(9.5, 9000, 180, -35, "flight"),
       // Behind the city. Seen only where the city can't be shown: high enough to be sharp.
       key(13, 420_000, 120, -62, "flight"),
-      key(T.until - 0.2, 280_000, 40, -62, "glide"),
-      key(T.end, 5.2e6, 0, -84, "flight"),
+      key(until - 0.2, 280_000, 40, -62, "glide"),
+      key(end, 5.2e6, 0, -84, "flight"),
     ],
     pacing: [{ t: DAY, speed: 1 }],
-    beats: [
-      {
-        t: at(1.2),
-        text: `Hong Kong counted ${num(now.value)} visitor arrivals from 25 to 27 December.`,
-        cites: [now.id],
-      },
-      {
-        t: at(7.6),
-        text: `At Christmas 2021 it was ${num(of(2021).value)}, in the same three days.`,
-        cites: [of(2021).id],
-      },
-      {
-        t: at(11.2),
-        text: "In the pandemic’s first spring, March 2020, it had closed its border to non-residents arriving from overseas.",
-        cites: [border],
-      },
-      {
-        t: at(T.years),
-        text: "Then, every Christmas, more came back.",
-        cites: [2022, 2023, 2024, 2025].map((y) => of(y).id),
-      },
-      {
-        t: at(T.now),
-        text: `This Christmas: ${num(now.value)}, a fifth more than on the same dates last year.`,
-        cites: [now.id, of(2025).id],
-      },
-      {
-        t: at(25.8),
-        text: `Set against last year’s Friday to Sunday, it is ${percent(now.value, n.weekend2025)}% more: the figure Hong Kong Free Press reports.`,
-        cites: [hkfp, now.id, weekend],
-      },
-      {
-        t: at(T.parts),
-        text: `${half}% came from mainland China, ${100 - half}% from elsewhere.`,
-        cites: [mainland, other],
-      },
-      {
-        t: at(T.columns),
-        text: `The airport took in more than any other crossing: ${num(first[1])}. High-speed rail brought ${num(second[1])}.`,
-        cites: points.slice(0, 2),
-      },
-      {
-        t: at(T.trips),
-        text: `Hong Kong’s own residents made ${num(n.residentsOut)} trips out: about five for every two visitors in.`,
-        cites: [out, now.id],
-      },
-      {
-        t: at(T.streets + 0.5),
-        text: `So far this year: ${(n.toDate2026 / 1e6).toFixed(1)} million visitor arrivals, ${percent(n.toDate2026, n.toDate2025)}% more than in the same days of 2025.`,
-        cites: [ytd26, ytd25],
-      },
-    ],
+    beats: (Object.keys(lines) as (keyof typeof lines)[]).map((k) => ({
+      t: at(T[k]),
+      ...lines[k],
+    })),
     time: "story",
     spotlight: { lon: 114.18, lat: 22.31, label: "Hong Kong" },
     chapters: [{ t: DAY, title: "Hong Kong" }],
@@ -421,14 +413,6 @@ async function main() {
         "DATA.GOV.HK terms: free reuse, also commercial, with attribution (https://data.gov.hk/en/terms-and-conditions)",
       attribution: "Immigration Department, the Government of the Hong Kong SAR, DATA.GOV.HK",
       retrievedAt,
-    },
-    {
-      id: "hkfp",
-      name: "Hong Kong Free Press",
-      url: "https://hongkongfp.com/",
-      license: "Headline quoted with a link to the report; all rights stay with the publisher",
-      attribution: "Hong Kong Free Press",
-      retrievedAt: "2026-12-29T09:01:53Z",
     },
     {
       id: "openstreetmap",

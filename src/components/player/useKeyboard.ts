@@ -2,12 +2,14 @@
 
 import { useEffect } from "react";
 import { usePlayer } from "@/player/store";
+import { READING_PACES } from "@/scene/pace";
 
 /** Keyboard controls; the full list lives in Help.tsx (SHORTCUTS) and is shown with "?". */
 export function useKeyboard() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
+      const typing = e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement;
+      if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
       const s = usePlayer.getState();
       const step = (s.window.end - s.window.start) / 100;
       if (s.help && (e.key === "Escape" || e.key === "?")) {
@@ -39,6 +41,11 @@ export function useKeyboard() {
             case "a":
               s.setAuto();
               break;
+            case "p": {
+              const next = READING_PACES.indexOf(s.reading) + 1;
+              s.setReading(READING_PACES[next % READING_PACES.length] ?? "normal");
+              break;
+            }
             case "d":
               s.togglePanel();
               break;

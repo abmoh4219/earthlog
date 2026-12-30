@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { NowView } from "@/components/now/NowView";
 import { loadLive, loadNow, loadRecentStories } from "@/lib/bundles";
+import { lastDay } from "@/scene/now";
 import { OUTLETS } from "@/scene/outlets";
 
 export const metadata: Metadata = {
@@ -17,7 +18,7 @@ export default async function NowPage() {
     <div className="flex h-dvh flex-col overflow-hidden bg-void">
       <SiteNav />
       {file ? (
-        <NowView initial={file} initialLive={live} recent={recent} />
+        <NowView initial={lastDay(file)} initialLive={live} recent={recent} />
       ) : (
         <main className="grid flex-1 place-items-center px-5 text-center text-dust/60">
           No headlines collected yet. Run pnpm news.

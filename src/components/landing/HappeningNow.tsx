@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { fresherNow } from "@/lib/live-now";
+import { whenQuiet } from "@/lib/quiet";
 import type { NowFile } from "@/scene/headlines";
 import { ago, blindSpot, storiesIn } from "@/scene/now";
 import { outletById } from "@/scene/outlets";
@@ -19,8 +20,17 @@ export function HappeningNow({ initial, heading }: { initial: NowFile; heading: 
   const fileRef = useRef(file);
   fileRef.current = file;
   useEffect(() => {
-    setNow(Date.now());
-    fresherNow(fileRef.current).then((next) => next && setFile(next));
+    let stopped = false;
+    (async () => {
+      await whenQuiet(400);
+      const next = stopped ? undefined : await fresherNow(fileRef.current);
+      if (stopped) return;
+      if (next) setFile(next);
+      setNow(Date.now());
+    })();
+    return () => {
+      stopped = true;
+    };
   }, []);
   const stories = storiesIn(file, "24h", now).slice(0, 4);
   if (!stories.length) return null;
@@ -42,7 +52,7 @@ export function HappeningNow({ initial, heading }: { initial: NowFile; heading: 
             const spot = blindSpot(s.outlets);
             return (
               <li key={s.cluster.id} className="border-b border-moon/8">
-                <Link href="/now" className="group block py-5">
+                <Link href={`/now?story=${s.cluster.id}`} className="group block py-5">
                   <span className="flex flex-wrap gap-x-2 text-xs text-dust/50">
                     {s.breaking && <span className="font-medium text-sodium">Breaking</span>}
                     <span>{TOPIC_LABEL[s.cluster.topic]}</span>

@@ -5,9 +5,12 @@
 import { ArrowRight, Check, Copy, Flame } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { FilmLink } from "@/components/FilmLink";
+import { EarthStill } from "@/components/globe/EarthStill";
 import { SITE_URL } from "@/config";
 import type { FrontGlobe, GameMark } from "@/globe/front";
 import { readStats, saveStats } from "@/lib/game-stats";
+import { startGlobe } from "@/lib/start-globe";
 import {
   distanceKm,
   EMPTY_STATS,
@@ -41,6 +44,7 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
   const [stats, setStats] = useState<Stats>(EMPTY_STATS);
   const [loaded, setLoaded] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [globeState, setGlobeState] = useState<"loading" | "live" | "failed">("loading");
   const round = rounds[i];
   // Done once the last answer has been seen ("See my score").
   const done = scores.length === rounds.length && i >= rounds.length;
@@ -64,28 +68,28 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
     const el = globeEl.current;
     const cr = credits.current;
     if (!el || !cr) return;
-    let cancelled = false;
-    let made: FrontGlobe | undefined;
-    import("@/globe/front")
-      .then(({ createFrontGlobe }) =>
-        createFrontGlobe(el, cr, [], () => {}, {
+    const stop = startGlobe<FrontGlobe>(
+      el,
+      async () => {
+        const { createFrontGlobe } = await import("@/globe/front");
+        return createFrontGlobe(el, cr, [], () => {}, {
           zoom: true,
           borders: true,
           spin: false,
           onGround: (lon, lat) => onGround(lon, lat),
-        }),
-      )
-      .then((g) => {
-        if (cancelled) g.destroy();
-        else {
-          made = g;
+        });
+      },
+      {
+        made: (g) => {
           globe.current = g;
-        }
-      })
-      .catch(() => {});
+        },
+        ready: () => setGlobeState("live"),
+        failed: () => setGlobeState("failed"),
+      },
+      300,
+    );
     return () => {
-      cancelled = true;
-      made?.destroy();
+      stop();
       globe.current = undefined;
     };
   }, [onGround]);
@@ -130,17 +134,31 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // No clipboard access: nothing to do.
+      window.prompt("Copy your result", text);
     }
   };
 
   return (
     <main className="relative min-h-0 flex-1">
       {/* Phones: the globe above the card, so the whole planet stays in reach. */}
+      <div className="absolute inset-x-0 top-0 bottom-[40%] grid place-items-center overflow-hidden sm:inset-0">
+        {globeState !== "live" && (
+          <>
+            <EarthStill className="absolute top-1/2 left-1/2 h-[104%] w-auto max-w-none -translate-1/2 opacity-50" />
+            <p className="absolute text-sm text-moon" role="status">
+              {globeState === "loading"
+                ? "The globe is loading…"
+                : "The globe can't run on this device, and the game needs it."}
+            </p>
+          </>
+        )}
+      </div>
       <div
-        ref={globeEl}
-        className="earthlog-globe absolute inset-x-0 top-0 bottom-[40%] sm:inset-0"
-      />
+        className="globe-in absolute inset-x-0 top-0 bottom-[40%] sm:inset-0"
+        data-ready={globeState === "live" || undefined}
+      >
+        <div ref={globeEl} className="earthlog-globe absolute inset-0" />
+      </div>
       <div ref={credits} className="hidden" aria-hidden />
 
       <section className="glass absolute inset-x-3 bottom-3 z-10 max-h-[55%] overflow-y-auto rounded-2xl px-5 py-4 sm:inset-x-auto sm:top-4 sm:bottom-auto sm:left-4 sm:w-[400px] sm:max-h-[calc(100%-2rem)]">
@@ -185,9 +203,9 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
                 <li key={r.slug} className="flex items-baseline justify-between gap-3">
                   <span className="min-w-0 truncate text-dust/80">
                     {r.film ? (
-                      <Link href={`/story/${date}/${r.slug}`} className="hover:text-moon">
+                      <FilmLink href={`/story/${date}/${r.slug}`} className="hover:text-moon">
                         {r.title}
-                      </Link>
+                      </FilmLink>
                     ) : (
                       r.title
                     )}
@@ -216,9 +234,11 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
             {!revealed ? (
               <>
                 <p className="mt-3 text-xs text-dust/50">
-                  {guess
-                    ? "Tap again to move it, or confirm."
-                    : "Tap the globe where it happened. Drag to turn it; pinch or scroll to zoom."}
+                  {globeState === "loading"
+                    ? "Read the clue while the globe loads."
+                    : guess
+                      ? "Tap again to move it, or confirm."
+                      : "Tap the globe where it happened. Drag to turn it; pinch or scroll to zoom."}
                 </p>
                 <button
                   type="button"
@@ -240,9 +260,9 @@ export function Game({ date, rounds }: { date: string; rounds: Round[] }) {
                 </p>
                 <p className="mt-1 text-xs text-dust/55">
                   {round.film ? (
-                    <Link href={`/story/${date}/${round.slug}`} className="hover:text-moon">
+                    <FilmLink href={`/story/${date}/${round.slug}`} className="hover:text-moon">
                       {round.title} · watch the film
-                    </Link>
+                    </FilmLink>
                   ) : (
                     round.title
                   )}

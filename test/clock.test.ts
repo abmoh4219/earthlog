@@ -3,7 +3,6 @@ import {
   advance,
   effectiveSpeed,
   initialClock,
-  pacedSpeed,
   pause,
   play,
   progress,
@@ -11,6 +10,7 @@ import {
   setAuto,
   setSpeed,
 } from "../src/scene/clock.ts";
+import { filmPlan, pacedSpeed } from "../src/scene/pace.ts";
 import type { PaceMark } from "../src/scene/schema.ts";
 
 const start = Date.parse("2025-04-28T10:00:00Z");
@@ -21,6 +21,11 @@ const pacing: PaceMark[] = [
   { t: "2025-04-28T10:30:00Z", speed: 30 },
   { t: "2025-04-28T11:00:00Z", speed: 1200 },
 ];
+const plan = filmPlan({
+  window: { start: "2025-04-28T10:00:00Z", end: "2025-04-28T12:00:00Z" },
+  pacing,
+  beats: [],
+});
 
 describe("clock", () => {
   it("starts paused at the window start in auto mode", () => {
@@ -29,18 +34,18 @@ describe("clock", () => {
   });
 
   it("does not move while paused", () => {
-    expect(advance(initialClock(window), 16, window, pacing).t).toBe(start);
+    expect(advance(initialClock(window), 16, window, plan).t).toBe(start);
   });
 
   it("advances by wall time × manual speed", () => {
     const c = setSpeed(play(initialClock(window), window), 60);
-    expect(advance(c, 50, window, pacing).t).toBe(start + 50 * 60);
+    expect(advance(c, 50, window, plan).t).toBe(start + 50 * 60);
   });
 
   it("follows director pacing in auto mode", () => {
     const c = play(seek(initialClock(window), Date.parse("2025-04-28T10:40:00Z"), window), window);
-    expect(effectiveSpeed(c, pacing)).toBe(30);
-    expect(advance(c, 10, window, pacing).t - c.t).toBe(300);
+    expect(effectiveSpeed(c, plan)).toBe(30);
+    expect(advance(c, 10, window, plan).t - c.t).toBe(300);
   });
 
   it("uses the last pace mark at or before t", () => {
@@ -51,12 +56,12 @@ describe("clock", () => {
 
   it("caps a huge frame delta so a background tab cannot teleport the story", () => {
     const c = setSpeed(play(initialClock(window), window), 1);
-    expect(advance(c, 5000, window, pacing).t).toBe(start + 100);
+    expect(advance(c, 5000, window, plan).t).toBe(start + 100);
   });
 
   it("stops and clamps at the end", () => {
     const c = setSpeed(play(seek(initialClock(window), end - 10, window), window), 1000);
-    const next = advance(c, 50, window, pacing);
+    const next = advance(c, 50, window, plan);
     expect(next).toMatchObject({ t: end, playing: false });
   });
 

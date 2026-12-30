@@ -1,0 +1,639 @@
+/* A film has its own dark picture. Everything around it (loading, text, sources, the list of
+   films) is a bright page: black on near white, no boxes, no glow. */
+.film,
+.page,
+.panel {
+  --ink: #101312;
+  --soft: #59605d;
+  --line: #dfe2df;
+  --paper: #fcfcfa;
+  --side: clamp(20px, 5vw, 72px);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.page,
+.cover,
+.panel {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.film button,
+.page button,
+.panel button {
+  cursor: pointer;
+}
+
+.film :focus-visible,
+.page :focus-visible,
+.panel :focus-visible {
+  outline: 3px solid #1f6feb;
+  outline-offset: 2px;
+}
+
+/* ── The picture ─────────────────────────────────────────────────────────── */
+
+.film {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #04060b;
+  color: #f2efe9;
+  user-select: none;
+}
+
+.film .labels :focus-visible,
+.film .foot :focus-visible,
+.film .controls :focus-visible {
+  outline-color: #9fccff;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+  transition: opacity 0.24s;
+}
+
+.canvas:active {
+  cursor: grabbing;
+}
+
+/* The dark the words stand on. */
+.film::before,
+.film::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.film::before {
+  inset: 0 0 82%;
+  background: linear-gradient(#03050ad0, transparent);
+}
+
+.film::after {
+  inset: 50% 0 0;
+  background: linear-gradient(transparent, #03050aee 62%);
+}
+
+.labels {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  transition: opacity 0.24s;
+}
+
+.labels > * {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 5px 11px;
+  border-radius: 7px;
+  background: #04060bd9;
+  font-size: 17px;
+  font-weight: 640;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+  visibility: hidden;
+}
+
+.labels > button {
+  pointer-events: auto;
+}
+
+.labels b {
+  display: block;
+  font-size: clamp(30px, 3.4vw, 46px);
+  font-weight: 680;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.count,
+.chapter {
+  text-shadow:
+    0 0 3px #04060b,
+    0 1px 12px #04060b;
+}
+
+.count {
+  position: absolute;
+  z-index: 3;
+  left: var(--side);
+  top: clamp(24px, 6vh, 60px);
+  opacity: 0;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.count b {
+  display: block;
+  font-size: clamp(56px, 8vw, 112px);
+  line-height: 0.9;
+  font-weight: 680;
+  letter-spacing: -0.03em;
+}
+
+.count span {
+  color: #d5d2cb;
+}
+
+.chapter {
+  position: absolute;
+  z-index: 3;
+  right: var(--side);
+  top: clamp(28px, 6vh, 64px);
+  color: #d5d2cb;
+  pointer-events: none;
+}
+
+.foot {
+  position: absolute;
+  z-index: 3;
+  left: var(--side);
+  bottom: 64px;
+  width: min(900px, calc(100% - var(--side) - 20px));
+  display: grid;
+  gap: 14px;
+  pointer-events: none;
+}
+
+.foot button,
+.foot a {
+  pointer-events: auto;
+}
+
+.main {
+  max-width: 720px;
+  font-size: clamp(24px, 2.5vw, 36px);
+  line-height: 1.16;
+  font-weight: 620;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.more {
+  max-width: 600px;
+  margin-top: 12px;
+  font-size: clamp(18px, 1.45vw, 21px);
+  line-height: 1.38;
+  color: #e6e3dc;
+  text-wrap: balance;
+}
+
+.source,
+.links button,
+.links a {
+  text-decoration: underline;
+  text-decoration-color: #ffffff50;
+  text-underline-offset: 3px;
+}
+
+.source:hover,
+.links button:hover,
+.links a:hover {
+  color: #fff;
+  text-decoration-color: currentColor;
+}
+
+.source {
+  margin-top: 6px;
+  padding: 4px 0;
+  font-size: 15px;
+  text-align: left;
+  color: #c4c1ba;
+}
+
+.note {
+  font-size: 14px;
+  color: #b9b6af;
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+  margin-top: -10px;
+  font-size: 15px;
+  color: #dedbd4;
+  white-space: nowrap;
+}
+
+.links > * {
+  padding: 4px 0;
+}
+
+.controls {
+  position: absolute;
+  z-index: 4;
+  right: var(--side);
+  bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 18px;
+}
+
+.controls > div {
+  display: flex;
+  gap: 2px;
+}
+
+.controls button {
+  min-height: 40px;
+  padding: 8px 9px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 560;
+  color: #cfccc5;
+}
+
+.controls button:hover {
+  color: #fff;
+  background: #ffffff14;
+}
+
+.controls button[aria-pressed="true"] {
+  color: #fff;
+  border-radius: 0;
+  box-shadow: inset 0 -2px #f2efe9;
+}
+
+.bar {
+  position: absolute;
+  z-index: 4;
+  inset: auto 0 0;
+  height: 3px;
+}
+
+.bar > div {
+  height: 100%;
+  background: #f2efe9;
+  opacity: 0.7;
+  transform: scaleX(0);
+  transform-origin: 0 0;
+}
+
+.key {
+  display: grid;
+  gap: 8px 40px;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 86vw), 1fr));
+}
+
+.key li {
+  display: grid;
+  grid-template-columns: 14px auto 1fr;
+  gap: 12px;
+  align-items: baseline;
+  max-width: 560px;
+}
+
+.key i,
+.group i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.key b {
+  min-width: 34px;
+  font-size: 26px;
+  font-weight: 680;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── The bright pages ────────────────────────────────────────────────────── */
+
+.cover {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  overflow-y: auto;
+  transition:
+    opacity 0.7s,
+    visibility 0.7s;
+}
+
+.film[data-live="true"] .cover {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.page {
+  min-height: 100dvh;
+}
+
+.pageTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px clamp(20px, 4vw, 56px);
+}
+
+.pageTop a:first-child {
+  font-size: 21px;
+  font-weight: 780;
+  letter-spacing: -0.02em;
+}
+
+.pageTop a:not(:first-child) {
+  font-weight: 540;
+}
+
+.text {
+  max-width: 760px;
+  padding: clamp(24px, 8vh, 90px) clamp(20px, 4vw, 56px) 90px;
+}
+
+.text h1,
+.coverTitle,
+.films h1 {
+  margin: 10px 0 18px;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.kind,
+.summary,
+.how {
+  color: var(--soft);
+}
+
+.kind {
+  font-size: 18px;
+  font-weight: 620;
+}
+
+.summary {
+  font-size: 19px;
+}
+
+.notice {
+  margin-top: 26px;
+}
+
+.notice button,
+.text a,
+.panel a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice button {
+  font-weight: 600;
+}
+
+.text h2 {
+  margin: 56px 0 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+  font-weight: 620;
+  color: var(--soft);
+}
+
+.text section {
+  margin-bottom: 26px;
+}
+
+.line {
+  margin-bottom: 4px;
+  font-size: clamp(23px, 2.4vw, 29px);
+  font-weight: 660;
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+}
+
+.page summary,
+.panel summary {
+  cursor: pointer;
+  padding: 7px 0;
+}
+
+.text section > details > summary {
+  font-size: 16px;
+  color: var(--soft);
+}
+
+.proof {
+  margin: 10px 0 24px;
+}
+
+.proof blockquote,
+.group blockquote {
+  margin: 12px 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--line);
+}
+
+.sourceName a {
+  display: block;
+  font-weight: 640;
+}
+
+.sourceName span {
+  color: var(--soft);
+}
+
+.proof dl {
+  margin: 12px 0;
+}
+
+.proof dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.proof dd {
+  font-weight: 640;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.sum {
+  font-weight: 640;
+  font-variant-numeric: tabular-nums;
+}
+
+.how {
+  margin-top: 10px;
+}
+
+.group {
+  margin-top: 28px;
+}
+
+.group h3 {
+  font-size: 18px;
+  font-weight: 640;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.group i {
+  margin-right: 10px;
+  box-shadow: 0 0 0 1px #0003;
+}
+
+.group details {
+  border-top: 1px solid var(--line);
+}
+
+/* ── The sheet over a paused film ────────────────────────────────────────── */
+
+.panel {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(560px, 100vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  user-select: text;
+}
+
+.panel::backdrop {
+  background: #03050a80;
+}
+
+.panelInside {
+  min-height: 100%;
+  padding: 0 clamp(20px, 4vw, 40px) 48px;
+}
+
+.panel header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  padding: 24px 0 12px;
+  background: var(--paper);
+}
+
+.panel h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.panel header button {
+  padding: 8px 0;
+  font-weight: 620;
+}
+
+.claim {
+  margin-bottom: 20px;
+  color: var(--soft);
+}
+
+/* ── /films ──────────────────────────────────────────────────────────────── */
+
+.films {
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(24px, 6vh, 70px) clamp(20px, 4vw, 56px) 90px;
+}
+
+.films p {
+  max-width: 620px;
+  color: var(--soft);
+  font-size: 18px;
+}
+
+.films ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+  gap: 44px 28px;
+  margin-top: 40px;
+}
+
+.films img {
+  width: 100%;
+  aspect-ratio: 2.1;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.films strong {
+  display: block;
+  margin: 14px 0 4px;
+  font-size: 24px;
+  font-weight: 680;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.films a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 700px) {
+  .panel {
+    inset: auto 0 0;
+    width: 100vw;
+    height: auto;
+    max-height: 82dvh;
+    overflow-y: auto;
+  }
+
+  .controls {
+    left: 11px;
+    right: 11px;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 700px) {
+  .foot .key {
+    gap: 5px;
+    font-size: 15.5px;
+    line-height: 1.3;
+    text-shadow: 0 0 4px #04060b;
+  }
+
+  .foot .key b {
+    font-size: 22px;
+  }
+}
+
+@media (max-height: 520px) {
+  .note {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover {
+    transition: none;
+  }
+}

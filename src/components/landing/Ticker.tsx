@@ -7,6 +7,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { latestNow } from "@/lib/live-now";
+import { whenQuiet } from "@/lib/quiet";
 import type { NowFile } from "@/scene/headlines";
 import { storiesIn } from "@/scene/now";
 import { outletById } from "@/scene/outlets";
@@ -17,14 +18,20 @@ export function Ticker({ initial }: { initial: NowFile }) {
   const [file, setFile] = useState(initial);
   const [now, setNow] = useState(() => Date.parse(initial.generatedAt));
   useEffect(() => {
+    let stopped = false;
     const refresh = async () => {
-      const next = await latestNow();
+      await whenQuiet(400);
+      const next = stopped ? undefined : await latestNow();
+      if (stopped) return;
       if (next && next.generatedAt > file.generatedAt) setFile(next);
       setNow(Date.now());
     };
     refresh();
     const t = setInterval(refresh, REFRESH_MS);
-    return () => clearInterval(t);
+    return () => {
+      stopped = true;
+      clearInterval(t);
+    };
   }, [file.generatedAt]);
   const top = useMemo(() => storiesIn(file, "24h", now).slice(0, 10), [file, now]);
   if (top.length < 3) return null;
