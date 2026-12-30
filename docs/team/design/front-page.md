@@ -52,6 +52,10 @@ A front story holds: `id`, `model` (file in `public/places/`), `place`, `spot`, 
 - The clock is the page's own (real time); the "one clock" rule is for films.
 - Budget: a place under 700 KB compressed, one loaded and one ahead. 60 fps at 1440 by 810 on Abdelah's PC, pixel ratio at most 1.25. Nothing draws while hidden or scrolled away.
 
+## Where the map data comes from
+
+Protomaps' daily OpenStreetMap build, by cutting out the area with range requests, which its docs describe (https://docs.protomaps.com/pmtiles/cli, read 30 December 2026). Not OpenFreeMap: its terms of 19 December 2026 forbid collecting data in automated ways. The prototype used OpenFreeMap, so its files don't go into the repo. Visitors never contact either service: they download our baked file.
+
 ## After that
 
 The news job picks the stories and bakes their places itself, writing both to the `now-data` branch. Until it does, `front.json` is hand-made and the page falls back to Now when it is a day old.

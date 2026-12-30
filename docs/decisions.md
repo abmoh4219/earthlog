@@ -850,7 +850,7 @@ The old front page explained Earthlog in nine sections and showed a globe. Abdel
 
 ### Decision
 
-- The first screen is the real place of a top story, drawn by three.js from one baked file: OpenStreetMap buildings, streets and water (through OpenFreeMap) and open terrain heights. One baker and one engine serve any place on Earth. Spec: `docs/team/design/front-page.md`.
+- The first screen is the real place of a top story, drawn by three.js from one baked file: OpenStreetMap buildings, streets and water (cut out of Protomaps' daily build; OpenFreeMap's terms forbid automated collection) and open terrain heights. One baker and one engine serve any place on Earth. Spec: `docs/team/design/front-page.md`.
 - The light is the sun's real position there now. Heights that aren't mapped are estimated, and the page says so. This differs from ADR-0032, where they stay low, because there counted lights are claims and here nothing is counted.
 - A place needs a report that names it. Without one, a story stays in the list.
 
