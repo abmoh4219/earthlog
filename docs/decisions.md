@@ -877,3 +877,19 @@ The news job matches words. It splits one event into several stories, repeats a 
 ### Cost
 
 487 MB installed and 110 MB of models, kept in the job's cache. Some seconds per run. Small models make mistakes both ways, so every step goes live only after it beats today's result on stories labelled by hand.
+
+## ADR-0035: Earthlog is drawn
+
+**Status:** accepted (Abdelah, 30 December 2026). Replaces the look of ADR-0016 and of ADR-0033; the places themselves (ADR-0032, ADR-0033) stay.
+
+- The place of the news is drawn in the browser in ink and watercolour on white, from the same baked place files. Rendered blocks in fog looked like a game, and a drawing can't be mistaken for a photo of the event.
+- The landing page advertises the product first and shows today's news through it.
+- Cost: the drawing needs WebGL2 and a place file of 0.4 to 2 MB (before compression). Text and buttons never wait for it, and browsers without WebGL2 get a finished picture.
+
+## ADR-0036: Films are fetched, not written into each page
+
+**Status:** accepted (30 December 2026). Vercel's free plan keeps 10 GB of old deployments, and each of ours added about 0.36 GB because every film was stored in its page several times over.
+
+- Story, replay and embed pages fetch the film's JSON, preloaded from the page's head. Title, first caption and link preview stay in the HTML. All embeds are one static page behind a rewrite.
+- Share pictures are JPEG. A push that changes only docs, tests or team files makes no deployment (`scripts/skip-deploy.sh`).
+- Build output: 453.6 MB before, 147.4 MB after, measured on the same machine. An embed address of a film that doesn't exist answers 200 with a message, no longer 404.
