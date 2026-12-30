@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "id": "story-2026-12-29-ex-pm-hasina-to-return-to-bangladesh",
+  "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+  "subtitle": "Politics · 29 December 2026 · headline from France 24",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-29T00:00:34Z"
+  },
+  "focus": "2026-12-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 79.68,
+    "south": 16.21,
+    "east": 99.68,
+    "north": 32.21
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": 127.68000000000006,
+      "lat": 12.231,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T00:00:04Z",
+      "lon": 89.68,
+      "lat": 20.385,
+      "range": 6120000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:07Z",
+      "lon": 89.68,
+      "lat": 20.385,
+      "range": 5541895.704540099,
+      "heading": 10.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:09Z",
+      "lon": 89.68,
+      "lat": 20.385,
+      "range": 5018400,
+      "heading": 21,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:12Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:17Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2463064.7575733773,
+      "heading": 13.899999999999999,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:21Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2230400,
+      "heading": 1.7999999999999972,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:24Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:27Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2463064.7575733773,
+      "heading": 38.1,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:30Z",
+      "lon": 89.68,
+      "lat": 22.51,
+      "range": 2230400,
+      "heading": 50.2,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:34Z",
+      "lon": 64.68000000000006,
+      "lat": 22.51,
+      "range": 14000000,
+      "heading": 50.2,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "text": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid (France 24).",
+      "cites": [
+        "news:france24:d9f8be73785d"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:10Z",
+      "text": "Sheikh Hasina Wazed is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024.",
+      "cites": [
+        "wiki:rev:1393862570:0"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:22Z",
+      "text": "Following two and a half years in hiding, she made her first public appearance in Petrapole on 28 December 2026 during an unsuccessful attempt to return to Bangladesh.",
+      "cites": [
+        "wiki:rev:1393862570:15"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "BD",
+    "lon": 89.68,
+    "lat": 24.21,
+    "label": "Bangladesh"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-29T00:00:10Z",
+      "title": "Who"
+    },
+    {
+      "t": "2026-12-29T00:00:22Z",
+      "title": "Before that"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:14:57Z"
+  }
+}

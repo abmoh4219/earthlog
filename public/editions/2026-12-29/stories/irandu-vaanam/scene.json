@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "id": "story-2026-12-29-irandu-vaanam",
+  "title": "Irandu Vaanam",
+  "subtitle": "Culture · 29 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-29T00:01:25Z"
+  },
+  "focus": "2026-12-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 69.36,
+    "south": 14.690000000000001,
+    "east": 89.36,
+    "north": 30.69
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    },
+    {
+      "kind": "places",
+      "file": "data/places-people.json",
+      "name": "people",
+      "from": "2026-12-29T00:00:42Z",
+      "until": "2026-12-29T00:01:00Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": 117.36000000000001,
+      "lat": 12.339,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T00:00:04Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7480000.000000001,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:14Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6773428.083326788,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:23Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 6133600,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:27Z",
+      "lon": 77.48,
+      "lat": 8.030000000000001,
+      "range": 1800000,
+      "heading": 16,
+      "pitch": -40,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:34Z",
+      "lon": 77.48,
+      "lat": 8.030000000000001,
+      "range": 1629969.324864735,
+      "heading": 2,
+      "pitch": -37.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:41Z",
+      "lon": 77.48,
+      "lat": 8.030000000000001,
+      "range": 1476000,
+      "heading": -12,
+      "pitch": -35,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:45Z",
+      "lon": 72.76871051997979,
+      "lat": 12.916017175227154,
+      "range": 10296391.116168512,
+      "heading": 0,
+      "pitch": -55,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:52Z",
+      "lon": 72.76871051997979,
+      "lat": 12.916017175227154,
+      "range": 9323778.708980247,
+      "heading": 14,
+      "pitch": -52.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:59Z",
+      "lon": 72.76871051997979,
+      "lat": 12.916017175227154,
+      "range": 8443040.71525818,
+      "heading": 28,
+      "pitch": -50,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:01:03Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 5440000,
+      "heading": -15,
+      "pitch": -52,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:01:10Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 4926129.515146755,
+      "heading": -29,
+      "pitch": -49.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:01:17Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 4460800,
+      "heading": -43,
+      "pitch": -47,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:01:20Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 8840000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:01:21Z",
+      "lon": 79.36,
+      "lat": 20.565,
+      "range": 7248800,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:01:25Z",
+      "lon": 54.360000000000014,
+      "lat": 20.565,
+      "range": 21746400,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "text": "Irandu Vaanam was released on 25 December 2026 and received widespread acclaim from critics praising the cast performances, music, screenwriting and direction.",
+      "cites": [
+        "wiki:rev:1393987082:5"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:08Z",
+      "text": "It was scheduled to release on 23 October 2026, but was eventually released on 25 December.",
+      "cites": [
+        "wiki:rev:1393987082:33"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:16Z",
+      "text": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar.",
+      "cites": [
+        "wiki:rev:1393987082:0"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:24Z",
+      "text": "Irandu Vaanam stars Vishnu Vishal and Mamitha Baiju; with music by Dhibu Ninan Thomas.",
+      "cites": [
+        "wiki:box:1393987082:starring",
+        "wiki:box:1393987082:music"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:42Z",
+      "text": "4 of the people credited have a birthplace on record; 3 were born in India.",
+      "cites": [
+        "wd:Q107304740:P19",
+        "wd:Q60736475:P19",
+        "wd:Q62090606:P19",
+        "wd:Q7935988:P19"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:51Z",
+      "text": "Born further afield: Dhibu Ninan Thomas in Dubai, United Arab Emirates.",
+      "cites": [
+        "wd:Q62090606:P19"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:01:00Z",
+      "text": "157,633 people read about it on 29 December 2026: about 66× the usual.",
+      "cites": [
+        "views:en:Irandu_Vaanam:2026-12-29",
+        "views:en:Irandu_Vaanam:prior"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:01:09Z",
+      "text": "Read in 3 languages; after English, most in Tamil (1,000).",
+      "cites": [
+        "views:en:Irandu_Vaanam:2026-12-29",
+        "views:ta:இரண்டு_வானம்:2026-12-29"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:01:18Z",
+      "text": "Sources: Wikipedia articles, Wikimedia pageviews and Wikidata. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:rev:1393987082:5",
+        "views:en:Irandu_Vaanam:2026-12-29",
+        "wd:Q142842627:P31"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "IN",
+    "lon": 79.36,
+    "lat": 22.69,
+    "label": "India"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-29T00:00:24Z",
+      "title": "The credits"
+    },
+    {
+      "t": "2026-12-29T00:00:42Z",
+      "title": "The people"
+    },
+    {
+      "t": "2026-12-29T00:01:00Z",
+      "title": "Readers"
+    },
+    {
+      "t": "2026-12-29T00:01:18Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "credits",
+      "kind": "facts",
+      "title": "The credits",
+      "note": "From the Wikipedia infobox (revision of 2026-12-30).",
+      "items": [
+        {
+          "label": "Directed by",
+          "text": "Ram Kumar",
+          "cites": [
+            "wiki:box:1393987082:directed-by"
+          ]
+        },
+        {
+          "label": "Starring",
+          "text": "Vishnu Vishal, Mamitha Baiju",
+          "cites": [
+            "wiki:box:1393987082:starring"
+          ]
+        },
+        {
+          "label": "Music",
+          "text": "Dhibu Ninan Thomas",
+          "cites": [
+            "wiki:box:1393987082:music"
+          ]
+        },
+        {
+          "label": "Studio",
+          "text": "Sathya Jyothi Films",
+          "cites": [
+            "wiki:box:1393987082:studio"
+          ]
+        },
+        {
+          "label": "Released",
+          "text": "25 December 2026 (ref1=)",
+          "cites": [
+            "wiki:box:1393987082:released"
+          ]
+        },
+        {
+          "label": "Runtime",
+          "text": "159 minutes",
+          "cites": [
+            "wiki:box:1393987082:runtime"
+          ]
+        },
+        {
+          "label": "Language",
+          "text": "Tamil",
+          "cites": [
+            "wiki:box:1393987082:language"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:00:25Z",
+      "until": "2026-12-29T00:00:42Z"
+    },
+    {
+      "id": "born-in",
+      "kind": "bars",
+      "title": "Born in",
+      "unit": "people",
+      "note": "Birthplaces of the people credited, from Wikidata.",
+      "items": [
+        {
+          "label": "India",
+          "value": 3,
+          "text": "3",
+          "color": "#e8838f",
+          "cites": [
+            "wd:Q107304740:P19",
+            "wd:Q60736475:P19",
+            "wd:Q7935988:P19"
+          ]
+        },
+        {
+          "label": "United Arab Emirates",
+          "value": 1,
+          "text": "1",
+          "color": "#ffd38a",
+          "cites": [
+            "wd:Q62090606:P19"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:00:43Z",
+      "until": "2026-12-29T00:01:00Z"
+    },
+    {
+      "id": "readers",
+      "kind": "line",
+      "title": "Readers on English Wikipedia",
+      "unit": "readers a day",
+      "note": "Daily page views by people (bots excluded). Readers are curiosity, not support.",
+      "series": [
+        {
+          "label": "Irandu Vaanam",
+          "color": "#e8838f",
+          "points": [
+            {
+              "x": "12-20",
+              "y": 452
+            },
+            {
+              "x": "12-21",
+              "y": 2391
+            },
+            {
+              "x": "12-22",
+              "y": 2822
+            },
+            {
+              "x": "12-23",
+              "y": 3014
+            },
+            {
+              "x": "12-24",
+              "y": 5197
+            },
+            {
+              "x": "12-25",
+              "y": 57667
+            },
+            {
+              "x": "12-26",
+              "y": 116525
+            },
+            {
+              "x": "12-27",
+              "y": 140748
+            },
+            {
+              "x": "12-28",
+              "y": 150517
+            },
+            {
+              "x": "12-29",
+              "y": 157633
+            }
+          ],
+          "cites": [
+            "views:en:Irandu_Vaanam:30d"
+          ]
+        }
+      ],
+      "mark": 9,
+      "t": "2026-12-29T00:01:01Z",
+      "until": "2026-12-29T00:01:18Z"
+    },
+    {
+      "id": "languages",
+      "kind": "bars",
+      "title": "Readers by language",
+      "unit": "readers",
+      "note": "Wikipedia language editions that day. A language is not a country.",
+      "items": [
+        {
+          "label": "English",
+          "value": 157633,
+          "text": "157,633",
+          "color": "#e8838f",
+          "cites": [
+            "views:en:Irandu_Vaanam:2026-12-29"
+          ]
+        },
+        {
+          "label": "Tamil",
+          "value": 1000,
+          "text": "1,000",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:ta:இரண்டு_வானம்:2026-12-29"
+          ]
+        },
+        {
+          "label": "Telugu",
+          "value": 25,
+          "text": "25",
+          "color": "#9ad9ff",
+          "cites": [
+            "views:te:రెండు_ఆకాశాలు:2026-12-29"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:01:01Z",
+      "until": "2026-12-29T00:01:18Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1393987082:5"
+          ]
+        },
+        {
+          "label": "Wikimedia pageviews",
+          "text": "CC0",
+          "url": "https://wikimedia.org/api/rest_v1/",
+          "cites": [
+            "views:en:Irandu_Vaanam:2026-12-29"
+          ]
+        },
+        {
+          "label": "Wikidata",
+          "text": "CC0 1.0",
+          "url": "https://www.wikidata.org/",
+          "cites": [
+            "wd:Q142842627:P31"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:01:19Z",
+      "until": "2026-12-29T00:01:25Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:14:57Z"
+  }
+}

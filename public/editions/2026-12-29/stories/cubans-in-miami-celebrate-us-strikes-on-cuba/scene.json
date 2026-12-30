@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "id": "story-2026-12-29-cubans-in-miami-celebrate-us-strikes-on-cuba",
+  "title": "Cubans in Miami celebrate US strikes on Cuba",
+  "subtitle": "Politics · 29 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-29T00:00:18Z"
+  },
+  "focus": "2026-12-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -90.23,
+    "south": 17.79,
+    "east": -70.23,
+    "north": 33.79
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": -42.23000000000002,
+      "lat": 14.866499999999998,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T00:00:03Z",
+      "lon": -80.23,
+      "lat": 24.7775,
+      "range": 1620000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:05Z",
+      "lon": -80.23,
+      "lat": 24.7775,
+      "range": 1466972.3923782613,
+      "heading": 8.9,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:07Z",
+      "lon": -80.23,
+      "lat": 24.7775,
+      "range": 1328400,
+      "heading": 17.8,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:10Z",
+      "lon": -80.23,
+      "lat": 25.05875,
+      "range": 1170000,
+      "heading": -18,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:11Z",
+      "lon": -80.23,
+      "lat": 25.05875,
+      "range": 1059480.0611620776,
+      "heading": -24.5,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:12Z",
+      "lon": -80.23,
+      "lat": 25.05875,
+      "range": 959400,
+      "heading": -31,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:15Z",
+      "lon": -80.23,
+      "lat": 25.34,
+      "range": 720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:16Z",
+      "lon": -80.23,
+      "lat": 25.34,
+      "range": 590400,
+      "heading": 39,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:18Z",
+      "lon": -105.23000000000002,
+      "lat": 25.34,
+      "range": 14000000,
+      "heading": 39,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "text": "In Miami, US strikes on Cuba draw mixed emotions (Al Jazeera).",
+      "cites": [
+        "news:aljazeera:791994169a98"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:08Z",
+      "text": "UN Condemns U.S. Strikes while Miami cheers (NPR).",
+      "cites": [
+        "news:npr:b47b6dbd95f2"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -80.23,
+    "lat": 25.79,
+    "label": "Miami"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-29T00:00:08Z",
+      "title": "The latest"
+    },
+    {
+      "t": "2026-12-29T00:00:13Z",
+      "title": "Miami"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:14:57Z"
+  }
+}

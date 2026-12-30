@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "id": "story-2026-12-29-putin-admits-russian-missile-crossed-into-finland",
+  "title": "Putin admits Russian missile crossed into Finland",
+  "subtitle": "War and conflict · 29 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-29T00:00:24Z"
+  },
+  "focus": "2026-12-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 17.28,
+    "south": 55.25,
+    "east": 37.28,
+    "north": 71.25
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": 65.27999999999997,
+      "lat": 35.654999999999994,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T00:00:04Z",
+      "lon": 27.28,
+      "lat": 59.425,
+      "range": 6120000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:06Z",
+      "lon": 27.28,
+      "lat": 59.425,
+      "range": 5541895.704540099,
+      "heading": 9.7,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:08Z",
+      "lon": 27.28,
+      "lat": 59.425,
+      "range": 5018400,
+      "heading": 19.4,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:11Z",
+      "lon": 27.28,
+      "lat": 61.125,
+      "range": 3400000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:13Z",
+      "lon": 27.28,
+      "lat": 61.125,
+      "range": 3078830.9469667217,
+      "heading": 3.8999999999999986,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:15Z",
+      "lon": 27.28,
+      "lat": 61.125,
+      "range": 2788000,
+      "heading": -4.200000000000003,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:18Z",
+      "lon": 27.28,
+      "lat": 60.4875,
+      "range": 4420000,
+      "heading": -18,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:19Z",
+      "lon": 27.28,
+      "lat": 60.4875,
+      "range": 4002480.231056738,
+      "heading": -9.1,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:20Z",
+      "lon": 27.28,
+      "lat": 60.4875,
+      "range": 3624400,
+      "heading": -0.1999999999999993,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:24Z",
+      "lon": 2.2799999999999727,
+      "lat": 60.4875,
+      "range": 14000000,
+      "heading": -0.1999999999999993,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "text": "Putin admits 'responsibility' for missile entering Finland (France 24).",
+      "cites": [
+        "news:france24:69e8a7d66308"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:09Z",
+      "text": "Finland boosts air defences after shooting down Russian missile (Al Jazeera).",
+      "cites": [
+        "news:aljazeera:0430c975001e"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:16Z",
+      "text": "Finland's president tells BBC how Putin apologised for downed Russian missile (BBC News).",
+      "cites": [
+        "news:bbc:5cedb7b65d82"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FI",
+    "lon": 27.28,
+    "lat": 63.25,
+    "label": "Finland"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-29T00:00:09Z",
+      "title": "What else is known"
+    },
+    {
+      "t": "2026-12-29T00:00:16Z",
+      "title": "The latest"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:14:57Z"
+  }
+}
