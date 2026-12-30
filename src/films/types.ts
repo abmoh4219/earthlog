@@ -39,7 +39,7 @@ export interface SceneScript {
   id: string;
   /** Opens a chapter that lasts until the next one. */
   chapter?: string;
-  /** The one line. Empty only where a key takes its place. */
+  /** The one line. */
   main: string;
   /** The one detail. */
   more: string;

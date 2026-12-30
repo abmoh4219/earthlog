@@ -11,6 +11,8 @@ interface Shot {
   cam: View;
   /** The camera moves on to here during the scene. */
   to?: View;
+  /** How far into the scene it arrives there (0 to 1): 0.75, if left out. */
+  by?: number;
   /** Countries that speak in this scene, in this order. */
   say?: readonly string[];
   /** Countries named on the picture; those that speak, if left out. */
@@ -19,10 +21,8 @@ interface Shot {
 
 const SHOTS: Readonly<Record<string, Shot>> = {
   strike: { cam: [-68, 16, 4.4], to: [-81, 24, 2.5], names: ["HAV"] },
-  washington: { cam: [-93, 35, 2.8], say: ["US"] },
-  havana: { cam: [-80, 22, 2.25], say: ["CU"] },
-  proof: { cam: [-84, 27, 2.9] },
-  blockade: { cam: [-73, 20, 2.5], names: ["DO"] },
+  stories: { cam: [-87, 30, 2.8], say: ["US", "CU"] },
+  proof: { cam: [-82, 26, 2.7] },
   americas: {
     cam: [-66, -4, 2.95],
     say: ["CO", "AR", "SV", "BR", "MX", "UY"],
@@ -32,16 +32,20 @@ const SHOTS: Readonly<Record<string, Shot>> = {
   argentina: { cam: [-63, -32, 2.6], names: ["AR"] },
   europe: { cam: [8, 50, 2.35], say: ["FR", "ES", "NO", "DE", "GB"] },
   africa: { cam: [2, 7, 2.75], say: ["CV", "KE", "ZA", "NG"], names: ["CV"] },
-  asia: { cam: [98, 32, 2.95], say: ["CN", "RU", "IN", "JP"] },
-  oceania: { cam: [140, -22, 2.8], say: ["AU"] },
-  count: { cam: [20, 14, 4.3] },
+  // Asia, then on to Oceania, which has no scene of its own.
+  asia: { cam: [98, 32, 2.95], to: [118, 0, 2.95], by: 0.55, say: ["CN", "RU", "IN", "JP"] },
   map: { cam: [11, 0, 4.4] },
   home: { cam: [-96, 34, 2.9] },
   next: { cam: [-40, 16, 4.4] },
 };
 
-/** While these scenes last, the rest of their part of the world speaks too. */
-const PARTS = ["americas", "europe", "africa", "asia", "oceania"];
+/** From each of these scenes to the next, the rest of these parts of the world speak too. */
+const PARTS: readonly (readonly [scene: string, parts: readonly string[]])[] = [
+  ["americas", ["americas"]],
+  ["europe", ["europe"]],
+  ["africa", ["africa"]],
+  ["asia", ["asia", "oceania"]],
+];
 
 export interface Place {
   name: string;
@@ -87,10 +91,10 @@ export function direct(scenes: readonly TimedScene[], said: readonly Statement[]
     });
   }
   const loud = new Set([...speaks.keys()].filter((c) => c !== "HAV"));
-  PARTS.forEach((id, j) => {
+  PARTS.forEach(([id, parts], j) => {
     const from = scene(id).t;
-    const until = scene(PARTS[j + 1] ?? "count").t;
-    const rest = said.filter((s) => !loud.has(s.code) && partOfWorld(s.at) === id);
+    const until = scene(PARTS[j + 1]?.[0] ?? "map").t;
+    const rest = said.filter((s) => !loud.has(s.code) && parts.includes(partOfWorld(s.at)));
     // Not from north to south: here and there, like a room that starts to talk.
     rest.forEach((s, i) => {
       const u = (((i * 5) % rest.length) + 0.5) / rest.length;
@@ -107,12 +111,13 @@ export function direct(scenes: readonly TimedScene[], said: readonly Statement[]
     });
   });
 
-  const path = scenes.flatMap((s): { t: number; view: View }[] => {
-    const { cam, to } = must(SHOTS[s.id], `shot for ${s.id}`);
+  const path = scenes.flatMap((s, i): { t: number; view: View }[] => {
+    const { cam, to, by = 0.75 } = must(SHOTS[s.id], `shot for ${s.id}`);
     if (to)
       return [
-        { t: s.t, view: cam },
-        { t: s.t + s.d * 0.75, view: to },
+        // The film opens on its first view; later ones are reached from the scene before.
+        { t: s.t + (i > 0 ? 1.7 : 0), view: cam },
+        { t: s.t + s.d * by, view: to },
       ];
     if (s.key)
       return [

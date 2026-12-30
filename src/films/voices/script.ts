@@ -11,7 +11,7 @@ export const voices: FilmScript = {
   kind: "War and politics",
   date: "30 December 2026",
   summary: "American jets struck Havana. 102 countries said what they think of it.",
-  note: "Each point is a piece of land. A flag shows who is speaking, and covers no disputed ground. Shapes: Natural Earth.",
+  note: "Each point is a piece of land. Flags cover no disputed ground. Shapes: Natural Earth.",
   sources: {
     attack: {
       name: "Wikipedia: 2026 United States attack on Cuba",
@@ -30,9 +30,8 @@ export const voices: FilmScript = {
     {
       id: "strike",
       chapter: "What happened",
-      // The page gives 01:57 for Washington (EST) and 02:57 for Havana.
-      main: "At 2:57 in the morning on 28 December, American jets attacked Havana’s harbour.",
-      more: "Four warehouses were hit, US officials say. Cuba says one person was injured.",
+      main: "On 28 December, American jets attacked Havana’s harbour.",
+      more: "Four warehouses were hit, US officials say. One person was injured, Cuba says.",
       cites: [
         {
           source: attack,
@@ -45,57 +44,31 @@ export const voices: FilmScript = {
       ],
     },
     {
-      id: "washington",
+      id: "stories",
       chapter: "Two stories",
-      main: "Washington: we hit a “dangerous drone program”.",
-      more: "It threatened the United States, says Secretary of State Marco Rubio.",
+      main: "Washington says it hit a “dangerous drone program”.",
+      more: "Havana calls it an “international crime”.",
       cites: [
         {
           source: attack,
           quotes: [
             'US Secretary of State Marco Rubio described the strike as against a "dangerous drone program" and a "threat" to national security.',
-          ],
-        },
-      ],
-    },
-    {
-      id: "havana",
-      main: "Havana: this is an “international crime”.",
-      more: "Cuba had no weapons meant to attack America, says President Miguel Díaz-Canel.",
-      cites: [
-        {
-          source: attack,
-          quotes: [
             'He condemned the US strikes as an "international crime"',
-            "saying Cuba had no offensive weapons intended to strike the US and would not have them in the future.",
           ],
+          how: "“He” is Cuba’s president, Miguel Díaz-Canel.",
         },
       ],
     },
     {
+      // Never cut this while the film repeats the "drone program" claim: it is the other half.
       id: "proof",
       main: "The proof is disputed.",
-      more: "Experts said most drones in Trump’s photos were made to watch, not to attack.",
+      more: "Experts said the drones in Trump’s photos were mostly for watching and likely no immediate risk.",
       cites: [
         {
           source: attack,
           quotes: [
             "experts described the drones depicted in the photos as mostly short- to medium-range reconnaissance systems that likely did not pose an immediate security risk to the United States.",
-          ],
-        },
-      ],
-    },
-    {
-      id: "blockade",
-      chapter: "How it came to this",
-      main: "Cuba had lived under an American fuel blockade for almost a year.",
-      more: "Two days before the strike, diesel on its way to Cuba was seized in the Dominican Republic.",
-      cites: [
-        {
-          source: attack,
-          quotes: [
-            "The attack followed an almost one-year fuel blockade on Cuba",
-            "On December 26, authorities in the Dominican Republic, with assistance from the US Department of Homeland Security, seized approximately 70,000 gallons of diesel while it was in transit to Cuba.",
           ],
         },
       ],
@@ -149,7 +122,7 @@ export const voices: FilmScript = {
     {
       id: "europe",
       main: "America’s allies in Europe did not agree either.",
-      more: "France, Spain and Norway: it broke international law. Germany and Britain: we have not seen enough to justify it.",
+      more: "France, Spain and Norway: it broke international law. Germany and Britain: we have not seen enough evidence to justify it.",
       cites: [
         {
           source: reactions,
@@ -179,7 +152,7 @@ export const voices: FilmScript = {
     {
       id: "asia",
       main: "Russia and China called in the Security Council.",
-      more: "India and Japan asked both sides to step back and talk.",
+      more: "India and Japan urged restraint.",
       cites: [
         {
           source: reactions,
@@ -192,55 +165,30 @@ export const voices: FilmScript = {
       ],
     },
     {
-      id: "oceania",
-      main: "“We don’t want to see the consequences of war …”",
-      more: "Prime Minister Anthony Albanese of Australia",
-      cites: [
-        {
-          source: reactions,
-          quotes: [
-            "we don't want to see the consequences of war that have an impact right around the world",
-          ],
-        },
-      ],
-    },
-    {
-      id: "count",
-      main: "In two days, 102 countries had spoken.",
-      more: "",
-      extra: 1.5,
-      cites: [
-        {
-          source: reactions,
-          figures: [{ label: "Entries under “Countries”", value: "102", key: "countries" }],
-          how: "Counted by Earthlog. The page lists Palestine, Taiwan, Kosovo and Vatican City as countries; the United States and Cuba are not in the list.",
-        },
-      ],
-    },
-    {
       id: "map",
       chapter: "Where they stood",
-      main: "",
+      // In the line itself, so no screen size or text version can lose who did the sorting.
+      main: "102 countries, sorted by Earthlog.",
       more: "",
       extra: 3,
-      note: "Map: Equal Earth, true sizes. Sorted by Earthlog from the words the source uses. Tap a country to read its statement.",
+      note: "Map: Equal Earth, true sizes. Tap a country to read its statement.",
       // Equal in brightness, no red or green: no side is "bad".
       key: [
         {
           color: "#ff8c3d",
           count: 29,
-          text: "condemned or opposed the strikes, or called them a breach of international law",
+          text: "condemned or opposed the strikes, or called them illegal",
         },
         {
           color: "#9eccff",
           count: 57,
-          text: "voiced concern, asked for calm or for respect for the law",
+          text: "voiced concern, or asked for calm",
         },
-        { color: "#cc99ff", count: 3, text: "voiced support for the strikes" },
+        { color: "#cc99ff", count: 3, text: "supported the strikes" },
         {
           color: "#b8b8b3",
           count: 13,
-          text: "said something else, such as watching events or advising travellers",
+          text: "said something else",
         },
       ],
       cites: [
@@ -248,7 +196,7 @@ export const voices: FilmScript = {
           source: reactions,
           figures: [{ label: "Entries under “Countries”", value: "102", key: "countries" }],
           sums: ["29 + 57 + 3 + 13 = 102"],
-          how: "Sorted by Earthlog, by hand; unclear statements are not put on a side. Every statement is in “What each country said”, so you can check where we put it.",
+          how: "Sorted by Earthlog, by hand, from the words the source uses. “Asked for calm” includes asking for respect for the law; “something else” includes watching events and advising travellers. Unclear statements are not put on a side. Every statement is in “What each country said”, so you can check where we put it. The page lists Palestine, Taiwan, Kosovo and Vatican City as countries; the United States and Cuba are not in the list.",
         },
       ],
     },
@@ -270,13 +218,12 @@ export const voices: FilmScript = {
       id: "next",
       chapter: "What comes next",
       main: "What comes next is open.",
-      more: "The Security Council met on 29 December. Europe’s air safety agency advises airlines to avoid Cuba’s sky until 4 January.",
+      more: "Europe’s air safety agency advises airlines to avoid Cuba’s sky until 4 January.",
       extra: 1.5,
       cites: [
         {
           source: attack,
           quotes: [
-            "The UN Security Council held an emergency meeting on December 29 to discuss the situation.",
             "The European Union Aviation Safety Agency issued a recommendation for airlines to avoid Cuban airspace until January 4",
           ],
         },

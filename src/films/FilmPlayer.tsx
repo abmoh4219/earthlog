@@ -11,6 +11,7 @@ import { type FilmEngine, startEngine } from "./engine";
 import { FilmText } from "./FilmText";
 import styles from "./film.module.css";
 import { Key } from "./Key";
+import { linkedScene, sceneLink } from "./moment-link";
 import { Panel } from "./Panel";
 import { PARTS } from "./parts";
 import { timeScenes } from "./timing";
@@ -41,6 +42,8 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
   const [playing, setPlaying] = useState(false);
   const [pace, setPace] = useState<ReadingPace>("normal");
   const [open, setOpen] = useState<Open>();
+  /** The scene whose link was copied: moving on brings "Copy link" back. */
+  const [copied, setCopied] = useState<string>();
   const engine = useRef<FilmEngine>(undefined);
   const canvas = useElement<HTMLCanvasElement>();
   const labels = useElement<HTMLDivElement>();
@@ -86,7 +89,7 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
       };
       const { labels: l, chapter: c, count: n, foot: f, main: m, detail: d, bar: b } = el;
       if (!l || !c || !n || !f || !m || !d || !b) return picture.dispose();
-      const scene = Number(new URLSearchParams(window.location.search).get("scene") ?? 0) || 0;
+      const scene = linkedScene(window.location.href, scenes);
       own = startEngine(
         { canvas: surface, labels: l, chapter: c, count: n, foot: f, main: m, detail: d, bar: b },
         picture,
@@ -162,6 +165,16 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
     engine.current?.setPace(p);
   };
   const list = parts?.list;
+  const copyLink = async () => {
+    if (!scene) return;
+    const url = sceneLink(window.location.href, scene.id);
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(scene.id);
+    } catch {
+      window.prompt("Copy this link", url);
+    }
+  };
 
   return (
     <main className={styles.film} data-live={phase === "film"}>
@@ -220,6 +233,9 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
           )}
           <button type="button" onClick={() => setPhase("text")}>
             Read as text
+          </button>
+          <button type="button" onClick={copyLink} title="Copy a link that opens at this scene">
+            <span aria-live="polite">{copied === scene?.id ? "Link copied" : "Copy link"}</span>
           </button>
           <Link href="/films">All films</Link>
         </p>
