@@ -14,8 +14,9 @@ import { Key } from "./Key";
 import { linkedScene, sceneLink } from "./moment-link";
 import { Panel } from "./Panel";
 import { PARTS } from "./parts";
+import { SourceLine } from "./SourceLine";
 import { timeScenes } from "./timing";
-import type { FilmScript, Tag } from "./types";
+import type { Film, Tag } from "./types";
 
 const PACE_NAMES: Record<ReadingPace, string> = { slow: "Slow", normal: "Normal", fast: "Fast" };
 
@@ -33,7 +34,7 @@ function useElement<T extends HTMLElement>() {
   return useRef<T>(null);
 }
 
-export function FilmPlayer({ script }: { script: FilmScript }) {
+export function FilmPlayer({ script }: { script: Film }) {
   const scenes = useMemo(() => timeScenes(script), [script]);
   const parts = PARTS[script.id];
   const [phase, setPhase] = useState<Phase>("loading");
@@ -214,17 +215,19 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
             {scene?.key && <Key lines={scene.key} />}
             {scene?.more && <p className={styles.more}>{scene.more}</p>}
             {scene && (
-              <button
-                type="button"
-                className={styles.source}
-                onClick={() => show({ panel: "source" })}
-              >
-                {scene.cites.map((c) => script.sources[c.source]?.name).join("; ")}
-              </button>
+              <p className={styles.source}>
+                <span>
+                  <SourceLine cites={scene.cites} sources={script.sources} />
+                </span>{" "}
+                <button type="button" onClick={() => show({ panel: "source" })}>
+                  Exact words
+                </button>
+              </p>
             )}
           </div>
         </div>
         <p className={styles.note}>{scene?.note ?? script.note}</p>
+        <p className={styles.narration}>{script.narration}</p>
         <p className={styles.links}>
           {list && (
             <button type="button" onClick={() => show({ panel: "list" })}>
@@ -286,6 +289,7 @@ export function FilmPlayer({ script }: { script: FilmScript }) {
             {script.title}
           </p>
           <p className={styles.summary}>{script.summary}</p>
+          <p className={styles.narration}>{script.narration}</p>
           <p className={styles.notice} role="status">
             {phase === "loading" && "The picture is loading."}{" "}
             <button type="button" onClick={() => setPhase("text")}>

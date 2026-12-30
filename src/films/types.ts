@@ -2,7 +2,10 @@
 // The script is plain data, so the page, the text version and the tests read the same words.
 
 export interface FilmSource {
+  /** Who, then what: "Al Jazeera: World reacts to …". The line under a caption shows who. */
   name: string;
+  /** The day it was published, "28 December", where that is known. */
+  when?: string;
   /** Which version was read, e.g. "version of 30 December 2026". */
   version: string;
   url: string;
@@ -64,6 +67,11 @@ export interface FilmScript {
   note: string;
   sources: Readonly<Record<string, FilmSource>>;
   scenes: readonly SceneScript[];
+}
+
+/** A film as it is shown. `narration` says who wrote the words: scripts.ts puts it on all. */
+export interface Film extends FilmScript {
+  narration: string;
 }
 
 /** A scene with its place in the film, in seconds at the normal reading pace. */

@@ -1,9 +1,25 @@
 // "The world answers": the US strikes on Cuba, told by who said what. Every quote below is
-// checked word for word against the recorded page (test/films.test.ts).
-import type { FilmScript } from "../types.ts";
+// checked word for word against the recorded words of its source (test/films.test.ts). Each
+// scene cites the statement or report itself; Wikipedia only where that could not be opened.
+import type { Figure, FilmScript, FilmSource } from "../types.ts";
 
-const attack = "attack";
 const reactions = "reactions";
+
+/** A statement or report we opened and read ourselves. Only short quotations are kept. */
+const original = (outlet: string, title: string, day: number, url: string): FilmSource => ({
+  name: `${outlet}: ${title}`,
+  when: `${day} December`,
+  version: `${day} December 2026, read 30 December 2026`,
+  url,
+  license: "short quotation",
+});
+
+/** An answer in YouGov's table. */
+const poll = (answer: string, share: string): Figure => ({
+  label: answer,
+  value: share,
+  key: `yougov/${answer}`,
+});
 
 export const voices: FilmScript = {
   id: "the-world-answers",
@@ -13,12 +29,97 @@ export const voices: FilmScript = {
   summary: "American jets struck Havana. 102 countries said what they think of it.",
   note: "Each point is a piece of land. Flags cover no disputed ground. Shapes: Natural Earth.",
   sources: {
-    attack: {
-      name: "Wikipedia: 2026 United States attack on Cuba",
-      version: "version of 30 December 2026",
-      url: "https://en.wikipedia.org/w/index.php?oldid=1394003717",
-      license: "CC BY-SA 4.0",
-    },
+    elpais: original(
+      "El País",
+      "United States launches “precision strike” against Cuba",
+      28,
+      "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html",
+    ),
+    aljazeera: original(
+      "Al Jazeera",
+      "US launches military strike against Cuba",
+      28,
+      "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+    ),
+    world: original(
+      "Al Jazeera",
+      "World reacts to US military attack on Cuba",
+      28,
+      "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+    ),
+    // Published on the 28th; these are the words of its update.
+    bbc: original(
+      "BBC News",
+      "Why has the US struck Cuba and what do we know so far?",
+      29,
+      "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+    ),
+    wired: original(
+      "WIRED",
+      "The Truth About Cuba’s “Dangerous” Drone Program",
+      28,
+      "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+    ),
+    brazil: original(
+      "Brazil’s foreign ministry",
+      "Ataque dos Estados Unidos a Cuba",
+      28,
+      "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ataque-dos-estados-unidos-a-cuba",
+    ),
+    mexico: original(
+      "Mexico’s foreign ministry",
+      "México rechaza el uso de la fuerza contra Cuba",
+      28,
+      "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares",
+    ),
+    uruguay: original(
+      "Uruguay’s foreign ministry",
+      "Gobierno uruguayo expresa rechazo a acción militar unilateral contra Cuba",
+      28,
+      "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/gobierno-uruguayo-expresa-rechazo-accion-militar-unilateral-contra-cuba",
+    ),
+    rtve: original(
+      "RTVE",
+      "Ataque de EEUU a Cuba: reacciones del Gobierno y los partidos",
+      28,
+      "https://www.rtve.es/noticias/20261228/reacciones-nacionales-ataque-estados-unidos-cuba/17375743.shtml",
+    ),
+    independent: original(
+      "The Independent",
+      "Foreign Secretary Ed Miliband says UK Government cannot support Trump’s Cuba strike",
+      29,
+      "https://www.independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
+    ),
+    lusa: original(
+      "Lusa",
+      "Cabo Verde: President condemns US attack on Cuba, calls for dialogue",
+      29,
+      "https://www.lusa.pt/article/Xg0bxdBGK4xh9M3XPMynDDMSZM5iuSI1",
+    ),
+    china: original(
+      "China’s foreign ministry",
+      "Remarks on U.S. Strike on Cuba",
+      28,
+      "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html",
+    ),
+    ddnews: original(
+      "DD News",
+      "India Expresses Concern Over US Military Strike on Cuba",
+      28,
+      "https://ddnews.gov.in/en/india-expresses-concern-over-us-military-strike-on-cuba-calls-for-restraint-and-dialogue/",
+    ),
+    yougov: original(
+      "YouGov",
+      "Do you approve or disapprove of the U.S. attacks on Cuba?",
+      28,
+      "https://yougov.com/en-us/daily-results/20261228-f83b5-1",
+    ),
+    easa: original(
+      "EU Aviation Safety Agency",
+      "Airspace of Cuba, bulletin CZIB-2026-10",
+      28,
+      "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+    ),
     reactions: {
       name: "Wikipedia: International reactions to the 2026 United States attack on Cuba",
       version: "version of 30 December 2026",
@@ -30,32 +131,46 @@ export const voices: FilmScript = {
     {
       id: "strike",
       chapter: "What happened",
-      main: "On 28 December, American jets attacked Havana’s harbour.",
+      main: "On 28 December, American jets attacked the port of Havana.",
       more: "Four warehouses were hit, US officials say. One person was injured, Cuba says.",
       cites: [
         {
-          source: attack,
+          source: "elpais",
           quotes: [
-            "the operation began on December 28 at 01:57 EST (02:57 CDT; 06:57 UTC)",
-            "US officials reported that four warehouses were struck, while Cuban president Miguel Díaz-Canel said that one person was injured.",
-            "carried out by four F-35 stealth fighter jets",
+            "following a U.S. strike in Havana, Cuba, Monday, Dec. 28, 2026.",
+            "said the operation destroyed the military facility and naval shipyard in the port of Havana.",
+            "carried out by F-35 fighter jets.",
           ],
+        },
+        {
+          source: "aljazeera",
+          quotes: [
+            "The US attack on Havana began at 3am local time (07:00 GMT), CBS News reported, quoting US officials. US forces struck four warehouse units in Havana that housed the Cuban military’s underwater and aerial drones, the officials said.",
+            "damaging its infrastructure and injuring one person, he said in a post on X.",
+          ],
+          how: "“He” is Cuba’s president, Miguel Díaz-Canel.",
         },
       ],
     },
     {
       id: "stories",
       chapter: "Two stories",
-      main: "Washington says it hit a “dangerous drone program”.",
-      more: "Havana calls it an “international crime”.",
+      main: "Washington says it hit a “dangerous” drone program.",
+      more: "Havana calls it an “illegal and cowardly attack”.",
       cites: [
         {
-          source: attack,
+          source: "wired",
           quotes: [
-            'US Secretary of State Marco Rubio described the strike as against a "dangerous drone program" and a "threat" to national security.',
-            'He condemned the US strikes as an "international crime"',
+            "Specifically, the Trump administration claimed that Cuba had been developing a “dangerous” drone program that, according to secretary of state Marco Rubio, “was a threat to the national security of the United States.”",
           ],
-          how: "“He” is Cuba’s president, Miguel Díaz-Canel.",
+          how: "“Washington” is the US government.",
+        },
+        {
+          source: "bbc",
+          quotes: [
+            'Díaz-Canel accused the US of wanting to "exterminate" the Cuban people and engaging in an "illegal and cowardly attack".',
+          ],
+          how: "“Havana” is Cuba’s government: Miguel Díaz-Canel is its president.",
         },
       ],
     },
@@ -63,13 +178,16 @@ export const voices: FilmScript = {
       // Never cut this while the film repeats the "drone program" claim: it is the other half.
       id: "proof",
       main: "The proof is disputed.",
-      more: "Experts said the drones in Trump’s photos were mostly for watching and likely no immediate risk.",
+      more: "Experts said the drones Trump showed have limited abilities and range.",
       cites: [
         {
-          source: attack,
+          source: "wired",
           quotes: [
-            "experts described the drones depicted in the photos as mostly short- to medium-range reconnaissance systems that likely did not pose an immediate security risk to the United States.",
+            "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges",
+            "Based on images shared on Truth Social by Donald Trump, experts largely disagree.",
+            "The seeming lack of sophistication and capabilities of the drones shown off by US officials Monday doesn’t necessarily mean Cuba’s program posed no threat at all, says Sarah Kreps",
           ],
+          how: "UAVs are drones. The experts disagree with the claim that the program was a threat to the United States; one of them says it may still have been one.",
         },
       ],
     },
@@ -80,42 +198,67 @@ export const voices: FilmScript = {
       more: "Colombia, Argentina and El Salvador backed the strikes. Brazil, Mexico and Uruguay opposed them.",
       cites: [
         {
-          source: reactions,
+          source: "brazil",
           quotes: [
-            "President Abelardo de la Espriella applauded the strikes",
-            "President Javier Milei expressed his support for the strikes",
-            "President Nayib Bukele voiced support for the strikes",
-            "The Foreign Ministry condemned the US attack and stated that the operation violated international law",
-            "The Secretariat of Foreign Affairs reiterated its rejection of the use of military force",
-            "The Ministry of Foreign Relations issued a statement opposing the strikes",
+            "O governo brasileiro condena nos mais veementes termos os ataques militares perpetrados pelos Estados Unidos contra a República de Cuba",
           ],
-          how: "Wikipedia asks for a better source for Colombia: its entry rests on a post by the president.",
+          how: "In English: the government of Brazil condemns in the strongest terms the military attacks by the United States against the Republic of Cuba.",
+        },
+        {
+          source: "mexico",
+          quotes: [
+            "El Gobierno de México reitera su firme rechazo a la amenaza o al uso de la fuerza, incluida cualquier intervención militar",
+          ],
+          how: "In English: the government of Mexico repeats that it firmly rejects the threat or use of force, including any military intervention.",
+        },
+        {
+          source: "uruguay",
+          quotes: [
+            "El Gobierno uruguayo expresa su firme rechazo a la acción militar unilateral por parte de los Estados Unidos de América contra Cuba",
+          ],
+          how: "In English: the government of Uruguay firmly rejects the one-sided military action by the United States of America against Cuba.",
+        },
+        {
+          source: "world",
+          quotes: [
+            "Colombian President Abelardo De La Espriella backed the US strikes",
+            "President Javier Milei expressed support for the US military strikes",
+          ],
+          how: "Javier Milei is the president of Argentina. Abelardo De La Espriella is the president of Colombia.",
+        },
+        {
+          source: reactions,
+          quotes: ["President Nayib Bukele voiced support for the strikes"],
+          how: "Nayib Bukele is the president of El Salvador.",
         },
       ],
     },
     {
       id: "mexico",
-      main: "“Full respect for Cuba’s sovereignty and territorial integrity.”",
+      main: "“We demand unconditional respect for Cuba’s sovereignty and territorial integrity.”",
       more: "President Claudia Sheinbaum of Mexico",
       cites: [
         {
-          source: attack,
+          source: "world",
           quotes: [
-            'Mexican president Claudia Sheinbaum opposed the attacks, demanding "full respect for Cuba\'s sovereignty and territorial integrity, as well as an end to any action that threatens peace."',
+            "President Claudia Sheinbaum demanded an end to further aggression.",
+            "“We demand unconditional respect for Cuba’s sovereignty and territorial integrity, as well as an end to any action that threatens peace,” Sheinbaum said in a statement shared on X.",
           ],
+          how: "From the part of the report about Mexico.",
         },
       ],
     },
     {
       id: "argentina",
-      main: "The destruction of Cuba’s communist regime is “a categorical imperative”.",
-      more: "President Javier Milei of Argentina",
+      main: "“Excellent.”",
+      more: "President Javier Milei of Argentina, on a post calling for the destruction of Cuba’s government",
       cites: [
         {
-          source: reactions,
+          source: "world",
           quotes: [
-            "the destruction of the communist regime in Cuba is a categorical imperative for the protection of the American continent.",
+            "President Javier Milei expressed support for the US military strikes, writing “excellent” in response to a post on X calling for the destruction of the Cuban government.",
           ],
+          how: "From the part of the report about Argentina.",
         },
       ],
     },
@@ -125,14 +268,27 @@ export const voices: FilmScript = {
       more: "France, Spain and Norway: it broke international law. Germany and Britain: we have not seen enough evidence to justify it.",
       cites: [
         {
-          source: reactions,
+          source: "world",
           quotes: [
-            "French President Emmanuel Macron deplored that the attack carried out by the US took place in violation of international law",
-            'Spain\'s acting government condemned the strikes as a "flagrant violation of international law,"',
-            "Foreign Minister Espen Barth Eide condemned the attack on Cuba as a violation of international law and UN Charter",
-            "the German government has no sufficient evidence to justify military intervention in this matter in accordance with international law",
-            'the UK government "can\'t support" the attack because it hasn\'t "seen the evidence that would justify this military action in international law".',
+            "French President Emmanuel Macron denounced the attack, saying that it violated international law",
+            "“The US attack on Cuba is not in line with international law or the UN Charter,” Foreign Minister Espen Barth Eide said.",
+            "Germany has not yet seen sufficient evidence to justify the US strike on Cuba under international law, government spokesman Stefan Kornelius said.",
           ],
+          how: "Emmanuel Macron is the president of France, Espen Barth Eide the foreign minister of Norway. All five countries are in Europe, and are allies of America in NATO.",
+        },
+        {
+          source: "rtve",
+          quotes: [
+            'El Gobierno en funciones califica el ataque de Estados Unidos a Cuba de este lunes de "flagrante vulneración del derecho internacional".',
+          ],
+          how: "In English: the acting government of Spain calls Monday’s attack by the United States on Cuba a “flagrant violation of international law”.",
+        },
+        {
+          source: "independent",
+          quotes: [
+            "Mr Miliband told reporters: “We haven’t seen the evidence that would justify this military action in international law, and that’s why we can’t support it as a Government.",
+          ],
+          how: "Ed Miliband is the foreign secretary of Britain.",
         },
       ],
     },
@@ -141,6 +297,11 @@ export const voices: FilmScript = {
       main: "“Nothing justifies a military attack on another country.”",
       more: "President José Maria Neves of Cape Verde",
       cites: [
+        {
+          source: "lusa",
+          quotes: ["Cabo Verde: President condemns US attack on Cuba, calls for dialogue"],
+          how: "Cabo Verde is Cape Verde’s own name for itself. Only the headline can be read without paying, so his exact words below are from Wikipedia.",
+        },
         {
           source: reactions,
           quotes: [
@@ -151,16 +312,36 @@ export const voices: FilmScript = {
     },
     {
       id: "asia",
-      main: "Russia and China called in the Security Council.",
+      main: "Russia and China condemned the strikes.",
       more: "India and Japan urged restraint.",
       cites: [
         {
+          source: "china",
+          quotes: [
+            "The U.S. again used force against a sovereign state.",
+            "China strongly condemns the act.",
+          ],
+        },
+        {
+          source: "world",
+          quotes: [
+            "Kremlin foreign policy aide Yuri Ushakov also condemned the attack. “It’s an act of unprovoked aggression,” he told reporters.",
+          ],
+          how: "The Kremlin is the office of Russia’s president.",
+        },
+        {
+          source: "ddnews",
+          quotes: [
+            "“India calls for restraint, respect for sovereignty and territorial integrity and a return to the path of dialogue and diplomacy to resolve all issues,”",
+          ],
+          how: "A statement of India’s foreign ministry, as reported by India’s public broadcaster.",
+        },
+        {
           source: reactions,
           quotes: [
-            "The meeting, requested by Russia and China in response to the US action",
-            "India called for restraint, respect for sovereignty and territorial integrity, and a return to the path of dialogue and diplomacy to resolve all issues.",
             "Foreign Minister Toshimitsu Motegi called on both parties to avoid escalation following the strikes",
           ],
+          how: "Toshimitsu Motegi is the foreign minister of Japan.",
         },
       ],
     },
@@ -207,10 +388,17 @@ export const voices: FilmScript = {
       more: "52% disapproved of the strikes, 26% approved, 22% were not sure.",
       cites: [
         {
-          source: attack,
-          quotes: [
-            "A YouGov poll conducted on December 28 found that 52% of American adults disapproved of the US strikes on Cuba, while 26% approved and 22% were unsure.",
+          source: "yougov",
+          quotes: ["Survey conducted on December 28, 2026 on 3891 U.S. adults"],
+          figures: [
+            poll("Strongly disapprove", "43%"),
+            poll("Somewhat disapprove", "9%"),
+            poll("Strongly approve", "14%"),
+            poll("Somewhat approve", "12%"),
+            poll("Not sure", "22%"),
           ],
+          sums: ["43 + 9 = 52", "14 + 12 = 26"],
+          how: "The sums are ours: strongly and somewhat, added together.",
         },
       ],
     },
@@ -222,10 +410,12 @@ export const voices: FilmScript = {
       extra: 1.5,
       cites: [
         {
-          source: attack,
+          source: "easa",
           quotes: [
-            "The European Union Aviation Safety Agency issued a recommendation for airlines to avoid Cuban airspace until January 4",
+            "Not operate within FIR Habana (MUFH) at all altitudes and flight levels",
+            "4/01/2027, unless reviewed earlier.",
           ],
+          how: "The first is the agency’s advice to airlines, the second how long it is valid: until 4 January 2027. FIR Habana is the airspace that Cuba controls. The agency works for the European Union.",
         },
       ],
     },

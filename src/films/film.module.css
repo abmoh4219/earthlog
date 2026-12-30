@@ -190,7 +190,8 @@
   text-wrap: balance;
 }
 
-.source,
+.source a,
+.source button,
 .links button,
 .links a {
   text-decoration: underline;
@@ -198,7 +199,8 @@
   text-underline-offset: 3px;
 }
 
-.source:hover,
+.source a:hover,
+.source button:hover,
 .links button:hover,
 .links a:hover {
   color: #fff;
@@ -209,13 +211,42 @@
   margin-top: 6px;
   padding: 4px 0;
   font-size: 15px;
-  text-align: left;
-  color: #c4c1ba;
+  color: #dedbd4;
+}
+
+/* A finger needs more than the height of the letters. */
+.source a,
+.source button {
+  padding: 6px 0;
+}
+
+/* On the names, not on "Exact words", which may start a new line. */
+.source > span {
+  margin-right: 10px;
+}
+
+.textSource {
+  margin-top: 8px;
+  font-size: 16px;
+  color: var(--soft);
 }
 
 .note {
   font-size: 14px;
   color: #b9b6af;
+}
+
+/* Who wrote the words: on the bright pages, and always on the picture. */
+.narration {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--soft);
+}
+
+.foot .narration {
+  margin-top: -10px;
+  font-size: 14px;
+  color: #dedbd4;
 }
 
 .links {
