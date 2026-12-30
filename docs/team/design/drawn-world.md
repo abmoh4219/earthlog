@@ -1,6 +1,6 @@
 # The drawn world: Earthlog's look
 
-Approved by Abdelah on 30 December 2026 ("this is it, I like the design, the color, I want the app to be this way"). It replaces identity A, the Horizon hero and the dark front page. Picture: `drawn/approved.webp`. Prototype: `drawn/home.html` and `drawn/ink.js` (served from `.cache/slice/ink/`). The prototype is the reference: when words and prototype differ, the prototype wins.
+Approved by Abdelah on 30 December 2026 ("this is it, I like the design, the color, I want the app to be this way"). It replaces identity A, the Horizon hero and the dark front page. Picture: `drawn/approved.webp`. Prototype: `drawn/home.html.txt` and `drawn/ink.js.txt` (served from `.cache/slice/ink/`). The prototype is the reference: when words and prototype differ, the prototype wins.
 
 ## The idea
 
