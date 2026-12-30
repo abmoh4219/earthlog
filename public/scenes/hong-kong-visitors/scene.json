@@ -6,9 +6,9 @@
   "category": "daily",
   "window": {
     "start": "2026-12-28T00:00:00Z",
-    "end": "2026-12-28T00:01:02Z"
+    "end": "2026-12-28T00:01:03.700Z"
   },
-  "focus": "2026-12-28T00:00:06.500Z",
+  "focus": "2026-12-28T00:00:06.100Z",
   "timezone": "Asia/Hong_Kong",
   "region": {
     "west": 113.8,
@@ -24,11 +24,11 @@
     {
       "kind": "city",
       "file": "data/city.json",
-      "from": "2026-12-28T00:00:06.500Z",
-      "until": "2026-12-28T00:00:59Z",
+      "from": "2026-12-28T00:00:06.100Z",
+      "until": "2026-12-28T00:01:01.900Z",
       "lights": [
         {
-          "t": "2026-12-28T00:00:08.200Z",
+          "t": "2026-12-28T00:00:07.300Z",
           "cites": [
             "immd:visitors-in:2021"
           ],
@@ -38,7 +38,7 @@
           "label": "2021"
         },
         {
-          "t": "2026-12-28T00:00:14Z",
+          "t": "2026-12-28T00:00:18.700Z",
           "cites": [
             "immd:visitors-in:2022"
           ],
@@ -48,7 +48,7 @@
           "label": "2022"
         },
         {
-          "t": "2026-12-28T00:00:16Z",
+          "t": "2026-12-28T00:00:20.225Z",
           "cites": [
             "immd:visitors-in:2023"
           ],
@@ -58,7 +58,7 @@
           "label": "2023"
         },
         {
-          "t": "2026-12-28T00:00:18Z",
+          "t": "2026-12-28T00:00:21.750Z",
           "cites": [
             "immd:visitors-in:2024"
           ],
@@ -68,7 +68,7 @@
           "label": "2024"
         },
         {
-          "t": "2026-12-28T00:00:20Z",
+          "t": "2026-12-28T00:00:23.275Z",
           "cites": [
             "immd:visitors-in:2025"
           ],
@@ -78,7 +78,7 @@
           "label": "2025"
         },
         {
-          "t": "2026-12-28T00:00:22Z",
+          "t": "2026-12-28T00:00:24.800Z",
           "cites": [
             "immd:visitors-in:2026"
           ],
@@ -88,7 +88,7 @@
           "label": "2026"
         },
         {
-          "t": "2026-12-28T00:00:29.500Z",
+          "t": "2026-12-28T00:00:31.900Z",
           "cites": [
             "immd:visitors-in:2026",
             "immd:mainland-in:2026",
@@ -112,7 +112,7 @@
           ]
         },
         {
-          "t": "2026-12-28T00:00:34Z",
+          "t": "2026-12-28T00:00:37.400Z",
           "cites": [
             "immd:in:airport",
             "immd:in:express-rail-link-west-kowloon",
@@ -154,7 +154,7 @@
           ]
         },
         {
-          "t": "2026-12-28T00:00:40.500Z",
+          "t": "2026-12-28T00:00:44.700Z",
           "cites": [
             "immd:visitors-in:2026",
             "immd:residents-out:2026"
@@ -164,19 +164,19 @@
           "counted": false,
           "columns": [
             {
-              "label": "Visitors in",
-              "value": 541312,
-              "color": "#ffe2b0"
-            },
-            {
               "label": "Residents out",
               "value": 1357939,
               "color": "#8fc4ff"
+            },
+            {
+              "label": "Visitors in",
+              "value": 541312,
+              "color": "#ffe2b0"
             }
           ]
         },
         {
-          "t": "2026-12-28T00:00:47Z",
+          "t": "2026-12-28T00:00:53.200Z",
           "note": "Each light is one trip, not one person.",
           "show": "streets"
         }
@@ -221,7 +221,7 @@
       "move": "flight"
     },
     {
-      "t": "2026-12-28T00:00:58.800Z",
+      "t": "2026-12-28T00:01:01.700Z",
       "lon": 114.16065,
       "lat": 22.2878,
       "range": 280000,
@@ -230,7 +230,7 @@
       "move": "glide"
     },
     {
-      "t": "2026-12-28T00:01:02Z",
+      "t": "2026-12-28T00:01:03.700Z",
       "lon": 114.16065,
       "lat": 22.2878,
       "range": 5200000,
@@ -247,28 +247,28 @@
   ],
   "beats": [
     {
-      "t": "2026-12-28T00:00:01.200Z",
-      "text": "Hong Kong counted 541,312 visitor arrivals from 25 to 27 December.",
+      "t": "2026-12-28T00:00:00.600Z",
+      "text": "In three days, Hong Kong counted 541,312 visitor arrivals.",
       "cites": [
         "immd:visitors-in:2026"
       ]
     },
     {
-      "t": "2026-12-28T00:00:07.600Z",
-      "text": "At Christmas 2021 it was 565, in the same three days.",
+      "t": "2026-12-28T00:00:06.900Z",
+      "text": "At Christmas 2021 it was 565.",
       "cites": [
         "immd:visitors-in:2021"
       ]
     },
     {
-      "t": "2026-12-28T00:00:11.200Z",
-      "text": "In the pandemic’s first spring, March 2020, it had closed its border to non-residents arriving from overseas.",
+      "t": "2026-12-28T00:00:11.900Z",
+      "text": "In March 2020 the border had closed to overseas visitors.",
       "cites": [
         "wiki:covid-hong-kong:border"
       ]
     },
     {
-      "t": "2026-12-28T00:00:14Z",
+      "t": "2026-12-28T00:00:18.700Z",
       "text": "Then, every Christmas, more came back.",
       "cites": [
         "immd:visitors-in:2022",
@@ -278,24 +278,15 @@
       ]
     },
     {
-      "t": "2026-12-28T00:00:22Z",
-      "text": "This Christmas: 541,312, a fifth more than on the same dates last year.",
+      "t": "2026-12-28T00:00:24.800Z",
+      "text": "This Christmas: 541,312, a fifth more than last year.",
       "cites": [
         "immd:visitors-in:2026",
         "immd:visitors-in:2025"
       ]
     },
     {
-      "t": "2026-12-28T00:00:25.800Z",
-      "text": "Set against last year’s Friday to Sunday, it is 15% more: the figure Hong Kong Free Press reports.",
-      "cites": [
-        "hkfp:8398ea33dbc9",
-        "immd:visitors-in:2026",
-        "immd:visitors-in:2025-weekend"
-      ]
-    },
-    {
-      "t": "2026-12-28T00:00:29.500Z",
+      "t": "2026-12-28T00:00:31.900Z",
       "text": "71% came from mainland China, 29% from elsewhere.",
       "cites": [
         "immd:mainland-in:2026",
@@ -303,24 +294,23 @@
       ]
     },
     {
-      "t": "2026-12-28T00:00:34Z",
-      "text": "The airport took in more than any other crossing: 121,218. High-speed rail brought 96,017.",
+      "t": "2026-12-28T00:00:37.400Z",
+      "text": "The airport took in 121,218, more than any other crossing.",
       "cites": [
-        "immd:in:airport",
-        "immd:in:express-rail-link-west-kowloon"
+        "immd:in:airport"
       ]
     },
     {
-      "t": "2026-12-28T00:00:40.500Z",
-      "text": "Hong Kong’s own residents made 1,357,939 trips out: about five for every two visitors in.",
+      "t": "2026-12-28T00:00:44.700Z",
+      "text": "Residents made 1,357,939 trips out: about five for every two in.",
       "cites": [
         "immd:residents-out:2026",
         "immd:visitors-in:2026"
       ]
     },
     {
-      "t": "2026-12-28T00:00:47.500Z",
-      "text": "So far this year: 54.9 million visitor arrivals, 11% more than in the same days of 2025.",
+      "t": "2026-12-28T00:00:53.200Z",
+      "text": "This year so far: 54.9 million visitor arrivals, 11% more.",
       "cites": [
         "immd:visitors-in:2026-to-date",
         "immd:visitors-in:2025-to-date"
@@ -342,6 +332,6 @@
   "panels": [],
   "generatedBy": {
     "method": "hand",
-    "at": "2026-12-29T18:24:39Z"
+    "at": "2026-12-30T07:01:01Z"
   }
 }

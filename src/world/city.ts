@@ -1,7 +1,6 @@
 // The city flight: one real district as a film set. `draw` shows one moment and remembers
 // nothing about the film, so the player's clock can run, stop, jump or go back.
 import {
-  ACESFilmicToneMapping,
   AdditiveBlending,
   BackSide,
   BufferAttribute,
@@ -13,38 +12,30 @@ import {
   FloatType,
   FogExp2,
   Frustum,
-  HalfFloatType,
   HemisphereLight,
   InstancedMesh,
+  InterleavedBuffer,
+  InterleavedBufferAttribute,
   type IUniform,
   type Material,
   Matrix4,
   Mesh,
   MeshLambertMaterial,
   OctahedronGeometry,
-  PerspectiveCamera,
   PlaneGeometry,
   Points,
   Quaternion,
-  RawShaderMaterial,
   RGFormat,
-  Scene,
   ShaderMaterial,
   SphereGeometry,
   Vector2,
   Vector3,
   Vector4,
-  WebGLRenderer,
-  WebGLRenderTarget,
 } from "three";
 import { Reflector } from "three/examples/jsm/objects/Reflector.js";
-import { EffectComposer } from "three/examples/jsm/postprocessing/EffectComposer.js";
-import { FullScreenQuad } from "three/examples/jsm/postprocessing/Pass.js";
-import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
-import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import type { CityLayer, LightStep } from "../scene/schema.ts";
 import { buildingTiles } from "./buildings.ts";
-import { createFlight } from "./flight.ts";
+import { createDirection, frameFor, ROW } from "./direction.ts";
 import { drawNumber, LIGHT_COLOR, layoutColumns, placeOnStreets } from "./lights.ts";
 import { drawMaps } from "./maps.ts";
 import { type CityModel, clamp, groundAt, seeded } from "./model.ts";
@@ -52,8 +43,6 @@ import {
   BUILDING_FRAGMENT,
   BUILDING_VERTEX,
   COLUMNS,
-  FINAL_FRAGMENT,
-  FINAL_VERTEX,
   GROUND_FRAGMENT,
   LIGHTS_FRAGMENT,
   lightsVertex,
@@ -65,35 +54,17 @@ import {
   WATER_FRAGMENT,
   WATER_VERTEX,
 } from "./shaders.ts";
-import { type Cover, MOVE, type Move, type Shot, SPREAD, sunsetDirection } from "./timeline.ts";
-
-export interface City {
-  /** Show one moment. `moving` is false while the film is paused or exported frame by frame. */
-  draw: (shot: Shot, move: Move, cover: Cover, moving: boolean) => void;
-  /** The words that belong to picture `step`, and where they stand on screen right now. */
-  labels: (step: number) => CityLabel[];
-  resize: () => void;
-  /** Pixels per CSS pixel right now: it follows the computer's speed. */
-  dpr: () => number;
-  destroy: () => void;
-}
-
-export interface CityLabel {
-  text: string;
-  value?: number;
-  color?: string;
-  /** CSS pixels from the canvas' top left corner; the words stand on this point. */
-  x: number;
-  y: number;
-  /** CSS pixels the words may take. */
-  room: number;
-}
+import { breathe, createStage, type World } from "./stage.ts";
+import { MOVE, moveAt, type Plan, SPREAD, shotAt, sunsetDirection } from "./timeline.ts";
 
 export interface CityOptions {
   layer: CityLayer;
   model: CityModel;
-  /** The pictures the counted lights form, in order. May be empty. */
-  lights: readonly LightStep[];
+  /** The pictures the counted lights form, in order, with their times in the layer. May be empty. */
+  lights: readonly (LightStep & { at: number })[];
+  plan: Plan;
+  /** Reduced motion: one still view. */
+  still: boolean;
   fontFamily: string;
 }
 
@@ -101,13 +72,8 @@ export interface CityOptions {
 const NOT_MIRRORED = 1;
 const ONLY_MIRRORED = 2;
 const MIRROR_THIN = 4;
-/** Columns may stand a little wider than the number, for their names. */
-const ROW = 1.12;
 /** Pixels per row of a digits texture; the shader reads it by the same number. */
 const DIGITS_WIDE = 512;
-
-/** Let the page breathe between two heavy steps, so the film on the globe doesn't stop. */
-const breathe = () => new Promise((r) => setTimeout(r, 0));
 
 /** three's material with parts of its shader replaced. */
 function patch(
@@ -125,19 +91,17 @@ function patch(
   };
 }
 
-export async function createCity(canvas: HTMLCanvasElement, options: CityOptions): Promise<City> {
+export async function createCity(canvas: HTMLCanvasElement, options: CityOptions): Promise<World> {
   const { layer, model } = options;
   const { S, G, h } = model;
-  const renderer = new WebGLRenderer({
+  const stage = createStage({
     canvas,
-    antialias: false,
-    alpha: true,
-    powerPreference: "high-performance",
+    exposure: 1.08,
+    samples: 4,
+    bloom: { strength: 0.2, radius: 0.4, threshold: 0.9 },
+    onSize: (aspect, px) => sized(aspect, px),
   });
-  renderer.toneMapping = ACESFilmicToneMapping;
-  const phone = Math.min(window.innerWidth, window.innerHeight) < 600;
-  const scene = new Scene();
-  const camera = new PerspectiveCamera(50, 1, 3, 70_000);
+  const { renderer, scene, camera, phone } = stage;
   const fog = new FogExp2("#000", 0.00036);
   scene.fog = fog;
   const sunset = sunsetDirection(layer.lat, layer.date);
@@ -270,8 +234,10 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
 
   // The counted lights. One set of points forms every picture; between two pictures each light
   // travels from its place in one to its place in the other.
-  const flight = createFlight(model.path, layer.opening);
-  const steps = options.lights;
+  const { lights: steps, plan, still } = options;
+  const directed = () =>
+    createDirection(model.path, layer.opening, steps, plan, frameFor(camera.aspect), still);
+  let direction = directed();
   const count = Math.max(0, ...steps.map((s) => (s.show === "number" ? s.value : 0)));
   const blank = new DataTexture(new Float32Array(2), 1, 1, RGFormat, FloatType);
   const digits = new Map<number, { texture: DataTexture; pixels: number }>();
@@ -298,8 +264,11 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
   const spots = {
     uTime: shared.uTime,
     uAt: { value: new Vector3() },
-    uRight: { value: flight.right },
+    uRight: { value: direction.right },
     uWide: { value: 600 },
+    uLift: { value: [0, 0] },
+    uFlow: { value: 0 },
+    uGone: { value: 0 },
     uMove: { value: 0 },
     uPixel: { value: 1 },
     uKind: { value: [0, 0] },
@@ -307,48 +276,68 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
     uInk: { value: [1, 1] },
     uSize: { value: [1.5, 1.5] },
     uBright: { value: [0.1, 0.1] },
+    uMost: { value: [12, 12] },
     uDigitsA: { value: blank },
     uDigitsB: { value: blank },
     uBox: { value: Array.from({ length: PARTS * 2 }, () => new Vector4()) },
     uEnds: { value: Array.from({ length: 4 }, () => new Vector4()) },
     uTint: { value: Array.from({ length: PARTS * 2 }, () => new Color(LIGHT_COLOR)) },
   };
+  const clouds: { points: Points; every: number; streets: boolean }[] = [];
   if (count) {
-    const { street, seed } = placeOnStreets(model, count);
+    const { street, drive, seed } = placeOnStreets(model, count);
     const add = (every: number, onLayer: number) => {
-      const n = Math.floor(count / every);
-      const at = every === 1 ? street : new Float32Array(n * 3);
-      const seeds = every === 1 ? seed : new Float32Array(n);
-      if (every > 1)
-        for (let i = 0; i < n; i++) {
-          at.set(street.subarray(i * every * 3, i * every * 3 + 3), i * 3);
-          seeds[i] = seed[i * every] ?? 0;
-        }
-      const g = new BufferGeometry();
-      g.setAttribute("position", new BufferAttribute(at, 3));
-      g.setAttribute("aSeed", new BufferAttribute(seeds, 1));
-      const points = new Points(
-        g,
-        new ShaderMaterial({
-          uniforms: { ...spots, uStride: { value: every } },
-          transparent: true,
-          depthWrite: false,
-          blending: AdditiveBlending,
-          vertexShader: lightsVertex(SPREAD, MOVE),
-          fragmentShader: LIGHTS_FRAGMENT.replace("* vBright", `* vBright * ${every.toFixed(1)}`),
-        }),
-      );
-      points.frustumCulled = false;
-      points.layers.set(onLayer);
-      scene.add(points);
+      /** Every nth light of an array that has `size` numbers for each. */
+      const pick = <T extends Float32Array | Int16Array>(all: T, size: number): T => {
+        if (every === 1) return all;
+        const n = Math.floor(count / every);
+        const out = all.slice(0, n * size) as T;
+        for (let i = 0; i < n; i++)
+          out.set(all.subarray(i * every * size, (i * every + 1) * size), i * size);
+        return out;
+      };
+      const seeds = new BufferAttribute(pick(seed, 1), 1);
+      const plain = new BufferGeometry();
+      plain.setAttribute("aSeed", seeds);
+      const onStreets = new BufferGeometry();
+      onStreets.setAttribute("aSeed", seeds);
+      onStreets.setAttribute("position", new BufferAttribute(pick(street, 3), 3));
+      const way = new InterleavedBuffer(pick(drive, 8), 8);
+      onStreets.setAttribute("aBend", new InterleavedBufferAttribute(way, 3, 0));
+      onStreets.setAttribute("aFar", new InterleavedBufferAttribute(way, 3, 4));
+      for (const g of [plain, onStreets]) {
+        const points = new Points(
+          g,
+          new ShaderMaterial({
+            uniforms: { ...spots, uStride: { value: every } },
+            defines: g === onStreets ? { ON_STREETS: "" } : {},
+            transparent: true,
+            depthWrite: false,
+            blending: AdditiveBlending,
+            vertexShader: lightsVertex(SPREAD, MOVE),
+            fragmentShader: LIGHTS_FRAGMENT.replace("* vBright", `* vBright * ${every.toFixed(1)}`),
+          }),
+        );
+        points.frustumCulled = false;
+        points.layers.set(onLayer);
+        scene.add(points);
+        clouds.push({ points, every, streets: g === onStreets });
+      }
     };
     add(1, NOT_MIRRORED);
     add(MIRROR_THIN, ONLY_MIRRORED);
   }
   await breathe();
 
+  const columnsOf = (step: Extract<LightStep, { show: "columns" }>, index: number) => {
+    const { width, tallest } = direction.stage;
+    return layoutColumns(step, count, width * ROW, camera.aspect < 1, tallest(index));
+  };
+
+  const eye = new Vector3();
   /** Tell the graphics card about picture `index`, as the one being left (0) or formed (1). */
-  const describe = (side: 0 | 1, index: number, wide: number, perMetre: number) => {
+  const describe = (side: 0 | 1, index: number, perMetre: number) => {
+    const wide = direction.stage.width;
     const step = steps[index];
     const part = (i: number, x: number, width: number, height: number, end: number) => {
       spots.uBox.value[side * PARTS + i]?.set(x, width, height, 0);
@@ -361,7 +350,9 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
     }
     spots.uKind.value[side] =
       step?.show === "number" ? NUMBER : step?.show === "columns" ? COLUMNS : step ? STREETS : 0;
+    spots.uTotal.value[side] = 0;
     if (!step) return;
+    spots.uLift.value[side] = direction.stage.lift(index);
     // Half a million lights on few pixels would burn white, and 565 would vanish: size and dim
     // each one by how crowded its picture is on this screen.
     let area = 0;
@@ -381,7 +372,7 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
         tint(i)?.set(p.color);
       });
     } else if (step.show === "columns") {
-      for (const [i, c] of layoutColumns(step, count, wide * ROW, camera.aspect < 1).entries()) {
+      for (const [i, c] of columnsOf(step, index).entries()) {
         part(i, c.x, c.width, c.height, c.end);
         tint(i)?.set(c.color);
         area += c.width * c.height;
@@ -392,12 +383,17 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
     const metresToPx = (px * 900) / layer.opening.distance;
     if (step.show === "streets") {
       spots.uSize.value[side] = 1.9;
+      spots.uMost.value[side] = 7;
       spots.uBright.value[side] = 0.13;
       return;
     }
-    const covered = area * perMetre ** 2;
+    // Seen from the side, the same lights stand on fewer pixels.
+    eye.copy(camera.position).sub(direction.middle).setY(0).normalize();
+    const facing = Math.max(0.4, Math.abs(eye.x * direction.right.z - eye.z * direction.right.x));
+    const covered = area * facing * perMetre ** 2;
     const size = clamp(Math.sqrt((0.55 * covered) / lit) / metresToPx, 1.5, 7);
     spots.uSize.value[side] = size;
+    spots.uMost.value[side] = lit > 100_000 ? 2.2 : 12;
     const drawn = Math.max(1, size * metresToPx);
     spots.uBright.value[side] = clamp(
       ((step.show === "columns" ? 1.3 : 3) * covered) / (lit * drawn * drawn),
@@ -416,77 +412,28 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
     scene.add(light);
   }
 
-  const target = new WebGLRenderTarget(4, 4, { type: HalfFloatType, samples: 4 });
-  const composer = new EffectComposer(renderer, target);
-  composer.renderToScreen = false;
-  const bloom = new UnrealBloomPass(new Vector2(4, 4), 0.2, 0.4, 0.9);
-  composer.addPass(new RenderPass(scene, camera));
-  composer.addPass(bloom);
-  const final = {
-    tDiffuse: { value: composer.readBuffer.texture },
-    toneMappingExposure: { value: 1.08 },
-    uVeil: { value: 0 },
-    uOver: { value: 0 },
-    uAspect: { value: 1 },
-    uNight: shared.uNight,
+  // Another shape of screen gets shots of its own.
+  let shape = 0;
+  const sized = (aspect: number, px: number) => {
+    spots.uPixel.value = px;
+    if (Math.abs(aspect - shape) < 1e-4) return;
+    shape = aspect;
+    camera.fov = frameFor(aspect).fov;
+    camera.updateProjectionMatrix();
+    direction = directed();
   };
-  const screen = new FullScreenQuad(
-    new RawShaderMaterial({
-      uniforms: final,
-      vertexShader: FINAL_VERTEX,
-      fragmentShader: FINAL_FRAGMENT,
-      depthTest: false,
-      depthWrite: false,
-    }),
-  );
-
-  // Fewer pixels before fewer frames: the picture's sharpness follows the computer's speed.
-  let dpr = Math.min(window.devicePixelRatio, 1.25);
-  let last = 0;
-  let pace = 16;
-  const resize = () => {
-    const w = canvas.clientWidth || 1;
-    const hh = canvas.clientHeight || 1;
-    renderer.setPixelRatio(dpr);
-    renderer.setSize(w, hh, false);
-    composer.setPixelRatio(dpr);
-    composer.setSize(w, hh);
-    camera.aspect = w / hh;
-    final.uAspect.value = w / hh;
-    spots.uPixel.value = (dpr * hh) / 900;
-  };
-  resize();
-  // Going back up is tried again only in a new picture, or it would swing up and down forever.
-  let ceiling = 2;
-  let pictured = -1;
-  const govern = (picture: number) => {
-    const now = performance.now();
-    const dt = now - last;
-    last = now;
-    if (picture !== pictured) ceiling = 2;
-    pictured = picture;
-    if (!live || dt > 400) return;
-    pace = pace * 0.93 + dt * 0.07;
-    if (frame % 25 || frame < 25) return;
-    const most = Math.min(window.devicePixelRatio, phone ? 1.25 : 1.5, ceiling);
-    let next = dpr;
-    if (pace > 21) {
-      ceiling = dpr * 0.95;
-      next = Math.max(phone ? 0.75 : 0.6, dpr * 0.88);
-    } else if (pace < 17.4) next = Math.max(dpr, Math.min(most, dpr * 1.1));
-    if (Math.abs(next - dpr) < 0.02) return;
-    dpr = next;
-    resize();
-  };
+  stage.resize();
 
   const DUSK = { fog: new Color("#66525d"), sky: new Color("#7d86b8") };
   const NIGHT = { fog: new Color("#0a0f1e"), sky: new Color("#33456f") };
 
   return {
-    draw(shot, move, cover, moving) {
+    draw(seconds, cover, moving, hand) {
+      const shot = shotAt(seconds, plan, still);
+      const move = moveAt(seconds, steps, plan, still);
       frame++;
       live = moving;
-      govern(move.to);
+      stage.govern(move.to, moving);
       const dusk = 1 - shot.night;
       shared.uTime.value = shot.time;
       shared.uDusk.value = dusk;
@@ -499,69 +446,69 @@ export async function createCity(canvas: HTMLCanvasElement, options: CityOptions
       west.intensity = 0.9 * dusk;
       around.intensity = 0.42 + 0.85 * dusk;
       around.color.lerpColors(NIGHT.sky, DUSK.sky, dusk);
-      final.uVeil.value = cover.veil;
-      final.uOver.value = cover.globe ? 1 : 0;
 
       if (!cover.globe) {
-        flight.pose(camera, shot);
-        const { at, width } = flight.number(camera);
-        spots.uAt.value.copy(at);
-        spots.uWide.value = width;
+        stage.aim(direction.pose(seconds), hand);
+        spots.uAt.value.copy(direction.middle);
+        spots.uWide.value = direction.stage.width;
         spots.uMove.value = move.u;
+        spots.uFlow.value = shot.flow;
+        spots.uGone.value = shot.gone;
         const tan = Math.tan((camera.fov * Math.PI) / 360);
         const perMetre = canvas.height / 2 / tan / layer.opening.distance;
-        describe(0, move.from, width, perMetre);
-        describe(1, move.to, width, perMetre);
-        composer.render();
-        final.tDiffuse.value = composer.readBuffer.texture;
+        describe(0, move.from, perMetre);
+        describe(1, move.to, perMetre);
+        const lit = Math.max(...spots.uTotal.value);
+        for (const { points, every, streets } of clouds) {
+          points.visible = streets === (steps[move.to]?.show === "streets");
+          points.geometry.setDrawRange(0, Math.ceil(lit / every));
+        }
       }
-      renderer.setRenderTarget(null);
-      screen.render(renderer);
+      stage.render(cover, shared.uNight.value);
     },
-    labels(index) {
+    words(seconds) {
+      const { to: index, u } = moveAt(seconds, steps, plan, still);
       const step = steps[index];
-      if (!step || step.show === "streets") return [];
-      const { at, width } = flight.number(camera);
-      const w = canvas.clientWidth;
-      const hh = canvas.clientHeight;
-      const point = new Vector3();
-      const show = (across: number, y: number) => {
-        point.copy(at).addScaledVector(flight.right, across).setY(y).project(camera);
-        return { x: ((point.x + 1) / 2) * w, y: ((1 - point.y) / 2) * hh };
+      const words = {
+        key: `${index}|${shape < 1}`,
+        step: index,
+        opacity: clamp(u * 4 - 1.4, 0, 1),
       };
-      if (step.show === "number")
-        return step.label
-          ? [{ text: step.label, ...show(0, at.y + width * 0.115), room: w * 0.8 }]
-          : [];
-      const list = layoutColumns(step, count, width * ROW, camera.aspect < 1);
-      const room = ((show(width / 2, 0).x - show(-width / 2, 0).x) * ROW) / list.length - 4;
-      return list.map((c) => ({
-        text: c.label,
-        value: c.value,
-        color: c.color,
-        ...show(c.x, c.height + 8),
-        room,
-      }));
-    },
-    resize,
-    dpr: () => dpr,
-    destroy() {
-      scene.traverse((o) => {
-        if (!(o instanceof Mesh || o instanceof Points)) return;
-        o.geometry.dispose();
-        for (const m of [o.material].flat()) m.dispose();
-        if (o instanceof InstancedMesh) o.dispose();
+      if (!step || step.show === "streets") return { ...words, labels: [] };
+      const { width, lift } = direction.stage;
+      const at = new Vector3();
+      const show = (across: number, y: number) =>
+        stage.see(at.copy(direction.middle).addScaledVector(direction.right, across).setY(y));
+      if (step.show === "number") {
+        const room = canvas.clientWidth * 0.8;
+        const top = show(0, lift(index) + width * 0.115);
+        return {
+          ...words,
+          labels: step.label ? [{ text: step.label, big: true, ...top, room }] : [],
+        };
+      }
+      const labels = columnsOf(step, index).map((c) => {
+        const top = show(c.x, c.height + 6);
+        const beside = show(c.x + (width * ROW) / step.columns.length, c.height + 6);
+        const room = clamp(Math.abs(beside.x - top.x) - 6, 64, 240);
+        return {
+          text: c.label,
+          sub: c.value.toLocaleString("en-GB"),
+          color: c.color,
+          ...top,
+          room,
+        };
       });
+      return { ...words, labels };
+    },
+    resize: stage.resize,
+    dpr: stage.dpr,
+    lost: stage.lost,
+    destroy() {
       for (const t of [maps.colour, maps.glow, maps.water, blank]) t.dispose();
       for (const d of digits.values()) d.texture.dispose();
       water.dispose();
-      bloom.dispose();
-      composer.dispose();
-      target.dispose();
-      screen.material.dispose();
-      screen.dispose();
-      renderer.dispose();
-      renderer.forceContextLoss();
+      stage.destroy();
     },
   };
 }

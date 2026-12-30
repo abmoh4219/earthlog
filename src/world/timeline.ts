@@ -31,16 +31,6 @@ export function coverAt(t: number, from: number, until: number, still = false): 
   return { globe: false, city: true, veil: 1 - smoothstep(0, 1, open) };
 }
 
-/** Seconds the camera needs to come down onto the water. */
-const DIVE = 3.2;
-/** The flight from the first light leaving to the end, seconds; a layer can stretch it. */
-export const FLIGHT = 12;
-/** Seconds into the flight when the camera turns away from the lights, and when it has. */
-const TURN = 1.5;
-const TURNED = 4.1;
-/** Seconds the lights take to reach the streets. */
-const SCATTER = 4.9;
-
 /** The moments of one city layer, in seconds from its start. */
 export interface Plan {
   length: number;
@@ -51,6 +41,7 @@ export interface Plan {
   awake: number;
 }
 
+/** The set itself: light and movement of everything but the camera (direction.ts). */
 export interface Shot {
   /** Drives water, twinkle and stars. */
   time: number;
@@ -58,39 +49,28 @@ export interface Shot {
   night: number;
   /** Share of the windows that are on. */
   windows: number;
-  /** 1 while the camera is still coming down onto the water. */
-  dive: number;
-  /** Slow push toward the lights, metres. */
-  push: number;
-  /** 0 in front of the lights, 1 on the flight path. */
-  join: number;
-  /** Where on the path, 0..1. */
-  along: number;
-  /** The final climb over the city. */
-  climb: number;
+  /** How far the lights have driven along their streets: 1 is the first bend, 2 the end. */
+  flow: number;
+  /** 0..1: the lights on the streets go out, because nobody counted where the trips ended. */
+  gone: number;
 }
 
 export function shotAt(seconds: number, plan: Plan, still = false): Shot {
   const s = clamp(seconds, 0, plan.length);
-  // Seconds into the flight; 0 until the lights leave.
-  const f = Math.max(0, s - plan.leave) * (FLIGHT / Math.max(1, plan.length - plan.leave));
   // Reduced motion: one still view of the whole skyline; only the lights' picture changes.
-  if (still)
-    return { time: 0, night: 1, windows: 1, dive: 0, push: 60, join: 0, along: 0.2, climb: 0 };
-  const go = clamp((f - 0.8) / 8.6, 0, 1);
-  const awake = smoothstep(plan.dark, plan.awake, s);
+  if (still) return { time: 0, night: 1, windows: 1, flow: 0, gone: 0 };
+  const flight = clamp((s - plan.leave) / Math.max(1, plan.length - plan.leave), 0, 1);
   return {
     time: s,
     night: 0.3 + 0.7 * smoothstep(0, plan.awake, s),
-    windows: 0.04 + 0.96 * awake,
-    dive: 1 - smoothstep(0, DIVE, s),
-    push: 130 * Math.min(1, s / plan.leave) + 26 * Math.min(f, 2),
-    // The turn starts only when the lights have left, or a phone would cut the number's end off.
-    join: smoothstep(TURN, TURNED, f),
-    along: 0.2 + 0.5 * (go * go * (2 - go)),
-    climb: smoothstep(4, FLIGHT + 1, f),
+    windows: 0.04 + 0.96 * smoothstep(plan.dark, plan.awake, s),
+    flow: 2.2 * flight,
+    gone: clamp((flight - 0.3) / 0.62, 0, 1),
   };
 }
+
+/** Seconds for one picture to become the next. */
+const TAKES = { number: 2.2, columns: 2.2, streets: 4.6 } as const;
 
 // ── The counted lights ────────────────────────────────────────────────────────
 
@@ -117,7 +97,7 @@ export interface Move {
 /** Which picture the lights are leaving, and which they are forming. Times in seconds. */
 export function moveAt(
   seconds: number,
-  steps: readonly { at: number; show: string }[],
+  steps: readonly { at: number; show: keyof typeof TAKES }[],
   plan: Plan,
   still = false,
 ): Move {
@@ -125,12 +105,7 @@ export function moveAt(
   const step = steps[to];
   if (!step) return { from: -1, to: -1, u: 1 };
   const next = steps[to + 1]?.at ?? plan.length;
-  const wish =
-    step.show === "streets"
-      ? (SCATTER * (plan.length - plan.leave)) / FLIGHT
-      : step.show === "columns"
-        ? 3
-        : 2.2;
+  const wish = TAKES[step.show];
   const takes = Math.min(wish, next - step.at);
   return { from: to - 1, to, u: still ? 1 : clamp((seconds - step.at) / takes, 0, 1) };
 }

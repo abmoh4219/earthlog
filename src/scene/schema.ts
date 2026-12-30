@@ -54,6 +54,7 @@ export const LayerKind = z.enum([
   "terrain",
   "lines",
   "city",
+  "fountains",
 ]);
 
 /** At most a million: each light is a point the visitor's graphics card has to move. */
@@ -111,6 +112,53 @@ export const LightStep = z.discriminatedUnion("show", [
   z.object({ t: IsoUtc, note: LightStepBase.note, show: z.literal("streets") }),
 ]);
 
+/** What a row of fountains does. Fountains are named by the number their scientists gave them. */
+export const FountainStep = z.discriminatedUnion("show", [
+  /** Numbers `first` to `last` start one after another until `until`. */
+  z.object({
+    t: IsoUtc,
+    show: z.literal("play"),
+    first: z.number().int(),
+    last: z.number().int(),
+    until: IsoUtc,
+  }),
+  /** All of them stop; what is in the air still falls. */
+  z.object({ t: IsoUtc, show: z.literal("stop") }),
+  /** All that have played start again. */
+  z.object({ t: IsoUtc, show: z.literal("resume") }),
+  /** One stands out, beside a line at a height people know. */
+  z.object({
+    t: IsoUtc,
+    show: z.literal("measure"),
+    n: z.number().int(),
+    until: IsoUtc,
+    line: z
+      .object({ label: z.string().min(1).max(40), metres: z.number(), cites: z.array(EvidenceId) })
+      .optional(),
+  }),
+  /** The newest one, close, with its lava spreading. */
+  z.object({ t: IsoUtc, show: z.literal("last"), n: z.number().int() }),
+]);
+
+/** Measured heights as fountains of lava side by side, every one cited (validate.ts). */
+export const Fountains = z.object({
+  row: z
+    .array(
+      z.object({
+        n: z.number().int().positive(),
+        day: z.iso.date(),
+        /** Measured height. */
+        metres: z.number().positive().max(2000),
+        cites: z.array(EvidenceId).min(1),
+      }),
+    )
+    .min(2)
+    .max(120),
+  steps: z.array(FountainStep).min(1).max(20),
+  /** On screen all the time: that they did not stand side by side. */
+  note: z.string().min(1).max(120),
+});
+
 export const LayerRef = z.object({
   kind: LayerKind,
   /** Path inside the bundle folder, e.g. "data/outages.json". */
@@ -125,6 +173,8 @@ export const LayerRef = z.object({
   until: IsoUtc.optional(),
   /** Only for kind "city". */
   lights: z.array(LightStep).min(1).max(20).optional(),
+  /** Only for kind "fountains". */
+  fountains: Fountains.optional(),
 });
 
 /** A story film's chapter: everything from `t` until the next chapter. */
@@ -547,6 +597,15 @@ export const CityLayer = z.object({
   }),
 });
 
+/** The ground a row of fountains stands on; like a city, the model is fetched by itself. */
+export const FountainsLayer = z.object({
+  kind: z.literal("fountains"),
+  place: z.string().min(1),
+  lon: z.number(),
+  lat: z.number(),
+  model: CityLayer.shape.model,
+});
+
 export const LayerData = z.discriminatedUnion("kind", [
   ColumnsLayer,
   SignalLayer,
@@ -559,6 +618,7 @@ export const LayerData = z.discriminatedUnion("kind", [
   TerrainLayer,
   LinesLayer,
   CityLayer,
+  FountainsLayer,
 ]);
 
 /** Natural Earth outlines, shared by all scenes (public/geo/countries.json). */
@@ -593,6 +653,9 @@ export type TerrainGrid = z.infer<typeof TerrainGrid>;
 export type TerrainLayer = z.infer<typeof TerrainLayer>;
 export type LinesLayer = z.infer<typeof LinesLayer>;
 export type CityLayer = z.infer<typeof CityLayer>;
+export type FountainsLayer = z.infer<typeof FountainsLayer>;
+export type Fountains = z.infer<typeof Fountains>;
+export type FountainStep = z.infer<typeof FountainStep>;
 export type LightStep = z.infer<typeof LightStep>;
 export type NewsStory = z.infer<typeof NewsStory>;
 export type NewsLayer = z.infer<typeof NewsLayer>;

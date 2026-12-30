@@ -4,9 +4,9 @@ import { AnimatePresence, motion } from "motion/react";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import type { GlobeEngine } from "@/globe/engine";
 import { type SceneBundle, usePlayer } from "@/player/store";
-import type { CityLayer } from "@/scene/schema";
+import type { CityLayer, FountainsLayer, LayerData } from "@/scene/schema";
 
-// A film without a city never downloads any of this.
+// A film without a 3D world never downloads any of this.
 const CityView = lazy(() => import("./CityView"));
 
 export function GlobeView({ bundle }: { bundle: SceneBundle }) {
@@ -15,9 +15,13 @@ export function GlobeView({ bundle }: { bundle: SceneBundle }) {
   const reticleRef = useRef<HTMLDivElement>(null);
   const ready = usePlayer((s) => s.globeReady);
   const [error, setError] = useState<string | null>(null);
+  // Goes up when the globe's graphics context was lost and the globe must be made again.
+  const [round, setRound] = useState(0);
   const [covered, setCovered] = useState(false);
-  const cityAt = bundle.layers.findIndex((l) => l.kind === "city");
-  const city = bundle.layers.find((l): l is CityLayer => l.kind === "city");
+  const isWorld = (l: LayerData): l is CityLayer | FountainsLayer =>
+    l.kind === "city" || l.kind === "fountains";
+  const cityAt = bundle.layers.findIndex(isWorld);
+  const city = bundle.layers.find(isWorld);
   const citySpan = bundle.scene.layers[cityAt];
 
   useEffect(() => {
@@ -26,6 +30,12 @@ export function GlobeView({ bundle }: { bundle: SceneBundle }) {
     if (!el || !credits) return;
     let engine: GlobeEngine | undefined;
     let cancelled = false;
+    // A lost context leaves a dead picture under running captions. Make the globe again, twice at
+    // most: a graphics card that keeps failing won't get better.
+    const onLost = () => {
+      if (!cancelled && round < 2) setRound(round + 1);
+    };
+    el.addEventListener("webglcontextlost", onLost, true);
     // Cesium is heavy: load it only in the browser, after first paint.
     import("@/globe/engine")
       .then(({ createGlobe }) => createGlobe(el, credits, bundle, { reticle: reticleRef.current }))
@@ -43,23 +53,30 @@ export function GlobeView({ bundle }: { bundle: SceneBundle }) {
       });
     return () => {
       cancelled = true;
+      el.removeEventListener("webglcontextlost", onLost, true);
       engine?.destroy();
       usePlayer.getState().setGlobeReady(false);
     };
-  }, [bundle]);
+  }, [bundle, round]);
 
   return (
     <>
       <div ref={globeRef} className="earthlog-globe absolute inset-0" />
       {bundle.scene.spotlight && (
-        // The globe's own marks have nothing to point at while a city covers it.
+        // The globe's own marks have nothing to point at while a 3D world covers it.
         <div className={covered ? "invisible" : undefined}>
           <Reticle spotlight={bundle.scene.spotlight} ref={reticleRef} />
         </div>
       )}
       {city && citySpan && (
         <Suspense>
-          <CityView layer={city} spanRef={citySpan} globe={globeRef} onCover={setCovered} />
+          <CityView
+            key={round}
+            layer={city}
+            spanRef={citySpan}
+            globe={globeRef}
+            onCover={setCovered}
+          />
         </Suspense>
       )}
       {/* Cesium insists on a credit container; we show our own Credits instead. */}

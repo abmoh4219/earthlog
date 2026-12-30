@@ -1,0 +1,848 @@
+{
+  "version": 1,
+  "id": "kilauea-59",
+  "title": "Kīlauea, number 59",
+  "subtitle": "One eruption, 59 fountains · 28 December 2026",
+  "category": "nature",
+  "window": {
+    "start": "2026-12-28T00:00:00Z",
+    "end": "2026-12-28T00:01:25.800Z"
+  },
+  "focus": "2026-12-28T00:00:09.300Z",
+  "timezone": "Pacific/Honolulu",
+  "region": {
+    "west": -156.2,
+    "south": 18.8,
+    "east": -154.7,
+    "north": 20.3
+  },
+  "imagery": {
+    "day": "2026-12-28",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "fountains",
+      "file": "data/fountains.json",
+      "from": "2026-12-28T00:00:09.300Z",
+      "until": "2026-12-28T00:01:24.200Z",
+      "fountains": {
+        "row": [
+          {
+            "n": 1,
+            "day": "2024-12-23",
+            "metres": 158,
+            "cites": [
+              "usgs:kilauea:1"
+            ]
+          },
+          {
+            "n": 2,
+            "day": "2024-12-24",
+            "metres": 95,
+            "cites": [
+              "usgs:kilauea:2"
+            ]
+          },
+          {
+            "n": 3,
+            "day": "2024-12-26",
+            "metres": 86,
+            "cites": [
+              "usgs:kilauea:3"
+            ]
+          },
+          {
+            "n": 4,
+            "day": "2025-01-15",
+            "metres": 95,
+            "cites": [
+              "usgs:kilauea:4"
+            ]
+          },
+          {
+            "n": 5,
+            "day": "2025-01-22",
+            "metres": 41,
+            "cites": [
+              "usgs:kilauea:5"
+            ]
+          },
+          {
+            "n": 6,
+            "day": "2025-01-24",
+            "metres": 70,
+            "cites": [
+              "usgs:kilauea:6"
+            ]
+          },
+          {
+            "n": 7,
+            "day": "2025-01-27",
+            "metres": 89,
+            "cites": [
+              "usgs:kilauea:7"
+            ]
+          },
+          {
+            "n": 8,
+            "day": "2025-02-03",
+            "metres": 114,
+            "cites": [
+              "usgs:kilauea:8"
+            ]
+          },
+          {
+            "n": 9,
+            "day": "2025-02-11",
+            "metres": 135,
+            "cites": [
+              "usgs:kilauea:9"
+            ]
+          },
+          {
+            "n": 10,
+            "day": "2025-02-19",
+            "metres": 146,
+            "cites": [
+              "usgs:kilauea:10"
+            ]
+          },
+          {
+            "n": 11,
+            "day": "2025-02-25",
+            "metres": 157,
+            "cites": [
+              "usgs:kilauea:11"
+            ]
+          },
+          {
+            "n": 12,
+            "day": "2025-03-04",
+            "metres": 176,
+            "cites": [
+              "usgs:kilauea:12"
+            ]
+          },
+          {
+            "n": 13,
+            "day": "2025-03-11",
+            "metres": 215,
+            "cites": [
+              "usgs:kilauea:13"
+            ]
+          },
+          {
+            "n": 14,
+            "day": "2025-03-19",
+            "metres": 225,
+            "cites": [
+              "usgs:kilauea:14"
+            ]
+          },
+          {
+            "n": 15,
+            "day": "2025-03-25",
+            "metres": 322,
+            "cites": [
+              "usgs:kilauea:15"
+            ]
+          },
+          {
+            "n": 16,
+            "day": "2025-03-31",
+            "metres": 326,
+            "cites": [
+              "usgs:kilauea:16"
+            ]
+          },
+          {
+            "n": 17,
+            "day": "2025-04-07",
+            "metres": 73,
+            "cites": [
+              "usgs:kilauea:17"
+            ]
+          },
+          {
+            "n": 18,
+            "day": "2025-04-22",
+            "metres": 266,
+            "cites": [
+              "usgs:kilauea:18"
+            ]
+          },
+          {
+            "n": 19,
+            "day": "2025-05-01",
+            "metres": 126,
+            "cites": [
+              "usgs:kilauea:19"
+            ]
+          },
+          {
+            "n": 20,
+            "day": "2025-05-06",
+            "metres": 153,
+            "cites": [
+              "usgs:kilauea:20"
+            ]
+          },
+          {
+            "n": 21,
+            "day": "2025-05-11",
+            "metres": 217,
+            "cites": [
+              "usgs:kilauea:21"
+            ]
+          },
+          {
+            "n": 22,
+            "day": "2025-05-16",
+            "metres": 276,
+            "cites": [
+              "usgs:kilauea:22"
+            ]
+          },
+          {
+            "n": 23,
+            "day": "2025-05-25",
+            "metres": 345,
+            "cites": [
+              "usgs:kilauea:23"
+            ]
+          },
+          {
+            "n": 24,
+            "day": "2025-06-04",
+            "metres": 364,
+            "cites": [
+              "usgs:kilauea:24"
+            ]
+          },
+          {
+            "n": 25,
+            "day": "2025-06-11",
+            "metres": 350,
+            "cites": [
+              "usgs:kilauea:25"
+            ]
+          },
+          {
+            "n": 26,
+            "day": "2025-06-20",
+            "metres": 371,
+            "cites": [
+              "usgs:kilauea:26"
+            ]
+          },
+          {
+            "n": 27,
+            "day": "2025-06-29",
+            "metres": 332,
+            "cites": [
+              "usgs:kilauea:27"
+            ]
+          },
+          {
+            "n": 28,
+            "day": "2025-07-09",
+            "metres": 321,
+            "cites": [
+              "usgs:kilauea:28"
+            ]
+          },
+          {
+            "n": 29,
+            "day": "2025-07-20",
+            "metres": 63,
+            "cites": [
+              "usgs:kilauea:29"
+            ]
+          },
+          {
+            "n": 30,
+            "day": "2025-08-06",
+            "metres": 52,
+            "cites": [
+              "usgs:kilauea:30"
+            ]
+          },
+          {
+            "n": 31,
+            "day": "2025-08-22",
+            "metres": 88,
+            "cites": [
+              "usgs:kilauea:31"
+            ]
+          },
+          {
+            "n": 32,
+            "day": "2025-09-02",
+            "metres": 101,
+            "cites": [
+              "usgs:kilauea:32"
+            ]
+          },
+          {
+            "n": 33,
+            "day": "2025-09-19",
+            "metres": 249,
+            "cites": [
+              "usgs:kilauea:33"
+            ]
+          },
+          {
+            "n": 34,
+            "day": "2025-10-01",
+            "metres": 383,
+            "cites": [
+              "usgs:kilauea:34"
+            ]
+          },
+          {
+            "n": 35,
+            "day": "2025-10-17",
+            "metres": 479,
+            "cites": [
+              "usgs:kilauea:35"
+            ]
+          },
+          {
+            "n": 36,
+            "day": "2025-11-09",
+            "metres": 386,
+            "cites": [
+              "usgs:kilauea:36"
+            ]
+          },
+          {
+            "n": 37,
+            "day": "2025-11-25",
+            "metres": 174,
+            "cites": [
+              "usgs:kilauea:37"
+            ]
+          },
+          {
+            "n": 38,
+            "day": "2025-12-06",
+            "metres": 384,
+            "cites": [
+              "usgs:kilauea:38"
+            ]
+          },
+          {
+            "n": 39,
+            "day": "2025-12-23",
+            "metres": 407,
+            "cites": [
+              "usgs:kilauea:39"
+            ]
+          },
+          {
+            "n": 40,
+            "day": "2026-01-12",
+            "metres": 250,
+            "cites": [
+              "usgs:kilauea:40"
+            ]
+          },
+          {
+            "n": 41,
+            "day": "2026-01-24",
+            "metres": 450,
+            "cites": [
+              "usgs:kilauea:41"
+            ]
+          },
+          {
+            "n": 42,
+            "day": "2026-02-15",
+            "metres": 400,
+            "cites": [
+              "usgs:kilauea:42"
+            ]
+          },
+          {
+            "n": 43,
+            "day": "2026-03-10",
+            "metres": 540,
+            "cites": [
+              "usgs:kilauea:43"
+            ]
+          },
+          {
+            "n": 44,
+            "day": "2026-04-09",
+            "metres": 240,
+            "cites": [
+              "usgs:kilauea:44"
+            ]
+          },
+          {
+            "n": 45,
+            "day": "2026-04-23",
+            "metres": 265,
+            "cites": [
+              "usgs:kilauea:45"
+            ]
+          },
+          {
+            "n": 46,
+            "day": "2026-05-05",
+            "metres": 200,
+            "cites": [
+              "usgs:kilauea:46"
+            ]
+          },
+          {
+            "n": 47,
+            "day": "2026-05-14",
+            "metres": 200,
+            "cites": [
+              "usgs:kilauea:47"
+            ]
+          },
+          {
+            "n": 48,
+            "day": "2026-06-01",
+            "metres": 200,
+            "cites": [
+              "usgs:kilauea:48"
+            ]
+          },
+          {
+            "n": 49,
+            "day": "2026-06-14",
+            "metres": 210,
+            "cites": [
+              "usgs:kilauea:49"
+            ]
+          },
+          {
+            "n": 50,
+            "day": "2026-06-27",
+            "metres": 300,
+            "cites": [
+              "usgs:kilauea:50"
+            ]
+          },
+          {
+            "n": 51,
+            "day": "2026-07-15",
+            "metres": 290,
+            "cites": [
+              "usgs:kilauea:51"
+            ]
+          },
+          {
+            "n": 52,
+            "day": "2026-07-28",
+            "metres": 150,
+            "cites": [
+              "usgs:kilauea:52"
+            ]
+          },
+          {
+            "n": 53,
+            "day": "2026-08-12",
+            "metres": 150,
+            "cites": [
+              "usgs:kilauea:53"
+            ]
+          },
+          {
+            "n": 54,
+            "day": "2026-08-25",
+            "metres": 150,
+            "cites": [
+              "usgs:kilauea:54"
+            ]
+          },
+          {
+            "n": 55,
+            "day": "2026-10-17",
+            "metres": 220,
+            "cites": [
+              "usgs:kilauea:55"
+            ]
+          },
+          {
+            "n": 56,
+            "day": "2026-11-05",
+            "metres": 200,
+            "cites": [
+              "usgs:kilauea:56"
+            ]
+          },
+          {
+            "n": 57,
+            "day": "2026-11-23",
+            "metres": 200,
+            "cites": [
+              "usgs:kilauea:57"
+            ]
+          },
+          {
+            "n": 58,
+            "day": "2026-12-13",
+            "metres": 150,
+            "cites": [
+              "usgs:kilauea:58"
+            ]
+          },
+          {
+            "n": 59,
+            "day": "2026-12-28",
+            "metres": 270,
+            "cites": [
+              "usgs:kilauea:59"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "t": "2026-12-28T00:00:11.400Z",
+            "show": "play",
+            "first": 1,
+            "last": 1,
+            "until": "2026-12-28T00:00:11.400Z"
+          },
+          {
+            "t": "2026-12-28T00:00:20.431Z",
+            "show": "stop"
+          },
+          {
+            "t": "2026-12-28T00:00:26.300Z",
+            "show": "play",
+            "first": 2,
+            "last": 2,
+            "until": "2026-12-28T00:00:26.300Z"
+          },
+          {
+            "t": "2026-12-28T00:00:32.500Z",
+            "show": "play",
+            "first": 3,
+            "last": 58,
+            "until": "2026-12-28T00:00:40.600Z"
+          },
+          {
+            "t": "2026-12-28T00:00:45.400Z",
+            "show": "measure",
+            "n": 43,
+            "until": "2026-12-28T00:00:54.200Z",
+            "line": {
+              "label": "Eiffel Tower",
+              "metres": 330,
+              "cites": [
+                "wiki:eiffel-tower"
+              ]
+            }
+          },
+          {
+            "t": "2026-12-28T00:00:54.200Z",
+            "show": "last",
+            "n": 59
+          },
+          {
+            "t": "2026-12-28T00:01:14.100Z",
+            "show": "stop"
+          }
+        ],
+        "note": "To scale. In life, never side by side."
+      }
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "lon": -112,
+      "lat": 28,
+      "range": 19000000,
+      "heading": 0,
+      "pitch": -88,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:02.400Z",
+      "lon": -98.5,
+      "lat": 39,
+      "range": 6200000,
+      "heading": 0,
+      "pitch": -80,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:04.900Z",
+      "lon": -99.5,
+      "lat": 38.8,
+      "range": 5600000,
+      "heading": 0,
+      "pitch": -78,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:00:10.700Z",
+      "lon": -155.279,
+      "lat": 19.4075,
+      "range": 26000,
+      "heading": -20,
+      "pitch": -48,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:00:14.300Z",
+      "lon": -155.279,
+      "lat": 19.4075,
+      "range": 240000,
+      "heading": 10,
+      "pitch": -60,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-28T00:01:24Z",
+      "lon": -155.279,
+      "lat": 19.4075,
+      "range": 200000,
+      "heading": 40,
+      "pitch": -58,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-28T00:01:25.800Z",
+      "lon": -155.279,
+      "lat": 19.4075,
+      "range": 3200000,
+      "heading": 0,
+      "pitch": -80,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-28T00:00:00.600Z",
+      "text": "In Hawaii, one volcano keeps starting again.",
+      "cites": [
+        "usgs:pauses"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:05.900Z",
+      "text": "This is Kīlauea. Its crater is closed to visitors.",
+      "cites": [
+        "usgs:closed"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:14Z",
+      "text": "On 23 December 2024 lava burst out, up to 158 metres high.",
+      "cites": [
+        "usgs:kilauea:1"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:21.800Z",
+      "text": "By the afternoon it had stopped.",
+      "cites": [
+        "usgs:kilauea:1",
+        "usgs:pauses"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:26.900Z",
+      "text": "The next morning it was back.",
+      "cites": [
+        "usgs:kilauea:2"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:32.500Z",
+      "text": "And again. And again.",
+      "cites": [
+        "usgs:kilauea:3",
+        "usgs:kilauea:4",
+        "usgs:kilauea:5",
+        "usgs:kilauea:6",
+        "usgs:kilauea:7",
+        "usgs:kilauea:8",
+        "usgs:kilauea:9",
+        "usgs:kilauea:10",
+        "usgs:kilauea:11",
+        "usgs:kilauea:12",
+        "usgs:kilauea:13",
+        "usgs:kilauea:14",
+        "usgs:kilauea:15",
+        "usgs:kilauea:16",
+        "usgs:kilauea:17",
+        "usgs:kilauea:18",
+        "usgs:kilauea:19",
+        "usgs:kilauea:20",
+        "usgs:kilauea:21",
+        "usgs:kilauea:22",
+        "usgs:kilauea:23",
+        "usgs:kilauea:24",
+        "usgs:kilauea:25",
+        "usgs:kilauea:26",
+        "usgs:kilauea:27",
+        "usgs:kilauea:28",
+        "usgs:kilauea:29",
+        "usgs:kilauea:30",
+        "usgs:kilauea:31",
+        "usgs:kilauea:32",
+        "usgs:kilauea:33",
+        "usgs:kilauea:34",
+        "usgs:kilauea:35",
+        "usgs:kilauea:36",
+        "usgs:kilauea:37",
+        "usgs:kilauea:38",
+        "usgs:kilauea:39",
+        "usgs:kilauea:40",
+        "usgs:kilauea:41",
+        "usgs:kilauea:42",
+        "usgs:kilauea:43",
+        "usgs:kilauea:44",
+        "usgs:kilauea:45",
+        "usgs:kilauea:46",
+        "usgs:kilauea:47",
+        "usgs:kilauea:48",
+        "usgs:kilauea:49",
+        "usgs:kilauea:50",
+        "usgs:kilauea:51",
+        "usgs:kilauea:52",
+        "usgs:kilauea:53",
+        "usgs:kilauea:54",
+        "usgs:kilauea:55",
+        "usgs:kilauea:56",
+        "usgs:kilauea:57",
+        "usgs:kilauea:58"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:40.100Z",
+      "text": "Every fountain stands here at its measured height.",
+      "cites": [
+        "usgs:kilauea:1",
+        "usgs:kilauea:2",
+        "usgs:kilauea:3",
+        "usgs:kilauea:4",
+        "usgs:kilauea:5",
+        "usgs:kilauea:6",
+        "usgs:kilauea:7",
+        "usgs:kilauea:8",
+        "usgs:kilauea:9",
+        "usgs:kilauea:10",
+        "usgs:kilauea:11",
+        "usgs:kilauea:12",
+        "usgs:kilauea:13",
+        "usgs:kilauea:14",
+        "usgs:kilauea:15",
+        "usgs:kilauea:16",
+        "usgs:kilauea:17",
+        "usgs:kilauea:18",
+        "usgs:kilauea:19",
+        "usgs:kilauea:20",
+        "usgs:kilauea:21",
+        "usgs:kilauea:22",
+        "usgs:kilauea:23",
+        "usgs:kilauea:24",
+        "usgs:kilauea:25",
+        "usgs:kilauea:26",
+        "usgs:kilauea:27",
+        "usgs:kilauea:28",
+        "usgs:kilauea:29",
+        "usgs:kilauea:30",
+        "usgs:kilauea:31",
+        "usgs:kilauea:32",
+        "usgs:kilauea:33",
+        "usgs:kilauea:34",
+        "usgs:kilauea:35",
+        "usgs:kilauea:36",
+        "usgs:kilauea:37",
+        "usgs:kilauea:38",
+        "usgs:kilauea:39",
+        "usgs:kilauea:40",
+        "usgs:kilauea:41",
+        "usgs:kilauea:42",
+        "usgs:kilauea:43",
+        "usgs:kilauea:44",
+        "usgs:kilauea:45",
+        "usgs:kilauea:46",
+        "usgs:kilauea:47",
+        "usgs:kilauea:48",
+        "usgs:kilauea:49",
+        "usgs:kilauea:50",
+        "usgs:kilauea:51",
+        "usgs:kilauea:52",
+        "usgs:kilauea:53",
+        "usgs:kilauea:54",
+        "usgs:kilauea:55",
+        "usgs:kilauea:56",
+        "usgs:kilauea:57",
+        "usgs:kilauea:58"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:45.400Z",
+      "text": "The tallest, in March 2026, reached 540 metres. The Eiffel Tower is 330.",
+      "cites": [
+        "usgs:kilauea:43",
+        "wiki:eiffel-tower"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:00:54.200Z",
+      "text": "On 28 December came number 59: 270 metres, and over in two hours.",
+      "cites": [
+        "usgs:kilauea:59",
+        "usgs:hours"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:02Z",
+      "text": "None was shorter, and none poured so fast: 1,580 cubic metres a second.",
+      "cites": [
+        "usgs:shortest",
+        "usgs:rate"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:10.300Z",
+      "text": "It covered more than half of the crater floor.",
+      "cites": [
+        "usgs:floor"
+      ]
+    },
+    {
+      "t": "2026-12-28T00:01:16.100Z",
+      "text": "Now it is quiet. Number 60 is likely in the coming weeks.",
+      "cites": [
+        "usgs:next"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "US",
+    "lon": -155.279,
+    "lat": 19.4075,
+    "label": "Kīlauea"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-28T00:00:00Z",
+      "title": "Hawaii"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "hand",
+    "at": "2026-12-30T07:30:00Z"
+  }
+}
