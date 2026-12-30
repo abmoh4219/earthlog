@@ -1,0 +1,563 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: each part of the page styles its own headings and links, and none is inside another */
+/* The front page: a real place, full screen, then bright paper. Archivo everywhere, 2px corners,
+   nothing under 16px (docs/team/design/identity.md and front-page.md). */
+.page {
+  --ink: #14181c;
+  --soft: #535b61;
+  --paper: #f3f3ef;
+  --line: #14181c22;
+  --side: clamp(20px, 3.4vw, 56px);
+  height: 100dvh;
+  overflow: hidden auto;
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+  font-size: 18px;
+  line-height: 1.45;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page {
+    scroll-behavior: smooth;
+  }
+}
+.page button {
+  cursor: pointer;
+}
+.page :focus-visible {
+  outline: 3px solid #2f6fdb;
+  outline-offset: 3px;
+}
+.page h2 {
+  font-size: clamp(30px, 3.6vw, 54px);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  font-weight: 720;
+}
+
+/* ── The first screen ─────────────────────────────────────────────────────── */
+
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(#33475a, #8296a5 46%, #2c3a45 62%, #131c24);
+}
+.hero :focus-visible {
+  outline-color: #fff;
+}
+.plain {
+  background: #10161b;
+}
+.place {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+}
+.place[data-3d] {
+  cursor: grab;
+  touch-action: pan-y;
+}
+.place[data-3d]:active {
+  cursor: grabbing;
+}
+.place img {
+  object-fit: cover;
+}
+/* Above the still, also when a new still is put in after it. */
+.place canvas {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.9s ease-out;
+}
+.place[data-3d] canvas {
+  opacity: 1;
+}
+.veil,
+.shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.veil {
+  background: #dfe6ea;
+  opacity: 0;
+}
+.shade {
+  background:
+    linear-gradient(#0a121a66, transparent 20%, transparent 48%, #0a121ad0 90%),
+    radial-gradient(ellipse 62% 78% at 12% 66%, #0a121aa6, #0a121a66 45%, transparent);
+}
+
+.header {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px var(--side);
+  font-weight: 600;
+}
+.header > a {
+  padding: 8px 0;
+  font-size: 23px;
+  font-weight: 800;
+  font-stretch: 125%;
+  letter-spacing: -0.02em;
+}
+.header nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.header nav a,
+.header nav button {
+  padding: 10px 0;
+}
+.header nav a:hover,
+.header nav button:hover,
+.all:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.story {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  bottom: 118px;
+  max-width: 100%;
+  padding-inline: var(--side);
+}
+/* Around the words the picture can still be dragged. */
+.story {
+  pointer-events: none;
+}
+.words > * {
+  pointer-events: auto;
+  width: fit-content;
+}
+.words {
+  animation: words 0.35s ease-out;
+}
+@keyframes words {
+  from {
+    opacity: 0;
+  }
+}
+.where {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 14px;
+  font-weight: 600;
+}
+.where img {
+  height: 20px;
+  outline: 1px solid #ffffff40;
+}
+.where span {
+  font-weight: 450;
+  color: #e6eaec;
+  font-variant-numeric: tabular-nums;
+}
+.words h1 {
+  margin-top: 12px;
+  max-width: 19ch;
+  font-size: clamp(34px, min(5.3vw, 9.4svh), 84px);
+  line-height: 1.01;
+  font-weight: 720;
+  font-stretch: 92%;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.words[data-grave] h1 {
+  font-weight: 520;
+  letter-spacing: -0.015em;
+}
+.say {
+  margin-top: 16px;
+  max-width: 46ch;
+  font-size: clamp(18px, 1.5vw, 22px);
+  line-height: 1.38;
+  color: #eef1f2;
+}
+.do {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 26px;
+  margin-top: 24px;
+}
+.go {
+  padding: 15px 26px;
+  border-radius: 2px;
+  background: #fff;
+  color: #0f1418;
+  font-weight: 740;
+  white-space: nowrap;
+}
+.go:hover {
+  background: #e4e9ec;
+}
+.src {
+  padding: 12px 0;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: #ffffff80;
+}
+.src:hover {
+  text-decoration-color: #fff;
+}
+.proof {
+  color: #e6eaec;
+}
+
+.strip {
+  position: absolute;
+  z-index: 3;
+  inset: auto 0 0;
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr) auto;
+  gap: 22px;
+  align-items: start;
+  padding: 0 var(--side) 24px;
+}
+.strip button,
+.next a {
+  position: relative;
+  padding: 12px 0 6px;
+  border-top: 3px solid #ffffff4d;
+  text-align: left;
+  line-height: 1.25;
+  font-weight: 640;
+}
+.strip button:hover {
+  border-top-color: #ffffff99;
+}
+.strip small {
+  display: block;
+  font-size: 16px;
+  font-weight: 420;
+  color: #d6dde1;
+  font-variant-numeric: tabular-nums;
+}
+.strip i {
+  position: absolute;
+  inset: -3px 0 auto;
+  height: 3px;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: 0 0;
+}
+.strip button[aria-current="true"] i {
+  transform: none;
+}
+.all {
+  padding: 15px 0 6px;
+  font-weight: 640;
+  line-height: 1.25;
+}
+.next {
+  grid-template-columns: repeat(4, 1fr);
+}
+.next a:hover {
+  border-top-color: #fff;
+}
+.plain .story {
+  bottom: 190px;
+}
+
+.note {
+  padding: 20px var(--side) 0;
+  max-width: calc(100ch + 2 * var(--side));
+  font-size: 16px;
+  color: var(--soft);
+}
+.note a,
+.lead a,
+.footer p a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/* Without scripts the strip can't do anything: the stories are written out below it instead. */
+@media (scripting: none) {
+  .strip button {
+    display: none;
+  }
+}
+.written {
+  padding: 40px var(--side) 0;
+  display: grid;
+  gap: 28px;
+}
+.written h2 {
+  font-size: 26px;
+}
+.written a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ── The rest: bright, plain, big ─────────────────────────────────────────── */
+
+.section {
+  padding: clamp(56px, 7vw, 104px) var(--side);
+}
+.lead {
+  margin-top: 14px;
+  max-width: 52ch;
+  font-size: clamp(18px, 1.4vw, 21px);
+  color: var(--soft);
+}
+.rows {
+  margin-top: 44px;
+  border-top: 3px solid var(--ink);
+}
+.rows a {
+  display: grid;
+  grid-template-columns: 112px 210px 1fr 100px;
+  gap: 24px;
+  align-items: baseline;
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rows a:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
+}
+.rows time,
+.rows em {
+  font-style: normal;
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+}
+.rows strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 680;
+}
+.rows strong img {
+  height: 15px;
+  max-width: 32px;
+  outline: 1px solid #0002;
+}
+.rows h3 {
+  font-size: 22px;
+  line-height: 1.24;
+  font-weight: 560;
+  letter-spacing: -0.008em;
+}
+.rows em {
+  text-align: right;
+}
+.more {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 14px 24px;
+  border-radius: 2px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+}
+.more:hover {
+  background: #2c343b;
+}
+
+.films {
+  background: #10161b;
+  color: #f3f3ef;
+}
+.films :focus-visible {
+  outline-color: #fff;
+}
+.films .lead,
+.films p {
+  color: #b8c0c5;
+}
+.films .more {
+  background: #f3f3ef;
+  color: #0f1418;
+}
+.films .more:hover {
+  background: #dcdfdf;
+}
+.reel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 44px;
+}
+.reel figure {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #222;
+}
+.reel img {
+  object-fit: cover;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reel a:hover img {
+  transform: scale(1.025);
+}
+.reel h3 {
+  margin-top: 14px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 640;
+  letter-spacing: -0.01em;
+}
+.reel p {
+  margin-top: 4px;
+}
+
+.how {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+.how h3 {
+  font-size: 22px;
+  font-weight: 660;
+}
+.how p {
+  margin-top: 6px;
+  max-width: 38ch;
+  color: var(--soft);
+}
+
+.footer {
+  padding: 40px var(--side) 48px;
+  border-top: 1px solid var(--line);
+  font-size: 16px;
+}
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+}
+.footer ul a {
+  display: block;
+  padding: 8px 0;
+  font-weight: 600;
+}
+.footer ul a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.footer h2 {
+  margin-top: 28px;
+  font-size: 16px;
+  line-height: 1.45;
+  letter-spacing: 0;
+  font-weight: 450;
+  color: var(--soft);
+}
+.footer p {
+  margin-top: 28px;
+  max-width: 80ch;
+  color: var(--soft);
+}
+
+@media (max-width: 1020px) {
+  .rows a {
+    grid-template-columns: 1fr auto;
+    gap: 4px 14px;
+    padding: 16px 0;
+  }
+  .rows h3 {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    font-size: 20px;
+  }
+  .rows time {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .rows strong {
+    grid-row: 1;
+  }
+  .rows em {
+    display: none;
+  }
+}
+
+@media (max-width: 820px) {
+  .shade {
+    background: linear-gradient(
+      #0a121a66,
+      transparent 16%,
+      transparent 36%,
+      #0a121ab8 62%,
+      #0a121ae0 92%
+    );
+  }
+  .header {
+    padding-block: 8px;
+  }
+  .header nav {
+    gap: 18px;
+    font-size: 16px;
+  }
+  .wide {
+    display: none;
+  }
+  .where span {
+    flex-basis: 100%;
+  }
+  .story {
+    bottom: 104px;
+  }
+  .do {
+    gap: 6px 22px;
+  }
+  .strip {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 16px;
+  }
+  /* The rings of focus would be cut off by the scrolling box. */
+  .strip :focus-visible {
+    outline-offset: -3px;
+  }
+  .strip button {
+    flex: 0 0 132px;
+  }
+  .next a {
+    flex: 0 0 230px;
+  }
+  .strip .all {
+    flex: 0 0 auto;
+  }
+  .plain .story {
+    bottom: 170px;
+  }
+  .reel,
+  .how {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .words {
+    animation: none;
+  }
+  .reel a:hover img {
+    transform: none;
+  }
+}

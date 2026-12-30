@@ -3,9 +3,9 @@
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthlog-abdi.vercel.app";
 
 export const SITE_NAME = "Earthlog";
-export const TAGLINE = "Yesterday's world, explained in 3D.";
+export const TAGLINE = "The news, where it happened, in 3D.";
 export const DESCRIPTION =
-  "Every morning, the previous day's hottest stories as short cinematic explainers on a 3D globe, each with the analysis its kind deserves. Every claim links to its source.";
+  "Today's news in the real 3D place where it happened, and short films that explain it. Free, open source, and every sentence links to its source.";
 export const REPO_URL = "https://github.com/abmoh4219/earthlog";
 /**
  * The hourly headlines (ADR-0018): one file the news job force-pushes to the repository's
