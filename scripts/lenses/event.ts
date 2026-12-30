@@ -8,6 +8,7 @@ import type { Country } from "../../src/scene/schema.ts";
 import { COUNTRY_NAMES, DEMONYMS } from "../news/demonyms.ts";
 import { isTitleCase, stem, words } from "../news/text.ts";
 import { MAX_CAPTION, tidy } from "./editor.ts";
+import { isLoaded, quoted } from "./neutral.ts";
 import { cleanTitle } from "./title.ts";
 
 // ── What a text is about ─────────────────────────────────────────────────────────
@@ -28,11 +29,23 @@ const SAME = new Map(
   aircraft airliner jet
   toll count
   snow snowfall
-  prevent deny denied fail
-  enter entered cross crossed incursion
+  prevent deny denied fail failed unsuccessful
+  enter entered entry cross crossed incursion
   storm blizzard
   cut sever severed break
-  oust ousted ousting resign resigned resignation`
+  oust ousted ousting resign resigned resignation
+  win wins won beat beats defeat defeats thrash
+  level square
+  raise raises raised hike hikes hiked increase increases increased
+  split divide divides rift widen widens
+  celebrate celebrates hail hails cheer cheers
+  evacuate evacuated evacuation evacuations
+  repair repairs fix fixes restore restores
+  iss space station
+  exile hiding
+  fighting violence battle battles clash clashes
+  pope leo xiv
+  enthrone enthrones throne`
     .split("\n")
     .flatMap((line) => {
       const group = line.trim().split(/\s+/);
@@ -49,6 +62,7 @@ const GENERIC = new Set(
   include according show find know big major high top old young january february march april may june
   july august september october november december monday tuesday wednesday thursday friday saturday
   sunday morning evening night yesterday statement announce plan leave remain continue follow
+  long target become highest 2nd 3rd named get tag island neighborhood neighbourhood conduct
   christmas eve foreign leader confirm confirmed alleged suspected reported toll count region area near around occur occurred completely totally fully`
     .split(/\s+/)
     .map(stem),
@@ -273,6 +287,7 @@ const NUMBERS =
 const NUM = String.raw`(?<n>\d[\d,]*|${NUMBERS.join("|")})`;
 const TOLLS = [
   String.raw`\btoll\b.{0,60}?\b(?:to|at|hits|passes|reaches|nears|tops|exceeds) (?:at least |more than |over |nearly )?${NUM}\b(?!:)`,
+  String.raw`\bnumber of .{0,40}?\b(?:killed|dead|deaths)\b.{0,40}?\b(?:to|at|hits|passes|reaches|nears|tops|exceeds) (?:at least |more than |over |nearly )?${NUM}\b(?!:)`,
   String.raw`\b(?:kill(?:s|ed|ing)?|claims|leav(?:es|ing)) (?:at least |more than |over |nearly |around )?${NUM}\b(?! (?:injured|wounded|missing|years?|days?|hours?))(?!,\d)`,
   String.raw`\b${NUM}(?: (?!injured|wounded|missing|hurt|and|as|in|after|of|to)[\p{L}'’-]+){0,3} (?:(?:are|is|were|was|have been|has been|reported|feared|confirmed) )?(?:killed|dead|die|dies|died|murdered)\b(?! at \d)`,
 ].map((s) => new RegExp(s, "iu"));
@@ -328,7 +343,7 @@ const YEAR_REVIEW =
 
 /** What is still to come: old news once it has come. */
 const AHEAD =
-  /\b(?:to (?=[a-z]+\b)(?:hold|return|give|present|visit|meet|begin|start|launch|hit|sign|vote|host|face|open)|poised to|set to|plans?\b|planned|ahead of|expected to|will|vows? to return)\b/i;
+  /\b(?:to (?=[a-z]+\b)(?:hold|return|give|present|visit|meet|begin|start|launch|hit|sign|vote|host|face|open)|poised to|set to|plans?\b|planned|ahead of|expected to|will|vows? to return|if (?:he|she|they) (?:returns?|comes? back|loses?|wins?))\b/i;
 /** What was still going on: old news once a later report tells how it ended. */
 const ONGOING = /\b(?:ongoing|under ?way|still missing|continues?|missing)\b/i;
 
@@ -373,10 +388,13 @@ function caption(r: Report, filmDay: string, timed: boolean): Caption | undefine
   const when = day(r.t) === filmDay ? "" : `, ${dayMonth(r.t)}`;
   const by = `${outletName(r.outlet)}${when}${timed ? `, ${r.t.slice(11, 16)} UTC` : ""}`;
   // "Owerri Plane Crash - Four Dead As Faan Confirms …" is no sentence a narrator says, and
-  // which of its capitals are names can't be known: it is quoted as the headline it is.
-  const text = isTitleCase(r.title)
-    ? `${by}: “${tidy(r.title).replace(/^[\p{Lu}][\p{L} -]{2,24}: /u, "")}”`
-    : `${statement(r.title)} (${by}).`;
+  // which of its capitals are names can't be known: it is quoted as the headline it is. So is
+  // one that passes a judgement: it is the outlet's, not ours (neutral.ts).
+  const text = isLoaded(r.title)
+    ? `${by}: ${quoted(tidy(cleanTitle(r.title)))}`
+    : isTitleCase(r.title)
+      ? `${by}: “${tidy(r.title).replace(/^[\p{Lu}][\p{L} -]{2,24}: /u, "")}”`
+      : `${statement(r.title)} (${by}).`;
   return text.length <= MAX_CAPTION ? { text, cites: [r.evidence], t: r.t } : undefined;
 }
 
@@ -459,7 +477,9 @@ export function tellEvent(input: TellInput): Telling | undefined {
   const weight = (x: Fact) =>
     pool.reduce((n, y) => n + (y === x ? 0 : shared(x.tokens, y.tokens)), 0) /
     Math.max(4, x.tokens.what.size);
+  // Any plain report of the fact comes before one that also judges it.
   const clear = (x: Fact) =>
+    (isLoaded(x.r.title) ? -1000 : 0) +
     (isTitleCase(x.r.title) ? 0 : 2) +
     (x.tokens.where.size ? 1 : 0) +
     (x.text === own ? 1 : 0) +
@@ -497,6 +517,7 @@ export function tellEvent(input: TellInput): Telling | undefined {
       ? 1
       : 0;
   const item = items
+    .filter((i) => !isLoaded(i.text))
     .filter((i) => i.text.length <= MAX_CAPTION - 40 && !otherOrdinal(i.text, own))
     .map((i) => ({ i, tokens: read(i.text) }))
     .filter((x) => !attacks || Math.abs(Date.parse(x.i.date) + 12 * HOUR - first.t) <= 36 * HOUR)
@@ -563,6 +584,7 @@ export function tellEvent(input: TellInput): Telling | undefined {
         x,
         score:
           Math.min(5, said(x.says).filter((w) => !told.has(w)).length) +
+          (isLoaded(x.r.title) ? -1000 : 0) +
           (isTitleCase(x.r.title) ? 0 : 3) +
           (newest.t - x.t <= 24 * HOUR ? 1.5 : 0) -
           (x.toll !== undefined && !x.several ? 3 : 0),
@@ -595,11 +617,13 @@ export function tellEvent(input: TellInput): Telling | undefined {
   const outdated = last && count !== undefined && count !== last.toll;
   // A plan that has come true, or failed, is no title either.
   const overtaken = AHEAD.test(own) && first.text !== own;
+  // A title is said in our voice: the plainest report names the story, else it is a quotation.
+  const plain = outdated || overtaken || isLoaded(own) ? first.text : own;
   return {
     opening,
     reported: item ? since : first.r.t,
     rest: chosen,
-    title: outdated || overtaken ? first.text : own,
+    title: isLoaded(plain) ? quoted(plain) : plain,
     core,
     told,
   };

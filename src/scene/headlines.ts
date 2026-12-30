@@ -58,7 +58,10 @@ export const Cluster = z.object({
   why: z.array(z.string()).optional(),
   /** Background from Wikipedia: the lead of the article the headlines name (ADR-0019). */
   context: z.object({ title: z.string(), url: z.url(), text: z.string() }).optional(),
-  /** This story has its own short film this hour: films/<id>/ beside now.json (ADR-0020). */
+  /**
+   * This story's own film was made in this run: films/<id>/ beside now.json (ADR-0020). Films of
+   * earlier runs stay reachable too, listed in films/index.json (FilmsIndex), never here.
+   */
   nowFilm: z.boolean().optional(),
   /**
    * Hard news only one outlet has reported so far, shown on Now as a plain card: its headline,
@@ -69,6 +72,32 @@ export const Cluster = z.object({
   film: z.object({ date: z.iso.date(), slug: z.string(), title: z.string() }).optional(),
 });
 export type Cluster = z.infer<typeof Cluster>;
+
+/** A film of Now that can be opened at films/<id>/, from this run or an earlier one. */
+export const FilmEntry = z.object({
+  id: z.string().regex(/^[a-f0-9]{12}$/),
+  title: z.string(),
+  /** When it was made: what it says was true then (UTC). */
+  madeAt: IsoUtc,
+  /** Made in the latest run. When false, the film page must say how old it is. */
+  current: z.boolean(),
+  /**
+   * The story (cluster id in now.json) that holds its headlines now. Often its own id; another
+   * id when the story was merged or renamed; absent when its headlines aged out or were split.
+   */
+  story: z.string().optional(),
+  /** Reports of that story first seen after the film was made: what the film can't know. */
+  newer: z.number().int().nonnegative(),
+});
+export type FilmEntry = z.infer<typeof FilmEntry>;
+
+/** films/index.json: every film that can be opened, this run's first, then the newest. */
+export const FilmsIndex = z.object({
+  version: z.literal(1),
+  generatedAt: IsoUtc,
+  films: z.array(FilmEntry),
+});
+export type FilmsIndex = z.infer<typeof FilmsIndex>;
 
 export const NowFile = z.object({
   version: z.literal(1),

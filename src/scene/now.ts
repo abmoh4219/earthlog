@@ -93,6 +93,23 @@ export function storiesIn(
     );
 }
 
+/**
+ * The part of the file the site shows: the stories and cards of the last 24 hours, each with all
+ * its headlines (breaking looks at a story's first report). Same format, so every function here
+ * gives the same answer from it, at the time of collection or later. What it leaves out: older
+ * stories, and lone reports that are never listed.
+ */
+export function lastDay(file: NowFile): NowFile {
+  const byId = new Map(file.headlines.map((h) => [h.id, h]));
+  const since = Date.parse(file.generatedAt) - HOURS["24h"] * HOUR;
+  const clusters = file.clusters.filter((c) => {
+    const all = c.headlines.flatMap((id) => byId.get(id) ?? []);
+    return all.some((h) => Date.parse(h.t) >= since) && (c.card || worthListing(c, all));
+  });
+  const used = new Set(clusters.flatMap((c) => c.headlines));
+  return { ...file, headlines: file.headlines.filter((h) => used.has(h.id)), clusters };
+}
+
 /** Hard news one outlet has reported so far: a headline and its link, never a film. */
 export interface NowCard {
   cluster: Cluster;

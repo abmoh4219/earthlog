@@ -787,6 +787,13 @@ The Now films (ADR-0020) filled up with whatever was at hand. A film about a pla
 - **No name a stranger can't place:** a headline that leans on one ("Atiku mourns …") without a word on who that is, is not used. Names three or more outlets use in the same three days pass.
 - One article makes one film per run. A look back at the year gets none.
 
+### Part 3: films stay, words stay neutral (30 December 2026)
+
+- **A film can be opened for 72 hours after it was last made.** Before, every run deleted all earlier films, so a page opened half an hour ago led to "This film has moved on". `films/index.json` says which films are this run's; the film page says how old the others are. If the earlier films can't be read, the run stops rather than erase them.
+- **A smaller first file:** `now-24h.json` (87 KB instead of 534) holds what the list shows.
+- **An outlet's judgement is never ours.** A headline with a loaded word in the outlet's own voice (`scripts/lenses/neutral.ts`, one list for every side) gives way to a plain report of the same fact, or is shown in quotation marks as that outlet's.
+- **One fact is not a film.** When every headline says the same thing, the story keeps its card.
+
 ### Cost
 
 Far fewer and shorter films. On the news of 29 December, 12:27 UTC: 22 films with 57 captions; the live site had 40 with 379 at 12:01. Stories without a film are listed as headlines. The captions are still the outlets' own headline wording, and the rules compare words, so they can miss a repeat written differently or drop a true report. Editions' own lenses are not changed yet.
