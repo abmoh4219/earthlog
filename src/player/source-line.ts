@@ -82,7 +82,24 @@ function reported(e: Evidence): string {
   return dayText(words ? new Date(`${words} UTC`).toISOString() : e.t);
 }
 
-type Ranked = NamedSource & { rank: number };
+/** The hour an outlet published, from its label: "(12:31 UTC)", "(2026-12-30 12:31 UTC)". */
+const HOUR = /\((?:20\d\d-\d\d-\d\d )?(\d\d:\d\d UTC)\)$/;
+
+const COUNT = `(?:\\d[\\d,.]*|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(?:thir|four|fif|six|seven|eigh|nine)teen|twenty|thirty|forty|fifty|dozens|scores|hundreds|thousands|several|many)\\b\\+?(?! (?:${MONTHS})\\b)`;
+/** A number and the dead, close together, in either order. Wider than the news job's own count
+ * (scripts/lenses/event.ts): an hour too many does no harm, a missing one does. */
+const DEAD = [
+  "\\bdeath toll\\b",
+  `\\b${COUNT}(?:[ -][^\\s.;:]+){0,8}? (?:killed|dead|deaths?|dies?|died|murdered|executed|bodies|casualties|fatalities)\\b(?! at \\d)`,
+  `\\b(?:kill(?:s|ed|ing)?|claim(?:s|ed|ing)|execut(?:es|ed|ing)|deaths of)(?: [^\\s.;:]+){0,4}? ${COUNT}`,
+].map((x) => new RegExp(x, "i"));
+
+/** Does this caption count the dead? Such a number is only true at its hour. */
+export function countsTheDead(text: string): boolean {
+  return DEAD.some((re) => re.test(text));
+}
+
+type Ranked = NamedSource & { rank: number; hour?: string };
 
 function named(e: Evidence, source: Source | undefined): Ranked[] {
   const outlet = outletById(/^outlet:(.+)$/.exec(e.source)?.[1] ?? "");
@@ -95,7 +112,9 @@ function named(e: Evidence, source: Source | undefined): Ranked[] {
   const read = source ? { when: `read ${dayText(source.retrievedAt)}` } : {};
   // Readings with only a day carry the film's day, not the source's: say when we read them.
   const known = rank < BACKGROUND && (e.kind === "report" || e.precision !== "day");
+  const hour = known ? HOUR.exec(e.label)?.[1] : undefined;
   const own: Ranked = {
+    ...(hour ? { hour } : {}),
     name,
     rank,
     says: e.quote ?? e.label,
@@ -137,16 +156,26 @@ export function sourceLine(
     })
     .sort((a, b) => a.rank - b.rank);
   // One entry per page: Wikidata's statements about one thing are parts of the same page.
-  const pages = new Map<string, NamedSource>();
+  const pages = new Map<string, Omit<Ranked, "rank">>();
   for (const { rank: _, ...s } of found) {
     const key = s.url ? s.url.replace(/#.*$/, "") : `${s.name}: ${s.says}`;
     const old = pages.get(key);
     // An outlet's own report says more than Wikipedia's link to it.
     pages.set(key, old ? { ...s, ...old, ...(s.says ? { says: old.says ?? s.says } : {}) } : s);
   }
+  // A count of the dead grows by the hour, so its line says the hour of each report.
+  const dead = countsTheDead(beat.text);
   const all = [...pages.values()];
   const shown = all.filter((s, i) => all.findIndex((x) => x.name === s.name) === i).slice(0, 2);
-  const line = { shown, more: all.length - shown.length, all };
+  const withHour = ({ hour, ...s }: Omit<Ranked, "rank">, own?: string): NamedSource => {
+    const when = [s.when, own ?? (dead ? hour : undefined)].filter(Boolean).join(", ");
+    return when ? { ...s, when } : s;
+  };
+  const line = {
+    shown: shown.map((s) => withHour(s)),
+    more: all.length - shown.length,
+    all: all.map((s) => withHour(s)),
+  };
 
   const credit = CREDIT.exec(beat.text);
   if (!credit?.[1]) return { text: beat.text, ...line };
@@ -162,10 +191,11 @@ export function sourceLine(
     (date && credited.some((s) => s.when && s.when !== date))
   )
     return { text: beat.text, ...line };
-  const full = (s: NamedSource): NamedSource => {
-    if (!credited.includes(s)) return s;
-    const when = [s.when ?? date, time].filter(Boolean).join(", ");
-    return when ? { ...s, when } : s;
+  // The caption may know a day or an hour that the evidence doesn't give.
+  const full = (s: Omit<Ranked, "rank">): NamedSource => {
+    if (!credited.includes(s)) return withHour(s);
+    const day = s.when ?? date;
+    return withHour(day ? { ...s, when: day } : s, time);
   };
   return {
     text: beat.text.slice(0, credit.index) + credit[2],

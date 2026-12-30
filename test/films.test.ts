@@ -8,6 +8,7 @@ import { buildWalls } from "../src/films/match/walls.ts";
 import { must } from "../src/films/math.ts";
 import { linkedScene, momentLink, sceneLink } from "../src/films/moment-link.ts";
 import { FILMS, filmById } from "../src/films/scripts.ts";
+import { filmSourceLine } from "../src/films/source-line.ts";
 import {
   filmPacePlan,
   restingTime,
@@ -20,6 +21,7 @@ import { VoicesData } from "../src/films/voices/data.ts";
 import { direct } from "../src/films/voices/direction.ts";
 import { bend, unpackLand } from "../src/films/voices/geometry.ts";
 import { captionSeconds, wallAt } from "../src/scene/pace.ts";
+import type { Scene } from "../src/scene/schema.ts";
 
 const json = (path: string): unknown => JSON.parse(readFileSync(path, "utf8"));
 
@@ -53,13 +55,18 @@ interface Page {
   wikitext: string;
 }
 const page = (name: string) => json(`test/fixtures/films/${name}.json`) as Page;
-const attack = page("attack");
 const reactions = page("reactions");
 const tour = page("tour");
 const PAGES: Record<string, Record<string, Page>> = {
-  "the-world-answers": { attack, reactions },
+  "the-world-answers": { reactions },
   "the-unfinished-flag": { tour },
 };
+/** The short passages quoted from reports and statements we opened ourselves. */
+const ORIGINALS = json("test/fixtures/films/originals.json") as Record<
+  string,
+  { url: string; title: string; dated: string; read: string; passages: string[] }
+>;
+const original = (url: string | undefined) => Object.values(ORIGINALS).find((o) => o.url === url);
 const teams = json("test/fixtures/films/first-test-teams.json") as {
   players: Record<string, string[]>;
 };
@@ -79,6 +86,10 @@ const plainFields = tour.wikitext
 function lookUp(key: string): string {
   if (key === "countries") return String(statements().length);
   if (key.startsWith("teams/")) return must(teams.players[key.slice(6)], key).join(", ");
+  if (key.startsWith("yougov/")) {
+    const row = must(ORIGINALS.yougov).passages.find((p) => p.startsWith(key.slice(7)));
+    return must(row, key).slice(key.length - 7);
+  }
   return tourField(key);
 }
 
@@ -111,10 +122,12 @@ function problems(film: FilmScript, s: SceneScript): string[] {
   for (const c of s.cites) {
     if (!film.sources[c.source]) out.push(`unknown source ${c.source}`);
     if (!c.quotes?.length && !c.figures?.length) out.push(`${c.source}: nothing quoted`);
-    const source = PAGES[film.id]?.[c.source];
+    const wiki = PAGES[film.id]?.[c.source];
+    const read = wiki
+      ? [plain(wiki.wikitext)]
+      : (original(film.sources[c.source]?.url)?.passages ?? []);
     for (const q of c.quotes ?? [])
-      if (!source || !words(plain(source.wikitext)).includes(words(q)))
-        out.push(`not on the page: ${q}`);
+      if (!read.some((p) => words(p).includes(words(q)))) out.push(`not on the page: ${q}`);
     for (const f of c.figures ?? [])
       if (!new RegExp(`^${f.value.replace(/[()/]/g, "\\$&")}(?![\\d])`).test(lookUp(f.key)))
         out.push(`${f.key} is ${lookUp(f.key)}, not ${f.value}`);
@@ -155,7 +168,37 @@ function problems(film: FilmScript, s: SceneScript): string[] {
       )
     )
       out.push(`“${q}” is not in the evidence`);
+  // Every place and person the scene names is in the words it cites, or in our note on them.
+  const cited = words(
+    s.cites
+      .flatMap((c) => [
+        ...(c.quotes ?? []),
+        ...(c.figures ?? []).flatMap((f) => [f.label, f.value]),
+        c.how ?? "",
+      ])
+      .join(" "),
+  );
+  for (const name of names(s))
+    if (!(ALIASES[name] ?? [name]).some((n) => cited.includes(n)))
+      out.push(`${name} is not in the evidence`);
   return out;
+}
+
+/** The same thing in a source's own spelling. */
+const ALIASES: Record<string, string[]> = {
+  American: ["US ", "U.S."],
+  America: ["US ", "U.S.", "United States"],
+  December: ["December", "Dec."],
+  US: ["US ", "U.S."],
+};
+
+/** Capitalised words that are not just the start of a sentence, and all known names that are. */
+function names(s: SceneScript): string[] {
+  const START =
+    /^(After|At|Cape|Each|Earthlog|Excellent|Experts|Four|Here|His|In|It|Latin|More|No|Nothing|Now|On|One|President|So|South|Test|The|Then|These|They|We|What)$/;
+  return [...words(`${s.main} ${s.more}`).matchAll(/[A-Z][\p{L}-]+/gu)]
+    .map((m) => m[0])
+    .filter((n) => !START.test(n));
 }
 
 describe.each(FILMS)("$title", (film) => {
@@ -168,6 +211,30 @@ describe.each(FILMS)("$title", (film) => {
     for (const [id, p] of Object.entries(PAGES[film.id] ?? {})) {
       expect(film.sources[id]?.url).toBe(`https://en.wikipedia.org/w/index.php?oldid=${p.revid}`);
       expect(film.sources[id]?.license).toBe("CC BY-SA 4.0");
+    }
+  });
+
+  it("dates each report we opened, and opens that report", () => {
+    for (const [id, s] of Object.entries(film.sources)) {
+      if (s.license !== "short quotation") continue;
+      const o = must(original(s.url), id);
+      const day = `${Number(o.dated.slice(8))} December`;
+      expect(s.when, id).toBe(day);
+      expect(s.version, id).toBe(`${day} 2026, read 30 December 2026`);
+    }
+  });
+
+  it("names who says it under every line, Wikipedia last and as background", () => {
+    for (const s of film.scenes) {
+      const { shown } = filmSourceLine(s.cites, film.sources);
+      expect(shown.length, s.id).toBeGreaterThan(0);
+      for (const x of shown) {
+        expect(x.name).not.toMatch(/:/);
+        expect(x.url).toMatch(/^https:/);
+        if (x.name === "Wikipedia") expect(x).toMatchObject({ background: true });
+      }
+      const kinds = shown.map((x) => x.background ?? false);
+      expect(kinds, s.id).toEqual([...kinds].sort((a, b) => Number(a) - Number(b)));
     }
   });
 
@@ -211,9 +278,14 @@ describe("the proof itself", () => {
     const quotes = ["A YouGov poll found that 52% of adults disapproved, 26% and 22%"];
     expect(problems(film, { ...good, cites: [{ ...cite, quotes }] })[0]).toMatch(/not on the page/);
   });
+  it("refuses a place the evidence doesn't name", () => {
+    expect(problems(film, { ...good, main: "In Peru, people were split too." })).toContain(
+      "Peru is not in the evidence",
+    );
+  });
   it("refuses words in quotation marks nobody said, and a wrong sum", () => {
     expect(problems(film, { ...good, main: "“A crime.”" })[0]).toMatch(/not in the evidence/);
-    expect(problems(film, { ...good, cites: [{ ...cite, sums: ["52 + 26 = 79"] }] })[0]).toMatch(
+    expect(problems(film, { ...good, cites: [{ ...cite, sums: ["43 + 9 = 53"] }] })[0]).toMatch(
       /is wrong/,
     );
   });
@@ -269,12 +341,30 @@ describe("the world answers: length and sorting", () => {
     expect(claim).toBeGreaterThanOrEqual(0);
     expect(answer?.main).toMatch(/disputed/i);
     expect(answer?.more).toMatch(/experts said/i);
-    expect(evidence(answer?.cites ?? []).join(" ")).toMatch(/experts described the drones/);
+    expect(evidence(answer?.cites ?? []).join(" ")).toMatch(/experts largely disagree/);
   });
   it("says who sorted the countries, in the line of every scene with groups", () => {
     const groups = film.scenes.filter((s) => s.key);
     expect(groups.length).toBeGreaterThan(0);
     for (const s of groups) expect(s.main).toMatch(/sorted by Earthlog/i);
+  });
+});
+
+describe("who wrote the words", () => {
+  const label = "AI-written narration, every sentence checked against cited data";
+  it("is said by every film, on its page as text and in the film", () => {
+    for (const film of FILMS) expect(film.narration, film.id).toBe(label);
+    // In the text version once; in the player on the cover and, always, on the picture.
+    const uses = (file: string) =>
+      readFileSync(`src/films/${file}`, "utf8").match(/\{script\.narration\}/g)?.length ?? 0;
+    expect(uses("FilmText.tsx")).toBe(1);
+    expect(uses("FilmPlayer.tsx")).toBe(2);
+  });
+  it("is said by the films Claude wrote for the player", () => {
+    for (const id of ["kilauea-59", "hong-kong-visitors"]) {
+      const { generatedBy } = json(`public/scenes/${id}/scene.json`) as Scene;
+      expect(generatedBy.method, id).toBe("claude");
+    }
   });
 });
 

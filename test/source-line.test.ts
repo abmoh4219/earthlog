@@ -1,7 +1,7 @@
 // The line under a caption: names, order and dates, on evidence as the bakers write it.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { sourceLine, sourceText } from "../src/player/source-line.ts";
+import { countsTheDead, sourceLine, sourceText } from "../src/player/source-line.ts";
 import type { Evidence, Scene, Source } from "../src/scene/schema.ts";
 
 const source = (id: string, name: string): Source => ({
@@ -154,6 +154,53 @@ describe("a caption that already names its outlet", () => {
       "Founded long ago (1990).",
     ])
       expect(text(t)[0]).toBe(t);
+  });
+});
+
+describe("a caption that counts the dead", () => {
+  const dw = report("dw", 1, "DW: news (2026-12-30 12:31 UTC)");
+  it("says the hour of each report", () => {
+    expect(sourceText(line([dw], "The death toll rises to 73."))).toBe(
+      "DW, 30 December, 12:31 UTC",
+    );
+    const both = line([dw, report("npr", 1), wiki], "At least 21 people are killed.");
+    expect(sourceText(both)).toBe(
+      "DW, 30 December, 12:31 UTC; NPR, 29 December, 09:10 UTC and 1 more",
+    );
+    expect(both.all.map((s) => s.when)).toEqual([
+      "30 December, 12:31 UTC",
+      "29 December, 09:10 UTC",
+      "read 30 December",
+    ]);
+    expect(sourceText(line([dw], "The mayor resigned."))).toBe("DW, 30 December");
+  });
+  it("says it once when the caption gives it too, and still takes the credit out", () => {
+    for (const credit of ["(DW, 30 December, 12:31 UTC)", "(DW, 12:31 UTC)", "(DW, 30 December)"]) {
+      const l = line([dw], `Four people were killed ${credit}.`);
+      expect(l.text).toBe("Four people were killed.");
+      expect(sourceText(l)).toBe("DW, 30 December, 12:31 UTC");
+    }
+  });
+  it("knows a count of the dead from other deaths", () => {
+    for (const t of [
+      "Boko Haram kills 56 Chadian soldiers",
+      "Four Crew Members Killed",
+      "Several dead and many missing after floods",
+      "A crush killed at least 21 people.",
+      "Israeli attacks result in the deaths of eight Palestinians",
+      "Hundreds of people are feared dead.",
+      "Sudan gold mine collapse kills at least 30 people",
+      "Casualties: 74,000+ dead and 176,000+ injured.",
+    ])
+      expect(countsTheDead(t), t).toBe(true);
+    for (const t of [
+      "Clint Eastwood dead at 96",
+      "Kolinka died in Paris on 9 December 2026, aged 101.",
+      "9 November: Inside the French drug gangs recruiting children to kill",
+      "Israel kills Hezbollah chief of staff",
+      "The court sentenced him to death.",
+    ])
+      expect(countsTheDead(t), t).toBe(false);
   });
 });
 

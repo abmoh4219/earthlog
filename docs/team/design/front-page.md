@@ -30,8 +30,12 @@ export interface PlaceLook { land: string; green: string; wood: string; water: s
 export interface PlaceShot { eye: [number, number, number]; target: [number, number, number]; look: PlaceLook; typicalHeight: number; grave: boolean }
 export interface PlaceWorld {
   resize(width: number, height: number, pixelRatio: number): void;
-  /** Builds the place for this moment. sunAltitude is in degrees. */
-  show(model: PlaceModel, shot: PlaceShot, date: number): { sunAltitude: number };
+  /** Fetches and checks a place in a worker, and keeps it there. Rejects if that fails. */
+  load(url: string): Promise<{ buildings: number; estimatedHeights: number }>;
+  /** Builds the place for this moment in the worker, and loads it first if need be; the one before stays in the picture. Resolves when it can be drawn. sunAltitude is in degrees. Rejects with an "AbortError" when a newer call or dispose() overtakes it. */
+  show(url: string, shot: PlaceShot, date: number): Promise<{ sunAltitude: number }>;
+  /** Lets go of a loaded place. The one in the picture stays there. */
+  forget(url: string): void;
   /** lift 0 to 1 rises into the cloud, turn is the visitor's drag in radians. */
   draw(seconds: number, lift: number, turn: number): void;
   dispose(): void;
