@@ -1,14 +1,13 @@
 // The player clock: pure state transitions. Every visual reads time from here.
 // Scene time is epoch milliseconds (UTC). "speed" is scene seconds per wall second.
-import type { PaceMark } from "./schema.ts";
-import { ms } from "./schema.ts";
+import { type PacePlan, sceneAt, speedAt, UNPACED_SPEED, wallAt } from "./pace.ts";
 
 export interface ClockState {
   t: number;
   playing: boolean;
   /** Manual speed, used when auto is false. */
   speed: number;
-  /** Follow the scene's director pacing. */
+  /** Follow the pace plan: the director's pacing, with time to read every caption. */
   auto: boolean;
 }
 
@@ -18,21 +17,11 @@ export interface TimeWindow {
 }
 
 export function initialClock(window: TimeWindow): ClockState {
-  return { t: window.start, playing: false, speed: 60, auto: true };
+  return { t: window.start, playing: false, speed: UNPACED_SPEED, auto: true };
 }
 
-/** The director's speed at scene time t: the last pace mark at or before t. */
-export function pacedSpeed(t: number, pacing: readonly PaceMark[], fallback: number): number {
-  let speed = fallback;
-  for (const mark of pacing) {
-    if (ms(mark.t) <= t) speed = mark.speed;
-    else break;
-  }
-  return speed;
-}
-
-export function effectiveSpeed(state: ClockState, pacing: readonly PaceMark[]): number {
-  return state.auto && pacing.length > 0 ? pacedSpeed(state.t, pacing, state.speed) : state.speed;
+export function effectiveSpeed(state: ClockState, plan: PacePlan): number {
+  return state.auto ? speedAt(plan, state.t) : state.speed;
 }
 
 /** Advance by a wall-clock delta. Stops (and clamps) at the end of the window. */
@@ -40,12 +29,14 @@ export function advance(
   state: ClockState,
   dtWallMs: number,
   window: TimeWindow,
-  pacing: readonly PaceMark[],
+  plan: PacePlan,
 ): ClockState {
   if (!state.playing || dtWallMs <= 0) return state;
   // A long frame (tab in background) must not teleport the story.
   const dt = Math.min(dtWallMs, 100);
-  const t = state.t + dt * effectiveSpeed(state, pacing);
+  // Through the plan, not speed × dt: the film lasts exactly as long as the plan says at any
+  // frame rate.
+  const t = state.auto ? sceneAt(plan, wallAt(plan, state.t) + dt) : state.t + dt * state.speed;
   if (t >= window.end) return { ...state, t: window.end, playing: false };
   return { ...state, t };
 }

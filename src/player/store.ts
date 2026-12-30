@@ -13,8 +13,10 @@ import {
   setSpeed,
   type TimeWindow,
 } from "@/scene/clock";
+import { type PacePlan, planPace, type ReadingPace } from "@/scene/pace";
 import type { Evidence, LayerData, Scene, Source } from "@/scene/schema";
 import { ms } from "@/scene/schema";
+import { readReadingPace, writeReadingPace } from "./reading-pace";
 
 export interface SceneBundle {
   scene: Scene;
@@ -33,6 +35,9 @@ interface PlayerState {
   bundle: SceneBundle | null;
   window: TimeWindow;
   clock: ClockState;
+  /** The visitor's reading pace, and what it makes of this film's timing. */
+  reading: ReadingPace;
+  plan: PacePlan;
   /** True while the scene's director drives the camera; false once the user takes over. */
   director: boolean;
   cinema: boolean;
@@ -50,6 +55,7 @@ interface PlayerState {
   seekBy: (dt: number) => void;
   setSpeed: (speed: number) => void;
   setAuto: () => void;
+  setReading: (pace: ReadingPace) => void;
   setDirector: (on: boolean) => void;
   toggleCinema: () => void;
   togglePanel: () => void;
@@ -59,11 +65,14 @@ interface PlayerState {
 }
 
 const EMPTY_WINDOW: TimeWindow = { start: 0, end: 1 };
+const EMPTY_PLAN: PacePlan = { scene: [0, 1], wall: [0, 1] };
 
 export const usePlayer = create<PlayerState>((set, get) => ({
   bundle: null,
   window: EMPTY_WINDOW,
   clock: initialClock(EMPTY_WINDOW),
+  reading: "normal",
+  plan: EMPTY_PLAN,
   director: true,
   cinema: true,
   panel: true,
@@ -73,9 +82,13 @@ export const usePlayer = create<PlayerState>((set, get) => ({
 
   load: (bundle) => {
     const window = { start: ms(bundle.scene.window.start), end: ms(bundle.scene.window.end) };
+    // Read here and not at start-up: the server has no browser storage to read.
+    const reading = readReadingPace() ?? get().reading;
     set({
       bundle,
       window,
+      reading,
+      plan: planPace(bundle.scene, reading),
       clock: initialClock(window),
       director: true,
       globeReady: false,
@@ -84,9 +97,9 @@ export const usePlayer = create<PlayerState>((set, get) => ({
     });
   },
   tick: (dt) => {
-    const { clock, window, bundle } = get();
+    const { clock, window, bundle, plan } = get();
     if (!clock.playing || !bundle) return;
-    set({ clock: advance(clock, dt, window, bundle.scene.pacing) });
+    set({ clock: advance(clock, dt, window, plan) });
   },
   togglePlay: () => {
     const { clock, window } = get();
@@ -96,6 +109,16 @@ export const usePlayer = create<PlayerState>((set, get) => ({
   seekBy: (dt) => set((s) => ({ clock: seek(s.clock, s.clock.t + dt, s.window) })),
   setSpeed: (speed) => set((s) => ({ clock: setSpeed(s.clock, speed) })),
   setAuto: () => set((s) => ({ clock: setAuto(s.clock) })),
+  // The moment on screen stays; only what follows runs slower or faster. A reading pace is a
+  // pace plan, so choosing one also leaves the replays' manual speeds.
+  setReading: (reading) => {
+    writeReadingPace(reading);
+    set((s) => ({
+      reading,
+      clock: setAuto(s.clock),
+      ...(s.bundle ? { plan: planPace(s.bundle.scene, reading) } : {}),
+    }));
+  },
   setDirector: (on) => set({ director: on }),
   toggleCinema: () => set((s) => ({ cinema: !s.cinema })),
   togglePanel: () => set((s) => ({ panel: !s.panel })),

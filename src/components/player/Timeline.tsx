@@ -2,8 +2,17 @@
 
 import { useEffect, useRef } from "react";
 import { usePlayer } from "@/player/store";
-import { progress } from "@/scene/clock";
+import { progress, type TimeWindow } from "@/scene/clock";
+import { type PacePlan, planLength, sceneAt, wallAt } from "@/scene/pace";
 import { ms } from "@/scene/schema";
+
+/**
+ * Where scene time t sits on the bar, 0..1. A story film's bar is the viewer's own time, so
+ * half the bar is half the wait and the playhead never crawls. A replay's bar stays UTC.
+ */
+function place(t: number, window: TimeWindow, plan: PacePlan, story: boolean): number {
+  return story ? wallAt(plan, t) / planLength(plan) : progress(t, window);
+}
 
 /**
  * Scrubber with narration markers. The playhead is moved with a rAF loop that
@@ -12,9 +21,13 @@ import { ms } from "@/scene/schema";
 export function Timeline() {
   const bundle = usePlayer((s) => s.bundle);
   const window = usePlayer((s) => s.window);
+  const plan = usePlayer((s) => s.plan);
+  const story = bundle?.scene.time === "story";
   const seekTo = usePlayer((s) => s.seekTo);
   // Whole percent only: enough for assistive tech, cheap for React.
-  const percent = usePlayer((s) => Math.round(progress(s.clock.t, s.window) * 100));
+  const percent = usePlayer((s) =>
+    Math.round(place(s.clock.t, s.window, s.plan, s.bundle?.scene.time === "story") * 100),
+  );
   const barRef = useRef<HTMLDivElement>(null);
   const fillRef = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
@@ -22,8 +35,9 @@ export function Timeline() {
   useEffect(() => {
     let raf = 0;
     const loop = () => {
-      const { clock, window: w } = usePlayer.getState();
-      if (fillRef.current) fillRef.current.style.transform = `scaleX(${progress(clock.t, w)})`;
+      const s = usePlayer.getState();
+      const u = place(s.clock.t, s.window, s.plan, s.bundle?.scene.time === "story");
+      if (fillRef.current) fillRef.current.style.transform = `scaleX(${u})`;
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
@@ -35,14 +49,15 @@ export function Timeline() {
     if (!bar) return;
     const rect = bar.getBoundingClientRect();
     const u = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
-    seekTo(window.start + u * (window.end - window.start));
+    seekTo(
+      story ? sceneAt(plan, u * planLength(plan)) : window.start + u * (window.end - window.start),
+    );
   };
 
-  const span = window.end - window.start;
-  const markers = bundle?.scene.beats.map((b) => (ms(b.t) - window.start) / span) ?? [];
+  const at = (iso: string) => place(ms(iso), window, plan, story);
+  const markers = bundle?.scene.beats.map((b) => at(b.t)) ?? [];
   const chapters =
-    bundle?.scene.chapters.map((c) => ({ u: (ms(c.t) - window.start) / span, title: c.title })) ??
-    [];
+    bundle?.scene.chapters.map((c) => ({ u: at(c.t), t: ms(c.t), title: c.title })) ?? [];
 
   return (
     <div
@@ -79,7 +94,7 @@ export function Timeline() {
           aria-label={`Chapter: ${c.title}`}
           onPointerDown={(e) => {
             e.stopPropagation();
-            seekTo(window.start + c.u * span + 1);
+            seekTo(c.t + 1);
           }}
           className="absolute top-1/2 z-10 size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border border-dust/60 bg-void transition hover:scale-150 hover:bg-dust"
           style={{ left: `${c.u * 100}%` }}

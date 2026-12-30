@@ -6,6 +6,7 @@
 import { SITE_URL } from "@/config";
 import { onGlobeFrame } from "@/globe/frames";
 import { activeBeatIndex } from "@/scene/beats";
+import { planLength, planPace, sceneAt } from "@/scene/pace";
 import { type LayerData, ms, type Panel } from "@/scene/schema";
 import { usePlayer } from "./store";
 
@@ -260,6 +261,8 @@ export function recordClip(
   const { scene, sources } = bundle;
   const start = ms(scene.window.start);
   const end = ms(scene.window.end);
+  // A clip is for other people: always the normal reading pace, not the visitor's own.
+  const plan = planPace(scene, "normal");
   const [W, H] = SIZE[format];
   const canvas = document.createElement("canvas");
   canvas.width = W;
@@ -457,9 +460,9 @@ export function recordClip(
           }
         });
       });
-    const frames = Math.ceil(((end - start) / 1000) * FPS);
+    const frames = Math.ceil((planLength(plan) / 1000) * FPS);
     for (let k = 0; k <= frames && !stopped && !failure; k++) {
-      usePlayer.getState().seekTo(Math.min(end, start + (k * 1000) / FPS));
+      usePlayer.getState().seekTo(sceneAt(plan, (k * 1000) / FPS));
       draw(await nextFrame());
       const frame = new VideoFrame(canvas, {
         timestamp: Math.round((k * 1e6) / FPS),
@@ -489,13 +492,20 @@ export function recordClip(
         if (e.data.size) chunks.push(e.data);
       };
       let unsubscribe = () => {};
+      const ownPlan = usePlayer.getState().plan;
+      const restorePace = () => {
+        // Unless another film, or another pace, was chosen meanwhile.
+        if (usePlayer.getState().plan === plan) usePlayer.setState({ plan: ownPlan });
+      };
       const finish = () => {
         unsubscribe();
+        restorePace();
         if (recorder.state !== "inactive") recorder.stop();
       };
       register(finish);
       recorder.onerror = () => {
         unsubscribe();
+        restorePace();
         reject(new Error("Recording failed."));
       };
       recorder.onstop = () => {
@@ -503,9 +513,10 @@ export function recordClip(
         resolve();
       };
 
-      // From the start, with the director's camera, at the film's own pace.
+      // From the start, with the director's camera, at the clip's pace.
       const p = usePlayer.getState();
       p.setDirector(true);
+      usePlayer.setState({ plan });
       p.seekTo(start);
       if (!usePlayer.getState().clock.playing) p.togglePlay();
       recorder.start(1000);

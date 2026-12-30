@@ -18,6 +18,7 @@ import { effectiveSpeed } from "@/scene/clock";
 import { speedText } from "@/scene/format";
 import { ClipButton } from "./ClipButton";
 import { EmbedButton } from "./EmbedButton";
+import { FilmTime, ReadingPace } from "./ReadingPace";
 import { ShareButton } from "./ShareButton";
 import { Timeline } from "./Timeline";
 
@@ -57,7 +58,8 @@ export function Transport({ compact = false }: { compact?: boolean }) {
   const playing = usePlayer((s) => s.clock.playing);
   const auto = usePlayer((s) => s.clock.auto);
   const manualSpeed = usePlayer((s) => s.clock.speed);
-  const speed = usePlayer((s) => (s.bundle ? effectiveSpeed(s.clock, s.bundle.scene.pacing) : 1));
+  // The text, not the number: easing changes the speed every frame, the label rarely.
+  const speed = usePlayer((s) => speedText(s.bundle ? effectiveSpeed(s.clock, s.plan) : 1));
   const director = usePlayer((s) => s.director);
   const cinema = usePlayer((s) => s.cinema);
   const layers = usePlayer((s) => s.layers);
@@ -68,7 +70,13 @@ export function Transport({ compact = false }: { compact?: boolean }) {
 
   return (
     <div className="absolute inset-x-0 bottom-[calc(9vh+1rem)] z-30 flex justify-center px-4">
-      <div className="glass flex w-full max-w-4xl items-center gap-2 rounded-2xl px-2 py-2 sm:gap-3 sm:px-3">
+      <div
+        className={cn(
+          "glass flex w-full items-center gap-2 rounded-2xl px-2 py-2 sm:gap-3 sm:px-3",
+          // A replay's manual speeds need room, or nothing is left for the timeline.
+          story ? "max-w-4xl" : "max-w-6xl",
+        )}
+      >
         <button
           type="button"
           onClick={a.togglePlay}
@@ -83,11 +91,14 @@ export function Transport({ compact = false }: { compact?: boolean }) {
         </button>
 
         <Timeline />
+        <FilmTime />
+        <ReadingPace />
 
         <div
           className={cn(
-            "flex shrink-0 items-center gap-1 font-mono text-[11px]",
-            story && "hidden",
+            // Narrower screens follow the director at the chosen reading pace.
+            "hidden shrink-0 items-center gap-1 font-mono text-[11px]",
+            !story && "xl:flex",
           )}
         >
           <button
@@ -97,7 +108,7 @@ export function Transport({ compact = false }: { compact?: boolean }) {
               "rounded-md px-2 py-1 tracking-wider uppercase transition",
               auto ? "bg-dust/15 text-dust" : "text-dust/50 hover:text-dust/80",
             )}
-            title="Follow the director's pacing"
+            title="Follow the director's pacing, with time to read"
           >
             Auto
           </button>
@@ -117,16 +128,16 @@ export function Transport({ compact = false }: { compact?: boolean }) {
             </button>
           ))}
           <span className="w-20 text-right whitespace-nowrap text-dust/40 tabular-nums">
-            {speedText(speed)}
+            {speed}
           </span>
         </div>
 
         {/* Phones: play, the timeline and share; the layer toggles and clip export need room. */}
-        <div className={`shrink-0 ${compact ? "" : "sm:hidden"}`}>
+        <div className={`shrink-0 ${compact ? "" : "md:hidden"}`}>
           <ShareButton />
         </div>
         <div
-          className={`hidden shrink-0 items-center gap-1 border-l border-dust/10 pl-2 ${compact ? "" : "sm:flex"}`}
+          className={`hidden shrink-0 items-center gap-1 border-l border-dust/10 pl-2 ${compact ? "" : "md:flex"}`}
         >
           <ShareButton />
           {story && <EmbedButton />}
