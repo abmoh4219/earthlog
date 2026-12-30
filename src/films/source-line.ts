@@ -10,8 +10,10 @@ const MONTHS =
 export function filmSource(source: FilmSource): NamedSource {
   // Names are written "who: what"; the line says who.
   const name = source.name.split(":")[0] ?? source.name;
-  // Only a version we read is known for Wikipedia, not the day of the news.
-  const read = new RegExp(`^version of (\\d{1,2} (?:${MONTHS}))\\b`).exec(source.version)?.[1];
+  // A page without a day of its own (Wikipedia, a scorecard) says when we read it.
+  const read = new RegExp(`^(?:version of|read) (\\d{1,2} (?:${MONTHS}))\\b`).exec(
+    source.version,
+  )?.[1];
   const when = source.when ?? (read && `read ${read}`);
   return {
     name,

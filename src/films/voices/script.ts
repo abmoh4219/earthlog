@@ -1,18 +1,10 @@
 // "The world answers": the US strikes on Cuba, told by who said what. Every quote below is
 // checked word for word against the recorded words of its source (test/films.test.ts). Each
 // scene cites the statement or report itself; Wikipedia only where that could not be opened.
-import type { Figure, FilmScript, FilmSource } from "../types.ts";
+import { original } from "../original.ts";
+import type { Figure, FilmScript } from "../types.ts";
 
 const reactions = "reactions";
-
-/** A statement or report we opened and read ourselves. Only short quotations are kept. */
-const original = (outlet: string, title: string, day: number, url: string): FilmSource => ({
-  name: `${outlet}: ${title}`,
-  when: `${day} December`,
-  version: `${day} December 2026, read 30 December 2026`,
-  url,
-  license: "short quotation",
-});
 
 /** An answer in YouGov's table. */
 const poll = (answer: string, share: string): Figure => ({
@@ -32,92 +24,92 @@ export const voices: FilmScript = {
     elpais: original(
       "El País",
       "United States launches “precision strike” against Cuba",
-      28,
+      "28 December",
       "https://english.elpais.com/usa/2026-12-28/trump-says-us-has-launched-attack-on-cuba.html",
     ),
     aljazeera: original(
       "Al Jazeera",
       "US launches military strike against Cuba",
-      28,
+      "28 December",
       "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
     ),
     world: original(
       "Al Jazeera",
       "World reacts to US military attack on Cuba",
-      28,
+      "28 December",
       "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
     ),
     // Published on the 28th; these are the words of its update.
     bbc: original(
       "BBC News",
       "Why has the US struck Cuba and what do we know so far?",
-      29,
+      "29 December",
       "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
     ),
     wired: original(
       "WIRED",
       "The Truth About Cuba’s “Dangerous” Drone Program",
-      28,
+      "28 December",
       "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
     ),
     brazil: original(
       "Brazil’s foreign ministry",
       "Ataque dos Estados Unidos a Cuba",
-      28,
+      "28 December",
       "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ataque-dos-estados-unidos-a-cuba",
     ),
     mexico: original(
       "Mexico’s foreign ministry",
       "México rechaza el uso de la fuerza contra Cuba",
-      28,
+      "28 December",
       "https://www.gob.mx/sre/prensa/mexico-rechaza-el-uso-de-la-fuerza-contra-cuba-y-llama-al-cese-inmediato-de-las-acciones-militares",
     ),
     uruguay: original(
       "Uruguay’s foreign ministry",
       "Gobierno uruguayo expresa rechazo a acción militar unilateral contra Cuba",
-      28,
+      "28 December",
       "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/gobierno-uruguayo-expresa-rechazo-accion-militar-unilateral-contra-cuba",
     ),
     rtve: original(
       "RTVE",
       "Ataque de EEUU a Cuba: reacciones del Gobierno y los partidos",
-      28,
+      "28 December",
       "https://www.rtve.es/noticias/20261228/reacciones-nacionales-ataque-estados-unidos-cuba/17375743.shtml",
     ),
     independent: original(
       "The Independent",
       "Foreign Secretary Ed Miliband says UK Government cannot support Trump’s Cuba strike",
-      29,
+      "29 December",
       "https://www.independent.co.uk/news/uk/home-news/cuba-uk-reaction-ed-miliband-trump-b3109434.html",
     ),
     lusa: original(
       "Lusa",
       "Cabo Verde: President condemns US attack on Cuba, calls for dialogue",
-      29,
+      "29 December",
       "https://www.lusa.pt/article/Xg0bxdBGK4xh9M3XPMynDDMSZM5iuSI1",
     ),
     china: original(
       "China’s foreign ministry",
       "Remarks on U.S. Strike on Cuba",
-      28,
+      "28 December",
       "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html",
     ),
     ddnews: original(
       "DD News",
       "India Expresses Concern Over US Military Strike on Cuba",
-      28,
+      "28 December",
       "https://ddnews.gov.in/en/india-expresses-concern-over-us-military-strike-on-cuba-calls-for-restraint-and-dialogue/",
     ),
     yougov: original(
       "YouGov",
       "Do you approve or disapprove of the U.S. attacks on Cuba?",
-      28,
+      "28 December",
       "https://yougov.com/en-us/daily-results/20261228-f83b5-1",
     ),
     easa: original(
       "EU Aviation Safety Agency",
       "Airspace of Cuba, bulletin CZIB-2026-10",
-      28,
+      "28 December",
       "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
     ),
     reactions: {
