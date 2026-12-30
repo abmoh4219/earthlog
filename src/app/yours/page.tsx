@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function YoursPage() {
   return (
-    <div className="h-dvh overflow-y-auto bg-void">
+    <div data-page className="h-dvh overflow-y-auto bg-void">
       <SiteNav />
       <Yours />
     </div>

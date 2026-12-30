@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { FilmLink } from "@/components/FilmLink";
 import { SiteFooter } from "@/components/landing/SiteFooter";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { listEditions, listStoryFilms, loadEdition } from "@/lib/bundles";
@@ -45,7 +46,7 @@ export default async function EditionPage({ params }: Props) {
     });
 
   return (
-    <main className="h-dvh overflow-y-auto bg-void">
+    <main data-page className="h-dvh overflow-y-auto bg-void">
       <SiteNav />
       <div className="mx-auto max-w-3xl px-5 pt-12 pb-24 sm:px-8 sm:pt-16">
         {/* The archive: every edition, newest first. */}
@@ -132,12 +133,12 @@ export default async function EditionPage({ params }: Props) {
                       {s.update.previous.map((p, k) => (
                         <span key={`${p.date}-${p.slug}`}>
                           {k > 0 && " · "}
-                          <Link
+                          <FilmLink
                             href={`/story/${p.date}/${p.slug}`}
                             className="relative z-10 text-dust/75 underline decoration-moon/20 underline-offset-4 hover:text-moon"
                           >
                             {short(p.date)}
-                          </Link>
+                          </FilmLink>
                         </span>
                       ))}
                     </p>
@@ -149,7 +150,7 @@ export default async function EditionPage({ params }: Props) {
               <li key={s.slug} className="group relative py-6">
                 {filmed && (
                   // The whole row opens the film; the "Earlier" links sit above this overlay.
-                  <Link
+                  <FilmLink
                     href={`/story/${date}/${s.slug}`}
                     className="absolute inset-0"
                     aria-label={`Watch: ${s.title}`}

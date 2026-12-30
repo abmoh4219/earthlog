@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FilmLink } from "@/components/FilmLink";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { listEditions, listStoryFilms, loadEdition } from "@/lib/bundles";
 import { type BriefStory, weekOf } from "@/scene/brief";
@@ -28,9 +29,9 @@ function Story({ s }: { s: BriefStory }) {
     </>
   );
   return s.film ? (
-    <Link href={`/story/${s.date}/${s.slug}`} className="block hover:opacity-80">
+    <FilmLink href={`/story/${s.date}/${s.slug}`} className="block hover:opacity-80">
       {body}
-    </Link>
+    </FilmLink>
   ) : (
     <div>{body}</div>
   );
@@ -48,7 +49,7 @@ export default async function WeekPage() {
     ),
   );
   return (
-    <div className="h-dvh overflow-y-auto bg-void">
+    <div data-page className="h-dvh overflow-y-auto bg-void">
       <SiteNav />
       {week ? (
         <main className="mx-auto max-w-4xl px-5 pt-10 pb-20 sm:px-8">

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Player } from "@/components/player/Player";
+import { FilmStage } from "@/components/film/FilmStage";
 import { loadBundle, loadIndex } from "@/lib/bundles";
 
 // Every replay is pre-rendered at build time; unknown IDs are a 404.
@@ -29,5 +29,11 @@ export default async function ReplayPage({ params }: Props) {
   const index = await loadIndex();
   if (!index.some((e) => e.id === id)) notFound();
   const bundle = await loadBundle(id);
-  return <Player bundle={bundle} />;
+  return (
+    <FilmStage
+      cover={{ title: bundle.scene.title, line: bundle.scene.subtitle }}
+      bundle={bundle}
+      back={undefined}
+    />
+  );
 }

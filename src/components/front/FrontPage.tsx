@@ -4,7 +4,11 @@ import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { FilmLink } from "@/components/FilmLink";
+import { startGoing } from "@/components/Going";
+import { EarthStill } from "@/components/globe/EarthStill";
 import type { FrontGlobe, FrontStory } from "@/globe/front";
+import { startGlobe } from "@/lib/start-globe";
 import { REGIONS, Region } from "@/scene/regions";
 
 export interface RailStory extends FrontStory {
@@ -38,7 +42,10 @@ export function FrontPage({
   const creditsRef = useRef<HTMLDivElement>(null);
   const engine = useRef<FrontGlobe | undefined>(undefined);
   const [ready, setReady] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [focus, setFocus] = useState<string | undefined>();
+  const focusRef = useRef(focus);
+  focusRef.current = focus;
   const [touring, setTouring] = useState(false);
   const [stop, setStop] = useState(0);
   // Where: the reader's region filter (ADR-0023). The rail, the strip, the tour and the globe
@@ -52,6 +59,8 @@ export function FrontPage({
     () => (region ? stories.filter((s) => s.region === region) : stories),
     [stories, region],
   );
+  const shownRef = useRef(shown);
+  shownRef.current = shown;
   useEffect(() => {
     engine.current?.update(shown.filter((s) => s.placed));
     engine.current?.focus(undefined);
@@ -65,28 +74,34 @@ export function FrontPage({
     const el = globeRef.current;
     const credits = creditsRef.current;
     if (!el || !credits) return;
-    let cancelled = false;
-    let made: FrontGlobe | undefined;
-    const placed = stories.filter((s) => s.placed);
-    import("@/globe/front")
-      .then(({ createFrontGlobe }) =>
-        createFrontGlobe(el, credits, placed, (slug) => {
-          const st = stories.find((s) => s.slug === slug);
-          if (st?.hasFilm) routerRef.current.push(`/story/${date}/${slug}`);
-        }),
-      )
-      .then((g) => {
-        if (cancelled) g.destroy();
-        else {
-          made = g;
+    const stop = startGlobe<FrontGlobe>(
+      el,
+      async () => {
+        const { createFrontGlobe } = await import("@/globe/front");
+        return createFrontGlobe(
+          el,
+          credits,
+          stories.filter((s) => s.placed),
+          (slug) => {
+            const st = stories.find((s) => s.slug === slug);
+            if (!st?.hasFilm) return;
+            startGoing();
+            routerRef.current.push(`/story/${date}/${slug}`);
+          },
+        );
+      },
+      {
+        made: (g) => {
           engine.current = g;
-          setReady(true);
-        }
-      })
-      .catch(() => setReady(true));
+          g.update(shownRef.current.filter((s) => s.placed));
+          if (focusRef.current) g.focus(focusRef.current);
+        },
+        ready: () => setReady(true),
+        failed: () => setFailed(true),
+      },
+    );
     return () => {
-      cancelled = true;
-      made?.destroy();
+      stop();
       engine.current = undefined;
     };
   }, [stories, date]);
@@ -113,7 +128,12 @@ export function FrontPage({
 
   return (
     <main className="relative h-dvh overflow-hidden bg-void">
-      <div ref={globeRef} className="earthlog-globe absolute inset-0" />
+      <EarthStill
+        className={`absolute top-1/2 left-1/2 h-[104vmin] w-auto max-w-none -translate-1/2 transition-opacity duration-1000 ${ready ? "opacity-0" : "opacity-80"}`}
+      />
+      <div className="globe-in absolute inset-0" data-ready={ready || undefined}>
+        <div ref={globeRef} className="earthlog-globe absolute inset-0" />
+      </div>
       <div ref={creditsRef} className="hidden" aria-hidden />
 
       {/* Phones: a fade under the header keeps it readable over the globe. */}
@@ -172,12 +192,12 @@ export function FrontPage({
               <p className="mt-2 text-xs text-dust/50">{current.why.slice(0, 3).join(" · ")}</p>
             )}
             {current.hasFilm && (
-              <Link
+              <FilmLink
                 href={filmHref(current.slug)}
                 className="mt-3 inline-block text-sm font-medium text-sodium hover:text-[#ffc46e]"
               >
                 Watch the full story →
-              </Link>
+              </FilmLink>
             )}
           </motion.div>
         )}
@@ -204,7 +224,7 @@ export function FrontPage({
         <ol className="space-y-2">
           {shown.map((s, i) => (
             <li key={s.slug}>
-              <Link
+              <FilmLink
                 href={s.hasFilm ? filmHref(s.slug) : `/edition/${date}`}
                 onMouseEnter={() => {
                   setTouring(false);
@@ -221,7 +241,7 @@ export function FrontPage({
                 <span className="mt-1 block font-serif text-[15px] leading-snug text-moon">
                   {s.title}
                 </span>
-              </Link>
+              </FilmLink>
             </li>
           ))}
         </ol>
@@ -249,7 +269,7 @@ export function FrontPage({
           </select>
         )}
         {shown.map((s) => (
-          <Link
+          <FilmLink
             key={s.slug}
             href={s.hasFilm ? filmHref(s.slug) : `/edition/${date}`}
             onFocus={() => choose(s.slug)}
@@ -261,7 +281,7 @@ export function FrontPage({
             <span className="mt-0.5 line-clamp-2 block text-sm leading-snug font-medium text-moon">
               {s.title}
             </span>
-          </Link>
+          </FilmLink>
         ))}
       </nav>
 
@@ -281,27 +301,21 @@ export function FrontPage({
           <span className="ml-4 hidden font-medium text-dust/50 sm:inline">Classics</span>
         )}
         {classics.map((c) => (
-          <Link
+          <FilmLink
             key={c.id}
             href={`/replay/${c.id}`}
             className="glass hidden shrink-0 rounded-full px-3 py-1 whitespace-nowrap text-dust/80 hover:text-moon sm:inline-block"
           >
             {c.title}
-          </Link>
+          </FilmLink>
         ))}
       </footer>
 
-      <AnimatePresence>
-        {!ready && (
-          <motion.div
-            key="loading"
-            className="absolute inset-0 z-20 grid place-items-center bg-void"
-            exit={{ opacity: 0, transition: { duration: 1.2 } }}
-          >
-            <span className="font-medium text-xs text-dust/70">Loading the edition…</span>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {!ready && (
+        <p className="pointer-events-none absolute bottom-40 left-1/2 z-[5] -translate-x-1/2 text-sm text-dust/75 md:bottom-16">
+          {failed ? "The 3D globe can't run on this device." : "The 3D globe is loading…"}
+        </p>
+      )}
     </main>
   );
 }

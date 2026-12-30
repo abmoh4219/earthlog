@@ -5,6 +5,7 @@ import { REPO_URL } from "@/config";
 import { GithubMark } from "./GithubMark";
 import { LogoMark } from "./LogoMark";
 import { MobileMenu } from "./MobileMenu";
+import { NavLinks } from "./NavLinks";
 
 const LINKS = [
   { href: "/now", label: "Now" },
@@ -27,15 +28,7 @@ export function SiteNav() {
           <LogoMark size={20} />
           Earthlog
         </Link>
-        <ul className="hidden items-center gap-6 text-sm text-dust/65 md:flex">
-          {LINKS.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} className="transition-colors hover:text-moon">
-                {l.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <NavLinks links={LINKS} />
         <div className="ml-auto flex items-center gap-2">
           <SearchButton />
           <MobileMenu links={LINKS} />

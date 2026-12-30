@@ -4,6 +4,7 @@
 import { ArrowRight, Flame, X } from "lucide-react";
 import Link from "next/link";
 import { type ReactNode, useEffect, useMemo, useState } from "react";
+import { FilmLink } from "@/components/FilmLink";
 import { useForYou } from "@/lib/for-you";
 import { readStats } from "@/lib/game-stats";
 import { loadItems } from "@/lib/items";
@@ -58,9 +59,12 @@ export function Yours() {
                 <li key={f.key}>
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <Link href={f.href} className="font-serif text-lg text-moon hover:underline">
+                      <FilmLink
+                        href={f.href}
+                        className="font-serif text-lg text-moon hover:underline"
+                      >
                         {f.title}
-                      </Link>
+                      </FilmLink>
                       <p className="text-xs text-dust/45">
                         Followed {now ? ago(f.at, now) : ""}
                         {news.length > 0 && (
@@ -84,9 +88,9 @@ export function Yours() {
                     <ul className="mt-2 space-y-1 border-l border-sodium/40 pl-3 text-sm">
                       {news.slice(0, 4).map((u) => (
                         <li key={u.href}>
-                          <Link href={u.href} className="text-dust/85 hover:text-moon">
+                          <FilmLink href={u.href} className="text-dust/85 hover:text-moon">
                             {u.title}
-                          </Link>
+                          </FilmLink>
                           <span className="text-xs text-dust/45"> · {u.detail}</span>
                         </li>
                       ))}
@@ -141,9 +145,9 @@ export function Yours() {
             <ul className="space-y-1.5 text-sm">
               {history.slice(0, 15).map((v) => (
                 <li key={v.href} className="flex items-baseline justify-between gap-3">
-                  <Link href={v.href} className="min-w-0 truncate text-dust/85 hover:text-moon">
+                  <FilmLink href={v.href} className="min-w-0 truncate text-dust/85 hover:text-moon">
                     {v.title}
-                  </Link>
+                  </FilmLink>
                   <span className="shrink-0 text-xs text-dust/40">{now ? ago(v.at, now) : ""}</span>
                 </li>
               ))}

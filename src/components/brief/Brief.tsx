@@ -5,26 +5,13 @@ import { ArrowRight, Flame } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Listen } from "@/components/brief/Listen";
+import { FilmLink } from "@/components/FilmLink";
+import { dayMonth, longDay } from "@/lib/dates";
 import { readStats } from "@/lib/game-stats";
 import { latestNow } from "@/lib/live-now";
 import { type BriefStory, type briefOf, spokenBrief } from "@/scene/brief";
 import type { NowStory } from "@/scene/now";
 import { ago, storiesIn } from "@/scene/now";
-
-const long = (date: string) =>
-  new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  });
-const short = (date: string) =>
-  new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "long",
-    timeZone: "UTC",
-  });
 
 export function Brief({ brief }: { brief: ReturnType<typeof briefOf> }) {
   const [reading, setReading] = useState(-1);
@@ -46,11 +33,11 @@ export function Brief({ brief }: { brief: ReturnType<typeof briefOf> }) {
       );
     });
   }, [brief.date]);
-  const lines = useMemo(() => spokenBrief(short(brief.date), brief.top), [brief]);
+  const lines = useMemo(() => spokenBrief(dayMonth(brief.date), brief.top), [brief]);
 
   return (
     <main className="mx-auto max-w-3xl px-5 pt-10 pb-20 sm:px-8">
-      <p className="text-sm text-dust/55">Morning brief · {long(brief.date)}</p>
+      <p className="text-sm text-dust/55">Morning brief · {longDay(brief.date)}</p>
       <h1 className="mt-2 font-serif text-4xl leading-[1.05] font-light tracking-[-0.02em] text-moon sm:text-6xl">
         Yesterday, in two minutes.
       </h1>
@@ -81,12 +68,12 @@ export function Brief({ brief }: { brief: ReturnType<typeof briefOf> }) {
                   style={{ background: s.color }}
                 />
                 {s.film ? (
-                  <Link
+                  <FilmLink
                     href={`/story/${s.date}/${s.slug}`}
                     className="text-dust/85 hover:text-moon"
                   >
                     {s.title}
-                  </Link>
+                  </FilmLink>
                 ) : (
                   <span className="text-dust/70">{s.title}</span>
                 )}
@@ -167,12 +154,12 @@ function Item({ s, n, active }: { s: BriefStory; n: number; active: boolean }) {
           <p className="mt-1.5 text-xs text-dust/40">{s.why.slice(0, 2).join(" · ")}</p>
         )}
         {s.film && (
-          <Link
+          <FilmLink
             href={`/story/${s.date}/${s.slug}`}
             className="mt-2 inline-flex items-center gap-1 text-sm text-sodium hover:text-[#ffc46e]"
           >
             Watch the film <ArrowRight size={13} />
-          </Link>
+          </FilmLink>
         )}
       </div>
     </li>

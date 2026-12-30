@@ -6,6 +6,7 @@
 import { Search as SearchIcon } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { startGoing } from "@/components/Going";
 import { loadItems } from "@/lib/items";
 import { type SearchItem, search } from "@/scene/search";
 
@@ -58,6 +59,7 @@ export function SearchDialog() {
     if (!item) return;
     setOpen(false);
     setQuery("");
+    if (item.href !== window.location.pathname + window.location.search) startGoing();
     router.push(item.href);
   };
 

@@ -2,6 +2,7 @@ import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { FilmLink } from "@/components/FilmLink";
 import { HappeningNow } from "@/components/landing/HappeningNow";
 import { HeroGlobe, LitCaption } from "@/components/landing/HeroGlobe";
 import { SiteFooter } from "@/components/landing/SiteFooter";
@@ -15,6 +16,7 @@ import {
   loadIndex,
   loadNow,
   loadStoryBundle,
+  topOfNow,
 } from "@/lib/bundles";
 import { type EditionStory, LENS_INFO, type Lens } from "@/scene/edition";
 import { OUTLETS } from "@/scene/outlets";
@@ -241,7 +243,8 @@ export default async function Landing() {
   const stories = edition?.stories ?? [];
   const proof = latest ? await findProof(latest, stories, films) : undefined;
   // What the outlets are reporting, as of the last collection before this build.
-  const nowFile = await loadNow();
+  const collected = await loadNow();
+  const nowFile = collected && topOfNow(collected, 12);
   const href = (slug: string) =>
     latest && films.has(slug) ? `/story/${latest}/${slug}` : `/edition/${latest}`;
   const globeStories = stories.flatMap((s) =>
@@ -264,7 +267,7 @@ export default async function Landing() {
   const dayShort = latest ? day(latest, { day: "numeric", month: "long" }) : "";
 
   return (
-    <div className="h-dvh overflow-x-hidden overflow-y-auto bg-void">
+    <div data-page className="h-dvh overflow-x-hidden overflow-y-auto bg-void">
       <SiteNav />
       {nowFile && <Ticker initial={nowFile} />}
 
@@ -317,7 +320,7 @@ export default async function Landing() {
             <ol className="mx-auto grid max-w-6xl grid-cols-1 px-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-5">
               {stories.slice(0, 4).map((s) => (
                 <li key={s.slug} className="border-moon/8 max-lg:border-b lg:border-r">
-                  <Link
+                  <FilmLink
                     href={href(s.slug)}
                     className="group block py-5 text-sm sm:pr-6 lg:min-h-full lg:pl-0"
                   >
@@ -328,7 +331,7 @@ export default async function Landing() {
                     {s.place && (
                       <span className="mt-1 block truncate text-dust/45">{s.place.name}</span>
                     )}
-                  </Link>
+                  </FilmLink>
                 </li>
               ))}
               <li>
@@ -382,12 +385,12 @@ export default async function Landing() {
             <figure className="self-start rounded-2xl border border-moon/10 bg-night p-6 sm:p-8">
               <p className="text-sm text-dust/50">
                 From the film{" "}
-                <Link
+                <FilmLink
                   href={href(proof.story.slug)}
                   className="text-dust/80 underline decoration-moon/20 underline-offset-4 hover:text-moon"
                 >
                   {proof.story.title}
-                </Link>
+                </FilmLink>
               </p>
               <blockquote className="mt-4 font-serif text-2xl leading-snug font-light text-moon sm:text-[1.7rem]">
                 {proof.sentence}
@@ -552,7 +555,7 @@ export default async function Landing() {
               <ul className="mt-5 grid gap-x-10 sm:grid-cols-2">
                 {classics.map((c) => (
                   <li key={c.id} className="border-t border-moon/8">
-                    <Link
+                    <FilmLink
                       href={`/replay/${c.id}`}
                       className="group flex items-baseline justify-between gap-4 py-3"
                     >
@@ -566,7 +569,7 @@ export default async function Landing() {
                         size={15}
                         className="shrink-0 text-dust/35 group-hover:text-moon"
                       />
-                    </Link>
+                    </FilmLink>
                   </li>
                 ))}
               </ul>
