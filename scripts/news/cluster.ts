@@ -6,7 +6,9 @@
 // 2026). When unsure, headlines stay apart: two small true stories beat one false one.
 // Thresholds were set by reading the stories of six recorded days, 8 November to 25 December
 // 2026; two of them are the fixtures of test/news.test.ts and test/cluster.test.ts.
+
 import type { Headline } from "../../src/scene/headlines.ts";
+import { isLoaded } from "../lenses/neutral.ts";
 import { DEMONYMS } from "./demonyms.ts";
 import type { Placer } from "./place.ts";
 import { idfOf, isTitleCase, similarity, words } from "./text.ts";
@@ -252,6 +254,8 @@ export function clusterHeadlines(items: Headline[], placer?: Placer): HeadlineGr
       // prefixed with a label ("Egypt: Egypt Train Crash…"), unless nothing else is there.
       const title = (items[i] as Headline).title;
       if (/\?\s*$/.test(title) || isTitleCase(title) || /^[^:]{2,32}:\s/.test(title)) s *= 0.5;
+      // A headline that passes a judgement names a story only when no other does.
+      if (isLoaded(title)) s *= 0.01;
       if (s > bestScore) {
         bestScore = s;
         best = i;

@@ -3,6 +3,7 @@
 // event ("2026 Barič explosion"), or when nothing better was reported.
 import { outletById } from "../../src/scene/outlets.ts";
 import { words } from "../news/text.ts";
+import { quoted } from "./neutral.ts";
 
 /** Longer than this, a title is cut where a reader can stop. */
 const MAX_TITLE = 120;
@@ -31,7 +32,9 @@ export function cleanTitle(headline: string): string {
 
 /** " · headline from BBC News" when a title is one outlet's headline, else nothing. */
 export function titleCredit(title: string, headlines: { outlet: string; title: string }[]): string {
-  const from = headlines.find((h) => h.title === title || cleanTitle(h.title) === title);
+  const from = headlines.find((h) =>
+    [h.title, cleanTitle(h.title), quoted(cleanTitle(h.title))].includes(title),
+  );
   return from ? ` · headline from ${outletById(from.outlet)?.name ?? from.outlet}` : "";
 }
 

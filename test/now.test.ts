@@ -1,6 +1,15 @@
 import { describe, expect, it } from "vitest";
 import type { Cluster, Headline, NowFile } from "../src/scene/headlines";
-import { ago, blindSpot, cardsIn, isLate, storiesIn, windowCounts } from "../src/scene/now";
+import {
+  ago,
+  blindSpot,
+  cardsIn,
+  isLate,
+  lastDay,
+  storiesIn,
+  WINDOWS,
+  windowCounts,
+} from "../src/scene/now";
 
 const NOW = Date.parse("2026-11-08T12:00:00Z");
 const iso = (minutesAgo: number) =>
@@ -193,5 +202,40 @@ describe("the reader's filters (ADR-0023)", () => {
     expect(ids({ topics: ["politics"], regions: ["Africa"] })).toEqual(["b"]);
     expect(ids({ topics: ["politics", "sports"] })).toEqual(["a", "b", "c"]);
     expect(ids({})).toEqual(["a", "b", "c"]);
+  });
+});
+
+describe("the smaller file for the first view", () => {
+  const lone = h("npr", 60);
+  const carded = h("dw", 30);
+  const old = [h("bbc", 30 * 60), h("dw", 31 * 60)];
+  const running = [h("bbc", 5 * 60), h("guardian", 40 * 60)];
+  const full: NowFile = {
+    ...file,
+    headlines: [...file.headlines, lone, carded, ...old, ...running],
+    clusters: [
+      ...file.clusters,
+      cluster("lone", [lone]),
+      { ...cluster("carded", [carded]), card: true },
+      cluster("old", old),
+      cluster("running", running),
+    ],
+  };
+  const day = lastDay(full);
+
+  it("leaves out old stories and lone reports that are never listed", () => {
+    expect(day.clusters.map((c) => c.id)).toEqual(["fresh", "older", "stale", "carded", "running"]);
+    // A running story keeps the reports from before the last day.
+    expect(day.headlines.map((x) => x.id)).toContain(running[1]?.id);
+    expect(day.headlines.map((x) => x.id)).not.toContain(lone.id);
+  });
+
+  it("shows exactly what the full file shows, now and hours later", () => {
+    for (const hours of [0, 0.5, 5, 20])
+      for (const w of WINDOWS) {
+        const t = NOW + hours * 3_600_000;
+        expect(storiesIn(day, w, t)).toEqual(storiesIn(full, w, t));
+        expect(cardsIn(day, w, t)).toEqual(cardsIn(full, w, t));
+      }
   });
 });

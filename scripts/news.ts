@@ -10,7 +10,7 @@ import { Edition } from "../src/scene/edition.ts";
 import { nearestCountry } from "../src/scene/geo.ts";
 import { type Cluster, type Headline, NowFile } from "../src/scene/headlines.ts";
 import { heatOf, normalise } from "../src/scene/hot.ts";
-import { worthListing } from "../src/scene/now.ts";
+import { lastDay, worthListing } from "../src/scene/now.ts";
 import { OUTLETS } from "../src/scene/outlets.ts";
 import { regionOf } from "../src/scene/regions.ts";
 import { Country, LayerData, Scene } from "../src/scene/schema.ts";
@@ -22,14 +22,16 @@ import { clusterHeadlines } from "./news/cluster.ts";
 import { findContext, matchFilms } from "./news/context.ts";
 import { parseFeed } from "./news/feeds.ts";
 import { buildLensFilm, buildNowFilm, buildPlaceFilm, type NowFilm } from "./news/film.ts";
+import { KEEP_MS, keepFilms, missingFilms } from "./news/keep.ts";
 import { commonWords, pickCards } from "./news/lone.ts";
 import { type Gazetteer, makePlacer } from "./news/place.ts";
 import { withoutReprints } from "./news/reprints.ts";
 import { topicOf } from "./news/topic.ts";
 import { report } from "./report.ts";
 
-const KEEP_MS = 72 * 3_600_000;
 const FILE = join(ROOT, "public", "now", "now.json");
+/** The same file with only what the site lists: a quicker first view (src/scene/now.ts). */
+const DAY_FILE = join(ROOT, "public", "now", "now-24h.json");
 const now = Date.now();
 const seen = new Date(now).toISOString().replace(/\.\d{3}Z$/, "Z");
 
@@ -164,9 +166,8 @@ console.log(
 // the short film. A lone report gets a film only through its own article (ADR-0021): a
 // country's charts don't explain one local headline, and a feed that names a country in
 // every headline (AllAfrica) would otherwise fill Now with them. A film that fails falls back
-// to the next kind.
+// to the next kind. Films of earlier runs stay beside them (scripts/news/keep.ts).
 const filmsDir = join(ROOT, "public", "now", "films");
-await rm(filmsDir, { recursive: true, force: true });
 const byId = new Map(headlines.map((h) => [h.id, h]));
 const told = (c: Cluster) => c.headlines.flatMap((id) => byId.get(id) ?? []);
 const since = now - 24 * 3_600_000;
@@ -210,6 +211,8 @@ for (const c of clusters) {
   const done = film as NowFilm | undefined;
   if (!done || !kind) continue;
   const out = join(filmsDir, c.id);
+  // Its last version goes whole: this one may have fewer map files.
+  await rm(out, { recursive: true, force: true });
   for (const layer of done.layers)
     await writeJson(join(out, "data", `${layerKey(layer)}.json`), LayerData.parse(layer), false);
   await writeJson(join(out, "scene.json"), Scene.parse(done.scene), false);
@@ -222,6 +225,20 @@ for (const c of clusters) {
 console.log(
   `  films: ${made} made (${kinds.lens} by a lens, ${kinds.place} by place, ${kinds.short} short)`,
 );
+let filmed = "";
+try {
+  const { index, gone } = await keepFilms(filmsDir, clusters, headlines, seen);
+  filmed = `${made} films made, ${index.length - made} earlier ones kept, ${gone.length} removed`;
+  console.log(`  ${filmed}`);
+  for (const { id, why } of gone)
+    if (why !== "expired") console.log(`  film ${id} removed: ${why}`);
+} catch (err) {
+  // Without a list the site can't call a film current; a stale list would.
+  await rm(join(filmsDir, "index.json"), { force: true });
+  console.log(
+    `::warning::films/index.json not written: ${err instanceof Error ? err.message : err}`,
+  );
+}
 
 // Hard news one outlet has reported so far: a plain card on Now, no film (ADR-0023). Decided
 // last, once it is known which lone reports are stories through their own article.
@@ -248,11 +265,18 @@ console.log(`  cards: ${picked.length} lone reports shown as cards`);
 
 const file = NowFile.parse({ version: 1, generatedAt: seen, outlets: status, headlines, clusters });
 const bytes = await writeJson(FILE, file, false);
+const dayBytes = await writeJson(DAY_FILE, lastDay(file), false);
 
 const multi = clusters.filter((c) => independentOutlets(told(c)).length > 1);
 console.log(
-  `✓ ${headlines.length} headlines, ${clusters.length} stories (${multi.length} told by 2+ outlets) → public/now/now.json (${(bytes / 1024).toFixed(0)} KB)`,
+  `✓ ${headlines.length} headlines, ${clusters.length} stories (${multi.length} told by 2+ outlets) → public/now/now.json (${(bytes / 1024).toFixed(0)} KB), now-24h.json (${(dayBytes / 1024).toFixed(0)} KB)`,
 );
+// A listed film that isn't there is a dead end for a visitor: say so loudly, publish anyway.
+const missing = await missingFilms(filmsDir, clusters);
+if (missing.length)
+  console.log(
+    `::warning::now.json lists ${missing.length} films that are missing or broken in films/: ${missing.join(", ")}`,
+  );
 for (const c of clusters.slice(0, 12))
   console.log(
     `  ${String(c.heat).padStart(3)} ${c.breaking ? "BREAKING " : ""}${c.topic.padEnd(9)} ${String(c.outlets.length).padStart(2)} outlets  ${c.title.slice(0, 70)}  · ${c.place ? `${c.place.name} (${c.place.basis})` : "no place"}`,
@@ -263,3 +287,5 @@ report(`### News ${seen}`);
 report(
   `- ${headlines.length} headlines from ${status.length - failed.length}/${status.length} outlets; ${multi.length} stories told by 2+ outlets${failed.length ? `; **failed: ${failed.join(", ")}**` : ""}`,
 );
+if (filmed) report(`- ${filmed}`);
+if (missing.length) report(`- **Films listed but missing: ${missing.join(", ")}**`);

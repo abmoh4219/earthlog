@@ -44,6 +44,7 @@ import {
 } from "../lenses/event.ts";
 import { buildFilm, type ChapterDraft, layerKey, type Shot } from "../lenses/film.ts";
 import { LENS_FILMS } from "../lenses/index.ts";
+import { isLoaded } from "../lenses/neutral.ts";
 import {
   contextIsTheEvent,
   dateMatch,
@@ -259,12 +260,14 @@ async function fromStory(
     if (own && (taken.get(key) ?? run.cluster) !== run.cluster) continue;
     // The dead are counted by the reports, with their source and time, never by the article.
     const counted = deathToll(telling.opening.text) !== undefined;
-    const lead = own && !counted && trimmed(first.text);
+    const lead = own && !counted && !isLoaded(first.text) && trimmed(first.text);
     const captions = tellStory({
       article: revision.title,
       revid: revision.revid,
       own,
-      sentences: all.filter((s) => !privatePeople([s.text], telling.title).length),
+      sentences: all.filter(
+        (s) => !isLoaded(s.text) && !privatePeople([s.text], telling.title).length,
+      ),
       date,
       read,
       reports: [...reports, ...mine.map((i) => i.text)].join(" . "),
@@ -297,7 +300,7 @@ async function fromArticle(
   const about = new Set([...read(subject).what]);
   const usable = (s: Sentence) => {
     const text = tidy(s.text).replace(/^(?:He|She|It)\b/, subject);
-    if (text.length > MAX_CAPTION || !quotesBalanced(text)) return undefined;
+    if (text.length > MAX_CAPTION || !quotesBalanced(text) || isLoaded(text)) return undefined;
     // "PST on December 27, when …": the tail of a sentence cut at "a.m.".
     return /^(?:[A-Z]{2,4} on|They|These|Those|This|That|Such|Both|Its|Their|His|Her)\b/.test(text)
       ? undefined
@@ -309,6 +312,18 @@ async function fromArticle(
   const named = new RegExp(`\\b${plainName(found.revision.title).split(" ").at(-1)}\\b`, "u");
   const facts: { text: string; sentence: Sentence; t: string }[] = [];
   const told = new Set(telling.told);
+  const captions = telling.rest.map((c) => read(c.text));
+  /**
+   * A caption after the opening already tells it, in other words ("denied entry", "failed to
+   * return"). More on what the opening told is welcome.
+   */
+  const retold = (x: Tokens) =>
+    captions.some(
+      (c) =>
+        [...x.what].filter((w) => c.what.has(w)).length +
+          [...x.where].filter((w) => c.where.has(w)).length >=
+        3,
+    );
   const picked = own && found.context ? [found.context, ...found.news] : found.news;
   for (const s of picked) {
     const text = usable(s);
@@ -321,7 +336,7 @@ async function fromArticle(
       what: new Set([...tokens.what].filter((w) => !about.has(w))),
       where: tokens.where,
     };
-    if (!own && !inStory(event, telling.core)) continue;
+    if (!own && (!inStory(event, telling.core) || retold(event))) continue;
     if (!isNews(tokens, told, 0.34)) continue;
     // "She made her first appearance": only after a caption that says who.
     if (!who && !own && /\b(?:he|she|his|her)\b/.test(text) && !named.test(text)) continue;

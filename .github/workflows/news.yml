@@ -1,11 +1,13 @@
 # Outlets' headlines, every 30 minutes (ADR-0017, ADR-0018). A free timer on cron-job.org starts
 # each run, because GitHub starts scheduled runs hours late; the schedule below is the backup.
 # Reads each outlet's official RSS feed, keeps 72 hours of headlines (headline, link, time:
-# never the article), groups them into stories and films the hottest five (ADR-0020). The
-# result, now.json and films/, is force-pushed to the `now-data` branch as a single commit: the branch never grows,
-# main gets no hourly commits and Vercel no hourly deploys (that branch carries its own
-# vercel.json turning deployments off). The site reads the file from raw.githubusercontent.com
-# while /now is open; the nightly edition reads it to credit the outlets of each story.
+# never the article), groups them into stories and films those with enough facts (ADR-0020).
+# Films stay 72 hours after they were last made, so a link or a page opened earlier still works;
+# films/index.json says which are this run's (scripts/news/keep.ts). The result (now.json,
+# now-24h.json, live.json and films/) is force-pushed to the `now-data` branch as a single
+# commit: it holds three days and never more, main gets no hourly commits and Vercel no hourly
+# deploys (that branch carries its own vercel.json turning deployments off). The site reads the
+# files from raw.githubusercontent.com while /now is open; the nightly edition reads it to credit the outlets of each story.
 name: News
 
 on:
@@ -44,12 +46,29 @@ jobs:
           restore-keys: news-cache-
 
       # The last 72 hours live on the branch: start from there, so headlines older than the
-      # feeds' own window are kept until they age out.
-      - name: Restore the headlines
+      # feeds' own window, and the films of earlier runs, are kept until they age out. The films
+      # in the checkout are old copies from main and are never published.
+      # If the branch exists but can't be read, stop: publishing would erase three days of
+      # headlines and films, while the last run stays online until the next one.
+      - name: Restore the headlines and films
         run: |
-          if git fetch --depth=1 origin now-data 2>/dev/null; then
-            git show FETCH_HEAD:now.json > public/now/now.json
-          fi
+          set -o pipefail
+          rm -rf public/now/films
+          for try in 1 2 3; do
+            if git fetch --depth=1 origin now-data; then
+              git show FETCH_HEAD:now.json > public/now/now.json
+              if git cat-file -e FETCH_HEAD:films 2>/dev/null; then
+                git archive FETCH_HEAD films | tar -x -C public/now
+              fi
+              exit 0
+            fi
+            sleep 10
+          done
+          code=0
+          git ls-remote --exit-code --heads origin now-data || code=$?
+          if [ "$code" = 2 ]; then echo "No now-data branch yet: starting fresh."; exit 0; fi
+          echo "::error::The now-data branch could not be read; the last run stays online."
+          exit 1
 
       - name: Read the feeds
         run: pnpm news
@@ -64,7 +83,8 @@ jobs:
         run: |
           set -euo pipefail
           dir="$(mktemp -d)"
-          # now.json, live.json and this hour's films (films/<story>/scene.json, evidence.json, sources.json).
+          # now.json, now-24h.json, live.json, films/index.json and the films of the last 72 hours
+          # (films/<story>/scene.json, evidence.json, sources.json, data/).
           cp -r public/now/. "$dir/"
           printf '{\n  "git": { "deploymentEnabled": false }\n}\n' > "$dir/vercel.json"
           cd "$dir"
