@@ -15,3 +15,14 @@ Prototype of 30 December 2026: `.cache/slice/voices` (60 frames a second at phon
 - People died: no flags popping up, no rings; the quiet map only.
 
 **To do before it is a film:** port to `src/world/` as a layer with cited statements; every quote checked against its press source, not only Wikipedia; "Sorted by Earthlog" on screen; links to each country's source by tapping it; the count of the countries dated.
+
+## Version 2: Abdelah's verdict and what changed (30 December)
+
+"Truly good work, but more on the storytelling, more detail, and some of it is too fast for slow readers. This should apply to all categories."
+
+- **One line, one detail, one source** in every scene. The big line alone tells the story when read in order: jets strike the harbour; Washington's version; Havana's version; the proof is disputed; the blockade behind it; neighbours split; allies split; 102 countries; where they stood; America itself split; what comes next.
+- **Time comes from the words,** never from taste: about 2 words a second, more for figures and long words, never under 4.6 seconds. The detail appears after the big line could be read.
+- **Slow, Normal, Fast** as words, not icons; tap to pause; Back and Next jump by scene.
+- The film is 168 seconds at Normal.
+
+These are now rules for every kind of film. Measured in December's films: 17 to 35% of captions in each category ran faster than 2.3 words a second. film-dev is building the reading pace into the player, so old films get it too.
