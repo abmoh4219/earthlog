@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-29",
+  "title": "The world on 29 December 2026",
+  "subtitle": "One day on Earth: the news, the quakes, the storms and the outages",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-30T00:00:00Z"
+  },
+  "focus": "2026-12-29T01:12:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -180,
+    "south": -60,
+    "east": 180,
+    "north": 75
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "news",
+      "file": "data/news.json"
+    },
+    {
+      "kind": "quakes",
+      "file": "data/quakes.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": 56.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T01:12:00Z",
+      "lon": 56.5,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T03:36:00Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T04:55:12Z",
+      "lon": 56.5,
+      "lat": 25.96,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T06:00:00Z",
+      "lon": -79.45,
+      "lat": 37.17,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T07:19:12Z",
+      "lon": -79.45,
+      "lat": 37.17,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T08:24:00Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T09:43:12Z",
+      "lon": 122.47,
+      "lat": 9.92,
+      "range": 3456000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T10:48:00Z",
+      "lon": 74.61222222,
+      "lat": 42.23472222,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T12:07:12Z",
+      "lon": 74.61222222,
+      "lat": 42.23472222,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T13:12:00Z",
+      "lon": 33.365,
+      "lat": 34.5325,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T14:16:01Z",
+      "lon": 33.365,
+      "lat": 34.5325,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T15:08:24Z",
+      "lon": -174.4942,
+      "lat": -22.2559,
+      "range": 2200000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T16:12:25Z",
+      "lon": -174.4942,
+      "lat": -22.2559,
+      "range": 2376000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T17:04:48Z",
+      "lon": 43.25,
+      "lat": 12.680277779999999,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T18:08:49Z",
+      "lon": 43.25,
+      "lat": 12.680277779999999,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T19:01:12Z",
+      "lon": 74.79,
+      "lat": 32.45,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T20:05:13Z",
+      "lon": 74.79,
+      "lat": 32.45,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-29T20:57:36Z",
+      "lon": 74.79,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T22:54:00Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1600000,
+      "pitch": -58,
+      "heading": 0
+    },
+    {
+      "t": "2026-12-29T23:30:18Z",
+      "lon": -77.02277778,
+      "lat": 38.24694444,
+      "range": 1728000,
+      "pitch": -58,
+      "heading": 8
+    },
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": -77.02277778,
+      "lat": 15,
+      "range": 22000000,
+      "heading": 0,
+      "pitch": -90
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 873
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T01:12:00Z",
+      "text": "Politics: Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the…",
+      "cites": [
+        "wiki:2026-12-29:12"
+      ]
+    },
+    {
+      "t": "2026-12-29T03:36:00Z",
+      "text": "Conflict: Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the…",
+      "cites": [
+        "wiki:2026-12-29:1"
+      ]
+    },
+    {
+      "t": "2026-12-29T06:00:00Z",
+      "text": "Disaster: At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York…",
+      "cites": [
+        "wiki:2026-12-29:7"
+      ]
+    },
+    {
+      "t": "2026-12-29T08:24:00Z",
+      "text": "Business: The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines…",
+      "cites": [
+        "wiki:2026-12-29:6"
+      ]
+    },
+    {
+      "t": "2026-12-29T10:48:00Z",
+      "text": "Law & crime: A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20…",
+      "cites": [
+        "wiki:2026-12-29:11"
+      ]
+    },
+    {
+      "t": "2026-12-29T13:12:00Z",
+      "text": "Politics: Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba…",
+      "cites": [
+        "wiki:2026-12-29:13"
+      ]
+    },
+    {
+      "t": "2026-12-29T15:08:24Z",
+      "text": "13:17 UTC. The day's strongest earthquake: magnitude 5.3, 10 km deep, 48 km E of ‘Ohonua, Tonga.",
+      "cites": [
+        "usgs:us7000u97g"
+      ]
+    },
+    {
+      "t": "2026-12-29T17:04:48Z",
+      "text": "Conflict: The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+      "cites": [
+        "wiki:2026-12-29:2"
+      ]
+    },
+    {
+      "t": "2026-12-29T19:01:12Z",
+      "text": "Disaster: At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu…",
+      "cites": [
+        "wiki:2026-12-29:8"
+      ]
+    },
+    {
+      "t": "2026-12-29T20:57:36Z",
+      "text": "Politics: The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean…",
+      "cites": [
+        "wiki:2026-12-29:14"
+      ]
+    },
+    {
+      "t": "2026-12-29T22:54:00Z",
+      "text": "Conflict: The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+      "cites": [
+        "wiki:2026-12-29:3"
+      ]
+    }
+  ],
+  "time": "real",
+  "chapters": [],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:15:16Z"
+  }
+}

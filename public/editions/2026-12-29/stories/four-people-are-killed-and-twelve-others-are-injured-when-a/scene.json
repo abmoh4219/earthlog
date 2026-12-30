@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "id": "story-2026-12-29-four-people-are-killed-and-twelve-others-are-injured-when-a",
+  "title": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji",
+  "subtitle": "Accident · 29 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-29T00:00:00Z",
+    "end": "2026-12-29T00:00:33Z"
+  },
+  "focus": "2026-12-29T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 167.41666667,
+    "south": -25.8,
+    "east": 187.41666667,
+    "north": -9.8
+  },
+  "imagery": {
+    "day": "2026-12-29",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-29T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-29T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "lon": -144.58333332999996,
+      "lat": -11.0925,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-29T00:00:04Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:07Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:09Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:12Z",
+      "lon": 177.41666667,
+      "lat": -17.8,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:15Z",
+      "lon": 177.41666667,
+      "lat": -17.8,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:17Z",
+      "lon": 177.41666667,
+      "lat": -17.8,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:20Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-29T00:00:23Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:25Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:28Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:29Z",
+      "lon": 177.41666667,
+      "lat": -18.4875,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-29T00:00:33Z",
+      "lon": 152.41666667000004,
+      "lat": -18.4875,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+      "cites": [
+        "wiki:2026-12-29:10"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:10Z",
+      "text": "On the map: Nadi, Fiji, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-29:10"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:18Z",
+      "text": "Reported by Fiji Times.",
+      "cites": [
+        "wiki:2026-12-29:10"
+      ]
+    },
+    {
+      "t": "2026-12-29T00:00:26Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-29:10"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "FJ",
+    "lon": 177.41666667,
+    "lat": -17.8,
+    "label": "Nadi"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-29T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-29T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-29T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-29T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Fiji Times",
+          "text": "Open",
+          "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/",
+          "cites": [
+            "wiki:2026-12-29:10"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:00:19Z",
+      "until": "2026-12-29T00:00:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-29:10"
+          ]
+        }
+      ],
+      "t": "2026-12-29T00:00:27Z",
+      "until": "2026-12-29T00:00:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-30T07:14:57Z"
+  }
+}
