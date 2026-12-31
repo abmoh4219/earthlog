@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "id": "story-2026-12-30-six-people-are-killed-and-14-others-are-injured",
+  "title": "Six people are killed and 14 others are injured",
+  "subtitle": "Accident · 30 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-30T00:00:00Z",
+    "end": "2026-12-30T00:00:33Z"
+  },
+  "focus": "2026-12-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 63.98777778,
+    "south": 23.71111111,
+    "east": 83.98777778,
+    "north": 39.711111110000004
+  },
+  "imagery": {
+    "day": "2026-12-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-30T00:00:10Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-30T00:00:10Z"
+    },
+    {
+      "kind": "terrain",
+      "file": "data/terrain.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": 111.98777777999999,
+      "lat": 18.614166666,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-30T00:00:04Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:07Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 2191403.2034292547,
+      "heading": 22.5,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:09Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 1984399.9999999998,
+      "heading": 33,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:12Z",
+      "lon": 73.98777778,
+      "lat": 31.71111111,
+      "range": 110000,
+      "heading": 24,
+      "pitch": -24,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:15Z",
+      "lon": 73.98777778,
+      "lat": 31.71111111,
+      "range": 99609.23651951159,
+      "heading": 15.1,
+      "pitch": -21.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:17Z",
+      "lon": 73.98777778,
+      "lat": 31.71111111,
+      "range": 90200,
+      "heading": 6.199999999999999,
+      "pitch": -19,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:20Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:23Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:25Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:28Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:29Z",
+      "lon": 73.98777778,
+      "lat": 31.02361111,
+      "range": 2345200,
+      "heading": -16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:33Z",
+      "lon": 48.98777777999999,
+      "lat": 31.02361111,
+      "range": 14000000,
+      "heading": -16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "text": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+      "cites": [
+        "wiki:2026-12-30:8"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:10Z",
+      "text": "On the map: Sheikhupura, Pakistan, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-30:8"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:18Z",
+      "text": "Reported by Dawn.",
+      "cites": [
+        "wiki:2026-12-30:8"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:26Z",
+      "text": "Sources: Wikipedia, Current events. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-30:8"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "PK",
+    "lon": 73.98777778,
+    "lat": 31.71111111,
+    "label": "Sheikhupura"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-30T00:00:10Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-30T00:00:18Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-30T00:00:26Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Dawn",
+          "text": "Open",
+          "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
+          "cites": [
+            "wiki:2026-12-30:8"
+          ]
+        }
+      ],
+      "t": "2026-12-30T00:00:19Z",
+      "until": "2026-12-30T00:00:26Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-30:8"
+          ]
+        }
+      ],
+      "t": "2026-12-30T00:00:27Z",
+      "until": "2026-12-30T00:00:33Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-31T07:19:24Z"
+  }
+}

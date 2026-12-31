@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "id": "story-2026-12-30-yemen-s-houthis-claim-attacks-on-saudi-ports-airport-and-pow",
+  "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+  "subtitle": "War and conflict · 30 December 2026 · headline from The Guardian",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-30T00:00:00Z",
+    "end": "2026-12-30T00:00:21Z"
+  },
+  "focus": "2026-12-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 34.7,
+    "south": 15.809999999999999,
+    "east": 54.7,
+    "north": 31.81
+  },
+  "imagery": {
+    "day": "2026-12-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": 82.70000000000005,
+      "lat": 11.991,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-30T00:00:04Z",
+      "lon": 44.7,
+      "lat": 19.985,
+      "range": 6120000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:06Z",
+      "lon": 44.7,
+      "lat": 19.985,
+      "range": 5541895.704540099,
+      "heading": 9.7,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:08Z",
+      "lon": 44.7,
+      "lat": 19.985,
+      "range": 5018400,
+      "heading": 19.4,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:11Z",
+      "lon": 44.7,
+      "lat": 22.11,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:13Z",
+      "lon": 44.7,
+      "lat": 22.11,
+      "range": 2463064.7575733773,
+      "heading": 17.9,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:15Z",
+      "lon": 44.7,
+      "lat": 22.11,
+      "range": 2230400,
+      "heading": 9.799999999999997,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:18Z",
+      "lon": 44.7,
+      "lat": 22.11,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:19Z",
+      "lon": 44.7,
+      "lat": 22.11,
+      "range": 2230400,
+      "heading": 39,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:21Z",
+      "lon": 19.700000000000045,
+      "lat": 22.11,
+      "range": 14000000,
+      "heading": 39,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "text": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station.",
+      "cites": [
+        "news:guardian:3c41c81c0ca4"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:09Z",
+      "text": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports.",
+      "cites": [
+        "news:aljazeera:f31abaafb4b7"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "SA",
+    "lon": 44.7,
+    "lat": 23.81,
+    "label": "Saudi Arabia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-30T00:00:09Z",
+      "title": "Before that"
+    },
+    {
+      "t": "2026-12-30T00:00:16Z",
+      "title": "Saudi Arabia"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-31T07:19:24Z"
+  }
+}

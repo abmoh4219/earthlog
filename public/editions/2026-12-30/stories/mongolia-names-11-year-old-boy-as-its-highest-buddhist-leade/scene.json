@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "story-2026-12-30-mongolia-names-11-year-old-boy-as-its-highest-buddhist-leade",
+  "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+  "subtitle": "World · 30 December 2026 · headline from Al Jazeera",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-30T00:00:00Z",
+    "end": "2026-12-30T00:00:21Z"
+  },
+  "focus": "2026-12-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 94.15,
+    "south": 38,
+    "east": 114.15,
+    "north": 54
+  },
+  "imagery": {
+    "day": "2026-12-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": 142.14999999999998,
+      "lat": 25.304999999999996,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-30T00:00:03Z",
+      "lon": 104.15,
+      "lat": 42.175,
+      "range": 6120000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:05Z",
+      "lon": 104.15,
+      "lat": 42.175,
+      "range": 5541895.704540099,
+      "heading": 8.9,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:07Z",
+      "lon": 104.15,
+      "lat": 42.175,
+      "range": 5018400,
+      "heading": 17.8,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:10Z",
+      "lon": 104.15,
+      "lat": 44.3,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:13Z",
+      "lon": 104.15,
+      "lat": 44.3,
+      "range": 2463064.7575733773,
+      "heading": 17.1,
+      "pitch": -35.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:15Z",
+      "lon": 104.15,
+      "lat": 44.3,
+      "range": 2230400,
+      "heading": 8.2,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:18Z",
+      "lon": 104.15,
+      "lat": 44.3,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:19Z",
+      "lon": 104.15,
+      "lat": 44.3,
+      "range": 2230400,
+      "heading": 39,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:21Z",
+      "lon": 79.14999999999998,
+      "lat": 44.3,
+      "range": 14000000,
+      "heading": 39,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "text": "Mongolia names 11-year-old boy as its highest Buddhist leader.",
+      "cites": [
+        "news:aljazeera:12f3ebe0344d",
+        "news:sky:a05ca13a5d8d",
+        "news:bbc:92d15510894f"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:08Z",
+      "text": "Mongolia enthrones boy recognised by Dalai Lama as Buddhist leader, risking China ire.",
+      "cites": [
+        "news:hkfp:c5f3f9b1a3b4"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "MN",
+    "lon": 104.15,
+    "lat": 46,
+    "label": "Mongolia"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-30T00:00:08Z",
+      "title": "Before that"
+    },
+    {
+      "t": "2026-12-30T00:00:16Z",
+      "title": "Mongolia"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-31T07:19:24Z"
+  }
+}

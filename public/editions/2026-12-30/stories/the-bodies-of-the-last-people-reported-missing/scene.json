@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "id": "story-2026-12-30-the-bodies-of-the-last-people-reported-missing",
+  "title": "The bodies of the last people reported missing",
+  "subtitle": "News · 30 December 2026",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-30T00:00:00Z",
+    "end": "2026-12-30T00:01:01Z"
+  },
+  "focus": "2026-12-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": -3.01666667,
+    "south": 43.03333333,
+    "east": 16.98333333,
+    "north": 59.03333333
+  },
+  "imagery": {
+    "day": "2026-12-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json",
+      "from": "2026-12-30T00:00:17Z"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json",
+      "from": "2026-12-30T00:00:17Z"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": 44.98333333000005,
+      "lat": 30.207499997999996,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-30T00:00:04Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 2420000,
+      "heading": 12,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:10Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 2191403.2034292547,
+      "heading": 26,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:16Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1984399.9999999998,
+      "heading": 40,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:19Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1100000,
+      "heading": 12,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:22Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 996092.3651951158,
+      "heading": 3.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:24Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 902000,
+      "heading": -5.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:27Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1430000,
+      "heading": -10,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:30Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1294920.0747536505,
+      "heading": -1.0999999999999996,
+      "pitch": -39.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:32Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1172600,
+      "heading": 7.800000000000001,
+      "pitch": -37,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:35Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1430000,
+      "heading": -22,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:44Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1371607.8156674379,
+      "heading": -20,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:53Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 1315600,
+      "heading": -18,
+      "pitch": -42,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:56Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 2860000,
+      "heading": 0,
+      "pitch": -70,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:57Z",
+      "lon": 6.98333333,
+      "lat": 50.34583333,
+      "range": 2345200,
+      "heading": 16.200000000000003,
+      "pitch": -65,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:01:01Z",
+      "lon": -18.01666666999995,
+      "lat": 50.34583333,
+      "range": 14000000,
+      "heading": 16.200000000000003,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "text": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight.",
+      "cites": [
+        "wiki:2026-12-30:14"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:09Z",
+      "text": "On 28 December 2026, a four-story building collapsed after an explosion at around 3:30 CET in Leverkusen, North Rhine-Westphalia, Germany, killing at least eight people, including the suspect's ex-partner.",
+      "cites": [
+        "wiki:rev:1394189879:0"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:17Z",
+      "text": "On the map: Leverkusen, Germany, where the reports place it.",
+      "cites": [
+        "wiki:2026-12-30:14"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:25Z",
+      "text": "Reported by Euronews.",
+      "cites": [
+        "wiki:2026-12-30:14"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:33Z",
+      "text": "Sky News headlined it: “Resident suspected of causing deliberate blast in fatal building collapse”",
+      "cites": [
+        "news:sky:a78a125a784d"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:40Z",
+      "text": "BBC News headlined it: “Resident investigated after eight killed in German building collapse”",
+      "cites": [
+        "news:bbc:0b11307b8190"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:47Z",
+      "text": "Al Jazeera headlined it: “German police suspect Leverkusen explosion that killed eight was deliberate”",
+      "cites": [
+        "news:aljazeera:6233f3181ee3"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:54Z",
+      "text": "Sources: Wikipedia, Current events and Wikipedia articles. Every caption links to the evidence it rests on.",
+      "cites": [
+        "wiki:2026-12-30:14",
+        "wiki:rev:1394189879:0"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "DE",
+    "lon": 6.98333333,
+    "lat": 51.03333333,
+    "label": "Leverkusen"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-30T00:00:17Z",
+      "title": "Where"
+    },
+    {
+      "t": "2026-12-30T00:00:25Z",
+      "title": "Reported by"
+    },
+    {
+      "t": "2026-12-30T00:00:33Z",
+      "title": "In the news"
+    },
+    {
+      "t": "2026-12-30T00:00:54Z",
+      "title": "Sources"
+    }
+  ],
+  "panels": [
+    {
+      "id": "sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Via Wikipedia's Current events, which cites each outlet.",
+      "items": [
+        {
+          "label": "Euronews",
+          "text": "Open",
+          "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say",
+          "cites": [
+            "wiki:2026-12-30:14"
+          ]
+        }
+      ],
+      "t": "2026-12-30T00:00:26Z",
+      "until": "2026-12-30T00:00:33Z"
+    },
+    {
+      "id": "coverage",
+      "kind": "facts",
+      "title": "In the news that day",
+      "note": "Each outlet's headline links to its own article.",
+      "items": [
+        {
+          "label": "Sky News",
+          "text": "Open",
+          "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+          "cites": [
+            "news:sky:a78a125a784d"
+          ]
+        },
+        {
+          "label": "BBC News",
+          "text": "Open",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "cites": [
+            "news:bbc:0b11307b8190"
+          ]
+        },
+        {
+          "label": "Al Jazeera",
+          "text": "Open",
+          "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
+          "cites": [
+            "news:aljazeera:6233f3181ee3"
+          ]
+        },
+        {
+          "label": "DW",
+          "text": "Open",
+          "url": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217",
+          "cites": [
+            "news:dw:e0c8a300f837"
+          ]
+        },
+        {
+          "label": "France 24",
+          "text": "Open",
+          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+          "cites": [
+            "news:france24:97ac41e3db5c"
+          ]
+        }
+      ],
+      "t": "2026-12-30T00:00:34Z",
+      "until": "2026-12-30T00:00:54Z"
+    },
+    {
+      "id": "film-sources",
+      "kind": "facts",
+      "title": "Sources",
+      "note": "Licences per source. Map shapes and terrain are credited at the foot of the screen.",
+      "items": [
+        {
+          "label": "Wikipedia, Current events",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+          "cites": [
+            "wiki:2026-12-30:14"
+          ]
+        },
+        {
+          "label": "Wikipedia articles",
+          "text": "CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/",
+          "cites": [
+            "wiki:rev:1394189879:0"
+          ]
+        }
+      ],
+      "t": "2026-12-30T00:00:55Z",
+      "until": "2026-12-30T00:01:01Z"
+    }
+  ],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-31T07:19:24Z"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "id": "story-2026-12-30-dune-to-show-in-china-after-premiere-cancelled-over-dalai-la",
+  "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+  "subtitle": "Culture · 30 December 2026 · headline from Al Jazeera",
+  "category": "daily",
+  "window": {
+    "start": "2026-12-30T00:00:00Z",
+    "end": "2026-12-30T00:00:20Z"
+  },
+  "focus": "2026-12-30T00:00:00Z",
+  "timezone": "UTC",
+  "region": {
+    "west": 96.34,
+    "south": 24.5,
+    "east": 116.34,
+    "north": 40.5
+  },
+  "imagery": {
+    "day": "2026-12-30",
+    "nights": []
+  },
+  "layers": [
+    {
+      "kind": "places",
+      "file": "data/places.json"
+    },
+    {
+      "kind": "regions",
+      "file": "data/regions.json"
+    }
+  ],
+  "camera": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "lon": 144.34000000000003,
+      "lat": 17.205,
+      "range": 25299999.999999996,
+      "heading": 0,
+      "pitch": -90
+    },
+    {
+      "t": "2026-12-30T00:00:03Z",
+      "lon": 106.34,
+      "lat": 28.675,
+      "range": 6120000,
+      "heading": 0,
+      "pitch": -56,
+      "move": "flight"
+    },
+    {
+      "t": "2026-12-30T00:00:05Z",
+      "lon": 106.34,
+      "lat": 28.675,
+      "range": 5541895.704540099,
+      "heading": 8.9,
+      "pitch": -53.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:07Z",
+      "lon": 106.34,
+      "lat": 28.675,
+      "range": 5018400,
+      "heading": 17.8,
+      "pitch": -51,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:10Z",
+      "lon": 106.34,
+      "lat": 29.7375,
+      "range": 4420000,
+      "heading": -18,
+      "pitch": -48,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:12Z",
+      "lon": 106.34,
+      "lat": 29.7375,
+      "range": 4002480.231056738,
+      "heading": -26.1,
+      "pitch": -45.5,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:14Z",
+      "lon": 106.34,
+      "lat": 29.7375,
+      "range": 3624400,
+      "heading": -34.2,
+      "pitch": -43,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:17Z",
+      "lon": 106.34,
+      "lat": 30.8,
+      "range": 2720000,
+      "heading": 26,
+      "pitch": -38,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:18Z",
+      "lon": 106.34,
+      "lat": 30.8,
+      "range": 2230400,
+      "heading": 39,
+      "pitch": -33,
+      "move": "glide"
+    },
+    {
+      "t": "2026-12-30T00:00:20Z",
+      "lon": 81.34000000000003,
+      "lat": 30.8,
+      "range": 14000000,
+      "heading": 39,
+      "pitch": -88,
+      "move": "flight"
+    }
+  ],
+  "pacing": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "speed": 1
+    }
+  ],
+  "beats": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "text": "Dune to show in China after premiere cancelled over Dalai Lama row.",
+      "cites": [
+        "news:aljazeera:44e66c56b9c1",
+        "news:guardian:82597549ff4c"
+      ]
+    },
+    {
+      "t": "2026-12-30T00:00:08Z",
+      "text": "New Dune film to be released in China despite cancellation of premiere.",
+      "cites": [
+        "news:bbc:7ed110e99073"
+      ]
+    }
+  ],
+  "time": "story",
+  "spotlight": {
+    "country": "CN",
+    "lon": 106.34,
+    "lat": 32.5,
+    "label": "China"
+  },
+  "chapters": [
+    {
+      "t": "2026-12-30T00:00:00Z",
+      "title": "What happened"
+    },
+    {
+      "t": "2026-12-30T00:00:08Z",
+      "title": "The latest"
+    },
+    {
+      "t": "2026-12-30T00:00:15Z",
+      "title": "China"
+    }
+  ],
+  "panels": [],
+  "generatedBy": {
+    "method": "template",
+    "at": "2026-12-31T07:19:24Z"
+  }
+}
