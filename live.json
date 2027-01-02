@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2027-01-02T14:31:58Z",
+  "quakes": [
+    {
+      "id": "us7000u9tn",
+      "t": "2027-01-01T22:43:33Z",
+      "mag": 5.4,
+      "place": "80 km WNW of Kirakira, Solomon Islands",
+      "lon": 161.2215,
+      "lat": -10.2383,
+      "depthKm": 48.88,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
+    },
+    {
+      "id": "us7000u9t0",
+      "t": "2027-01-01T20:35:32Z",
+      "mag": 5.2,
+      "place": "117 km SSE of Pangai, Tonga",
+      "lon": -173.8909,
+      "lat": -20.7776,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0"
+    },
+    {
+      "id": "us7000u9uc",
+      "t": "2027-01-02T04:35:58Z",
+      "mag": 5.1,
+      "place": "Southwest Indian Ridge",
+      "lon": 58.4697,
+      "lat": -31.2736,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc"
+    },
+    {
+      "id": "us7000u9v6",
+      "t": "2027-01-02T08:59:41Z",
+      "mag": 4.9,
+      "place": "13 km W of Pataypampa, Peru",
+      "lon": -72.7933,
+      "lat": -14.1954,
+      "depthKm": 94.134,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6"
+    },
+    {
+      "id": "us7000u9tz",
+      "t": "2027-01-01T23:45:11Z",
+      "mag": 4.9,
+      "place": "19 km NNE of Nanxi, China",
+      "lon": 105.0858,
+      "lat": 28.9925,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz"
+    },
+    {
+      "id": "us7000u9td",
+      "t": "2027-01-01T21:47:52Z",
+      "mag": 4.9,
+      "place": "202 km NW of Oula Xiuma, China",
+      "lon": 99.4624,
+      "lat": 35.4575,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td"
+    },
+    {
+      "id": "us7000u9v9",
+      "t": "2027-01-02T08:50:52Z",
+      "mag": 4.6,
+      "place": "Southwest Indian Ridge",
+      "lon": 58.4873,
+      "lat": -31.1721,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v9"
+    },
+    {
+      "id": "us7000u9v2",
+      "t": "2027-01-02T08:48:07Z",
+      "mag": 4.6,
+      "place": "Southwest Indian Ridge",
+      "lon": 58.4647,
+      "lat": -31.1345,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v2"
+    },
+    {
+      "id": "us7000u9ue",
+      "t": "2027-01-02T05:03:53Z",
+      "mag": 4.6,
+      "place": "203 km S of Burica, Panama",
+      "lon": -82.7056,
+      "lat": 6.1973,
+      "depthKm": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue"
+    },
+    {
+      "id": "us7000u9t8",
+      "t": "2027-01-01T21:16:51Z",
+      "mag": 4.5,
+      "place": "8 km SSE of Piedecuesta, Colombia",
+      "lon": -73.0178,
+      "lat": 6.9137,
+      "depthKm": 142.272,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8"
+    },
+    {
+      "id": "us7000u9sy",
+      "t": "2027-01-01T19:55:14Z",
+      "mag": 4.5,
+      "place": "9 km N of Coihueco, Chile",
+      "lon": -71.8433,
+      "lat": -36.5458,
+      "depthKm": 82.156,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy"
+    },
+    {
+      "id": "us7000u9sx",
+      "t": "2027-01-01T19:43:41Z",
+      "mag": 4.5,
+      "place": "92 km SE of Vilyuchinsk, Russia",
+      "lon": 159.2178,
+      "lat": 52.2598,
+      "depthKm": 74.549,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx"
+    },
+    {
+      "id": "us7000u9si",
+      "t": "2027-01-01T17:39:09Z",
+      "mag": 4.5,
+      "place": "south of the Fiji Islands",
+      "lon": 179.9625,
+      "lat": -23.5374,
+      "depthKm": 543.112,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9si"
+    }
+  ],
+  "events": [],
+  "sources": [
+    {
+      "id": "usgs",
+      "name": "USGS Earthquake Hazards Program",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/",
+      "license": "Public domain (U.S. Government work)",
+      "ok": true
+    },
+    {
+      "id": "eonet",
+      "name": "NASA EONET",
+      "url": "https://eonet.gsfc.nasa.gov/",
+      "license": "NASA data, no copyright restrictions; credited with the reporting agency",
+      "ok": true
+    }
+  ]
+}
